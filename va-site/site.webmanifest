@@ -1,0 +1,11 @@
+{
+  "name": "Keel Virtual Assistance",
+  "short_name": "Keel",
+  "icons": [
+    { "src": "assets/img/favicon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "assets/img/apple-touch-icon.png", "type": "image/png", "sizes": "180x180" }
+  ],
+  "theme_color": "#1c3f38",
+  "background_color": "#f5f1ea",
+  "display": "browser"
+}
