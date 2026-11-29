@@ -41,6 +41,18 @@ the bottom, newest first. Pull before you read it.
 
 ## Log
 
+### 2026-11-29 17:45 EAT (cloud side): The World Is Building, first live drafts (W49 week run 46270391734)
+
+- `2026-w49-d1-sauti`, Mon 17:30. Built on Nikkei Asia "Japan's JERA aims to build data centers for Anthropic…", with
+  Business Daily's "Vodafone Group to set up data centres in Kenya" as the Kenya side. Sources: both reports and
+  nothing else. Photo: Kenya and Japan flags. Score 7.6, under the 8 bar for planned posts, so it waits on Telegram;
+  if untapped it is rewritten 90 minutes before its slot.
+- `2026-w49-d3-sauti`, Wed 16:45. Starlink space data centres. Score 4.8, held and will be rewritten.
+  `d6-sauti` (Sat) is written midweek.
+- Fixed: the series' photo search used names from the Kenyan side ("vodafone earth" on a Starlink story). It now
+  searches the world report's own words (`material.search_words`, `event_query` locked). An og:image address with
+  spaces or line breaks is now encoded rather than skipped.
+
 ### 2026-11-29 17:20 EAT (cloud side): handoff for the reviewer
 
 James has a second account and wants it to check the system. `HANDOFF.md` has what it needs: the rules, how the system

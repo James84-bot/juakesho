@@ -282,6 +282,8 @@ def attach(slots: list[dict]) -> tuple[list[dict], list[tuple[dict, str]]]:
                      source_links=[{"outlet": m["outlet"], "title": f"{m['name']}: {m['fact']}", "link": m["source"],
                                     "published": ""}])
         else:
+            if m["kind"] == "future":   # its pictures are searched for by the world report, not by the Kenyan side's
+                s["event_query"] = search_words(m["title"])   # names (29 Nov: 'vodafone earth' for a Starlink story)
             both = [m] + ([m["kenya"]] if m.get("kenya") else [])
             s.update(source="; ".join(f"{x['outlet']}, {x['published']}" for x in both),
                      source_links=[{k2: x[k2] for k2 in ("outlet", "title", "link", "published")} for x in both])
@@ -289,7 +291,21 @@ def attach(slots: list[dict]) -> tuple[list[dict], list[tuple[dict, str]]]:
     return ready, held
 
 
-LOCKED = ("material", "place", "fact", "source", "photo_query", "source_links")
+LOCKED = ("material", "place", "fact", "source", "photo_query", "source_links", "event_query")
+
+
+def search_words(title: str, limit: int = 50) -> str:
+    """A headline as a news search: its names and nouns, without the small words, at most `limit` characters."""
+    small = {"the", "a", "an", "to", "for", "of", "and", "in", "on", "with", "at", "by", "from", "into", "its", "their",
+             "aims", "other", "near", "will", "plans", "says", "said", "is", "are", "be", "as", "new", "up", "over"}
+    out = ""
+    for w in re.findall(r"[A-Za-z0-9][\w-]*", title.replace("'s", "").replace("’s", "")):
+        if w.lower() in small:
+            continue
+        if len(out) + len(w) + 1 > limit:
+            break
+        out = f"{out} {w}".strip()
+    return out
 
 
 def lock(post: dict, slot: dict) -> dict:

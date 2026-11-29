@@ -553,6 +553,8 @@ def _photo_of(item: dict, check: bool = True) -> tuple[bytes, dict] | None:
     seen = set()
     full = [u for c in candidates if c for u in _originals(urllib.parse.urljoin(item["link"], c))]
     for img in full:
+        # a page's og:image can carry spaces or line breaks ("URL can't contain control characters", 29 Nov)
+        img = urllib.parse.quote(img.strip(), safe=":/?#[]@!$&'()*+,;=%~")
         if img in seen:
             continue
         seen.add(img)
@@ -654,6 +656,9 @@ def event_query(post: dict) -> str:
     """What to search the news for: the person by the name the post uses, plus the story's own distinctive names
     ('bien alusa continua'); without a person, the distinctive names and the first subject words."""
     import photos
+    m = post.get("material") if isinstance(post.get("material"), dict) else {}
+    if m.get("kind") == "future" and post.get("event_query"):   # The World Is Building: the world report's own words
+        return str(post["event_query"])   # (its script also names the Kenyan side, which is another story)
     surname, words = terms_for(post)
     own = {w.lower() for w in re.findall(r"[A-Za-z'-]{3,}", str(post.get("who", "")))}
     seen = {**post, "line": f"{post.get('line') or ''}. " + ". ".join(str(b) for b in post.get("beats") or [])}

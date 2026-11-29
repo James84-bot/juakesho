@@ -66,6 +66,18 @@ class Material(unittest.TestCase):
         self.assertEqual([x["link"] for x in ready[0]["source_links"]], [UAE["link"], KENYA_DC["link"]])
 
 
+class Pictures(unittest.TestCase):
+    def test_the_photo_is_searched_by_the_world_reports_words_not_the_kenyan_sides(self):
+        import posted
+        title = "Starlink approved for launch of one million satellites into Earth orbit to create data centres in space"
+        self.assertEqual(material.search_words(title), "Starlink approved launch one million satellites")
+        post = {"material": {"kind": "future", "title": title}, "event_query": material.search_words(title),
+                "line": "Starlink is approved to launch one million satellites.",
+                "beats": ["Starlink is approved.", "Vodafone is also setting up data centres in Kenya.", "Will it matter?"]}
+        self.assertEqual(posted.event_query(post), "Starlink approved launch one million satellites")
+        self.assertIn("event_query", material.LOCKED)
+
+
 class Plan(unittest.TestCase):
     def test_three_posts_a_week_clear_of_the_news_editions(self):
         posts = [p for p in pl._calendar_posts("2026-W49") if p.get("series") == "The World Is Building"]
