@@ -6879,7 +6879,7 @@
           "link": "https://www.nbcnews.com/world/indonesia/indonesia-wildfires-toxic-smog-choke-southeast-asia-rcna605175"
         }
       ],
-      "status": "published",
+      "status": "removed",
       "guard": {
         "errors": [],
         "warnings": []
@@ -6909,7 +6909,16 @@
       "story_id": "18184421455430502",
       "fb_story_id": "3330325633830059",
       "yt_id": "66uLndvMAD8",
-      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/",
+      "removed_at": "2026-11-29T16:49:14.979866+03:00",
+      "removed_why": "wrong photo from another country",
+      "removed": {
+        "Instagram": "removed",
+        "Instagram story": "removed",
+        "Facebook": "removed",
+        "Facebook story": "not removed: DELETE https://graph.facebook.com/v26.0/3330325633830059 → 400: {\"error\":{\"message\":\"Unsupported delete request. Object with ID '3330325633830059' does not exis",
+        "YouTube": "removed"
+      }
     },
     {
       "id": "2026-w48-hot-1129-r4",
