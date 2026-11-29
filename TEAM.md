@@ -46,6 +46,14 @@ Add the three free backup keys, with James at the keyboard. Each is free with no
 
 ## Log
 
+### 2026-11-29 16:35 EAT (cloud side): the 26 Nov evening check, done late
+
+The check set for 26 Nov 20:50 only reached this session on 29 Nov. Results from the week file and the run logs:
+`2026-w48-d4-money` went out 26 Nov 19:32 (IG 17920967100545415, FB 1373026594784263). There was no "What Kenya is
+searching" Story on 26 Nov: the 20:00 run found only one trend with news behind it, so it posted nothing, as the rule
+says. The first Stories went out on 27 and 28 Nov. All five 26 Nov 12:45 versions were closed as "dropped" (every version
+failed a check); none expired. No autopilot run has failed since 26 Nov 15:00.
+
 ### 2026-11-29 16:25 EAT (cloud side): flags and logos; new series The World Is Building
 
 James asked for two things at 15:56.
