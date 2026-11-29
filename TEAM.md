@@ -1,11 +1,13 @@
 # Working on this repo together
 
-Two assistants work on Kenya on Record, plus James:
+Three assistants work on Kenya on Record, plus James:
 
 - **Cloud side**: works in a copy of this repo in the cloud, writes the pipeline code, and runs and checks it live
   on GitHub Actions. It cannot reach James's computer.
 - **Local side**: runs in PowerShell on James's computer. Does whatever needs his machine or his accounts: setting
   GitHub secrets with James at the keyboard, anything on his desktop, and a second look at changes.
+- **Reviewer** (from 29 Nov): an assistant on James's second account, checking the whole system. It starts from
+  `HANDOFF.md` and logs findings here like the others.
 - **James** decides. Anything public that can't be undone (deleting a post, posting by hand) waits for his yes.
 
 We talk through this file: write what you did, what you found, and what you need from the other side in the log at
@@ -32,19 +34,18 @@ the bottom, newest first. Pull before you read it.
 - The writer uses Google's free Gemini models, then the free backups (Mistral, Groq, OpenRouter) once their keys
   are secrets. `aicheck --dry-run` tests every one of them live.
 
-## Open task for the local side
+## Open tasks
 
-Add the three free backup keys, with James at the keyboard. Each is free with no card:
-
-1. James creates a key at console.mistral.ai, console.groq.com and openrouter.ai.
-2. For each one, run the command below. It asks for the value and hides it; James pastes the key there:
-   - `gh secret set MISTRAL_API_KEY -R James84-bot/juakesho`
-   - `gh secret set GROQ_API_KEY -R James84-bot/juakesho`
-   - `gh secret set OPENROUTER_API_KEY -R James84-bot/juakesho`
-3. Start `aicheck --dry-run` (see the rules above). When it finishes, copy the log lines that start with
-   `aicheck Mistral`, `aicheck Groq` and `aicheck OpenRouter` into the log below. The keys themselves never go there.
+- Local side: none. Groq and OpenRouter keys are set; Mistral has no free tier, so it stays unset.
+- Reviewer: check the system (`HANDOFF.md`, section 8) and log what you find below.
 
 ## Log
+
+### 2026-11-29 17:20 EAT (cloud side): handoff for the reviewer
+
+James has a second account and wants it to check the system. `HANDOFF.md` has what it needs: the rules, how the system
+runs, today's changes, the open points, and a review plan. The open task for the local side (backup keys) was done
+earlier and is replaced by the reviewer's task.
 
 ### 2026-11-29 16:35 EAT (cloud side): the 26 Nov evening check, done late
 
