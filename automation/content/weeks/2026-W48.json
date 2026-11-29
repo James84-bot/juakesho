@@ -7975,6 +7975,69 @@
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
       "tg_msg": 2135
+    },
+    {
+      "id": "2026-w48-searching-1129",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Sunday 29 November",
+      "rows": [
+        {
+          "query": "arsenal game today",
+          "label": "500+",
+          "title": "City make three changes for Arsenal trip",
+          "source": "Manchester City FC",
+          "url": "https://www.mancity.com/news/mens/arsenal-v-city-team-news-emirates-2026-63931558"
+        },
+        {
+          "query": "south africa vs france",
+          "label": "200+",
+          "title": "France vs South Africa LIVE: Nations Championship final 2026 - latest score, live text & radio commentary",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/rugby-union/live/cq5y1lmgg92rt"
+        },
+        {
+          "query": "celta vs villarreal",
+          "label": "100+",
+          "title": "Celta – Villareal: la pugna por despegar en liga",
+          "source": "OneFootball",
+          "url": "https://onefootball.com/es/noticias/celta-villareal-la-pugna-por-despegar-en-liga-43862808"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "Manchester City FC",
+          "link": "https://www.mancity.com/news/mens/arsenal-v-city-team-news-emirates-2026-63931558",
+          "title": "City make three changes for Arsenal trip"
+        },
+        {
+          "outlet": "BBC",
+          "link": "https://www.bbc.com/sport/rugby-union/live/cq5y1lmgg92rt",
+          "title": "France vs South Africa LIVE: Nations Championship final 2026 - latest score, live text & radio commentary"
+        },
+        {
+          "outlet": "OneFootball",
+          "link": "https://onefootball.com/es/noticias/celta-villareal-la-pugna-por-despegar-en-liga-43862808",
+          "title": "Celta – Villareal: la pugna por despegar en liga"
+        }
+      ],
+      "publish_at": "2026-11-29T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-11-29T20:04:48+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 2147,
+      "auto": true,
+      "decided_at": "2026-11-29T20:04:52.627006+03:00"
     }
   ],
   "scripts": {
