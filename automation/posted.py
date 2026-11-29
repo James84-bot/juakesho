@@ -603,6 +603,16 @@ TOPIC_STOP = {"station", "stations", "photo", "image", "people", "office", "buil
               "town", "market", "price", "prices", "cost", "costs", "news", "report", "kenyan", "kenya", "nairobi"}
 
 
+def subject_pairs(query: str) -> list[tuple[str, str]]:
+    """Two subject words side by side in a photo query, a thing named in two words ("modern data centre" gives
+    ('data', 'centre'); "fuel station pump" gives none, since 'station' is not a subject word)."""
+    import photos
+    import videos
+    tokens = [w.lower() for w in re.findall(r"[A-Za-z][\w-]+", query)]
+    keep = set(photos._core(query)) - TOPIC_STOP - videos.GENERIC_WORDS
+    return [(a, b) for a, b in zip(tokens, tokens[1:]) if a in keep and b in keep]
+
+
 def topic_words(post: dict) -> list[str]:
     """What the post's pictures should show, as headline words: the photo query's subject words and the post's
     institutions (EPRA, KRA). Never a person's name: a topic photo must not stand in for someone in the story."""
@@ -628,6 +638,7 @@ def find_topic(post: dict, n: int = 2, have: list[str] | None = None, seen: list
     words = topic_words(post)
     if not words:
         return []
+    pairs = subject_pairs(str(post.get("photo_query") or post.get("broll_query") or ""))
     now = dt.datetime.now(dt.timezone.utc)
     used = set(have or [])
     hashes = [picture.dhash(b) for b in seen or []]
@@ -637,7 +648,12 @@ def find_topic(post: dict, n: int = 2, have: list[str] | None = None, seen: list
     for x in feed_items():
         if x["link"] in used or (x["when"] is not None and now - x["when"] > dt.timedelta(days=FILE_DAYS)):
             continue
-        k = sum(_has(x["title"].lower(), w) for w in words)
+        title = x["title"].lower()
+        # a word of a two-word subject counts only with its partner: "data centre" is not "Diamond Biz Centre" (an
+        # Optica shop) or "critical data breached" (a hooded hacker), the pictures a data-centre Reel got on 29 Nov,
+        # both passed by the AI look. A subject word on its own ("fuel") still counts.
+        alone = {w for a, b in pairs for w in (a, b) if not (_has(title, a) and _has(title, b))}
+        k = sum(_has(title, w) for w in words if w not in alone)
         if k and not elsewhere(x):
             hits.append((k, x["when"] or now, x))
     hits.sort(key=lambda t: (-t[0], -t[1].timestamp()))

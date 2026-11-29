@@ -1,6 +1,7 @@
 """The World Is Building (29 Nov, James: "educate and question Kenyans on the advancements of tech"). No network."""
 import datetime as dt
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -114,6 +115,35 @@ class Pictures(unittest.TestCase):
                 "beats": ["Starlink is approved.", "Vodafone is also setting up data centres in Kenya.", "Will it matter?"]}
         self.assertEqual(posted.event_query(post), "Starlink approved launch one million satellites")
         self.assertIn("event_query", material.LOCKED)
+
+
+class LaterLines(unittest.TestCase):
+    """29 Nov: Monday's Reel showed an Optica shop under 'Vodafone ... data centres in Kenya' and a hooded hacker under
+    'Data centres are ... computers': topic photos matched 'centre' and 'data' alone, and the AI look passed both."""
+    def test_a_two_word_subject_needs_both_words(self):
+        import posted
+        from unittest import mock
+        now = dt.datetime.now(dt.timezone.utc)
+        items = [{"link": f"https://k/{i}", "title": t, "outlet": "Kenyans.co.ke", "when": now, "text": ""}
+                 for i, t in enumerate(["Optica Opens New Branch in Syokimau at Diamond Biz Centre",
+                                        "Experts Explain What Happens After Your Critical Data Has Been Breached",
+                                        "Vodafone Group to set up data centres in Kenya"])]
+        picked = []
+        with mock.patch.object(posted, "feed_items", lambda: items), \
+                mock.patch.object(posted, "_photo_of", lambda item, check=True: picked.append(item["title"]) or None):
+            posted.find_topic({"id": "p", "photo_query": "modern data centre", "beats": ["a", "b", "c"]}, 2)
+        self.assertEqual(picked, ["Vodafone Group to set up data centres in Kenya"])
+        self.assertEqual(posted.subject_pairs("Kenyan fuel station pump Nairobi"), [])   # 'fuel' alone still counts
+
+    def test_the_series_reel_takes_no_topic_photos(self):
+        import photos
+        import posted
+        from unittest import mock
+        post = {"id": "p", "beats": ["a", "b", "c"], "material": {"kind": "future", "title": "t"}}
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(photos, "news_photos_ok", lambda: True), \
+                mock.patch.object(posted, "find_more", lambda *a, **k: []), \
+                mock.patch.object(posted, "find_topic", lambda *a, **k: self.fail("topic photos on the series")):
+            self.assertEqual(photos.extra_photos(post, {"kind": "posted", "url": "u"}, Path(d)), [])
 
 
 class Plan(unittest.TestCase):

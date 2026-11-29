@@ -242,7 +242,9 @@ def extra_photos(post: dict, lead: dict, out_dir: Path) -> list[dict]:
         lead_bytes = lead_file.read_bytes() if lead_file.is_file() else None
         got = posted.find_more(post, [lead.get("url", "")], MORE_PHOTOS, lead=lead_bytes) \
             if lead.get("kind") == "posted" else []
-        if len(got) < MORE_PHOTOS:   # not enough of the story itself: pictures of the same subject from other reports
+        world = isinstance(post.get("material"), dict) and post["material"].get("kind") == "future"
+        if len(got) < MORE_PHOTOS and not world:   # not enough of the story itself: the same subject from other reports
+            # (never on The World Is Building: a Kenyan report's picture is not the world story's subject)
             got += posted.find_topic(post, MORE_PHOTOS - len(got), [lead.get("url", "")] + [g[1].get("url", "") for g in got],
                                      [b for b in [lead_bytes] + [g[0] for g in got] if b])
     except Exception as e:
