@@ -6978,7 +6978,7 @@
       "who": "Chief Justice David Maraga",
       "where": "Nyandarua county",
       "when": "2026-11-27",
-      "status": "published",
+      "status": "removed",
       "guard": {
         "errors": [],
         "warnings": [
@@ -7008,7 +7008,15 @@
       "fb_id": "1540151044618036",
       "story_id": "18117518338843812",
       "fb_story_id": "2315192042658151",
-      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/",
+      "removed_at": "2026-11-29T16:51:54.693487+03:00",
+      "removed_why": "made-up source in the sources",
+      "removed": {
+        "Instagram": "removed",
+        "Instagram story": "removed",
+        "Facebook": "removed",
+        "Facebook story": "not removed: DELETE https://graph.facebook.com/v26.0/2315192042658151 → 400: {\"error\":{\"message\":\"Unsupported delete request. Object with ID '2315192042658151' does not exis"
+      }
     },
     {
       "id": "2026-w48-hot-1129-r5",
