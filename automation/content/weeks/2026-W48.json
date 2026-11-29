@@ -541,7 +541,7 @@
           "published": "2026-11-29"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 4.1/10. Remove generic placeholders like 'A or B' and name the actual policies and numbers being debated."
@@ -579,7 +579,8 @@
       ],
       "track_credit": "Music: \"Who Likes to Party\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2134
+      "tg_msg": 2134,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w48-hot-1123m",
