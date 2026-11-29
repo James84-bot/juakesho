@@ -505,73 +505,86 @@
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
-      "id": "2026-w48-d7-glasspoll",
+      "id": "2026-w48-d7-glasspoll-r2",
       "template": "glasspoll",
       "lane": "everyone",
-      "message": "Kenyans debate the political alignment ahead of 2027.",
-      "action": "Vote A or B in the comments",
+      "message": "Voters weigh whether opposition policy alternatives matter more than government market projects.",
+      "action": "Comment A or B to cast your vote on the national debate.",
       "beats": [
-        "Political alignments are shifting ahead of the *2027* election.",
-        "Leaders are consolidating regional voting blocs across the country.",
-        "Voters weigh their options for the next government.",
-        "Comment A or B to cast your vote."
+        "Ruto challenged the opposition to offer policy alternatives.",
+        "Sifuna insists corruption and wastage must end first.",
+        "Which matters more for Kenya *right now?*"
       ],
-      "photo_query": "ballot box Kenya",
-      "caption": "Political alignments are shifting ahead of 2027 as leaders court regional blocs. Vote A or B in the comments.\n\n#Glasspoll #KenyaOnRecord",
-      "hook": "2027 Political Realignment",
-      "question": "Will alliances shift?",
+      "photo_query": "Kenya National Assembly",
+      "caption": "The debate is on: policy alternatives versus stopping government wastage. Vote A or B in the comments.\n\n#KenyaOnRecord",
+      "source": "Citizen Digital, 2026-11-29, Capital FM News, 2026-11-29",
+      "hook": "Policy vs Corruption?",
+      "question": "What is the priority?",
       "cta": "Comment A or B",
       "options": [
-        "A: Yes",
-        "B: No"
+        "A: Policy plans",
+        "B: End corruption"
       ],
-      "side": "both",
-      "tone": "explainer",
       "bg": "usiku",
       "publish_at": "2026-11-29T18:00:00+03:00",
       "size": "story",
+      "version": 1,
+      "side": "both",
+      "tone": "explainer",
+      "source_links": [
+        {
+          "outlet": "Citizen Digital",
+          "title": "Sifuna says Kenya can create 7.7 million jobs by ending corruption, government wastage",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMW1EOHdIenlvOHJMS09vbEVqOEg5UGp2VUxRRjQySzJaUWdXT3lfZ080V21OeFF6dHNtT2dIOUczQ1lOSHN6SG5GSm45T3MwT2xYQ1ZlNTlxZnRodzZERmZIZVhwMWhPMXZSUVJtNFJlRVlPcHhkNzdLZXRJbVFKeDJjcy1UU3dEZVYxcEluVURyUWUweTVQd0hqaXlmeS1CS0UyMXNvQ0gzTlpkT0hsd1RJdkRwNGlUU2c1X05uUnZ0QQ?oc=5",
+          "published": "2026-11-29"
+        },
+        {
+          "outlet": "Capital FM News",
+          "title": "President Ruto challenges opposition to offer policy alternatives, defends SHA amid Sifuna criticism",
+          "link": "https://capitalfm.africa/president-ruto-challenges-opposition-to-offer-policy-alternatives-defends-sha-amid-sifuna-criticism/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-11-29"
+        }
+      ],
+      "fix": "failed a guard rule",
       "status": "awaiting",
       "guard": {
         "errors": [
-          "weak: editor scored 3.5/10. Generic binary polls without a specific, current political event attached feel like lazy engagement bait."
+          "weak: editor scored 4.9/10. Replace the generic poll with a specific question about Ruto's challenge and Sifuna's corruption counter-offer."
         ],
-        "warnings": [
-          "contains a year, % or amount with no `source`"
-        ]
+        "warnings": []
       },
       "critic": {
-        "hook": 4,
-        "send": 3,
+        "hook": 5,
+        "send": 4,
         "clarity": 5,
-        "fresh": 3,
-        "voice": 4,
-        "craft": 4,
+        "fresh": 4,
+        "voice": 5,
+        "craft": 5,
         "picture": 4,
-        "hold": 3,
-        "demand": 3,
+        "hold": 5,
+        "demand": 9,
         "action": 3,
-        "fair": 5,
-        "impact": 3,
-        "human": 2,
-        "avg": 3.5,
-        "note": "Generic binary polls without a specific, current political event attached feel like lazy engagement bait."
+        "fair": 7,
+        "impact": 5,
+        "human": 3,
+        "avg": 4.9,
+        "note": "Replace the generic poll with a specific question about Ruto's challenge and Sifuna's corruption counter-offer."
       },
-      "drafted_at": "2026-11-22T17:29:55.611632+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W48/photos/2026-w48-d7-glasspoll-photo.jpg",
-      "photo_credit": "Photo: Francis Akuka for the Wikimedia Foundation / Wikimedia Commons, CC0",
+      "drafted_at": "2026-11-29T16:45:53.692061+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W48/photos/2026-w48-d7-glasspoll-r2-photo.jpg",
+      "photo_credit": "Photo: Sir. Kevin Macharia / Wikimedia Commons, CC BY-SA 2.0",
       "photo_kind": "symbolic",
       "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Kenya_05.jpg",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Kenya_National_Assembly_speaker_chair.jpg",
       "shot_info": [
         {
-          "credit": "Photo: Francis Akuka for the Wikimedia Foundation / Wikimedia Commons, CC0",
+          "credit": "Photo: Sir. Kevin Macharia / Wikimedia Commons, CC BY-SA 2.0",
           "title": ""
         }
       ],
       "track_credit": "Music: \"Newer Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 1508,
-      "fresh_checked": "2026-11-28T13:22:32.795617+03:00"
+      "tg_msg": 2119
     },
     {
       "id": "2026-w48-hot-1123m",
@@ -7828,10 +7841,10 @@
     }
   ],
   "scripts": {
-    "radio": "Habari za leo, listeners wa Kenya on Record. Top of our mind this week is the Social Health Authority, SHA. President William Ruto went on record defending the new healthcare system against critics, insisting these reforms are necessary for universal health coverage. But let us ground this debate where it actually matters—at the dispensary door. Every single month, salaried Kenyans are seeing a mandatory 2.75 percent deducted straight from their payslips, while those in the informal sector are pushed to pay up too. The issue isn't the vision of healthcare for all; the issue is what happens when you actually show up at the hospital. Patients across the country are still being turned away, told system iko chini, or forced to pay out-of-pocket for basic medicine. Defending a policy on national television doesn't restock dispensaries or pay hospital bills. If the state takes 2.75 percent of your hard-earned income by force, then working services in every public clinic is not a favor—it is a debt owed to you. Hold your leadership accountable and demand value for your money. Kwa ufupi: Rais ametetea mfumo mpya wa SHA, lakini Wakenya wanaokatwa asilimia 2.75 kila mwezi bado hawapati huduma sahihi hospitalini. Haki yako ni kupata matibabu kamili kwa pesa zilizochukuliwa. Dai huduma bora.",
-    "voice_note": "Bana, let's talk direct setup: President Ruto defended SHA this week, but ground vitu ni tofauti. Every month without fail, 2.75% ya salary yako inaenda. Whether you earn twenty k or two hundred k, that deduction is prompt. But when you walk into a public hospital, what happens? System iko down, or you're sent to buy medicine at a private chemist next door. Look, healthcare accountability isn't about grand speeches; it's about whether your child gets treated when they fall sick. If the state collects your money every thirty days, you have every right to demand working clinics every single day. Don't let anyone frame your complaints as politics—it's your money and your life. Share this with someone who was turned away this week. Usinyamaze.",
-    "sms": "USIIBIWE: SHA takes 2.75% of your pay. You have a right to working services in accredited clinics. Demand receipts and report service denials locally.",
-    "reels": "President Ruto says SHA is working. But look at your payslip—that 2.75% deduction is real and instant. Now look at your local hospital. Are the machines working? Are the drugs stocked? Speeches don't cure sick citizens; working clinics do. You pay for healthcare in advance every month—demand what you paid for. Kenya on Record."
+    "radio": "Sasa, habari za wiki hii kutoka Kenya on Record? Leo tunajiuliza swali moja kuu ambalo linapimwa kwenye vijiwe na mijadala kote nchini: Je, sera mbadala za upinzani zina uzito kuliko miradi ya soko ya serikali?\n\nKila kukicha, serikali inazindua miradi mipya ya kiuchumi—masoko ya kisasa, mipango ya nyumba, na mikakati ya biashara inayolenga kuleta afueni. Lakini upande wa pili, wananchi wanasikia ahadi na sera mbadala kutoka kwa upinzani kuhusu jinsi ya kupunguza gharama ya maisha na kulinda mfuko wa mwananchi wa kawaida.\n\nSwali la msingi ni hili: Unapoelekea kazini au sokoni, unatazama nini zaidi? Je, ni michoro na mawe ya miradi inayojengwa leo, au ni sera na mipango ya kesho inayoweza kubadilisha maisha yako? Mwananchi, kura yako ya maoni inasema nini? Je, sera zinashinda miradi, au matendo ya serikali yana uzito zaidi kuliko maneno ya upinzani?\n\nTufikirie haya kwa kina tunapoendelea kufuatilia uwajibikaji.\n\n[Kiswahili Summary]\nKenya on Record wiki hii inachunguza maoni ya wananchi kuhusu uzito wa sera mbadala za upinzani ikilinganishwa na miradi ya soko inayozinduliwa na serikali.",
+    "voice_note": "Wadau, niaje? Hapa Kenya on Record wiki hii tunapima joto la mwananchi. Je, unapima maendeleo kwa miradi ya soko ya serikali unayoiona ikijengwa, au unasikiliza sera mbadala za upinzani? Wengi wanasema miradi inaonekana, lakini sera ndiyo hupanga mfuko wa mwananchi. Wewe unaonaje? Ungetaka nini kipewe kipaumbele? Tupa maoni yako tujue msimamo wako.",
+    "sms": "Kenya on Record: Je, sera mbadala za upinzani zina uzito kuliko miradi ya soko ya serikali? Pima maendeleo kwa vitendo au mipango? Usinyamazie haki yako.",
+    "reels": "Serikali inajenga masoko na miradi kila kona. Upinzani nao unaleta sera mbadala za kupunguza gharama ya maisha. Kati ya hizi mbili, ni ipi hasa inayoleta mabadiliko kwenye maisha yako ya kila siku? Je, unaamini matendo ya serikali au mipango ya upinzani? Kura yako ya maoni inasema nini? Fuatilia Kenya on Record ujue msimamo wa wananchi."
   },
   "spend_usd": 0.0
 }
