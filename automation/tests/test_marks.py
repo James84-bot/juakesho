@@ -77,6 +77,17 @@ class Logos(unittest.TestCase):
                                                                        "description": "a band"}]}):
             self.assertIsNone(marks.logo_file("Kenya Revenue Authority", True))
 
+    def test_todays_logo_not_the_first_one_listed(self):
+        claims = [{"rank": "normal", "mainsnak": {"datavalue": {"value": "Microsoft logo (1980).svg"}},
+                   "qualifiers": {"P580": [{"datavalue": {"value": {"time": "+1980-01-01T00:00:00Z"}}}],
+                                  "P582": [{"datavalue": {"value": {"time": "+1987-01-01T00:00:00Z"}}}]}},
+                  {"rank": "normal", "mainsnak": {"datavalue": {"value": "Microsoft logo (2012).svg"}},
+                   "qualifiers": {"P580": [{"datavalue": {"value": {"time": "+2012-08-23T00:00:00Z"}}}]}},
+                  {"rank": "deprecated", "mainsnak": {"datavalue": {"value": "Fake.svg"}}}]
+        self.assertEqual(marks._current(claims), "Microsoft logo (2012).svg")
+        claims[0]["rank"] = "preferred"
+        self.assertEqual(marks._current(claims), "Microsoft logo (1980).svg")   # Wikidata's own choice wins
+
     def test_a_logo_card(self):
         with mock.patch.object(marks, "logo_file", lambda name, home: "KRA logo.svg"), \
                 mock.patch.object(marks, "commons_file", lambda t, width=900: (png((200, 0, 0, 255), (800, 300)),

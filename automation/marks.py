@@ -153,7 +153,7 @@ def flags(post: dict) -> tuple[bytes, dict] | None:
     credit = "Flags: Wikimedia Commons" + (" (public domain)" if pd else " (" + "; ".join(
         f"{c}: {x['artist'] or 'unknown'}, {x['licence']}" for c, _, x in got) + ")")
     _note(f"  flags for {post.get('id')}: {', '.join(want)}")
-    return board([d for _, d, _ in got], FLAG_GROUND, frame=True), {
+    return board([d for _, d, _ in got], FLAG_GROUND, frame=True, share=0.88), {
         "credit": credit, "url": got[0][2]["url"], "kind": "mark", "mark": "flags", "countries": want}
 
 
@@ -163,6 +163,23 @@ def org_of(post: dict) -> tuple[str, bool] | None:
     text = posted.story_line(post) + " " + str(post.get("who") or "")
     hits = [(m.start(), name, home) for rx, name, home in ORGS for m in [re.search(rx, text)] if m]
     return (min(hits)[1], min(hits)[2]) if hits else None
+
+
+def _current(claims: list[dict]) -> str | None:
+    """Today's logo among a body's logos: the one Wikidata ranks preferred, else one with no end date, newest start
+    first. 29 Nov: Microsoft came back with its 1980 logo, the first of several listed."""
+    live = [c for c in claims if c.get("rank") != "deprecated"]
+    pool = [c for c in live if c.get("rank") == "preferred"] or \
+        [c for c in live if "P582" not in (c.get("qualifiers") or {})] or live
+
+    def start(c: dict) -> str:
+        q = (c.get("qualifiers") or {}).get("P580") or [{}]
+        return str((((q[0].get("datavalue") or {}).get("value")) or {}).get("time") or "")
+    for c in sorted(pool, key=start, reverse=True):
+        value = ((c.get("mainsnak") or {}).get("datavalue") or {}).get("value")
+        if isinstance(value, str) and value:
+            return value
+    return None
 
 
 def logo_file(name: str, home: bool) -> str | None:
@@ -177,11 +194,11 @@ def logo_file(name: str, home: bool) -> str | None:
             continue
         q = urllib.parse.urlencode({"action": "wbgetentities", "ids": hit["id"], "props": "claims", "format": "json"})
         claims = _json(f"{WIKIDATA}?{q}").get("entities", {}).get(hit["id"], {}).get("claims", {})
-        for c in claims.get("P154", []):
-            value = ((c.get("mainsnak") or {}).get("datavalue") or {}).get("value")
-            if isinstance(value, str) and value:
-                return value
-        return None
+        found = _current(claims.get("P154", []))
+        if not found:
+            _note(f"  logo: Wikidata's {hit['id']} ({said}) lists no free logo")
+        return found
+    _note(f"  logo: no Wikidata entry is {name}" + (" (in Kenya)" if home else ""))
     return None
 
 
