@@ -2603,7 +2603,8 @@ class ReelPublishTests(TempWeeks):
         def fake_http(method, url, fields=None, files=None, timeout=60):
             calls.append((url.split("/v26.0/")[-1].split("?")[0], dict(fields or {})))
             return {"id": f"id{len(calls)}", "status_code": "FINISHED"}
-        with mock.patch.object(pl, "http", fake_http), mock.patch.object(pl, "preflight", lambda u, k: None):
+        with mock.patch.object(pl, "http", fake_http), mock.patch.object(pl, "preflight", lambda u, k: None), \
+                mock.patch.object(pl, "FEED_GAP", dt.timedelta(0)):   # both in one run here; spacing is tested on its own
             pl.publish()
         unpublished = [f for p, f in calls if p.endswith("/photos") and f.get("published") == "false"]
         self.assertEqual(len(unpublished), 2)

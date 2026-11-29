@@ -88,7 +88,8 @@ def schedule() -> list[tuple[str, float]]:
                 at = dt.datetime.fromisoformat(p["publish_at"])
                 if at.tzinfo is None:
                     at = at.replace(tzinfo=dt.timezone(dt.timedelta(hours=3)))   # times are EAT
-                out.append((f"{p.get('group') or p['id']}#{p.get('attempts', 0)}", at.timestamp()))
+                # the time is part of the key: a post spaced out to a later time (29 Nov) is started again then
+                out.append((f"{p.get('group') or p['id']}#{p.get('attempts', 0)}@{int(at.timestamp())}", at.timestamp()))
     return out
 
 

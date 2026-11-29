@@ -810,18 +810,66 @@ def fix_reason(p: dict) -> str:
     return "" if p.get("template") in AUTO_NEVER else auto_ok(p)
 
 
+RESCORE_TRIES = 6   # runs that ask the editor again for a post it never read; after that it waits for your tap
+
+
+def unscored(p: dict) -> bool:
+    """Waiting only because the editor never read it (every free model was busy or used up), not for anything in
+    the post: no failed check and no score."""
+    return not (p.get("guard") or {}).get("errors") and (p.get("critic") or {}).get("avg") is None \
+        and not p.get("hand") and p.get("template") not in AUTO_NEVER
+
+
+def rescore(dry_run: bool = False) -> list[str]:
+    """Posts the editor never scored are scored as they are, in the next run. 29 Nov: the midday Indonesia post had no
+    failed check and no score (the editor's call was too big for Groq and cut off at OpenRouter), so the system wrote
+    a different story three more times, none of which the editor could score either, and four cards reached your
+    phone; all four went out within six minutes. Now the score decides: good enough and it goes out by itself, weak
+    and it is rewritten as before. Returns 'id score' for each post scored."""
+    import draft as drafter
+    done: list[str] = []
+    for f in sorted(WEEKS.glob("*.json"))[-2:]:
+        data = json.loads(f.read_text(encoding="utf-8"))
+        t = now()
+        todo = [p for p in data["posts"] if p["status"] in {"drafted", "rendered", "awaiting"} and unscored(p)
+                and int(p.get("score_tries") or 0) < RESCORE_TRIES and drafter.has_content(p)
+                and t - dt.datetime.fromisoformat(p["publish_at"]) < LATE_LIMIT]
+        if not todo or dry_run:
+            continue
+        try:
+            scores = drafter.critique(todo)
+        except Exception as e:   # the next run asks again
+            log(f"scoring again skipped: {str(e)[:200]}")
+            continue
+        for p in todo:
+            p["score_tries"] = int(p.get("score_tries") or 0) + 1
+            got = scores.get(p["id"])
+            if not got:
+                continue
+            p["critic"] = got
+            if got["avg"] < drafter.WEAK_FLOOR:
+                g = p.setdefault("guard", {"errors": [], "warnings": []})
+                g["errors"] = list(g.get("errors") or []) + [f"weak: editor scored {got['avg']}/10. {got.get('note', '')}"]
+            done.append(f"{p['id']} {got['avg']}")
+        save_week(data)
+    if done:
+        log(f"scored now (the editor could not read them when they were written): {', '.join(done)}")
+    return done
+
+
 def retry_held_hot(label: str, mock: bool = False, tries: int = HOT_RETRIES) -> list[str]:
     """A news post that can't go out by itself (a check failed, or the editor found it weak) used to cost its slot:
     on 21 Nov all four editions expired waiting for a tap. Now each one from today gets a fresh draft on a different
     story for the same slot, up to `tries` times. A held one (needs_human) is closed; one that was sent to you stays
     on Telegram (31 Oct: "send them to Telegram for my approval"), so if you approve it as well, both go out.
-    Returns the ids of the replacements."""
+    A post the editor never read (unscored) is not replaced: rescore() scores it in the next run, since another
+    story could not be scored either (29 Nov). Returns the ids of the replacements."""
     made = []
     for _ in range(tries):
         data = load_week(label)
         today = now().date().isoformat()
         held = [p for p in data["posts"] if p.get("hot") and not p.get("breaking") and not p.get("replaced_by")
-                and str(p.get("drafted_at", ""))[:10] == today and _version(p) < tries
+                and str(p.get("drafted_at", ""))[:10] == today and _version(p) < tries and not unscored(p)
                 and (p["status"] == "needs_human" or (p["status"] in {"drafted", "rendered", "awaiting"} and fix_reason(p)))]
         if not held:
             break
@@ -873,7 +921,8 @@ def fix_planned(label: str) -> list[str]:
             pass
         if p["status"] == "needs_human" and not _material_now(p):
             return False   # the series has nothing real to build on yet: another version would fail the same way
-        return p["status"] == "needs_human" or (p["status"] == "awaiting" and t >= slot - FIX_LEAD and bool(fix_reason(p)))
+        return p["status"] == "needs_human" or (p["status"] == "awaiting" and t >= slot - FIX_LEAD and bool(fix_reason(p))
+                                                and not unscored(p))   # unscored: rescore() reads it, words stay
     targets = {p["id"] for p in data["posts"] if due(p)}
     groups = {p["group"] for p in data["posts"] if p["id"] in targets and p.get("group")}
     new_groups: dict[str, str] = {}
@@ -3022,9 +3071,39 @@ def retry_pending(data: dict, label: str, meta: bool = True) -> bool:
     return changed
 
 
+FEED_GAP = dt.timedelta(minutes=60)   # between two feed posts: on 29 Nov four went out in six minutes
+
+
+def is_feed(p: dict) -> bool:
+    """A post on the profile grid (a photo, carousel or Reel), not a Story."""
+    return not (p.get("size") == "story" and not p.get("reel"))
+
+
+def last_feed_out() -> dt.datetime | None:
+    """When the newest feed post went out (the two newest weeks)."""
+    best = None
+    for f in sorted(WEEKS.glob("*.json"))[-2:]:
+        for p in json.loads(f.read_text(encoding="utf-8"))["posts"]:
+            if p.get("status") == "published" and p.get("published_at") and is_feed(p) and not p.get("duplicate_avoided"):
+                at = dt.datetime.fromisoformat(p["published_at"])
+                best = at if best is None or at > best else best
+    return best
+
+
+def spaced_time(after: dt.datetime, posts: list[dict] = ()) -> dt.datetime:
+    """The first time FEED_GAP after `after` that is FEED_GAP from every other post's time (`posts`), in waking
+    hours: past QUIET_FROM it waits for 07:00, like every news post."""
+    at = _clear_of((after + FEED_GAP).astimezone(EAT).replace(second=0, microsecond=0), list(posts), gap=FEED_GAP)
+    if at.hour >= QUIET_FROM or at.hour < 7:
+        day = at.date() + dt.timedelta(days=1 if at.hour >= QUIET_FROM else 0)
+        at = _clear_of(dt.datetime(day.year, day.month, day.day, 7, 0, tzinfo=EAT), list(posts), gap=FEED_GAP)
+    return at
+
+
 def publish(dry_run: bool = False) -> None:
     connected = meta_ready()
     waiting = 0
+    last, taken = last_feed_out(), None   # the newest feed post out, and the latest time already given to a spaced one
     for f in sorted(WEEKS.glob("*.json")):
         data = json.loads(f.read_text(encoding="utf-8"))
         label = data["collection"]
@@ -3054,7 +3133,7 @@ def publish(dry_run: bool = False) -> None:
                         save_week(data)
                     continue
             if not p.get("attempts") and p.get("template") not in AUTO_NEVER \
-                    and now() - dt.datetime.fromisoformat(p["publish_at"]) > LATE_LIMIT:
+                    and now() - dt.datetime.fromisoformat(p.get("slot_at") or p["publish_at"]) > LATE_LIMIT:
                 for m in members:  # a stale post helps nobody: skip it rather than flood the feed
                     m["status"] = "missed"
                 log(f"missed {key}: more than {LATE_LIMIT} past its slot")
@@ -3064,6 +3143,22 @@ def publish(dry_run: bool = False) -> None:
                 waiting += 1  # keep it approved: it goes out once Instagram is connected (if still on time)
                 if not dry_run and _without_meta(label, first_of(members)):
                     save_week(data)
+                continue
+            if is_feed(first_of(members)) and not p.get("breaking") and last and now() - last < FEED_GAP:
+                # two feed posts close together bury each other (29 Nov: four within six minutes): this one moves to
+                # an hour after the last, and the next one waiting an hour after that. Breaking news is never held.
+                others = [m for m in data["posts"] if (m.get("group") or m["id"]) != key and m["status"] in
+                          {"approved", "publish_failed", "awaiting"} and dt.datetime.fromisoformat(m["publish_at"]) > now()]
+                at = spaced_time(max(last, taken) if taken else last, others)
+                taken = at
+                if dry_run:
+                    log(f"[dry-run] would space out {key} to {at:%a %H:%M} EAT")
+                    continue
+                for m in members:
+                    m.setdefault("slot_at", m["publish_at"])
+                    m["publish_at"] = at.isoformat()
+                log(f"spaced out: {key} goes out {at:%a %H:%M} EAT (a post went out at {last.astimezone(EAT):%H:%M})")
+                save_week(data)
                 continue
             if dry_run:
                 log(f"[dry-run] would publish {key} ({len(members)} image(s))")
@@ -3079,6 +3174,8 @@ def publish(dry_run: bool = False) -> None:
                 for m in members:
                     m.update(status="published", published_at=now().isoformat(), ig_id=ig_id)
                 save_week(data)   # out on Instagram: whatever fails next can never make a run post it there twice
+                if is_feed(first_of(members)):
+                    last = now()
                 fb_id = _facebook_or_later(label, members)
                 post_receipts(first_of(members), ig_id, fb_id)
                 story = share_story(label, members)
@@ -3869,6 +3966,10 @@ def _main(argv: list[str] | None = None) -> int:
             label = current_week_label(ahead=0)
             replaced = []
             if not (a.mock or a.dry_run or a.breaking) and week_file(label).exists():
+                try:   # a post the editor could not read when it was written is scored first: the score decides
+                    rescore()
+                except Exception as e:
+                    log(f"scoring again skipped: {e}")
                 try:
                     replaced = retry_held_hot(label)
                 except Exception as e:
@@ -3921,6 +4022,10 @@ def _main(argv: list[str] | None = None) -> int:
                 raise
             log(f"::warning::no free writer answered this run; the posts stay planned for the next run ({str(e)[:200]})")
         if a.command == "hot" and not a.mock and not a.dry_run:
+            try:   # the editor's score first, for a post it could not read when it was written (29 Nov)
+                rescore()
+            except Exception as e:
+                log(f"scoring again skipped: {e}")
             try:   # a held news post must not cost the slot: write another on a different story
                 retry_held_hot(label)
             except Exception as e:
@@ -3959,6 +4064,11 @@ def _main(argv: list[str] | None = None) -> int:
         for wk in rephoto_waiting():
             render_week(wk)
             ask(wk)
+    if a.command == "tick" and not a.dry_run:
+        try:   # a post the editor could not read when it was written: scored now, so the score decides
+            rescore()
+        except Exception as e:
+            log(f"scoring again skipped: {e}")
     if a.command in {"tick", "photoaudit"} and not a.dry_run:
         try:
             auto_approve()

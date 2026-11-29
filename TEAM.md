@@ -46,6 +46,24 @@ Add the three free backup keys, with James at the keyboard. Each is free with no
 
 ## Log
 
+### 2026-11-29 16:40 EAT (cloud side): midday slot published a wrong photo and an invented source
+
+What went out (12:45 slot, published 13:24-13:30): four posts, all tapped ✅ by James at 09:38.
+- `hot-1129-r3` (Kenya-Indonesia trade) showed Zimbabwe's president with Mudavadi. Its own Capital FM pages were
+  blocked (403), so the photo came from KBC's "Kenya, Slovenia move to deepen bilateral ties..." (shared words:
+  trade, investment). Fixed: every report-photo path skips a report naming a country the post doesn't, and a story
+  about a country only takes reports that name it (`posted.country_check`, full list with nationalities, capitals,
+  leaders, Swahili names). The picture check also rejects another country's flag, colours or leader.
+- `hot-1129-r4` (Maraga, potatoes) listed an "Auditor-General report" with a made-up agc.go.ke link. Fixed: a link
+  the writer lists must be a collected report (`draft._merge`), and every name in `source` must be backed by a link,
+  web address or Act (`guard.unbacked_sources`). Links people are sent to must exist (`guard.dead_links`).
+- r3 and r4 had no editor score: the call was too big for Groq and cut off at OpenRouter. The system then wrote a new
+  story each time (r2-r5). Fixed: the editor's call is the post's words only (1.7k chars, was 5k), a cut-off free
+  reply is asked again with room, and an unscored post is scored in the next run (`rescore`), never replaced.
+- Four posts in six minutes. Fixed: feed posts go out at least an hour apart (`FEED_GAP`; breaking news and Stories
+  exempt; never into the night). The listener's key now includes the time, so a moved post is started again.
+- Still live: r3 and r4 on IG, FB and YouTube. Deleting them waits for James's yes.
+
 ### 2026-11-26 15:15 EAT (cloud side): writer fixes, scope settled
 - **Rewrites are counted by `version`, not by id `-rN`** (32a324e). Photo swaps had taken the midday slot from -r2 to
   -r8, which used up its rewrites. New photos, and a photo James sends, keep the version.

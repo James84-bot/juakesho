@@ -433,10 +433,68 @@ def link_opens(url: str) -> bool:
     return _LINK_OK[url]
 
 
+def unbacked_sources(post: dict) -> list[str]:
+    """The parts of `source` that name something no collected report, web address or Act backs. 29 Nov: the Maraga
+    potato post gave "People Daily; Auditor-General" and the Sources comment printed both, but the only report was
+    People Daily's: the writer had made up an Auditor-General report and a link to it."""
+    outlets = {str(x.get("outlet") or "").lower().strip() for x in post.get("source_links") or [] if isinstance(x, dict)}
+    out = []   # `claim_source` is where a rumour was seen ("TikTok posts"), not what backs our facts
+    for seg in re.split(r"[;|•]| and | & ", str(post.get("source") or "")):
+        if URL.search(seg) or STATUTE.search(seg):   # a web address (opened when drafting on GitHub) or a named Act
+            continue
+        for part in seg.split(","):
+            part = re.sub(r"\b\d{4}-\d{2}-\d{2}\b|\b(?:19|20)\d{2}\b|\b\d{1,2} [A-Z][a-z]{2,8}\b", " ", part).strip(" .:-–()")
+            low = part.lower()
+            if len(part) >= 3 and not any(o and (o in low or low in o) for o in outlets):
+                out.append(part)
+    return out
+
+
+_LINK_DEAD: dict[str, bool] = {}
+
+
+def link_dead(url: str) -> bool:
+    """True only when the address surely leads nowhere: no such site (its name does not resolve) or no such page
+    (404, 410). A slow or busy government site is not dead, so it never holds a post."""
+    if url not in _LINK_DEAD:
+        import socket
+        import urllib.error
+        import urllib.request
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (KenyaOnRecord source check)"})
+            with urllib.request.urlopen(req, timeout=12):
+                _LINK_DEAD[url] = False
+        except urllib.error.HTTPError as e:
+            _LINK_DEAD[url] = e.code in {404, 410}
+        except urllib.error.URLError as e:
+            _LINK_DEAD[url] = isinstance(e.reason, socket.gaierror)
+        except Exception:
+            _LINK_DEAD[url] = False
+    return _LINK_DEAD[url]
+
+
+def dead_links(post: dict) -> list[str]:
+    """Web addresses in what the viewer is told to do or read (action, caption, script) that lead nowhere: 29 Nov the
+    Indonesia post sent people to 'investment.go.ke' for trade pact details. Only checked when drafting on GitHub."""
+    if not VERIFY_LINKS:
+        return []
+    text = " ".join([str(post.get("action") or ""), str(post.get("caption") or "")] + [str(b) for b in post.get("beats") or []])
+    urls = dict.fromkeys(u.rstrip(".") for u in URL.findall(text))
+    return [u for u in urls if link_dead(u if u.lower().startswith("http") else "https://" + u)]
+
+
 def source_problem(post: dict) -> str:
     """Why the post's source can't be checked by a reader ('' when it can)."""
     text = " ".join(str(post.get(k) or "") for k in ("source", "claim_source"))
     if post.get("source_links"):
+        loose = unbacked_sources(post)
+        if loose:
+            return (f"source names '{loose[0][:60]}' but no collected report or record backs it: cite its headline id "
+                    "(n3) or its exact web address, or leave it out")
+        if VERIFY_LINKS:
+            dead = [u for u in URL.findall(text) if not link_opens(u if u.lower().startswith("http") else "https://" + u)]
+            if dead:
+                return f"source link does not open ({dead[0][:80]}): use a real page or a headline id"
         return ""
     urls = URL.findall(text)
     if urls:
@@ -798,6 +856,8 @@ def check(post: dict) -> Report:
         problem = source_problem(post)
         if problem:
             rep.errors.append(problem)
+    for u in dead_links(post):
+        rep.errors.append(f"points people to {u[:80]}, which does not open: give a page that exists or leave it out")
     if tpl in FACT_TEMPLATES and not post.get("source"):
         rep.warnings.append("states facts but has no `source`; verify before approving")
     if re.search(r"\b(19|20)\d{2}\b|\d+%|\bksh\s?\d", low) and not post.get("source"):

@@ -85,8 +85,10 @@ class ListenerTests(unittest.TestCase):
             return [{"name": "2026-W42.json"}] if path.endswith("weeks") else week
         with mock.patch.object(listener, "_gh", fake):
             got = dict(listener.schedule())
-        self.assertEqual(set(got), {"a#0", "c#1"})
-        self.assertEqual(got["a#0"], got["c#1"])   # a naive time is read as EAT
+        keys = {k.split("@")[0]: k for k in got}
+        self.assertEqual(set(keys), {"a#0", "c#1"})
+        self.assertEqual(got[keys["a#0"]], got[keys["c#1"]])   # a naive time is read as EAT
+        self.assertEqual(keys["a#0"], keys["c#1"].replace("c#1", "a#0"))   # the time is in the key (spaced posts)
 
 
     def test_clock_fires_hot_daily_and_week_on_sunday_once(self):

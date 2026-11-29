@@ -895,6 +895,7 @@ FREE_BACKUPS = [
     {"name": "OpenRouter", "env": "OPENROUTER_API_KEY", "url": "https://openrouter.ai/api/v1/chat/completions",
      "list": "https://openrouter.ai/api/v1/models", "models": ["openrouter/free"], "fits": None},
 ]
+BACKUP_ROOM = 16000   # the most a backup without a per-minute limit is given when its first reply is cut off
 # Groq sits behind Cloudflare, which refuses urllib's default "Python-urllib" signature (error 1010, seen 2026-11-22)
 BACKUP_UA = "news-writer/1.0"
 # Free models that can see, for the picture checks once Gemini's free quota is spent: on 22 Nov evening every check
@@ -973,13 +974,14 @@ def _backup(b: dict, system: str, user: str, max_tokens: int) -> str:
         if _skip(tag):
             last = last or RuntimeError(f"{tag}: busy or used up")
             continue
-        body = json.dumps({"model": m, "max_tokens": max_tokens, "temperature": 0.8,
-                           "messages": [{"role": "system", "content": system},
-                                        {"role": "user", "content": user}]}).encode()
-        req = urllib.request.Request(b["url"], data=body, method="POST", headers={
-            "Authorization": f"Bearer {key}", "Content-Type": "application/json", "Accept": "application/json",
-            "User-Agent": BACKUP_UA})
-        for attempt in range(2):
+        budget = max_tokens
+        for attempt in range(3):
+            body = json.dumps({"model": m, "max_tokens": budget, "temperature": 0.8,
+                               "messages": [{"role": "system", "content": system},
+                                            {"role": "user", "content": user}]}).encode()
+            req = urllib.request.Request(b["url"], data=body, method="POST", headers={
+                "Authorization": f"Bearer {key}", "Content-Type": "application/json", "Accept": "application/json",
+                "User-Agent": BACKUP_UA})
             try:
                 with urllib.request.urlopen(req, timeout=240) as r:
                     data = json.loads(r.read())
@@ -988,6 +990,13 @@ def _backup(b: dict, system: str, user: str, max_tokens: int) -> str:
                 if isinstance(text, list):   # some APIs return parts
                     text = "".join(p.get("text", "") for p in text if isinstance(p, dict))
                 if choice.get("finish_reason") == "length":
+                    # a free model that thinks before it answers can spend the whole budget thinking (29 Nov: the
+                    # editor's reply from OpenRouter was cut off, so four posts went unscored): once more with room
+                    # to finish, where no per-minute token limit stands in the way
+                    if not b["fits"] and budget < BACKUP_ROOM:
+                        budget = min(budget * 3, BACKUP_ROOM)
+                        print(f"  {tag}: reply was cut off; asking again with room for {budget} tokens")
+                        continue
                     raise RuntimeError(f"{tag}: reply was cut off")
                 if not text.strip():
                     raise RuntimeError(f"{tag}: empty reply")
@@ -1454,8 +1463,22 @@ def _merge(slots: list[dict], drafted: list[dict]) -> list[dict]:
     by_id = {d.get("id"): d for d in drafted}
     table = news.refs()   # headline ids the writer cited -> the real article links
     out = []
+    # a report the writer lists must be one the system collected (or the plan's own): on 29 Nov it added an
+    # "Auditor-General report" with a made-up link, and the Sources comment printed it under the post
+    known = {str(x.get("link") or "") for x in table.values()}
     for s in slots:
         d = {k: v for k, v in by_id.get(s["id"], {}).items() if k != "researched"}   # only a person sets that
+        if "source_links" in d:
+            ours = known | {str(x.get("link") or "") for x in s.get("source_links") or [] if isinstance(x, dict)}
+            listed = d.pop("source_links")
+            listed = listed if isinstance(listed, list) else []
+            kept = [x for x in listed if isinstance(x, dict) and str(x.get("link") or "") in ours]
+            gone = [x for x in listed if x not in kept]
+            if gone:
+                print(f"  sources for {s['id']}: left out {len(gone)} the writer listed but no collected report backs: "
+                      + "; ".join(str(x.get("outlet") if isinstance(x, dict) else x)[:40] for x in gone))
+            if kept:
+                d["source_links"] = kept
         locked = {k: s[k] for k in ("id", "template", "bg", "lane", "publish_at", "size", "group", "n", "total", "series", "remember", "hot", "beat", "angle", "avoid", "breaking", "source_links", "version", "fix") if k in s}
         out.append(tidy_beats(attribute_single_source(material.lock(news.resolve({**d, **locked}, table), s))))
     return out
@@ -1617,16 +1640,38 @@ def _demand_context() -> str:
         return ""
 
 
+# What the editor needs to judge a post is its words and its picture. The rest (the stories to avoid, every quote's
+# paragraph, links, file paths, ids from Meta) doubled the call: on 29 Nov one post was 5,090 characters, the call
+# was over Groq's free per-minute limit, and four news posts went to your phone unscored.
+CRITIC_SKIP = {"status", "guard", "publish_at", "bg", "seed", "avoid", "quotes", "source_links", "photo_file",
+               "photo_source", "shot_info", "track_credit", "tg_msg", "decided_at", "drafted_at", "published_at",
+               "ig_id", "fb_id", "story_id", "fb_story_id", "tt_error", "yt_id", "replaced_by", "version", "fix",
+               "photo_checked", "extra_photos", "speaker_shot", "footage_quote", "critic", "auto", "missed_why",
+               "closed_why", "score_tries", "material", "person_file"}
+
+
+def critic_view(p: dict) -> dict:
+    """The post as the editor reads it: its words, its picture, and which reports it rests on (by headline)."""
+    out = {k: v for k, v in p.items() if k not in CRITIC_SKIP}
+    reports = [f"{x.get('outlet', '')}: {x.get('title', '')}" for x in p.get("source_links") or [] if isinstance(x, dict)]
+    if reports:
+        out["reports"] = reports[:4]
+    if isinstance(p.get("material"), dict):
+        out["material"] = {k: p["material"].get(k) for k in ("kind", "title", "outlet") if p["material"].get(k)}
+    return out
+
+
 def critique(posts: list[dict]) -> dict[str, dict]:
     """Scores posts against the masterpiece rubric. Returns {id: {..scores, avg, note}}."""
-    payload = [{k: v for k, v in p.items() if k not in {"status", "guard", "publish_at", "bg", "seed"}} for p in posts]
+    payload = [critic_view(p) for p in posts]
     scores = []
     for i in range(0, len(payload), 4):
-        body = json.dumps(payload[i:i + 4], ensure_ascii=False)
-        if not can_afford(len(body) // 3 + 900, 150 * len(payload[i:i + 4]), critic_model(), slack=CRITIC_SLACK):
+        part = payload[i:i + 4]
+        body = json.dumps(part, ensure_ascii=False)
+        if not can_afford(len(body) // 3 + 900, 150 * len(part), critic_model(), slack=CRITIC_SLACK):
             break
-        try:
-            scores += extract_json(call_claude(CRITIC_RUBRIC + _demand_context(), body, max_tokens=3500,
+        try:   # about 250 tokens a score: room for the reply, small enough for Groq's free limit
+            scores += extract_json(call_claude(CRITIC_RUBRIC + _demand_context(), body, max_tokens=700 + 350 * len(part),
                                                model=critic_model())).get("scores", [])
         except (ValueError, RuntimeError) as e:   # a failed score never blocks the week
             print(f"  critic batch skipped: {e}")
