@@ -7147,7 +7147,7 @@
         }
       ],
       "quotes": [],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 4.2/10. Match this post to a story on the current top news list instead of an unrelated sport item."
@@ -7190,7 +7190,8 @@
       "reel": true,
       "tg_msg": 2083,
       "photo_checked": "2026-11-29T13:20:52.754282+03:00",
-      "photo_fit": "2026-11-29T13:20:52.754299+03:00"
+      "photo_fit": "2026-11-29T13:20:52.754299+03:00",
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w48-hot-1129a-r2",
@@ -7238,7 +7239,7 @@
         }
       ],
       "quotes": [],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 3.2/10. fails the demand rule as sport posts must focus on major Kenyan athletes, Harambee Stars, or top European clubs as outlined in the prompt."
@@ -7280,7 +7281,8 @@
       ],
       "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2084
+      "tg_msg": 2084,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w48-hot-1129a-r3",
@@ -7329,7 +7331,7 @@
         }
       ],
       "quotes": [],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 6.6/10. Make the action an open question about a match instead of a generic command."
@@ -7371,7 +7373,8 @@
       ],
       "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2085
+      "tg_msg": 2085,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w48-hot-1129a-r4",
@@ -7436,7 +7439,7 @@
           "link": "https://www.the-star.co.ke/sports/football/2026-11-28-hussein-targets-top-five-african-status-for-sportpesa-league-as-fkf-kefwa-seal-landmark-mou"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "shouting reads as clickbait: words in capitals (FIFPRO, FKF, KEFWA, MOU) (let the numbers carry the urgency)"
@@ -7481,7 +7484,8 @@
         ]
       },
       "photo_checked": "2026-11-29T15:03:23.191441+03:00",
-      "photo_fit": "2026-11-29T15:03:23.191451+03:00"
+      "photo_fit": "2026-11-29T15:03:23.191451+03:00",
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w48-hot-1129a-r5",
@@ -7523,7 +7527,7 @@
       ],
       "version": 4,
       "fix": "failed a guard rule",
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 6.9/10. Replace the generic action question with a concrete comment prompt about stadium readiness."
@@ -7577,7 +7581,8 @@
       "reel": true,
       "tg_msg": 2089,
       "photo_checked": "2026-11-29T13:21:01.404594+03:00",
-      "photo_fit": "2026-11-29T13:21:01.404610+03:00"
+      "photo_fit": "2026-11-29T13:21:01.404610+03:00",
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w48-hot-1129b1337",
