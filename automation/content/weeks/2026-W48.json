@@ -505,30 +505,32 @@
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
-      "id": "2026-w48-d7-glasspoll-r2",
+      "id": "2026-w48-d7-glasspoll-r3",
       "template": "glasspoll",
       "lane": "everyone",
-      "message": "Voters weigh whether opposition policy alternatives matter more than government market projects.",
-      "action": "Comment A or B to cast your vote on the national debate.",
+      "message": "Kenyans debate whether ending corruption or government borrowing creates 7.7 million jobs.",
+      "action": "Vote A or B in the comments.",
       "beats": [
-        "Ruto challenged the opposition to offer policy alternatives.",
-        "Sifuna insists corruption and wastage must end first.",
-        "Which matters more for Kenya *right now?*"
+        "Sifuna says Kenya can create *7.7 million* jobs by ending corruption.",
+        "The government argues infrastructure and taxes are the path to work.",
+        "Which approach will actually create jobs for young Kenyans?",
+        "Tell us below: A or B?"
       ],
-      "photo_query": "Kenya National Assembly",
-      "caption": "The debate is on: policy alternatives versus stopping government wastage. Vote A or B in the comments.\n\n#KenyaOnRecord",
-      "source": "Citizen Digital, 2026-11-29, Capital FM News, 2026-11-29",
-      "hook": "Policy vs Corruption?",
-      "question": "What is the priority?",
+      "photo_query": "Nairobi skyline",
+      "source": "Citizen Digital, 2026-11-29",
+      "caption": "Sifuna says ending corruption creates 7.7 million jobs. The government says we need growth and taxes. Vote A or B in the comments, Citizen Digital reports.\n\n#KenyaOnRecord",
+      "hook": "Jobs vs Corruption",
+      "question": "How do we create 7.7m jobs?",
       "cta": "Comment A or B",
       "options": [
-        "A: Policy plans",
-        "B: End corruption"
+        "A: End corruption",
+        "B: Growth and taxes"
       ],
       "bg": "usiku",
-      "publish_at": "2026-11-29T18:00:00+03:00",
+      "publish_at": "2026-11-29T18:22:00+03:00",
       "size": "story",
-      "version": 1,
+      "version": 2,
+      "fix": "failed a guard rule",
       "side": "both",
       "tone": "explainer",
       "source_links": [
@@ -537,54 +539,47 @@
           "title": "Sifuna says Kenya can create 7.7 million jobs by ending corruption, government wastage",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMW1EOHdIenlvOHJMS09vbEVqOEg5UGp2VUxRRjQySzJaUWdXT3lfZ080V21OeFF6dHNtT2dIOUczQ1lOSHN6SG5GSm45T3MwT2xYQ1ZlNTlxZnRodzZERmZIZVhwMWhPMXZSUVJtNFJlRVlPcHhkNzdLZXRJbVFKeDJjcy1UU3dEZVYxcEluVURyUWUweTVQd0hqaXlmeS1CS0UyMXNvQ0gzTlpkT0hsd1RJdkRwNGlUU2c1X05uUnZ0QQ?oc=5",
           "published": "2026-11-29"
-        },
-        {
-          "outlet": "Capital FM News",
-          "title": "President Ruto challenges opposition to offer policy alternatives, defends SHA amid Sifuna criticism",
-          "link": "https://capitalfm.africa/president-ruto-challenges-opposition-to-offer-policy-alternatives-defends-sha-amid-sifuna-criticism/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
-          "published": "2026-11-29"
         }
       ],
-      "fix": "failed a guard rule",
       "status": "awaiting",
       "guard": {
         "errors": [
-          "weak: editor scored 4.9/10. Replace the generic poll with a specific question about Ruto's challenge and Sifuna's corruption counter-offer."
+          "weak: editor scored 4.1/10. Remove generic placeholders like 'A or B' and name the actual policies and numbers being debated."
         ],
         "warnings": []
       },
       "critic": {
-        "hook": 5,
-        "send": 4,
+        "hook": 3,
+        "send": 3,
         "clarity": 5,
-        "fresh": 4,
-        "voice": 5,
-        "craft": 5,
-        "picture": 4,
-        "hold": 5,
+        "fresh": 3,
+        "voice": 3,
+        "craft": 4,
+        "picture": 2,
+        "hold": 4,
         "demand": 9,
         "action": 3,
         "fair": 7,
-        "impact": 5,
+        "impact": 4,
         "human": 3,
-        "avg": 4.9,
-        "note": "Replace the generic poll with a specific question about Ruto's challenge and Sifuna's corruption counter-offer."
+        "avg": 4.1,
+        "note": "Remove generic placeholders like 'A or B' and name the actual policies and numbers being debated."
       },
-      "drafted_at": "2026-11-29T16:45:53.692061+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W48/photos/2026-w48-d7-glasspoll-r2-photo.jpg",
-      "photo_credit": "Photo: Sir. Kevin Macharia / Wikimedia Commons, CC BY-SA 2.0",
+      "drafted_at": "2026-11-29T17:38:55.768924+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W48/photos/2026-w48-d7-glasspoll-r3-photo.jpg",
+      "photo_credit": "Photo: This Photo was taken by Timothy A. Gonsalves.  Fee / Wikimedia Commons, CC BY-SA 4.0",
       "photo_kind": "symbolic",
       "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:Kenya_National_Assembly_speaker_chair.jpg",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Buffalo_Nairobi_Skyline_Savannah_Kenya_May19_R1600769.jpg",
       "shot_info": [
         {
-          "credit": "Photo: Sir. Kevin Macharia / Wikimedia Commons, CC BY-SA 2.0",
+          "credit": "Photo: This Photo was taken by Timothy A. Gonsalves.  Fee / Wikimedia Commons, CC BY-SA 4.0",
           "title": ""
         }
       ],
-      "track_credit": "Music: \"Newer Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "track_credit": "Music: \"Who Likes to Party\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2119
+      "tg_msg": 2134
     },
     {
       "id": "2026-w48-hot-1123m",
@@ -7874,13 +7869,114 @@
       },
       "photo_checked": "2026-11-29T17:32:15.318155+03:00",
       "photo_fit": "2026-11-29T17:32:15.318168+03:00"
+    },
+    {
+      "id": "2026-w48-hot-1129b1735",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Football",
+      "line": "Dominik Szoboszlai scored a *1-1* opener as Everton held Liverpool to a draw in the Merseyside derby.",
+      "fact": "Dominik Szoboszlai scored for Liverpool before an Everton reply settled the derby at 1-1.",
+      "source": "Sky Sports, 2026-11-29",
+      "photo_query": "football stadium pitch Kenya",
+      "message": "Dominik Szoboszlai scored as Liverpool drew 1-1 with Everton in the Merseyside derby.",
+      "action": "Check match highlights and share your view with fellow fans",
+      "beats": [
+        "Dominik Szoboszlai scored inside five minutes.",
+        "Everton fought back to deny Liverpool.",
+        "Both teams shared the points at 1-1.",
+        "Tell us below: did Liverpool deserve to win?"
+      ],
+      "caption": "Dominik Szoboszlai scored early, but Everton fought back to hold Liverpool to a 1-1 draw in the Merseyside derby. Classic Premier League drama.\n\nTell us below: did Liverpool deserve to win this derby?\n\n#KenyaOnRecord",
+      "who": "Premier League",
+      "where": "Liverpool",
+      "when": "29 Nov 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Football fans across Kenya tuned in as the title race heated up.",
+      "bg": "usiku",
+      "publish_at": "2026-11-29T17:55:00+03:00",
+      "hot": true,
+      "avoid": [
+        "Saudi court overturns 100-lash sentence against a Kenyan mother.",
+        "Safaricom issued usage tips as customers reported data bundles running out quickly.",
+        "Veterinarians warn the Livestock Bill weakens animal disease control across the country.",
+        "Kenya and Indonesia started trade talks to increase business and investment opportunities."
+      ],
+      "breaking": {
+        "title": "Everton 1-1 Liverpool: Dominik Szoboszlai scores stunner in Merseyside derby but Reds held to frustrating draw",
+        "outlets": [
+          "ESPN",
+          "Sky Sports",
+          "The Guardian"
+        ]
+      },
+      "source_links": [
+        {
+          "outlet": "The Guardian",
+          "title": "Everton battle back to claim draw against Liverpool in frantic Merseyside derby",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNjR3ZTg4N0ZSb0NIUGdyRk84Mnk1ZXlxN2hnZzdqUkw2TnM3b2xEcU1FZXBOZm1OTTZyU2RMNXhwUldQUWdhdWxNekhOTjh6dFJJemctemJ5enREbGdmVDZJdWVtcGx3dk9aVzdTUWpMVXI4UW1FWXZLdGFDcU1iMHctTmt6ZFpET3hGU3dJTFFZTTlOX0QwU3FR?oc=5",
+          "published": "2026-11-29"
+        },
+        {
+          "outlet": "ESPN",
+          "title": "Everton deny Liverpool in Merseyside derby draw after Frimpong own goal",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR3FMLXY2Uk10aWFxTUtfRFhHTzYwUEdvR0o4RXBISHRmRjl2c3hRVEpibW1TbXEtV1U3aldLazFZY2FLUnl0ZW4xcHd5eGlWbmdBdkNfWjliYUZQaGhpM0VkQjBLNV9BZUxSUTJjdm83WHhmclpUVDIyLVNmQ1FLX3ZvOWdRTDhrcmg0dHNNSlpVMndpbEE?oc=5",
+          "published": "2026-11-29"
+        },
+        {
+          "outlet": "Sky Sports",
+          "title": "Everton 1-1 Liverpool: Dominik Szoboszlai scores stunner in Merseyside derby but Reds held to frustrating draw",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMUo2RUo3NzR2ZmZ3dnRnVzhySkw1WFdUOG1YaFZfb1FIamd1cHRsNmM5T1pfRkFsTmw5M2c4WG14cDlDY3Npa3VnTmlXakE3QjBCQWVoY1NjakY1SXE2TjVrY3FlaUFUYjg3T2NRTEp5NlFMaEFxeFdfc1RrRk0yOTJuSzUzWTIwTjJpdDJHM000ZkJRT2x0OUZxaEg2bG42Vm8yTmxxN3FmN1p5eWc0ekpabWFuamlqel80ZzdpZHplcjhtRUlMNlpRYzVZSkpxRGlWalVwa0F1ei00SmduVHBCVUJTY3pDUE9IWVlSZw?oc=5",
+          "published": "2026-11-29"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.5/10. Remove generic hashtags, textbook phrasing, and the vague action prompt to sound like an informed local editor."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 4,
+        "voice": 3,
+        "craft": 4,
+        "picture": 3,
+        "hold": 5,
+        "demand": 8,
+        "action": 3,
+        "fair": 7,
+        "impact": 4,
+        "human": 2,
+        "avg": 4.5,
+        "note": "Remove generic hashtags, textbook phrasing, and the vague action prompt to sound like an informed local editor."
+      },
+      "drafted_at": "2026-11-29T17:37:39.941596+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W48/photos/2026-w48-hot-1129b1735-photo.jpg",
+      "photo_credit": "Photo: Sky Sports",
+      "photo_kind": "posted",
+      "photo_outlet": "Sky Sports",
+      "photo_source": "https://www.skysports.com/football/live-blog/13610960/everton-vs-liverpool-live-premier-league-match-updates-news-and-score",
+      "shot_info": [
+        {
+          "credit": "Photo: Sky Sports",
+          "title": "Everton vs Liverpool LIVE! Premier League match updates, news and score"
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2135
     }
   ],
   "scripts": {
-    "radio": "Sasa, habari za wiki hii kutoka Kenya on Record? Leo tunajiuliza swali moja kuu ambalo linapimwa kwenye vijiwe na mijadala kote nchini: Je, sera mbadala za upinzani zina uzito kuliko miradi ya soko ya serikali?\n\nKila kukicha, serikali inazindua miradi mipya ya kiuchumi—masoko ya kisasa, mipango ya nyumba, na mikakati ya biashara inayolenga kuleta afueni. Lakini upande wa pili, wananchi wanasikia ahadi na sera mbadala kutoka kwa upinzani kuhusu jinsi ya kupunguza gharama ya maisha na kulinda mfuko wa mwananchi wa kawaida.\n\nSwali la msingi ni hili: Unapoelekea kazini au sokoni, unatazama nini zaidi? Je, ni michoro na mawe ya miradi inayojengwa leo, au ni sera na mipango ya kesho inayoweza kubadilisha maisha yako? Mwananchi, kura yako ya maoni inasema nini? Je, sera zinashinda miradi, au matendo ya serikali yana uzito zaidi kuliko maneno ya upinzani?\n\nTufikirie haya kwa kina tunapoendelea kufuatilia uwajibikaji.\n\n[Kiswahili Summary]\nKenya on Record wiki hii inachunguza maoni ya wananchi kuhusu uzito wa sera mbadala za upinzani ikilinganishwa na miradi ya soko inayozinduliwa na serikali.",
-    "voice_note": "Wadau, niaje? Hapa Kenya on Record wiki hii tunapima joto la mwananchi. Je, unapima maendeleo kwa miradi ya soko ya serikali unayoiona ikijengwa, au unasikiliza sera mbadala za upinzani? Wengi wanasema miradi inaonekana, lakini sera ndiyo hupanga mfuko wa mwananchi. Wewe unaonaje? Ungetaka nini kipewe kipaumbele? Tupa maoni yako tujue msimamo wako.",
-    "sms": "Kenya on Record: Je, sera mbadala za upinzani zina uzito kuliko miradi ya soko ya serikali? Pima maendeleo kwa vitendo au mipango? Usinyamazie haki yako.",
-    "reels": "Serikali inajenga masoko na miradi kila kona. Upinzani nao unaleta sera mbadala za kupunguza gharama ya maisha. Kati ya hizi mbili, ni ipi hasa inayoleta mabadiliko kwenye maisha yako ya kila siku? Je, unaamini matendo ya serikali au mipango ya upinzani? Kura yako ya maoni inasema nini? Fuatilia Kenya on Record ujue msimamo wa wananchi."
+    "radio": "Habari za jioni, mwananchi, na karibu kwa Kenya on Record. Mimi ni sauti yako ya uwajibikaji. Wiki hii, mjadala mjini na mashinani umegawanyika kati ya mabishano mawili mazito: Je, ni kumaliza ufisadi au kusitisha ukopaji wa serikali ndio njia ya kuunda zile ajira milioni saba na laki saba tulizoahidiwa?\n\nKwenye kura yetu ya maoni ya Glasspoll, mtazamo wa wananchi umekua mkali. Wengi wanasema hapa ndipo ng’ombe alipokunywa maji. Ukisema ukopaji, unauliza serikali iache kutumia pesa ambazo hatuna kwenye miradi ya hewa na mishahara mikubwa ya mabwenyenye. Lakini upande wa pili unasema rasilimali zipo; tatizo ni kwamba zinapotea kwenye mifuko ya mafisadi badala ya kujenga viwanda na kuajiri vijana wetu.\n\nHuu sio wakati wa kufoka tu mitandaoni. Hili ni swali la mfumo mzima wa kiuchumi. Tunapozungumzia maendeleo, kipaumbele kiko wapi? Je, tuanze kwa kuziba mianya ya wizi, au tukate kamba ya kukopa nje ndipo tujisimamie wenyewe?\n\nTafakari haya: kazi haiji kwa bahati nasibu, inakuja kwa sera safi na usimamizi bora wa pesa za umma. Usiwe mtazamaji kwenye mustakabali wako.\n\n[Swahili Summary]: Mada ya wiki hii inajadili njia bora ya kuunda ajira milioni 7.7 kati ya kukomesha ufisadi au kusitisha ukopaji wa serikali, huku wananchi wakitakiwa kudai uwajibikaji wa kiuchumi.",
+    "voice_note": "Mambo vipi mwananchi? Hii wiki kwenye Kenya on Record tunapima uzito wa mambo. Kuna mjadala mkali kwenye Glasspoll kuhusu vile tutafika hizo ajira milioni saba na laki saba. Swali ni moja tu: Je, ni kusimamisha ukopaji wa serikali ndio suluhu, ama ni kung'oa ufisadi mzizi hadi tawi? Wengi wanasema pesa zipo, lakini zinaibiwa; wengine wanasema hadi tubane matumizi na kukata mikopo ya nje, hakuna cha maana kitafanyika. Wewe unaonaje? Drop maoni yako na tuchambue ukweli huu bila uoga.",
+    "sms": "Usiibiwe: Ajira haziji kwa ahadi za hewa bali kwa sera safi. Je, tuzuie ufisadi ama tukate ukopaji ndipo tupate kazi milioni saba? Linda pesa za umma!",
+    "reels": "[Visual: Quick cuts of bustling Nairobi streets contrasting with empty pockets and government buildings]\n\n[Audio - confident, serious Kenyan voice]: \nAkaunti ya taifa iko hivi: Wananchi wanadai ajira milioni saba na laki saba. Lakini swali ni moja kuu wiki hii kwenye Kenya on Record...\n\n[Visual: Split screen showing a person holding a broken calculator vs a padlock on a vault]\n\n[Audio]: \nJe, tutafika huko kwa kukomesha ukopaji wa serikali, ama ni kwa kung'oa ufisadi kuanzia juu hadi chini?\n\n[Visual: Bold text on screen: 'Usiibiwe. Dai Uwajibikaji.']\n\n[Audio]: \nPima uzito. Kura yako, sauti yako."
   },
   "spend_usd": 0.0
 }
