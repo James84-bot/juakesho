@@ -5712,7 +5712,7 @@
           "link": "https://www.kenyans.co.ke/news/129752-fkf-disowns-unauthorised-football-trials-targeting-young-players-5-counties"
         }
       ],
-      "status": "published",
+      "status": "removed",
       "guard": {
         "errors": [],
         "warnings": [
@@ -5762,7 +5762,16 @@
       "story_id": "17958562194337023",
       "fb_story_id": "1499432988919736",
       "yt_id": "8z7PfP3Kpno",
-      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/",
+      "removed_at": "2026-11-29T23:00:09.915135+03:00",
+      "removed_why": "duplicate of an earlier post",
+      "removed": {
+        "Instagram": "removed",
+        "Instagram story": "not removed: DELETE https://graph.facebook.com/v26.0/17958562194337023 → 400: {\"error\":{\"message\":\"Unsupported delete request. Object with ID '17958562194337023' does not ex",
+        "Facebook": "removed",
+        "Facebook story": "not removed: DELETE https://graph.facebook.com/v26.0/1499432988919736 → 400: {\"error\":{\"message\":\"Unsupported delete request. Object with ID '1499432988919736' does not exis",
+        "YouTube": "removed"
+      }
     },
     {
       "id": "2026-w48-hot-1128e",
