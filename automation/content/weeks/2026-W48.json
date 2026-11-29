@@ -6751,7 +6751,7 @@
           "link": "https://citizen.digital/article/kva-warns-livestock-bill-could-weaken-kenyas-animal-disease-control-n364880"
         }
       ],
-      "status": "published",
+      "status": "removed",
       "guard": {
         "errors": [
           "weak: editor scored 6.4/10. This topic is not among the top trending stories Kenyans are talking about this week."
@@ -6800,7 +6800,16 @@
       "story_id": "17995018160861358",
       "fb_story_id": "29896350649969124",
       "yt_id": "TrbFd48qGI0",
-      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/",
+      "removed_at": "2026-11-29T22:53:08.036094+03:00",
+      "removed_why": "picture from another story",
+      "removed": {
+        "Instagram": "removed",
+        "Instagram story": "removed",
+        "Facebook": "removed",
+        "Facebook story": "not removed: DELETE https://graph.facebook.com/v26.0/29896350649969124 → 400: {\"error\":{\"message\":\"Unsupported delete request. Object with ID '29896350649969124' does not ex",
+        "YouTube": "removed"
+      }
     },
     {
       "id": "2026-w48-hot-1129-r3",
