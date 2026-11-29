@@ -6099,7 +6099,7 @@
         }
       ],
       "quotes": [],
-      "status": "published",
+      "status": "removed",
       "guard": {
         "errors": [],
         "warnings": []
@@ -6153,7 +6153,16 @@
       "story_id": "18113611703241862",
       "fb_story_id": "2380373399389969",
       "yt_id": "yR-_tPaXP4Y",
-      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/",
+      "removed_at": "2026-11-29T22:55:47.059508+03:00",
+      "removed_why": "picture of another person",
+      "removed": {
+        "Instagram": "removed",
+        "Instagram story": "not removed: DELETE https://graph.facebook.com/v26.0/18113611703241862 → 400: {\"error\":{\"message\":\"Unsupported delete request. Object with ID '18113611703241862' does not ex",
+        "Facebook": "removed",
+        "Facebook story": "not removed: DELETE https://graph.facebook.com/v26.0/2380373399389969 → 400: {\"error\":{\"message\":\"Unsupported delete request. Object with ID '2380373399389969' does not exis",
+        "YouTube": "removed"
+      }
     },
     {
       "id": "2026-w48-hot-1128b1732",
