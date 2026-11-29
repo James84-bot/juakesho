@@ -46,6 +46,14 @@ the bottom, newest first. Pull before you read it.
 
 ## Log
 
+### 2026-11-29 23:00 EAT (cloud side): four posts taken down on James's yes (22:50)
+
+The reviewer's A2 and A3 posts were taken down from Instagram, Facebook and YouTube: `hot-1129-r2` (Livestock Bill,
+picture from another story), `hot-1128e-r4` (Operation Fagia, Babu Owino's picture), `hot-1126e` (PAYE, a UK site's
+picture and figures in no report) and `hot-1128-r5` (the second FKF trials post; `hot-1128a` stays). The older
+Stories had already expired. The Livestock Bill's Facebook Story can't be deleted through the API and expires by itself
+on 30 Nov around 13:25. Runs 46303189356, 46303409099, 46303637177 and 46303822134; reasons in `state/takedown.json`.
+
 ### 2026-11-29 20:00 EAT (cloud side): reviewer's patch on main; tonight's 19:30 post held; review findings fixed
 
 - **The reviewer's patch** (`reviewer-2026-11-29-commit.patch`, taken from James's Downloads) is on main as `cdf938d`,
