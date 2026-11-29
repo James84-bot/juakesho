@@ -22,7 +22,7 @@ import brands  # noqa: E402  (which brand this run works for: its files and acco
 FEEDS = brands.CONTENT / "news_feeds.json"
 OUT = brands.STATE / "news.json"
 MAX_AGE = dt.timedelta(days=4)
-SERIES_TOPICS = {"prices", "factcheck", "scams"}   # feeds read only for material.py
+SERIES_TOPICS = {"prices", "factcheck", "scams", "future"}   # feeds read only for material.py
 
 
 def _get(url: str, timeout: int = 20) -> bytes:
@@ -69,7 +69,11 @@ NEWSROOMS = re.compile(r"^(capital fm|people daily|the star|daily nation|nation|
                        r"africa check|pesacheck|reuters|bbc|associated press|ap news|al jazeera|bloomberg|"
                        # sport: newsrooms with editors, and the governing bodies' own sites (results are their record)
                        r"sky sports|espn|the athletic|the guardian|supersport|world athletics|caf online|cafonline|"
-                       r"premier league|uefa|fifa)", re.I)
+                       r"premier league|uefa|fifa|"
+                       # technology and the world's business pages (The World Is Building, 29 Nov)
+                       r"cnbc|cnn|techcrunch|the verge|wired|ars technica|rest of world|techcabal|techweez|"
+                       r"financial times|the economist|nikkei asia|south china morning post|semafor|axios|"
+                       r"data center dynamics|datacenter dynamics)", re.I)
 
 
 # Live blogs and previews change after we read them, and a prediction is not a fact: neither becomes a source.
@@ -128,7 +132,7 @@ def collect() -> dict:
             errors[feed["name"]] = str(e)[:160]
     items.sort(key=lambda x: x["published"], reverse=True)
     # material for the everyday series (material.py) is kept apart, so it never crowds the writer's headlines
-    series = [x for x in items if x["topic"] in SERIES_TOPICS][:45]
+    series = [x for x in items if x["topic"] in SERIES_TOPICS][:90]
     general = [x for x in items if x["topic"] not in SERIES_TOPICS]
     general = _per_topic(general, PER_TOPIC)
     data = {"fetched": now.isoformat(), "items": general, "series": series, "errors": errors}

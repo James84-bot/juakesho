@@ -497,8 +497,10 @@ def tracker(label: str) -> list[str]:
         if p["template"] == "glasspoll":
             p.update(angle="tracker_poll", series="Development Tracker")
         else:
-            p.update(template="promise", angle=next(angles, "stalled"), series="Development Tracker",
-                     id=re.sub(r"-d(\d)-[a-z]+$", r"-d\1-promise", p["id"]))
+            new_id = re.sub(r"-d(\d)-[a-z]+(?:-\d{4})?$", r"-d\1-promise", p["id"])
+            if new_id in {q["id"] for q in out}:   # two posts that day (The World Is Building joined Monday's money post)
+                new_id += "-" + dt.datetime.fromisoformat(p["publish_at"]).strftime("%H%M")
+            p.update(template="promise", angle=next(angles, "stalled"), series="Development Tracker", id=new_id)
         p["status"] = "planned"
         out.append(p)
     data["posts"] = out
@@ -1648,6 +1650,9 @@ def _preview_text(p: dict) -> str:
     elif kind == "topic":
         lines += [f"📷 File photo of the same subject from {esc(str(p.get('photo_outlet') or 'another report'))} (credited): "
                   "the story's own picture was the outlet's edit or missing"]
+    elif kind == "mark":
+        lines += [f"🏳️ {esc(str(p.get('photo_credit') or 'Flags or a logo'))}: no photo of the story fitted, so the "
+                  "countries' flags or the body's logo stand in"]
     elif p.get("template") == "kenya" and not p.get("photo_file"):
         lines += ["⚠️ No photo of this place was found. Reply to this card with a real photo, or reject it."]
     elif kind == "file":

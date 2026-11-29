@@ -1,5 +1,5 @@
 {
-  "note": "Free RSS feeds the writer reads every week (news.py). Add or remove freely; a feed that fails is skipped. Feeds with topic prices, factcheck or scams are read only for the everyday series' material (material.py); `days` sets how old an item may be.",
+  "note": "Free RSS feeds the writer reads every week (news.py). Add or remove freely; a feed that fails is skipped. Feeds with topic prices, factcheck, scams or future are read only for the everyday series' material (material.py); `days` sets how old an item may be.",
   "feeds": [
     {
       "name": "Capital FM News",
@@ -93,6 +93,30 @@
       "name": "Google News: Kenyan wins",
       "url": "https://news.google.com/rss/search?q=Kenyan+wins+OR+Kenyan+award+OR+%22first+Kenyan%22+OR+Kenyan+record+when%3A5d&hl=en-KE&gl=KE&ceid=KE%3Aen",
       "topic": "pride"
+    },
+    {
+      "name": "Google News: AI and data centres",
+      "topic": "future",
+      "days": 7,
+      "url": "https://news.google.com/rss/search?q=%28%22data+centre%22+OR+%22data+center%22+OR+%22AI+factory%22+OR+supercomputer%29+%28billion+OR+build+OR+invest+OR+launch%29+when%3A7d&hl=en-KE&gl=KE&ceid=KE%3Aen"
+    },
+    {
+      "name": "Google News: national AI plans",
+      "topic": "future",
+      "days": 7,
+      "url": "https://news.google.com/rss/search?q=%28%22sovereign+AI%22+OR+%22national+AI%22+OR+%22AI+strategy%22+OR+%22AI+investment%22%29+%28government+OR+country+OR+billion%29+when%3A7d&hl=en-KE&gl=KE&ceid=KE%3Aen"
+    },
+    {
+      "name": "Google News: chips, robots, space",
+      "topic": "future",
+      "days": 7,
+      "url": "https://news.google.com/rss/search?q=%28semiconductor+OR+%22chip+plant%22+OR+%22humanoid+robot%22+OR+satellite+OR+%22undersea+cable%22%29+%28billion+OR+launch+OR+build%29+when%3A7d&hl=en-KE&gl=KE&ceid=KE%3Aen"
+    },
+    {
+      "name": "Google News: Africa tech investment",
+      "topic": "future",
+      "days": 7,
+      "url": "https://news.google.com/rss/search?q=Africa+%28%22data+centre%22+OR+%22data+center%22+OR+AI+OR+fibre+OR+satellite%29+%28invest+OR+billion+OR+launch%29+when%3A7d&hl=en-KE&gl=KE&ceid=KE%3Aen"
     }
   ]
 }

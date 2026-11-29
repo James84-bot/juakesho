@@ -46,6 +46,20 @@ Add the three free backup keys, with James at the keyboard. Each is free with no
 
 ## Log
 
+### 2026-11-29 16:25 EAT (cloud side): flags and logos; new series The World Is Building
+
+James asked for two things at 15:56.
+- "If photos aren't matching switch to related things eg flags, logos": `marks.py`. A story about other countries
+  gets their flags (Kenya first when it names Kenya) before any file photo; a story about a body (KRA, IEBC,
+  Safaricom, Microsoft...) gets its logo after the person's photos. Flags are Commons' "Flag of X.svg"; logos are
+  Wikidata's P154, which only names Commons files, so nothing non-free is fetched. Drawn at the card's 4:3.
+- "Educate and question Kenyans on the advancements of tech": The World Is Building, Mon 17:30, Wed 16:45, Sat 14:00
+  (`calendar.json`, angle `future`). Material: a newsroom report of another country or company building something
+  (AI, data centres, chips, robots, space) from four new Google News feeds (topic `future`), plus a Kenyan report on
+  the same subject from the past year if one exists. Without one, the post says nothing about Kenya's status and asks.
+  Tech newsrooms added to `news.NEWSROOMS` (Reuters/BBC were already there; now CNBC, TechCrunch, TechCabal, Techweez,
+  FT, The Economist...).
+
 ### 2026-11-29 16:40 EAT (cloud side): midday slot published a wrong photo and an invented source
 
 What went out (12:45 slot, published 13:24-13:30): four posts, all tapped ✅ by James at 09:38.

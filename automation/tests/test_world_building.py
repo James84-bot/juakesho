@@ -1,0 +1,83 @@
+"""The World Is Building (29 Nov, James: "educate and question Kenyans on the advancements of tech"). No network."""
+import datetime as dt
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import material  # noqa: E402
+import news  # noqa: E402
+import pipeline as pl  # noqa: E402
+
+SLOT = {"id": "2026-w49-d1-sauti", "template": "sauti", "series": "The World Is Building", "angle": "future",
+        "publish_at": "2026-11-30T17:30:00+03:00"}
+UAE = {"title": "UAE launches 5GW AI campus with US partners", "outlet": "Reuters", "link": "https://r.test/uae",
+       "published": "2026-11-28T08:00:00+00:00"}
+KENYA_DC = {"title": "Kenya's 1GW geothermal data centre plan stalls", "outlet": "Business Daily",
+            "link": "https://bd.test/dc", "published": (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=40)).isoformat()}
+
+
+class Material(unittest.TestCase):
+    def test_the_series_takes_a_report_of_something_built_somewhere_else(self):
+        self.assertEqual(material.kind(SLOT), "future")
+        fits = lambda t: material._fits("future", t)
+        self.assertTrue(fits(UAE["title"]))
+        self.assertTrue(fits("Microsoft to invest $1bn in new data centres"))
+        self.assertFalse(fits("Kenya launches national AI strategy"))          # Kenya's own news is another series
+        self.assertFalse(fits("Ruto says AI will create jobs for the youth"))   # nothing built, nowhere else
+        self.assertFalse(fits("Indonesia and Kenya open trade talks"))          # not the future of tech
+
+    def test_where_kenya_stands_comes_from_a_kenyan_report_or_is_not_said(self):
+        asked = []
+        m = material.pick(SLOT, set(), used={}, news=[UAE],
+                          search=lambda q: asked.append(q) or [{"title": "Arsenal win again", "outlet": "BBC",
+                                                                "link": "x", "published": ""}, KENYA_DC])
+        self.assertEqual(asked, ["Kenya artificial intelligence"])
+        self.assertIsNone(m["kenya"])   # the Kenyan report found is about data centres, not AI: not the same subject
+        dc = dict(UAE, title="Saudi Arabia to build 2GW data centre for AI", link="https://r.test/sa")
+        m = material.pick(SLOT, set(), used={}, news=[dc], search=lambda q: [KENYA_DC])
+        self.assertEqual(m["kenya"]["outlet"], "Business Daily")
+
+    def test_both_reports_are_the_sources_and_the_brief_says_what_is_known(self):
+        m = {"kind": "future", "key": "news:x", **{k: UAE[k] for k in ("title", "outlet", "link")}, "published": "2026-11-28",
+             "kenya": {"title": KENYA_DC["title"], "outlet": "Business Daily", "link": "https://bd.test/dc",
+                       "published": "2026-10-20"}}
+        brief = material.brief(m)
+        self.assertIn("THE KENYA SIDE", brief)
+        self.assertIn("NO Kenyan report", material.brief({**m, "kenya": None}))
+        post = {"material": m, "beats": ["The UAE is building a 5GW AI campus.", "Kenya planned a 1GW data centre.",
+                                         "Should Kenya build its own?"]}
+        self.assertEqual(material.numbers_problem(post), "")   # 5 from the world report, 1 from the Kenyan one
+        post["beats"][1] = "Kenya planned a 3GW data centre."
+        self.assertIn("'3", material.numbers_problem(post))
+
+    def test_attach_locks_both_links_into_the_post(self):
+        orig = material.pick
+        try:
+            material.pick = lambda s, taken, used=None: {"kind": "future", "key": "news:u", "title": UAE["title"],
+                                                         "outlet": "Reuters", "link": UAE["link"], "published": "2026-11-28",
+                                                         "kenya": {"title": KENYA_DC["title"], "outlet": "Business Daily",
+                                                                   "link": KENYA_DC["link"], "published": "2026-10-20"}}
+            ready, held = material.attach([dict(SLOT)])
+        finally:
+            material.pick = orig
+        self.assertEqual(held, [])
+        self.assertEqual(ready[0]["source"], "Reuters, 2026-11-28; Business Daily, 2026-10-20")
+        self.assertEqual([x["link"] for x in ready[0]["source_links"]], [UAE["link"], KENYA_DC["link"]])
+
+
+class Plan(unittest.TestCase):
+    def test_three_posts_a_week_clear_of_the_news_editions(self):
+        posts = [p for p in pl._calendar_posts("2026-W49") if p.get("series") == "The World Is Building"]
+        self.assertEqual([p["publish_at"][:16] for p in posts],
+                         ["2026-11-30T17:30", "2026-12-02T16:45", "2026-12-05T14:00"])
+        self.assertTrue(all(p["angle"] == "future" and p["template"] == "sauti" for p in posts))
+
+    def test_the_feeds_are_series_material_from_newsrooms(self):
+        self.assertIn("future", news.SERIES_TOPICS)
+        self.assertTrue(news.newsroom("TechCabal") and news.newsroom("Reuters") and news.newsroom("CNBC"))
+        self.assertFalse(news.newsroom("Some Blog"))
+
+
+if __name__ == "__main__":
+    unittest.main()

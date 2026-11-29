@@ -691,6 +691,18 @@ ANGLES = {
              "exam notices. `claim` quoted exactly, `who` = where it spreads (e.g. 'a viral WhatsApp message, October "
              "2026'), verdict from a real check: the Ministry of Health, CBK, KEBS, Safaricom, KNEC, PesaCheck or Africa "
              "Check, named in `source`. Never a claim by a politician or party. `pride` = the safe thing to do instead."),
+    "future": ("THE WORLD IS BUILDING (technology and the future, not party politics; 29 Nov, James: 'educate and "
+               "question Kenyans on the advancements of tech'): one thing another country or company is building that "
+               "will shape the future (AI, data centres, chips, robots, satellites, undersea cables, electric cars), "
+               "told so any Kenyan understands why it matters, then the question for Kenya. `kicker` = 'The World Is "
+               "Building'. Beat 1: who is building what, with the number in the report ('The UAE is building a "
+               "5-gigawatt AI campus.'). Beat 2: what it means in plain words: jobs, cheaper and faster services, who "
+               "holds the data, who gets left behind. Explain a tech word the first time (a data centre: buildings "
+               "full of computers that run apps and AI). Beat 3: where Kenya stands, ONLY from the Kenyan report if "
+               "one is given. Last beat: a question that makes Kenyans think and answer, never a slogan ('Should Kenya "
+               "build its own AI data centres, or keep renting other countries'?'). Curious and challenging, proud of "
+               "what Kenya can do, never mocking Kenyans and never blaming a named politician. `photo_query`: the "
+               "thing being built (a data centre, a chip factory), not a person."),
     "credit": ("CREDIT WHERE DUE: applaud one thing a leader, the government, a county or the opposition actually "
                "delivered: a kept promise, a finished project, a good law, money accounted for. Proof required "
                "(the official record or two reputable outlets). Promise template: verdict 'kept'. Still end with the next "

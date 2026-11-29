@@ -763,6 +763,17 @@ def _searched(post: dict) -> tuple[bytes, dict] | None:
         return None
 
 
+def _mark(post: dict, which: str) -> tuple[bytes, dict] | None:
+    """The flags of the countries the story is about, or the logo of the body it is about (marks.py): when no photo
+    of the story fits, a picture that is surely about it rather than one that may be about something else."""
+    try:
+        import marks
+        return marks.flags(post) if which == "flags" else marks.logo(post)
+    except Exception as e:
+        _note(f"  {which} failed for {post.get('id')}: {str(e)[:160]}")
+        return None
+
+
 def _topic_lead(post: dict) -> tuple[bytes, dict] | None:
     """A photo of the post's subject from another recent report, before any symbolic stand-in."""
     if not news_photos_ok():
@@ -804,6 +815,10 @@ def fetch(post: dict, out_dir: Path) -> dict | None:
             got = _searched(post)
             if got:
                 return _save(out_dir, post["id"], *got)
+            for which in ("flags", "logo"):   # 29 Nov: "if photos aren't matching switch to flags, logos"
+                got = _mark(post, which)
+                if got:
+                    return _save(out_dir, post["id"], *got)
             got = _topic_lead(post)
             if got:
                 return _save(out_dir, post["id"], *got)
@@ -834,10 +849,15 @@ def fetch(post: dict, out_dir: Path) -> dict | None:
             # nothing of the day itself: a real file photo of the person or body the post is about, before any symbol
             # (a brand can turn this off: on a sport page "who" is often a team, and a team is not a portrait)
             file_photos = brands.brand().get("file_photos", True)
+            # 29 Nov, James: "if photos aren't matching switch to related things eg flags, logos". A story about
+            # other countries gets their flags before any file photo (the Indonesia trade story showed a file photo
+            # with Zimbabwe's president); a story about a body gets its logo after the photos of the person
             for name, step in (("the story in the wider news", lambda: _searched(post)),
+                               ("flags", lambda: _mark(post, "flags")),
                                ("file photo from the news", lambda: posted.find_named(post) if file_photos and news_photos_ok() and not _accused(post) else None),
                                ("their own posts", lambda: _their_own(post) if file_photos and news_photos_ok() and not _accused(post) else None),
-                               ("portrait", lambda: commons_portrait(post) if file_photos and not _accused(post) else None)):
+                               ("portrait", lambda: commons_portrait(post) if file_photos and not _accused(post) else None),
+                               ("logo", lambda: _mark(post, "logo"))):
                 try:
                     got = step()
                 except Exception as e:

@@ -1,7 +1,7 @@
 {
   "timezone": "Africa/Nairobi",
   "utc_offset": "+03:00",
-  "note": "Six in ten posts are about everyday life, four in ten hold power to account. Everyday life: The Real Price (Monday, what things really cost), Kenya at its best (Tuesday), The Real Price again on Thursday (Guess the Price was dropped on 8 Nov: guessing a ticket price that is already set reads like a scam), Myth or Fact (Friday, viral claims checked), Built in Kenya (Saturday), and the morning and lunchtime news posts on the biggest non-political story (money, jobs, prices, health, sport, tech, Kenyan wins). Accountability: Promise Tracker or the Chapter Six Test (Wednesday), the Sunday poll and the evening news post, with sources and a clear demand.",
+  "note": "Six in ten posts are about everyday life, four in ten hold power to account. Everyday life: The Real Price (Monday, what things really cost), Kenya at its best (Tuesday), The Real Price again on Thursday (Guess the Price was dropped on 8 Nov: guessing a ticket price that is already set reads like a scam), Myth or Fact (Friday, viral claims checked), Built in Kenya (Saturday), and the morning and lunchtime news posts on the biggest non-political story (money, jobs, prices, health, sport, tech, Kenyan wins). Accountability: Promise Tracker or the Chapter Six Test (Wednesday), the Sunday poll and the evening news post, with sources and a clear demand. The World Is Building (Monday 17:30, Wednesday 16:45, Saturday 14:00): what another country or company is building for the future (AI, data centres, chips, robots, space), where Kenya stands, and the question for Kenyans.",
   "slots": [
     {
       "day": 1,
@@ -107,6 +107,51 @@
         "usiku"
       ],
       "lanes": [
+        "everyone"
+      ]
+    },
+    {
+      "day": 1,
+      "time": "17:30",
+      "template": "sauti",
+      "series": "The World Is Building",
+      "angle": "future",
+      "bg": [
+        "usiku"
+      ],
+      "lanes": [
+        "techie",
+        "young_pro",
+        "everyone"
+      ]
+    },
+    {
+      "day": 3,
+      "time": "16:45",
+      "template": "sauti",
+      "series": "The World Is Building",
+      "angle": "future",
+      "bg": [
+        "usiku"
+      ],
+      "lanes": [
+        "techie",
+        "young_pro",
+        "everyone"
+      ]
+    },
+    {
+      "day": 6,
+      "time": "14:00",
+      "template": "sauti",
+      "series": "The World Is Building",
+      "angle": "future",
+      "bg": [
+        "usiku"
+      ],
+      "lanes": [
+        "techie",
+        "young_pro",
         "everyone"
       ]
     }

@@ -10,6 +10,9 @@ written and locks it into the post:
     Guess the Price                      a newsroom headline that states the price (so the answer is real)
     Myth or Fact                         a fact-check, or a report on a rumour or fake
     Usiibiwe!                            a report or warning about a scam
+    The World Is Building                a report of another country or company building the future (AI, data
+                                         centres, chips, robots, space), and a Kenyan report on the same thing if one
+                                         exists (29 Nov, James: "why dont we invest in ai and datacenters")
 
 A slot with no honest material is held with the reason, instead of being written around nothing.
 Used material is remembered (state/material_used.json) so a fact or a report is not reused.
@@ -63,6 +66,85 @@ UNSOURCED = re.compile(r"\b(thousands|hundreds|millions|every day|daily|in minut
                        r"nationwide|crackdown|sparking panic|panic)\b", re.I)
 NOT_A_PRICE = re.compile(r"\b(cut|subsidy|billion|bn|million|fraud|loss|budget|tax)\b", re.I)
 
+WORLD_SERIES = "The World Is Building"
+FUTURE = re.compile(r"\b(AI|artificial intelligence|data cent(?:re|er)s?|AI factor(?:y|ies)|supercomputers?|chips?|"
+                    r"semiconductors?|chipmakers?|robots?|robotics|humanoids?|quantum|electric vehicles?|EVs?|"
+                    r"batter(?:y|ies)|gigafactor(?:y|ies)|satellites?|space agency|space station|rockets?|"
+                    r"undersea cables?|subsea cables?|5G|6G|digital ID|fusion|nuclear power)\b", re.I)
+BUILDS = re.compile(r"\b(invest\w*|billions?|bn|trillions?|builds?|building|built|launch\w*|plans?|deals?|strateg\w*|"
+                    r"factor(?:y|ies)|plants?|campus|unveil\w*|opens?|first|race|bets?|funding|partnership|agreement|"
+                    r"expands?|expansion|gigawatts?|GW|MW)\b", re.I)
+# the thing a Kenyan report would be about, to find where Kenya stands on the same subject
+SUBJECTS = [(r"data cent(?:re|er)|AI factor|supercomputer", "data centre"),
+            (r"chips?\b|semiconductor|chipmaker", "semiconductor"), (r"robot|humanoid", "robotics"),
+            (r"quantum", "quantum computing"), (r"electric vehicle|\bEVs?\b|batter|gigafactor", "electric vehicles"),
+            (r"satellite|space|rocket", "space agency"), (r"undersea cable|subsea cable", "undersea cable"),
+            (r"\b[56]G\b", "5G"), (r"digital ID", "digital ID"), (r"nuclear|fusion", "nuclear power"),
+            (r"\bAI\b|artificial intelligence", "artificial intelligence")]
+
+
+def abroad(title: str) -> bool:
+    """A report about somewhere else: it names another country or one of the world's tech companies, not Kenya."""
+    import marks
+    import posted
+    if re.search(r"\bKenya", title):
+        return False
+    return bool(posted.countries_in(title)) or any(not home and re.search(rx, title) for rx, _, home in marks.ORGS)
+
+
+def kenya_side(title: str, search=None) -> dict | None:
+    """A Kenyan newsroom's report on the same subject (a data centre, AI, chips...) from the past year, so the post can
+    say where Kenya stands from a report and not from a guess. None when there is none."""
+    hit = next(((rx, q) for rx, q in SUBJECTS if re.search(rx, title, re.I)), None)
+    if not hit:
+        return None
+    rx, subject = hit
+    try:
+        items = search(f"Kenya {subject}") if search else _gnews(f"Kenya {subject}")
+    except Exception:
+        return None
+    now = dt.datetime.now(dt.timezone.utc)
+    for x in items:
+        when = x.get("published")
+        when = dt.datetime.fromisoformat(when) if isinstance(when, str) and when else when
+        if when and now - when > dt.timedelta(days=365):
+            continue
+        if re.search(r"\bKenya", x["title"]) and re.search(rx, x["title"], re.I):
+            return {"title": x["title"], "outlet": x["outlet"], "link": x["link"],
+                    "published": (when.isoformat() if when else "")[:10]}
+    return None
+
+
+def _future_feeds() -> list[dict]:
+    """The World Is Building's feeds (topic future in news_feeds.json), read now: newsrooms only, newest first."""
+    import news
+    out = []
+    now = dt.datetime.now(dt.timezone.utc)
+    try:
+        feeds = [f for f in json.loads(news.FEEDS.read_text(encoding="utf-8"))["feeds"] if f.get("topic") == "future"]
+    except (OSError, ValueError):
+        return []
+    for f in feeds:
+        try:
+            for x in news.parse(news._get(f["url"]), f["name"]):
+                if not news.newsroom(x.get("outlet", "")) or news.MOVING.search(x["title"]):
+                    continue
+                if x["published"] and now - x["published"] > dt.timedelta(days=f.get("days", 7)):
+                    continue
+                out.append({**x, "published": x["published"].isoformat() if x["published"] else ""})
+        except Exception:   # one feed down never stops the series
+            continue
+    return sorted(out, key=lambda x: x["published"], reverse=True)
+
+
+def _gnews(query: str) -> list[dict]:
+    import urllib.parse
+    import news
+    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": query, "hl": "en-KE", "gl": "KE",
+                                                                          "ceid": "KE:en"})
+    return [x for x in news.parse(news._get(url), "Google News") if news.newsroom(x.get("outlet", ""))]
+
+
 WHY = {
     "bank": "no verified fact left in content/facts.json for this series (all used recently): add entries",
     "price": "no newsroom report about a price in this week's news, so there is nothing real to build The Real "
@@ -70,6 +152,8 @@ WHY = {
     "price_figure": "no headline this week states a price, so Guess the Price would have no real answer",
     "myth": "no fact-check or report on a rumour this week, so Myth or Fact would have to invent the rumour",
     "scam": "no report or warning about a scam this week",
+    "future": "no report this week of another country or company building the future (AI, data centres, chips, "
+              "robots, space), so The World Is Building has nothing real to show",
 }
 
 
@@ -86,6 +170,8 @@ def kind(slot: dict) -> str | None:
         return "price"
     if angle == "myth" or series == "Myth or Fact":
         return "myth"
+    if angle == "future" or series == WORLD_SERIES:
+        return "future"
     if tpl == "usiibiwe":
         return "scam"
     return None
@@ -115,11 +201,13 @@ def _fits(k: str, title: str) -> bool:
         return bool(MYTH.search(title))
     if k == "scam":   # a scam readers can spot, not a court case about one
         return bool(SCAM.search(title) and not NOT_A_TIP.search(title))
+    if k == "future":   # something being built or bet on, somewhere else
+        return bool(FUTURE.search(title) and BUILDS.search(title) and abroad(title))
     return False
 
 
 def pick(slot: dict, taken: set[str], used: dict | None = None, today: dt.date | None = None,
-         bank: list[dict] | None = None, news: list[dict] | None = None) -> dict | None:
+         bank: list[dict] | None = None, news: list[dict] | None = None, search=None) -> dict | None:
     """The material for one slot (None if nothing honest is available). `taken`: keys already given out."""
     k = kind(slot)
     if not k:
@@ -156,12 +244,18 @@ def pick(slot: dict, taken: set[str], used: dict | None = None, today: dt.date |
                 break
         else:
             e = None
-    for x in (_news() if news is None else news):
+    pool = _news() if news is None else news
+    if k == "future" and news is None and not any(_fits(k, x["title"]) for x in pool):
+        pool = pool + _future_feeds()   # the week was planned before a tick had read the series' feeds
+    for x in pool:
         key = "news:" + x["link"]
         if key in taken or key in used or not _fits(k, x["title"]):
             continue
-        return {"kind": k, "key": key, "title": x["title"], "outlet": x["outlet"], "link": x["link"],
-                "published": (x.get("published") or "")[:10]}
+        m = {"kind": k, "key": key, "title": x["title"], "outlet": x["outlet"], "link": x["link"],
+             "published": (x.get("published") or "")[:10]}
+        if k == "future":
+            m["kenya"] = kenya_side(x["title"], search)
+        return m
     if k == "price_figure" and e:
         return {"kind": k, "key": "price:" + e["id"], "title": e["fact"], "outlet": e["outlet"], "link": e["source"],
                 "published": e["valid_from"], "wrong_hint": e.get("wrong_hint", "")}
@@ -188,8 +282,9 @@ def attach(slots: list[dict]) -> tuple[list[dict], list[tuple[dict, str]]]:
                      source_links=[{"outlet": m["outlet"], "title": f"{m['name']}: {m['fact']}", "link": m["source"],
                                     "published": ""}])
         else:
-            s.update(source=f"{m['outlet']}, {m['published']}",
-                     source_links=[{k2: m[k2] for k2 in ("outlet", "title", "link", "published")}])
+            both = [m] + ([m["kenya"]] if m.get("kenya") else [])
+            s.update(source="; ".join(f"{x['outlet']}, {x['published']}" for x in both),
+                     source_links=[{k2: x[k2] for k2 in ("outlet", "title", "link", "published")} for x in both])
         ready.append(s)
     return ready, held
 
@@ -222,6 +317,13 @@ def brief(m: dict) -> str:
         base += " The claim is the rumour this report checks; the verdict is what the report found."
     if m["kind"] == "scam":
         base += " Explain THIS scam and how to spot it; never a different one."
+    if m["kind"] == "future":
+        k = m.get("kenya")
+        base = (f"MATERIAL: the world report: [{m['outlet']}] {m['title']} ({m['published']}). "
+                + (f"THE KENYA SIDE, from this Kenyan report: [{k['outlet']}] {k['title']} ({k['published']}). "
+                   if k else "There is NO Kenyan report on this: say nothing about what Kenya has or has not done; "
+                             "ask Kenyans instead. ")
+                + "Every fact and every number must come from these headlines; `source` is filled in for you.")
     return base
 
 
@@ -231,6 +333,8 @@ def numbers_problem(post: dict) -> str:
     if not isinstance(m, dict):
         return ""
     allowed = m.get("fact") if m.get("kind") == "bank" else m.get("title")
+    if isinstance(m.get("kenya"), dict):   # The World Is Building: the Kenyan report's figures count too
+        allowed = f"{allowed} | {m['kenya'].get('title', '')}"
     keys = ("line", "message", "headline", "claim", "truth", "question", "hook", "number", "what", "verdict")
     body = " ".join(str(post.get(k) or "") for k in keys)
     body += " " + " ".join(str(b) for b in post.get("beats") or [])
