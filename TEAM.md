@@ -59,6 +59,10 @@ James asked for two things at 15:56.
   the same subject from the past year if one exists. Without one, the post says nothing about Kenya's status and asks.
   Tech newsrooms added to `news.NEWSROOMS` (Reuters/BBC were already there; now CNBC, TechCrunch, TechCabal, Techweez,
   FT, The Economist...).
+- Checked live with `markcheck` (reads only): Kenya+Indonesia, Kenya+US and Kenya+DRC+Türkiye flags come from Commons;
+  Microsoft's 2012 logo. KRA (Q6392690) and Safaricom (Q7398410) have no free logo, so Kenyan bodies get none. The
+  feeds gave 10-11 fitting reports, each with a matching Kenyan report (e.g. UK AI secretary → "Kenya has no
+  dedicated AI budget, ICT PS Tanui warns", Capital FM, 29 Nov).
 
 ### 2026-11-29 16:40 EAT (cloud side): midday slot published a wrong photo and an invented source
 

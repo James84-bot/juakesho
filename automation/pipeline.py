@@ -4470,8 +4470,8 @@ def _main(argv: list[str] | None = None) -> int:
     if a.command == "markcheck":   # flags, logos and The World Is Building's feeds, read live; posts nothing
         import marks
         import material
-        out = EXPORTS / "_checks" / "marks"
-        out.mkdir(parents=True, exist_ok=True)
+        import tempfile
+        out = Path(tempfile.mkdtemp(prefix="markcheck-"))   # looked at in the run, never committed
         samples = (("flags-indonesia", "flags", "Indonesia and Kenya opened talks for a new trade pact in Nairobi."),
                    ("flags-us", "flags", "The US and Kenya signed a new trade deal."),
                    ("flags-drc-turkey", "flags", "DR Congo and Türkiye joined the talks in Nairobi."),
