@@ -3875,7 +3875,7 @@ def _main(argv: list[str] | None = None) -> int:
         log(f"brand: {BRAND.get('name')} ({brands.SLUG}); not connected yet: {', '.join(missing) or 'nothing'}")
     ap = argparse.ArgumentParser(description="Kenya on Record autopilot")
     ap.add_argument("command", choices=["week", "hot", "tick", "plan", "draft", "render", "ask", "collect", "publish", "learn", "trends",
-                                        "news", "status", "redo", "engage", "samples", "remake", "renew", "photocheck", "rephoto", "radar", "reels", "clips", "clipwork", "metacheck", "aicheck", "swapwork", "tracker", "preview", "ccfind", "showcase", "youtubecheck", "tiktokcheck", "tiktoksend", "musicfetch", "tvclipcheck", "tvclipwork", "fbdigest", "sourcecheck", "weekly", "weeklywork", "pagescheck", "labcheck", "stats", "editcheck", "photoaudit", "seecheck", "dupcheck", "audiocheck", "quotecheck", "whopics", "takedown", "pubsheets", "iglinks", "growth", "whosaid", "searching"])
+                                        "news", "status", "redo", "engage", "samples", "remake", "renew", "photocheck", "rephoto", "radar", "reels", "clips", "clipwork", "metacheck", "aicheck", "swapwork", "tracker", "preview", "ccfind", "showcase", "youtubecheck", "tiktokcheck", "tiktoksend", "musicfetch", "tvclipcheck", "tvclipwork", "fbdigest", "sourcecheck", "weekly", "weeklywork", "pagescheck", "labcheck", "stats", "editcheck", "photoaudit", "seecheck", "dupcheck", "audiocheck", "quotecheck", "whopics", "takedown", "pubsheets", "iglinks", "growth", "whosaid", "searching", "markcheck"])
     ap.add_argument("--week", help="ISO week label, e.g. 2026-W40 (default: next week)")
     ap.add_argument("--mock", action="store_true", help="draft without the AI (testing)")
     ap.add_argument("--evening", action="store_true", help="hot: the evening edition (a different story)")
@@ -4467,6 +4467,37 @@ def _main(argv: list[str] | None = None) -> int:
         send_preview(dry_run=a.dry_run)
     if a.command == "reels":
         send_reels(a.week or current_week_label(ahead=0), dry_run=a.dry_run)
+    if a.command == "markcheck":   # flags, logos and The World Is Building's feeds, read live; posts nothing
+        import marks
+        import material
+        out = EXPORTS / "_checks" / "marks"
+        out.mkdir(parents=True, exist_ok=True)
+        samples = (("flags-indonesia", "flags", "Indonesia and Kenya opened talks for a new trade pact in Nairobi."),
+                   ("flags-us", "flags", "The US and Kenya signed a new trade deal."),
+                   ("flags-drc-turkey", "flags", "DR Congo and Türkiye joined the talks in Nairobi."),
+                   ("logo-kra", "logo", "KRA will audit every M-Pesa till."),
+                   ("logo-safaricom", "logo", "Safaricom cut data prices."),
+                   ("logo-iebc", "logo", "IEBC opened voter registration."),
+                   ("logo-microsoft", "logo", "Microsoft will build a data centre in Abu Dhabi."))
+        for name, which, line in samples:
+            try:
+                got = (marks.flags if which == "flags" else marks.logo)({"id": name, "line": line})
+            except Exception as e:
+                got = None
+                log(f"markcheck {name}: failed: {e}")
+            if got:
+                (out / f"{name}.jpg").write_bytes(got[0])
+                log(f"markcheck {name}: {got[1].get('credit')} ({got[1].get('url')})")
+            else:
+                log(f"markcheck {name}: nothing")
+        items = material._future_feeds()
+        fit = [x for x in items if material._fits("future", x["title"])]
+        log(f"markcheck feeds: {len(items)} reports from newsrooms, {len(fit)} fit The World Is Building")
+        for x in fit[:6]:
+            k = material.kenya_side(x["title"])
+            log(f"  [{x['outlet']}] {x['title'][:110]} | Kenya side: "
+                + (f"[{k['outlet']}] {k['title'][:90]} ({k['published']})" if k else "none"))
+        return 0
     if a.command == "photocheck":   # searches this week's photo queries again and explains each result (state/photos.log)
         import photos
         wk = a.week or current_week_label(ahead=0)
