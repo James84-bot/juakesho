@@ -17,7 +17,11 @@ import re
 import urllib.parse
 
 WIKIDATA = "https://www.wikidata.org/w/api.php"
-SIZE = (1600, 1200)   # the news card is 4:3
+# The still is 4:5 and lays the headline over the lower half; the Reel shows a 4:3 band from 30% down. A mark drawn in
+# the upper part of a 4:5 card sits in both whole (29 Nov review: on a 4:3 card the still cropped the flags at the edges
+# and the headline covered them). MARK_TOP and MARK_BOTTOM are that part, as shares of the height.
+SIZE = (1080, 1350)
+MARK_TOP, MARK_BOTTOM = 0.13, 0.39
 FLAG_GROUND, LOGO_GROUND = (16, 20, 24), (246, 246, 243)
 MAX_FLAGS = 3
 
@@ -29,7 +33,8 @@ FLAG_NAME = {"US": "United States", "UK": "United Kingdom", "UAE": "United Arab 
 # a Kenyan story names Kenya, or a Kenyan city or leader ("Indonesia opened trade talks in Nairobi")
 KENYA = re.compile(r"\b(?:Kenya(?:n|ns|'s|’s)?|Nairobi|Mombasa|Kisumu|Nakuru|Eldoret|Ruto|Mudavadi|State House)\b")
 
-# The bodies Kenyan news names most, by the words a headline uses, and the name Wikidata knows them by. `home`: the
+# The bodies Kenyan news names most, by the words a headline uses, and the name Wikidata knows them by. No party,
+# club or federation: no party colours and no club crests (22 Nov rule, teams.py). `home`: the
 # entry must say it is Kenyan (several countries have a "National Police Service" or a "Capital Markets Authority").
 ORGS = [
     (r"\bKRA\b|Kenya Revenue Authority", "Kenya Revenue Authority", True),
@@ -57,15 +62,11 @@ ORGS = [
     (r"\bKEMRI\b", "Kenya Medical Research Institute", True),
     (r"\bKenyatta National Hospital\b|\bKNH\b", "Kenyatta National Hospital", True),
     (r"\bUniversity of Nairobi\b", "University of Nairobi", True),
-    (r"\bODM\b|Orange Democratic Movement", "Orange Democratic Movement", True),
     (r"\bSafaricom\b", "Safaricom", True),
     (r"\bM-?Pesa\b", "M-Pesa", False),
     (r"\bKenya Airways\b", "Kenya Airways", True),
     (r"\bEquity Bank\b", "Equity Bank", True),
     (r"\bKCB\b", "KCB Group", True),
-    (r"\bGor Mahia\b", "Gor Mahia F.C.", True),
-    (r"\bAFC Leopards\b", "A.F.C. Leopards", True),
-    (r"\bFKF\b|Football Kenya Federation", "Football Kenya Federation", True),
     # the world's technology companies, for the tech posts (not Apple, Amazon or Intel: in a Kenyan story those are
     # as often apples, the rainforest or intelligence)
     (r"\bMicrosoft\b", "Microsoft", False), (r"\bGoogle\b", "Google", False), (r"\bNvidia\b|\bNVIDIA\b", "Nvidia", False),
@@ -124,9 +125,12 @@ ALSO_NAMED = {"DR Congo", "Democratic Republic of Congo", "Democratic Republic o
 
 def countries(post: dict) -> list[str]:
     """The flags a story calls for, Kenya first when its headline names Kenya: the countries its headline names by
-    their own names, in the order it names them."""
+    their own names, in the order it names them. The World Is Building is about the other country alone: a Kenya and
+    Japan pair read as a deal between the two (29 Nov review), so it takes the world report's countries only."""
     import posted
-    line = posted.NOT_A_COUNTRY.sub(" ", posted.story_line(post))
+    m = post.get("material") if isinstance(post.get("material"), dict) else {}
+    world = m.get("kind") == "future"
+    line = posted.NOT_A_COUNTRY.sub(" ", str(m.get("title") or "") if world else posted.story_line(post))
     first: dict[str, int] = {}
     for m in posted._COUNTRY.finditer(line):
         country = posted._ALIAS[m.group(0)]
@@ -135,6 +139,8 @@ def countries(post: dict) -> list[str]:
     found = sorted(first, key=first.get)
     if not found:
         return []
+    if world:
+        return found[:MAX_FLAGS]
     return (["Kenya"] if KENYA.search(line) else []) + found[:MAX_FLAGS - 1]
 
 
@@ -163,7 +169,7 @@ def flags(post: dict) -> tuple[bytes, dict] | None:
     credit = "Flags: Wikimedia Commons" + (" (public domain)" if pd else " (" + "; ".join(
         f"{c}: {x['artist'] or 'unknown'}, {x['licence']}" for c, _, x in got) + ")")
     _note(f"  flags for {post.get('id')}: {', '.join(want)}")
-    return board([d for _, d, _ in got], FLAG_GROUND, frame=True, share=0.88), {
+    return board([d for _, d, _ in got], "flags"), {
         "credit": credit, "url": got[0][2]["url"], "kind": "mark", "mark": "flags", "countries": want}
 
 
@@ -227,33 +233,40 @@ def logo(post: dict) -> tuple[bytes, dict] | None:
         return None
     data, info = got
     _note(f"  logo for {post.get('id')}: {name} ({title})")
-    return board([data], LOGO_GROUND, frame=False, share=0.56), {
+    return board([data], "logo"), {
         "credit": f"Logo: {name} / Wikimedia Commons, {info['licence']}", "url": info["url"], "kind": "mark",
         "mark": "logo", "org": name}
 
 
-def board(images: list[bytes], ground: tuple, frame: bool, share: float = 0.8) -> bytes:
-    """The images in a row, centred on a plain 4:3 ground, inside the middle `share` of it (the edges may be cropped by
-    a wider frame). A flag gets a thin light edge, so a white one (Japan) does not melt into the ground."""
+def board(images: list[bytes], kind: str) -> bytes:
+    """Flags in a row, or a logo on a light plate, on a dark 4:5 ground, in the band between MARK_TOP and MARK_BOTTOM
+    (see SIZE). A flag gets a thin light edge, so a white one (Japan) does not melt into the ground."""
     from PIL import Image, ImageDraw
     W, H = SIZE
-    canvas = Image.new("RGB", SIZE, ground)
+    canvas = Image.new("RGB", SIZE, FLAG_GROUND)
+    draw = ImageDraw.Draw(canvas)
     pics = [Image.open(io.BytesIO(b)).convert("RGBA") for b in images]
-    gap = 90 if len(pics) > 1 else 0
-    box_w = (W * share - gap * (len(pics) - 1)) / len(pics)
-    box_h = H * (0.5 if frame else share * 0.75)
+    top, bottom = H * MARK_TOP, H * MARK_BOTTOM
+    pad = 56 if kind == "logo" else 0                      # the logo's plate around it
+    gap = 80 if len(pics) > 1 else 0
+    box_w = (W * (0.7 if kind == "logo" else 0.84) - 2 * pad - gap * (len(pics) - 1)) / len(pics)
+    box_h = bottom - top - 2 * pad
     sized = []
     for im in pics:
         k = min(box_w / im.width, box_h / im.height)
         sized.append(im.resize((max(1, round(im.width * k)), max(1, round(im.height * k))), Image.LANCZOS))
-    x = (W - sum(s.width for s in sized) - gap * (len(sized) - 1)) // 2
-    draw = ImageDraw.Draw(canvas)
-    for s in sized:
-        y = (H - s.height) // 2
-        canvas.paste(s, (x, y), s)
-        if frame:
-            draw.rectangle([x - 1, y - 1, x + s.width, y + s.height], outline=(255, 255, 255), width=2)
-        x += s.width + gap
+    row_w = sum(x.width for x in sized) + gap * (len(sized) - 1)
+    row_h = max(x.height for x in sized)
+    x0, y0 = (W - row_w) // 2, round((top + bottom - row_h) / 2)
+    if kind == "logo":
+        draw.rounded_rectangle([x0 - pad, y0 - pad, x0 + row_w + pad, y0 + row_h + pad], radius=28, fill=LOGO_GROUND)
+    x = x0
+    for im in sized:
+        y = y0 + (row_h - im.height) // 2
+        canvas.paste(im, (x, y), im)
+        if kind == "flags":
+            draw.rectangle([x - 1, y - 1, x + im.width, y + im.height], outline=(255, 255, 255), width=2)
+        x += im.width + gap
     out = io.BytesIO()
     canvas.save(out, "JPEG", quality=92)
     return out.getvalue()

@@ -92,9 +92,13 @@ def abroad(title: str) -> bool:
     return bool(posted.countries_in(title)) or any(not home and re.search(rx, title) for rx, _, home in marks.ORGS)
 
 
-def kenya_side(title: str, search=None) -> dict | None:
-    """A Kenyan newsroom's report on the same subject (a data centre, AI, chips...) from the past year, so the post can
-    say where Kenya stands from a report and not from a guess. None when there is none."""
+KENYA_SIDE_DAYS = 180   # where Kenya stands goes stale: an undated report, or an older one, is not used
+
+
+def kenya_side(title: str, search=None, skip: set | frozenset = frozenset()) -> dict | None:
+    """A Kenyan newsroom's dated report on the same subject (a data centre, AI, chips...) from the past six months,
+    so the post can say where Kenya stands from a report and not from a guess. None when there is none. `skip`: links
+    another post already stands on (29 Nov review: the Monday and Wednesday posts both used Vodafone's data centres)."""
     hit = next(((rx, q) for rx, q in SUBJECTS if re.search(rx, title, re.I)), None)
     if not hit:
         return None
@@ -107,12 +111,22 @@ def kenya_side(title: str, search=None) -> dict | None:
     for x in items:
         when = x.get("published")
         when = dt.datetime.fromisoformat(when) if isinstance(when, str) and when else when
-        if when and now - when > dt.timedelta(days=365):
+        if not when or now - when > dt.timedelta(days=KENYA_SIDE_DAYS) or x.get("link") in skip:
             continue
         if re.search(r"\bKenya", x["title"]) and re.search(rx, x["title"], re.I):
-            return {"title": x["title"], "outlet": x["outlet"], "link": x["link"],
-                    "published": (when.isoformat() if when else "")[:10]}
+            return {"title": x["title"], "outlet": x["outlet"], "link": x["link"], "published": when.isoformat()[:10]}
     return None
+
+
+def world_place(title: str) -> str:
+    """The country a world report is about, by its own name as the headline gives it ('' when it names none)."""
+    import marks
+    import posted
+    for m in posted._COUNTRY.finditer(posted.NOT_A_COUNTRY.sub(" ", title)):
+        country = posted._ALIAS[m.group(0)]
+        if m.group(0) == country or m.group(0) in marks.ALSO_NAMED:
+            return country
+    return ""
 
 
 def _future_feeds() -> list[dict]:
@@ -254,7 +268,10 @@ def pick(slot: dict, taken: set[str], used: dict | None = None, today: dt.date |
         m = {"kind": k, "key": key, "title": x["title"], "outlet": x["outlet"], "link": x["link"],
              "published": (x.get("published") or "")[:10]}
         if k == "future":
-            m["kenya"] = kenya_side(x["title"], search)
+            skip = {key[6:] for key in set(taken) | set(used) if key.startswith("kenya:")}
+            m["kenya"] = kenya_side(x["title"], search, skip)
+            if m["kenya"]:
+                m["kenya_key"] = "kenya:" + m["kenya"]["link"]
         return m
     if k == "price_figure" and e:
         return {"kind": k, "key": "price:" + e["id"], "title": e["fact"], "outlet": e["outlet"], "link": e["source"],
@@ -276,6 +293,8 @@ def attach(slots: list[dict]) -> tuple[list[dict], list[tuple[dict, str]]]:
             held.append((s, WHY[k]))
             continue
         taken.add(m["key"])
+        if m.get("kenya_key"):
+            taken.add(m["kenya_key"])
         s = {**s, "material": m}
         if m["kind"] == "bank":
             s.update(place=m["place"], fact=m["fact"], source=m["source"], photo_query=m["photo_query"],
@@ -284,6 +303,11 @@ def attach(slots: list[dict]) -> tuple[list[dict], list[tuple[dict, str]]]:
         else:
             if m["kind"] == "future":   # its pictures are searched for by the world report, not by the Kenyan side's
                 s["event_query"] = search_words(m["title"])   # names (29 Nov: 'vodafone earth' for a Starlink story)
+                # the place and day on the card are the world report's (the first card read "NAIROBI · 25 NOV" on
+                # a story about Japan), and no `impact`: what it changes for Kenyans is the question the post asks,
+                # not a claim (29 Nov: "Kenyan businesses pay higher fees to host data abroad" was in no report)
+                day = dt.date.fromisoformat(m["published"][:10]) if m.get("published") else None
+                s.update(where=world_place(m["title"]), when=f"{day.day} {day:%b %Y}" if day else "", impact="")
             both = [m] + ([m["kenya"]] if m.get("kenya") else [])
             s.update(source="; ".join(f"{x['outlet']}, {x['published']}" for x in both),
                      source_links=[{k2: x[k2] for k2 in ("outlet", "title", "link", "published")} for x in both])
@@ -291,7 +315,7 @@ def attach(slots: list[dict]) -> tuple[list[dict], list[tuple[dict, str]]]:
     return ready, held
 
 
-LOCKED = ("material", "place", "fact", "source", "photo_query", "source_links", "event_query")
+LOCKED = ("material", "place", "fact", "source", "photo_query", "source_links", "event_query", "where", "when", "impact")
 
 
 def search_words(title: str, limit: int = 50) -> str:
@@ -385,7 +409,8 @@ def numbers_problem(post: dict) -> str:
 
 def mark(posts: list[dict], today: dt.date | None = None) -> None:
     """Remember the material of posts that were written, so it is not used again."""
-    keys = [p["material"]["key"] for p in posts if isinstance(p.get("material"), dict)]
+    keys = [k for p in posts if isinstance(p.get("material"), dict)
+            for k in (p["material"].get("key"), p["material"].get("kenya_key")) if k]
     if not keys:
         return
     used = _used()

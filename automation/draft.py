@@ -710,7 +710,9 @@ ANGLES = {
                "holds the data, who gets left behind. Explain a tech word the first time (a data centre: buildings "
                "full of computers that run apps and AI). Beat 3: where Kenya stands, ONLY from the Kenyan report if "
                "one is given. Last beat: a question that makes Kenyans think and answer, never a slogan ('Should Kenya "
-               "build its own AI data centres, or keep renting other countries'?'). Curious and challenging, proud of "
+               "build its own AI data centres, or keep renting other countries'?'). Leave `impact` empty: what it changes for "
+               "Kenyans is what the post asks, and Beat 2 explains in general words only (no figure or claim about "
+               "Kenya that the reports don't give). Curious and challenging, proud of "
                "what Kenya can do, never mocking Kenyans and never blaming a named politician. `photo_query`: the "
                "thing being built (a data centre, a chip factory), not a person."),
     "credit": ("CREDIT WHERE DUE: applaud one thing a leader, the government, a county or the opposition actually "
@@ -1015,7 +1017,7 @@ def _backup(b: dict, system: str, user: str, max_tokens: int) -> str:
                     # a free model that thinks before it answers can spend the whole budget thinking (29 Nov: the
                     # editor's reply from OpenRouter was cut off, so four posts went unscored): once more with room
                     # to finish, where no per-minute token limit stands in the way
-                    if not b["fits"] and budget < BACKUP_ROOM:
+                    if not b["fits"] and budget < BACKUP_ROOM and attempt < 2:
                         budget = min(budget * 3, BACKUP_ROOM)
                         print(f"  {tag}: reply was cut off; asking again with room for {budget} tokens")
                         continue

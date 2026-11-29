@@ -39,7 +39,7 @@ class Flags(unittest.TestCase):
         with mock.patch.object(marks, "commons_file", lambda t, width=900: asked.append(t) or pd(t)):
             data, info = marks.flags(INDONESIA)
         from PIL import Image
-        self.assertEqual(Image.open(io.BytesIO(data)).size, (1600, 1200))
+        self.assertEqual(Image.open(io.BytesIO(data)).size, (1080, 1350))
         self.assertEqual(asked, ["Flag of Kenya.svg", "Flag of Indonesia.svg"])
         self.assertEqual((info["kind"], info["credit"]), ("mark", "Flags: Wikimedia Commons (public domain)"))
 
@@ -97,8 +97,32 @@ class Logos(unittest.TestCase):
         self.assertEqual(info["credit"], "Logo: Kenya Revenue Authority / Wikimedia Commons, Public domain")
         from PIL import Image
         im = Image.open(io.BytesIO(data))
-        self.assertEqual(im.size, (1600, 1200))
-        self.assertTrue(all(abs(a - b) <= 3 for a, b in zip(im.getpixel((20, 20)), marks.LOGO_GROUND)))   # JPEG
+        self.assertEqual(im.size, (1080, 1350))
+        near = lambda xy, want: all(abs(a - b) <= 3 for a, b in zip(im.getpixel(xy), want))   # JPEG
+        self.assertTrue(near((20, 20), marks.FLAG_GROUND))      # a dark ground: the still's white headline stays readable
+        self.assertTrue(near((540, round(1350 * marks.MARK_TOP) + 8), marks.LOGO_GROUND))   # the logo's light plate
+
+
+class TheCard(unittest.TestCase):
+    """29 Nov review: on a 4:3 card the still cropped both flags at its edges and laid the headline over them."""
+    def test_the_mark_sits_above_the_stills_headline_and_inside_the_reels_band(self):
+        from PIL import Image
+        im = Image.open(io.BytesIO(marks.board([png((200, 0, 0, 255), (900, 600))] * 2, "flags"))).convert("RGB")
+        rows = [y for y in range(im.height) if any(im.getpixel((x, y))[0] > 150 for x in range(0, im.width, 9))]
+        cols = [x for x in range(im.width) if im.getpixel((x, rows[len(rows) // 2]))[0] > 150]
+        self.assertGreaterEqual(rows[0], 0.12 * 1350)
+        self.assertLessEqual(rows[-1], 0.40 * 1350)    # the still's headline starts lower (about 44%)
+        self.assertGreater(cols[0], 40)
+        self.assertLess(cols[-1], 1080 - 40)           # never cut at the edges
+
+    def test_the_world_story_gets_its_own_flag_not_a_pair_with_kenya(self):
+        post = {"material": {"kind": "future", "title": "Japan's JERA aims to build data centers for Anthropic"},
+                "line": "Japan's JERA builds data centres.", "beats": ["Japan builds.", "Vodafone in Kenya too.", "And Kenya?"]}
+        self.assertEqual(marks.countries(post), ["Japan"])
+
+    def test_no_party_colours_and_no_club_crests(self):
+        for line in ("ODM opens its offices", "Gor Mahia beat AFC Leopards", "FKF bans a coach"):
+            self.assertIsNone(marks.org_of({"beats": [line, "b", "c"]}), line)
 
 
 class InTheChain(unittest.TestCase):

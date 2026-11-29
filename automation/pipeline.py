@@ -3242,7 +3242,10 @@ def last_feed_out() -> dt.datetime | None:
 def spaced_time(after: dt.datetime, posts: list[dict] = ()) -> dt.datetime:
     """The first time FEED_GAP after `after` that is FEED_GAP from every other post's time (`posts`), in waking
     hours: past QUIET_FROM it waits for 07:00, like every news post."""
-    at = _clear_of((after + FEED_GAP).astimezone(EAT).replace(second=0, microsecond=0), list(posts), gap=FEED_GAP)
+    at = (after + FEED_GAP).astimezone(EAT)
+    if at.second or at.microsecond:   # up to the next minute: rounding down put it a few seconds inside the gap
+        at = at.replace(second=0, microsecond=0) + dt.timedelta(minutes=1)
+    at = _clear_of(at, list(posts), gap=FEED_GAP)
     if at.hour >= QUIET_FROM or at.hour < 7:
         day = at.date() + dt.timedelta(days=1 if at.hour >= QUIET_FROM else 0)
         at = _clear_of(dt.datetime(day.year, day.month, day.day, 7, 0, tzinfo=EAT), list(posts), gap=FEED_GAP)

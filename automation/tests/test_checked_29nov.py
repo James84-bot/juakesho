@@ -162,6 +162,22 @@ class TheEditorsCall(unittest.TestCase):
             self.assertEqual(draft._backup(b, "s", "u", 1050), '{"ok": 1}')
         self.assertEqual(budgets, [1050, 3150])
 
+    def test_a_reply_cut_off_every_time_says_so(self):
+        class Cut:
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *a):
+                return False
+
+            def read(self):
+                return json.dumps({"choices": [{"finish_reason": "length", "message": {"content": "{"}}]}).encode()
+        b = {"name": "OpenRouter", "env": "OPENROUTER_API_KEY", "url": "https://o.test", "models": ["free"], "fits": None}
+        with mock.patch.dict(os.environ, {"OPENROUTER_API_KEY": "k"}), \
+                mock.patch.object(draft.urllib.request, "urlopen", lambda req, timeout=0: Cut()):
+            with self.assertRaisesRegex(RuntimeError, "cut off"):
+                draft._backup(b, "s", "u", 1050)
+
 
 class Spacing(TempWeeks):
     def setUp(self):
@@ -200,6 +216,8 @@ class Spacing(TempWeeks):
                          dt.datetime(2026, 11, 30, 7, 0, tzinfo=EAT))
         self.assertEqual(pl.spaced_time(dt.datetime(2026, 11, 29, 14, 0, tzinfo=EAT)),
                          dt.datetime(2026, 11, 29, 15, 0, tzinfo=EAT))
+        self.assertEqual(pl.spaced_time(dt.datetime(2026, 11, 29, 14, 0, 40, tzinfo=EAT)),
+                         dt.datetime(2026, 11, 29, 15, 1, tzinfo=EAT))   # a full hour, never 40 seconds inside it
         afternoon = [{"publish_at": "2026-11-29T15:30:00+03:00", "status": "approved"}]
         self.assertEqual(pl.spaced_time(dt.datetime(2026, 11, 29, 14, 0, tzinfo=EAT), afternoon),
                          dt.datetime(2026, 11, 29, 16, 30, tzinfo=EAT))   # an hour clear of the 15:30 edition

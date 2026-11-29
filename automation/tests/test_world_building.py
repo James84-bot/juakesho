@@ -66,6 +66,44 @@ class Material(unittest.TestCase):
         self.assertEqual([x["link"] for x in ready[0]["source_links"]], [UAE["link"], KENYA_DC["link"]])
 
 
+class Review29Nov(unittest.TestCase):
+    """What the reviewer found in the first live drafts (TEAM.md, 29 Nov 18:00, C10)."""
+    def test_a_kenya_side_is_dated_recent_and_used_once(self):
+        old = dict(KENYA_DC, link="https://bd.test/old",
+                   published=(dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=300)).isoformat())
+        undated = dict(KENYA_DC, link="https://bd.test/undated", published="")
+        self.assertIsNone(material.kenya_side("Saudi Arabia to build 2GW data centre", lambda q: [old, undated]))
+        self.assertIsNone(material.kenya_side("Saudi Arabia to build 2GW data centre", lambda q: [KENYA_DC],
+                                              skip={KENYA_DC["link"]}))
+        a = dict(UAE, title="Saudi Arabia to build 2GW data centre for AI", link="https://r.test/sa")
+        b = dict(UAE, title="Japan's JERA to build data centers near power plants", link="https://r.test/jp")
+        orig = material.pick
+        got = []
+        try:
+            material.pick = lambda s, taken, used=None: got.append(orig(s, taken, used or {}, news=[a, b],
+                                                                       search=lambda q: [KENYA_DC])) or got[-1]
+            ready, held = material.attach([dict(SLOT), dict(SLOT, id="2026-w49-d3-sauti")])
+        finally:
+            material.pick = orig
+        self.assertEqual([bool(m.get("kenya")) for m in got], [True, False])   # the second post asks instead
+
+    def test_the_card_says_where_and_when_the_world_story_is_and_states_no_impact(self):
+        orig = material.pick
+        try:
+            material.pick = lambda s, taken, used=None: {"kind": "future", "key": "news:j", "title": "Japan's JERA to "
+                                                         "build data centers", "outlet": "Nikkei Asia", "link": "https://n.test/j",
+                                                         "published": "2026-11-26", "kenya": None}
+            ready, _ = material.attach([dict(SLOT)])
+        finally:
+            material.pick = orig
+        self.assertEqual((ready[0]["where"], ready[0]["when"], ready[0]["impact"]), ("Japan", "26 Nov 2026", ""))
+        self.assertTrue({"where", "when", "impact"} <= set(material.LOCKED))
+        import guard
+        post = {"id": "x", "template": "sauti", "message": "m", "side": "none", "tone": "explainer", "impact": "",
+                "material": {"kind": "future", "title": "t"}}
+        self.assertFalse(any("impact" in e for e in guard.check(post).errors))
+
+
 class Pictures(unittest.TestCase):
     def test_the_photo_is_searched_by_the_world_reports_words_not_the_kenyan_sides(self):
         import posted

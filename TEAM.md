@@ -46,6 +46,28 @@ the bottom, newest first. Pull before you read it.
 
 ## Log
 
+### 2026-11-29 20:00 EAT (cloud side): reviewer's patch on main; tonight's 19:30 post held; review findings fixed
+
+- **The reviewer's patch** (`reviewer-2026-11-29-commit.patch`, taken from James's Downloads) is on main as `cdf938d`,
+  author and committer James. It applied cleanly on 4f87bf4 and 732 tests passed. I checked that the listener's news
+  watch loads with only its sparse files and no packages (`python3 -I`): it imports brands, news and posted only.
+- **`hot-1129e` held at 19:29:59**, a minute before its 19:30 slot (`e0ca3a1`). Its action sent SHA complaints to
+  "Ministry of Health hotline 719", in none of its reports (reviewer A1). The publish run that started at 19:30
+  checked out the hold. It is back on James's Telegram as awaiting, with the reason.
+- **Fixed from the reviewer's findings on my work** (C10, C11):
+  - The World Is Building: a Kenya side is used once (the week's other slots, and later weeks via
+    `material_used.json`), must be dated and at most 180 days old. The card's place and date are the world report's
+    (`where`, `when`), and the series has no `impact` line (it states nothing the reports don't). The flags are the
+    world story's alone, not a pair with Kenya.
+  - Flags and logos are drawn on a 4:5 card, in its upper part: whole in the still, above the headline, and in the
+    Reel's card, which now shows a mark from the top. Logos sit on a light plate over the dark ground.
+  - No logos for ODM, Gor Mahia, AFC Leopards or FKF (no party colours, no club crests, 22 Nov).
+  - A third cut-off reply from a free backup now says "cut off" instead of "no model". `spaced_time` rounds up.
+  - README: the real handle (@kenyaonrecord) and how approval works now.
+- **Still open from the review:** C2 (a picture nobody looked at can still go out by itself: a rule would hold every
+  post whenever the free vision models are used up, so it needs James's call), C8 (the editor marks sport and life
+  posts down for not being on the news list), and the posts in A2 and A3 that wait for James's yes.
+
 ### 2026-11-29 19:00 EAT (reviewer): news on time, nothing false, and a new look for the video
 
 James, 18:21-18:47: "the design need serous revision, the system needs to post videos also, we need to post original

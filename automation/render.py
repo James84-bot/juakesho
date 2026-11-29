@@ -386,6 +386,8 @@ def build_html(env: Environment, post: dict, motion: bool = False, reel: bool = 
         shown = Path(unquote(urlparse(ctx["photo_uri"]).path))
         ctx["photo_band"] = photo_band(shown, W)
         ctx["photo_fx"], ctx["photo_fy"] = focus(shown)
+        if post.get("photo_kind") == "mark":   # flags or a logo drawn in a 4:5 card's upper part (marks.py): the
+            ctx["photo_fx"], ctx["photo_fy"] = 50, 0   # Reel's 4:3 card shows that part, from the top
         if post["template"] == "reel" and not post.get("person_file"):
             # a beat Reel shows every picture of the story it has, a different one on each line
             info = post.get("shot_info") if isinstance(post.get("shot_info"), list) else []

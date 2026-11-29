@@ -4,7 +4,7 @@ Facts today. A better Kenya tomorrow. An independent, faceless channel: informed
 to account with proof, and showing what Kenya gets right. Promises against records, Set It Straight, Follow the
 Money, scam alerts, Kenya at its best and Built in Kenya, in plain English with real photos and sources. Not with any
 government or party; every side held to the same standard.
-Handle **@kenyansareasking** · hashtag **#KenyaOnRecord**.
+Handle **@kenyaonrecord** · hashtag **#KenyaOnRecord**.
 
 **Live:** brand book <https://james84-bot.github.io/juakesho/brand-book/> · repo <https://github.com/James84-bot/juakesho>
 
@@ -23,10 +23,13 @@ GitHub Actions (free, in the cloud)
 You (Telegram)          ✅ approve · ❌ reject · 🎵 post it yourself · reply/hide comments · send clips
 ```
 
-Nothing is published, replied to or hidden without your tap. Every post that goes out is also put on the
-Instagram Story automatically (the same content you approved), so followers see it in their top row.
-Polls ("Your Say", Thursday and Sunday) go out as Reels: people vote A or B in the comments. A card you don't tap expires two hours after its
-slot (you get one note); you never have to reject old cards.
+A post that passes every check (facts and numbers in its reports, links that open, the picture, the editor's score)
+goes out by itself; you can still stop it with ❌ on its card. A news slot whose versions all passed every check but
+the editor's score takes the best-scored version (from 29 Nov). Anything else waits for your tap, and nothing is
+replied to or hidden without it. A post held by a check is written again before its slot ("no post should expire",
+26 Nov); a card you never tap is closed as replaced or dropped, never just left to expire. Every post that goes out is
+also put on the Instagram Story automatically, so followers see it in their top row.
+Polls ("Your Say", Thursday and Sunday) go out as Reels: people vote A or B in the comments.
 
 ### What the writer knows before it writes
 - **What Kenya is on** (`demand.py`): stories ranked by outlets carrying them + live X trends + Kenyan TV clips

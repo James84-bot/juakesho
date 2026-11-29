@@ -751,7 +751,8 @@ def check(post: dict) -> Report:
         for f in ("side", "tone"):
             if not post.get(f):
                 rep.errors.append(f"no `{f}`: every post says {'side: government, opposition, both or none' if f == 'side' else 'tone: credit, criticism or explainer'}")
-    if "message" in post and not post.get("n") and tpl in W5_TEMPLATES - {"kumbuka", "tazama"}:
+    world = (post.get("material") or {}).get("kind") == "future" if isinstance(post.get("material"), dict) else False
+    if "message" in post and not post.get("n") and tpl in W5_TEMPLATES - {"kumbuka", "tazama"} and not world:
         imp = str(post.get("impact") or "").strip()
         if not imp:
             rep.errors.append("no `impact`: say in one sentence what this changes for an ordinary Kenyan (pocket, services, rights, safety or vote)")
