@@ -9,10 +9,10 @@ on:
   schedule:
     - cron: "0 14 * * 0"      # Sunday 14:00 UTC = 17:00 EAT
     - cron: "20 */2 * * *"    # every 2 hours
-    - cron: "5 6 * * *"       # daily 06:05 UTC = 09:05 EAT: the lunchtime news post
-    - cron: "5 13 * * *"      # daily 13:05 UTC = 16:05 EAT: the evening news post (a different story)
-    - cron: "35 3 * * *"      # daily 03:35 UTC = 06:35 EAT: the morning news post
-    - cron: "30 9 * * *"      # daily 09:30 UTC = 12:30 EAT: the afternoon news post (out at 15:30)
+    - cron: "25 8 * * *"      # daily 08:25 UTC = 11:25 EAT: the lunchtime news post (out at 12:45)
+    - cron: "10 15 * * *"     # daily 15:10 UTC = 18:10 EAT: the evening news post (a different story, out at 19:30)
+    - cron: "25 5 * * *"      # daily 05:25 UTC = 08:25 EAT: the morning news post (out at 09:45)
+    - cron: "10 11 * * *"     # daily 11:10 UTC = 14:10 EAT: the afternoon news post (out at 15:30)
     - cron: "40 5-17/2 * * *" # every 2 h, 08:40-20:40 EAT: a breaking post, only when several newsrooms report a new story
     - cron: "10 14 * * 3"     # Wednesday 17:10 EAT: write Friday-Sunday close to their slots (backup to the listener)
     - cron: "0 6 * * 6"       # Saturday 09:00 EAT: Kenya This Week, the weekly YouTube show, written and sent to record
@@ -90,10 +90,10 @@ jobs:
             echo "c=$COMMAND_IN" >> "$GITHUB_OUTPUT";
             echo "base=$(printf '%s' "$COMMAND_IN" | awk '{print $1}')" >> "$GITHUB_OUTPUT";
           elif [ "${{ github.event.schedule }}" = "0 14 * * 0" ]; then echo "c=week" >> "$GITHUB_OUTPUT";
-          elif [ "${{ github.event.schedule }}" = "5 6 * * *" ]; then echo "c=hot" >> "$GITHUB_OUTPUT";
-          elif [ "${{ github.event.schedule }}" = "5 13 * * *" ]; then echo "c=hot --evening" >> "$GITHUB_OUTPUT"; echo "base=hot" >> "$GITHUB_OUTPUT";
-          elif [ "${{ github.event.schedule }}" = "35 3 * * *" ]; then echo "c=hot --morning" >> "$GITHUB_OUTPUT"; echo "base=hot" >> "$GITHUB_OUTPUT";
-          elif [ "${{ github.event.schedule }}" = "30 9 * * *" ]; then echo "c=hot --afternoon" >> "$GITHUB_OUTPUT"; echo "base=hot" >> "$GITHUB_OUTPUT";
+          elif [ "${{ github.event.schedule }}" = "25 8 * * *" ]; then echo "c=hot" >> "$GITHUB_OUTPUT";
+          elif [ "${{ github.event.schedule }}" = "10 15 * * *" ]; then echo "c=hot --evening" >> "$GITHUB_OUTPUT"; echo "base=hot" >> "$GITHUB_OUTPUT";
+          elif [ "${{ github.event.schedule }}" = "25 5 * * *" ]; then echo "c=hot --morning" >> "$GITHUB_OUTPUT"; echo "base=hot" >> "$GITHUB_OUTPUT";
+          elif [ "${{ github.event.schedule }}" = "10 11 * * *" ]; then echo "c=hot --afternoon" >> "$GITHUB_OUTPUT"; echo "base=hot" >> "$GITHUB_OUTPUT";
           elif [ "${{ github.event.schedule }}" = "40 5-17/2 * * *" ]; then echo "c=hot --breaking" >> "$GITHUB_OUTPUT"; echo "base=hot" >> "$GITHUB_OUTPUT";
           elif [ "${{ github.event.schedule }}" = "10 14 * * 3" ]; then echo "c=this-week" >> "$GITHUB_OUTPUT";
           elif [ "${{ github.event.schedule }}" = "0 6 * * 6" ]; then echo "c=weekly" >> "$GITHUB_OUTPUT";

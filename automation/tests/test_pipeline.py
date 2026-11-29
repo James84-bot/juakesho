@@ -80,7 +80,7 @@ class PlanTests(TempWeeks):
 
 class HotPostTests(TempWeeks):
     def test_no_news_post_is_planned_for_the_night(self):
-        late = dt.datetime(2026, 10, 14, 19, 0, tzinfo=pl.EAT)   # 3 hours to approve would land at 22:00
+        late = dt.datetime(2026, 10, 14, 20, 15, tzinfo=pl.EAT)   # an hour's lead would land at 21:15
         with mock.patch.object(pl, "now", lambda: late):
             self.assertIsNone(pl.hot_slot(mock=True, evening=True))   # nothing free before 21:00: skipped, not at midnight
 
@@ -96,7 +96,7 @@ class HotPostTests(TempWeeks):
             self.assertGreaterEqual(abs(got - dt.datetime.fromisoformat(p["publish_at"])), dt.timedelta(minutes=45))
 
     def test_afternoon_edition_goes_out_at_half_past_three(self):
-        noon = dt.datetime(2026, 10, 13, 12, 30, tzinfo=pl.EAT)   # the 12:30 run leaves the usual three hours to approve
+        noon = dt.datetime(2026, 10, 13, 14, 10, tzinfo=pl.EAT)   # the 14:10 run: written 80 minutes before it goes out
         with mock.patch.object(pl, "now", lambda: noon):
             label = pl.hot_slot(mock=True, edition="afternoon")
             post = pl.load_week(label)["posts"][-1]
@@ -108,7 +108,7 @@ class HotPostTests(TempWeeks):
         self.assertEqual(pl.EXPIRE_AFTER, dt.timedelta(hours=4))
 
     def test_one_hot_post_a_day_with_time_to_approve(self):
-        morning = dt.datetime(2026, 10, 13, 9, 5, tzinfo=pl.EAT)
+        morning = dt.datetime(2026, 10, 13, 11, 25, tzinfo=pl.EAT)
         with mock.patch.object(pl, "now", lambda: morning):
             label = pl.hot_slot(mock=True)
             self.assertEqual(label, "2026-W42")
@@ -116,7 +116,7 @@ class HotPostTests(TempWeeks):
             self.assertEqual((post["id"], post["template"], post["status"], post["hot"]), ("2026-w42-hot-1013", "sauti", "planned", True))
             self.assertEqual(post["publish_at"], "2026-10-13T12:45:00+03:00")   # lunchtime edition
             self.assertIsNone(pl.hot_slot(mock=True))   # never twice the same edition
-        afternoon = dt.datetime(2026, 10, 13, 16, 5, tzinfo=pl.EAT)
+        afternoon = dt.datetime(2026, 10, 13, 18, 10, tzinfo=pl.EAT)
         with mock.patch.object(pl, "now", lambda: afternoon):
             data = pl.load_week("2026-W42")
             data["posts"][-1]["message"] = "Parliament extends the fuel VAT relief by 90 days."
@@ -131,8 +131,8 @@ class HotPostTests(TempWeeks):
         with mock.patch.object(pl, "now", lambda: late):
             pl.hot_slot(mock=True)
             post = pl.load_week("2026-W42")["posts"][-1]
-            # 3 hours to approve, and clear of the evening edition's 19:30, held for it until it is planned
-            self.assertEqual(post["publish_at"], "2026-10-14T20:15:00+03:00")
+            # an hour's lead, and 90 minutes clear of the evening edition's 19:30, held for it until it is planned
+            self.assertEqual(post["publish_at"], "2026-10-14T18:00:00+03:00")
 
 
 class BreakingTests(TempWeeks):
@@ -2217,26 +2217,28 @@ class CatchUpTests(TempWeeks):
 
     def test_editions_fall_due_in_order_and_stop_once_planned(self):
         with mock.patch.object(pl, "now", lambda: self.at(6, 0)):
-            self.assertEqual(pl.due_editions(), [])                  # before 06:45 nothing is late
-        with mock.patch.object(pl, "now", lambda: self.at(10, 0)):
+            self.assertEqual(pl.due_editions(), [])                  # before 08:45 nothing is late
+        with mock.patch.object(pl, "now", lambda: self.at(8, 30)):
+            self.assertEqual(pl.due_editions(), [])                  # 06:35's news is no longer written for 09:45
+        with mock.patch.object(pl, "now", lambda: self.at(12, 0)):
             self.assertEqual(pl.due_editions(), ["morning", "midday"])
             pl.hot_slot(mock=True, edition="morning")
             self.assertEqual(pl.due_editions(), ["midday"])
-        with mock.patch.object(pl, "now", lambda: self.at(16, 40)):
+        with mock.patch.object(pl, "now", lambda: self.at(18, 40)):
             self.assertEqual(pl.due_editions(), ["midday", "afternoon", "evening"])
 
     def test_an_edition_tried_and_skipped_is_not_tried_again_today(self):
-        with mock.patch.object(pl, "now", lambda: self.at(19, 0)):
-            self.assertIsNone(pl.hot_slot(mock=True, edition="evening"))   # too late to approve before 21:00
+        with mock.patch.object(pl, "now", lambda: self.at(20, 30)):
+            self.assertIsNone(pl.hot_slot(mock=True, edition="evening"))   # an hour's lead would land after 21:00
             self.assertNotIn("evening", pl.due_editions())
-        with mock.patch.object(pl, "now", lambda: self.at(19, 0, day=20)):
+        with mock.patch.object(pl, "now", lambda: self.at(20, 30, day=20)):
             self.assertIn("evening", pl.due_editions())                     # a new day
 
     def test_a_schedule_that_fires_hours_late_does_not_write_tonights_post_at_midnight(self):
         with mock.patch.object(pl, "now", lambda: self.at(0, 21, day=20)):
             self.assertIsNone(pl.hot_slot(mock=True, edition="evening"))
             self.assertNotIn("evening", pl.due_editions())
-        for edition, (h, m) in (("morning", (6, 35)), ("midday", (9, 5)), ("afternoon", (12, 30)), ("evening", (16, 5))):
+        for edition, (h, m) in (("morning", (8, 25)), ("midday", (11, 25)), ("afternoon", (14, 10)), ("evening", (18, 10))):
             with mock.patch.object(pl, "now", lambda h=h, m=m: self.at(h, m, day=21)):   # the listener's times
                 self.assertIsNotNone(pl.hot_slot(mock=True, edition=edition), edition)
 
@@ -2244,7 +2246,7 @@ class CatchUpTests(TempWeeks):
         self.week([{"id": "2026-w47-hot-1120e", "hot": True, "status": "awaiting", "template": "sauti",
                     "publish_at": "2026-11-20T19:30:00+03:00", "drafted_at": "2026-11-20T00:56:00+03:00"}],
                   label="2026-W47")
-        with mock.patch.object(pl, "now", lambda: self.at(16, 5, day=20)):
+        with mock.patch.object(pl, "now", lambda: self.at(18, 10, day=20)):
             self.assertEqual(pl.hot_slot(mock=True, edition="evening"), "2026-W47")
         posts = {p["id"]: p for p in pl.load_week("2026-W47")["posts"]}
         self.assertEqual(posts["2026-w47-hot-1120e-early"]["status"], "superseded")
@@ -2254,7 +2256,7 @@ class CatchUpTests(TempWeeks):
         self.week([{"id": "2026-w47-hot-1120e", "hot": True, "status": "approved", "template": "sauti",
                     "publish_at": "2026-11-20T19:30:00+03:00", "drafted_at": "2026-11-20T00:56:00+03:00"}],
                   label="2026-W47")
-        with mock.patch.object(pl, "now", lambda: self.at(16, 5, day=20)):
+        with mock.patch.object(pl, "now", lambda: self.at(18, 10, day=20)):
             self.assertIsNone(pl.hot_slot(mock=True, edition="evening"))
 
     def test_a_post_whose_writing_failed_is_found(self):
@@ -2281,7 +2283,7 @@ class CatchUpTests(TempWeeks):
         self.assertEqual(done, ["render", "ask", "approve"])
 
     def test_hot_due_plans_every_waiting_edition(self):
-        with mock.patch.object(pl, "now", lambda: self.at(10, 0)), \
+        with mock.patch.object(pl, "now", lambda: self.at(12, 0)), \
                 mock.patch.object(pl, "draft", lambda *a, **k: None), mock.patch.object(pl, "render_week", lambda *a: None), \
                 mock.patch.object(pl, "ask", lambda *a, **k: None), mock.patch.object(pl, "auto_approve", lambda **k: None):
             pl.main(["hot", "--due", "--mock", "--dry-run"])

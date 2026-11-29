@@ -342,7 +342,26 @@ def _ranked(post: dict) -> list[tuple[int, dict]]:
     names, acronyms = names_for(post), acronyms_for(post)
     ranked = sorted(((score(x, surname, words, names, acronyms), x) for x in feed_items()
                      if x["when"] is None or start <= x["when"] <= end), key=lambda t: (-t[0], not t[1]["official"]))
-    return [(s, x) for s, x in ranked if s > 0 and (not story or same_story(x["title"], story))][:5]
+    own = own_story(post)
+    return [(s, x) for s, x in ranked if s > 0 and (not story or same_story(x["title"], story)) and not own(x)][:5]
+
+
+def own_story(post: dict):
+    """A test for one report, `check(report) -> why not`, '' when it may be this news post's own story: its headline
+    shares two distinctive words with one of the headlines the post was written from. A series post is held to its
+    material (_ranked), and a post with no collected report has nothing to compare.
+    Before this a news post's "own" report was any report sharing its topic words. Of 76 picks logged 17-29 Nov, 22
+    came from another story: a Senate hearing on livestock funding for the vets' warning on the Livestock Bill, a
+    Babu Owino story for Gachagua's Operation Fagia, a UK contractors' site for Kenyan PAYE, a different KRA employee's
+    court case for a KRA clerk's. Those can still be found as a file photo of the same subject, credited as one."""
+    titles = [str(x.get("title") or "") for x in post.get("source_links") or [] if isinstance(x, dict)]
+    titles = [t for t in titles if t.strip()]
+    if not post.get("hot") or isinstance(post.get("material"), dict) or not titles:
+        return lambda report: ""
+
+    def check(report: dict) -> str:
+        return "" if any(same_story(str(report.get("title") or ""), t) for t in titles) else "another story"
+    return check
 
 
 # Every country by the names headlines use for it: the country, its people, its capital or main city, a few leaders.
@@ -432,7 +451,8 @@ COUNTRY_NAMES = {
     "Uruguay": "Uruguay", "Venezuela": "Venezuela|Venezuelan|Caracas|Maduro",
 }
 # phrases that name a country's word but are not about that country
-NOT_A_COUNTRY = re.compile(r"Indian Ocean|Irish potato(?:es)?|French fries|British American Tobacco|German Shepherds?|"
+NOT_A_COUNTRY = re.compile(r"Indian Ocean|Irish potato(?:es)?|French fries|French beans?|China Square|London Distillers|Niger Delta|"
+                           r"British American Tobacco|German Shepherds?|"
                            r"(?:US|U\.S\.|American) dollars?")
 _ALIAS = {a: c for c, names in COUNTRY_NAMES.items() for a in names.split("|")}
 _COUNTRY = re.compile(r"(?<!\w)(?:" + "|".join(re.escape(a) for a in sorted(_ALIAS, key=len, reverse=True)) + r")(?![\w$])")
@@ -679,7 +699,7 @@ def event_reports(post: dict, get=None) -> list[dict]:
     if not q:
         return []
     if q in _EVENT_CACHE:
-        return _EVENT_CACHE[q]
+        return _same_story_only(post, _EVENT_CACHE[q])
     get = get or (lambda url: _get(url, timeout=20))
     url = GNEWS_SEARCH + urllib.parse.urlencode({"q": f"{q} when:30d", "hl": "en-KE", "gl": "KE", "ceid": "KE:en"})
     out = []
@@ -698,7 +718,20 @@ def event_reports(post: dict, get=None) -> list[dict]:
         _note(f"  news search '{q}' failed: {str(e)[:100]}")
     _note(f"  news search '{q}' for {post.get('id')}: {len(out)} reports")
     _EVENT_CACHE[q] = out
-    return out
+    return _same_story_only(post, out)
+
+
+def _same_story_only(post: dict, reports: list[dict]) -> list[dict]:
+    """The search results that are this news post's story (own_story). Google News answers our search words with its
+    first five results whatever they are about: a post on State House's budget carried quotes from a PBS report on
+    US redistricting, and a Kenyan PAYE post a UK contractors' site's picture and its quote. Pictures, quotes and
+    handles are all read from this list, so it is cut here, once."""
+    own = own_story(post)
+    kept = [x for x in reports if not own(x)]
+    if len(kept) < len(reports):
+        _note(f"    news search: left out {len(reports) - len(kept)} about another story ("
+              + "; ".join(f"{x.get('outlet', '')}: {str(x.get('title') or '')[:50]}" for x in reports if own(x)) + ")")
+    return kept
 
 
 def search_event(post: dict, have: list[str] | None = None) -> tuple[bytes, dict] | None:
@@ -710,7 +743,7 @@ def search_event(post: dict, have: list[str] | None = None) -> tuple[bytes, dict
     if _accused_text(post):
         return None
     elsewhere = country_check(post)
-    for item in event_reports(post):
+    for item in event_reports(post):   # (already cut to this story's reports: _same_story_only)
         if item["link"] in (have or []):
             continue
         why = elsewhere(item)

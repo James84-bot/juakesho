@@ -9,9 +9,11 @@ inside a GitHub Actions job for ~5h45m at a time (free on a public repo) and:
   * acknowledges clips and photos you send (the tick run makes the Reel or swaps the post's picture);
   * keeps the whole clock: the four daily news editions, the breaking-news checks, the two-hourly tick, Sunday's
     new week, Wednesday's Friday-Sunday drafts and Saturday's weekly show. The autopilot's own schedule stays as a
-    backup and the commands are safe to run twice (on 19 Nov the schedule started the 06:35 morning run at 15:04);
+    backup and the commands are safe to run twice (on 19 Nov the schedule started the morning run, then due 06:35, at 15:04);
   * starts `tick` the moment an approved post is due, so it publishes on time instead of whenever the
     schedule wakes up (a post that is too late is skipped as missed, so this matters);
+  * reads the news feeds itself every ten minutes (NEWS_WATCH=1) and starts `hot --breaking` the moment three
+    newsrooms carry a story it has not started a run for, instead of at the next two-hourly check;
   * starts a run only while no other autopilot run is waiting: GitHub keeps one waiting run per group and a newer
     one cancels it, so two quick starts would silently lose the first. Commands wait their turn here instead.
 
@@ -26,6 +28,7 @@ import datetime as dt
 import json
 import os
 import sys
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -94,10 +97,14 @@ def schedule() -> list[tuple[str, float]]:
 
 
 # (command, weekday Mon=0 or None for daily, UTC hour, minute): the same times as autopilot.yml's schedule
-CLOCK = (("hot --morning", None, 3, 35),     # 06:35 EAT, out 09:45
-         ("hot", None, 6, 5),                # 09:05 EAT, out 12:45
-         ("hot --afternoon", None, 9, 30),   # 12:30 EAT, out 15:30
-         ("hot --evening", None, 13, 5),     # 16:05 EAT, out 19:30
+# Each news edition is written 80 minutes before it goes out (it was about three hours: the 09:45 post carried 06:35's
+# news), and ten minutes after the planned posts due around then (Tue/Sat 11:15, Sat 14:00, Wed/Thu/Sun 18:00), so a
+# post that is due is never kept waiting behind a run that is writing (29 Nov: the 12:45 post went out at 13:25,
+# behind the 12:30 afternoon run).
+CLOCK = (("hot --morning", None, 5, 25),     # 08:25 EAT, out 09:45
+         ("hot", None, 8, 25),               # 11:25 EAT, out 12:45
+         ("hot --afternoon", None, 11, 10),  # 14:10 EAT, out 15:30
+         ("hot --evening", None, 15, 10),    # 18:10 EAT, out 19:30
          *(("hot --breaking", None, h, 40) for h in range(5, 18, 2)),   # 08:40-20:40 EAT
          *(("tick", None, h, 20) for h in range(0, 24, 2)),
          ("week", 6, 14, 0),                 # Sunday 17:00 EAT: next week
@@ -110,6 +117,64 @@ WAITING = {"queued", "pending", "waiting", "requested"}
 PENDING_CHECK_SECONDS = 20     # how often to ask GitHub whether a run is still waiting, while one of ours is held
 REDO_DUE_SECONDS = 900         # a due post still unpublished this long after its run (cancelled?) gets another
 REDO_DUE_MAX = 3
+
+
+WATCH_SECONDS = 600            # how often the news feeds are read for a story breaking now (15 feeds a pass, 13 of
+#                                them Google News searches: ten minutes is about one request a minute, all day)
+WATCH_HOURS = (6, 21)          # EAT: outside these nobody is up to watch a Reel and no news post is planned
+WATCH_MAX = 8                  # breaking runs one listener (under six hours) starts this way; the run keeps the day's limit
+
+
+def new_story(clusters: list[dict], told: list[str], same, world_sport) -> str | None:
+    """The headline of the most widely reported story breaking now that this listener has started no run for, or None.
+    Leaves out a story only the world-sport feed carries (a foreign club: the afternoon sport post's, and the
+    two-hourly check still takes one when nothing Kenyan is breaking). `told` holds every headline already acted
+    on and grows here: a story is the same one however its newest headline is worded."""
+    for c in clusters:
+        titles = [x["title"] for x in c.get("items") or []] or [c["title"]]
+        if world_sport(c) or any(same(a, b) for a in titles for b in told):
+            continue
+        told.extend(titles)
+        return c["title"]
+    return None
+
+
+def start_watch(hits: list[str], stop: threading.Event) -> threading.Thread | None:
+    """Reads the feeds in the background (a slow feed must never keep a tap waiting) and puts a new breaking story's
+    headline in `hits`. The stories already breaking when this listener starts are noted, not started: the listener
+    before this one, or the two-hourly check, has had them. Any failure only stops the watch; the clock carries on."""
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import news
+    except Exception as e:
+        log(f"news watch off (could not load the news reader): {e!r}")
+        return None
+
+    def loop() -> None:
+        told: list[str] = []
+        first, started = True, 0
+        while not stop.is_set() and started < WATCH_MAX:
+            hour = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=3)).hour
+            if WATCH_HOURS[0] <= hour < WATCH_HOURS[1]:
+                try:
+                    clusters = news.watch()
+                    while True:
+                        title = new_story(clusters, told, news.same_story, news.world_sport)
+                        if not title:
+                            break
+                        if not first:
+                            hits.append(title)
+                            started += 1
+                            break   # one run at a time: the run itself takes the biggest story it has not covered
+                    first = False
+                except Exception as e:
+                    log(f"news watch: this pass failed ({e!r})")
+            stop.wait(WATCH_SECONDS)
+
+    thread = threading.Thread(target=loop, name="news-watch", daemon=True)
+    thread.start()
+    log("news watch on: reading the feeds every ten minutes for a story three newsrooms carry")
+    return thread
 
 
 CLIP_CHECK_SECONDS = 120       # how often to look for TV clips your computer queued (state/tvclips, tvclip_queue.py)
@@ -181,6 +246,10 @@ def run(minutes: float) -> None:
     upcoming: list[tuple[str, float]] = []
     next_check = 0.0
     next_clips = 0.0
+    hits: list[str] = []                # headlines the news watch found breaking
+    stop_watch = threading.Event()
+    if os.environ.get("NEWS_WATCH") == "1":
+        start_watch(hits, stop_watch)
 
     def enqueue(command: str) -> None:
         if command not in queue:
@@ -208,6 +277,9 @@ def run(minutes: float) -> None:
         for command in clock_due(dt.datetime.fromtimestamp(time.time(), dt.timezone.utc), fired):
             log(f"clock: {command}")
             enqueue(command)
+        while hits:
+            log(f"news watch: breaking now: {hits.pop(0)[:120]}")
+            enqueue("hot --breaking")
         if time.time() >= next_check:
             try:
                 upcoming = schedule()
@@ -277,6 +349,7 @@ def run(minutes: float) -> None:
             due = None
         take_turn()
         time.sleep(POLL_SECONDS)
+    stop_watch.set()
     if due is not None:                 # never drop a tap that came in during the last seconds
         enqueue("tick")
     # the next listener knows nothing of this queue: hand every command over, each in its own turn (the job has

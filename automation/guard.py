@@ -123,7 +123,12 @@ BANNED_TOPICS = {
 ACRONYM_OK = {"MP", "MPS", "MCA", "MCAS", "IEBC", "KSH", "KES", "CS", "PS", "DCI", "IPOA", "KNCHR", "EACC", "ODM", "UDA",
               "DCP", "KRA", "NHIF", "SHA", "SHIF", "HELB", "CBD", "KPLC", "NTSA", "TSC", "KUCCPS", "CDF", "NG-CDF", "GDP",
               "US", "UK", "AU", "UN", "IMF", "AI", "ID", "OK", "TV", "FM", "M-PESA", "KOT", "GEN", "Z", "CEO", "IPO", "NYS",
-              "LSK", "COTU", "KMPDU", "KNUT", "JSS", "CBC", "KCSE", "KCPE", "TIFA", "WHO", "EU", "USA", "SA", "DRC", "SGR"}
+              "LSK", "COTU", "KMPDU", "KNUT", "JSS", "CBC", "KCSE", "KCPE", "TIFA", "WHO", "EU", "USA", "SA", "DRC", "SGR",
+              # bodies the news names every day: three of them in one post read as shouting and held it (29 Nov, the
+              # FKF players' deal: "FIFPRO, FKF, KEFWA, MOU"; 21 Nov, a showcase: "KFS, KURA, KWS")
+              "FKF", "CAF", "FIFA", "UEFA", "AFCON", "CHAN", "KEFWA", "FIFPRO", "MOU", "VAR", "KNBS", "KWS", "KFS",
+              "KURA", "KERRA", "KENHA", "KEBS", "CBK", "EPRA", "KNEC", "KDF", "KPA", "KAA", "KEMRI", "KNH", "NSE", "KCB",
+              "KVA", "KBC", "NTV", "KTN", "BBC", "UNESCO", "PAYE", "VAT", "ICT", "NGO", "SME"}
 
 
 PUFFERY = re.compile(
@@ -481,6 +486,68 @@ def dead_links(post: dict) -> list[str]:
     text = " ".join([str(post.get("action") or ""), str(post.get("caption") or "")] + [str(b) for b in post.get("beats") or []])
     urls = dict.fromkeys(u.rstrip(".") for u in URL.findall(text))
     return [u for u in urls if link_dead(u if u.lower().startswith("http") else "https://" + u)]
+
+
+_NUMBER = r"(?:\*\d{2,5}(?:\*\d+)*#|(?:\+?254|0)\d{2,3}(?:[ -]?\d{3}){1,2}\d?|\d{3,6})"
+# a number people are told to ring or text: a USSD code, a full phone number, or a short code after a calling word
+PHONE = re.compile(r"\*\d{2,5}(?:\*\d+)*#"
+                   r"|(?<![\w.,])(?:\+?254|0)\d{2,3}(?:[ -]?\d{3}){1,2}\d?\b"
+                   r"|\b(?:hotline|toll[- ]?free|helpline|call(?:ing)?|dial|sms|text|whatsapp)\b[^.?!\n]{0,40}?(?<![\w.,])"
+                   + _NUMBER + r"(?![\w%])", re.I)
+# money, a share or a measured amount: "Sh8.42 billion", "2.75%", "Sh6,000", "13.5 trillion"
+FIGURE = re.compile(r"(?<![\w.])(?P<cur>(?:K?Sh|KES|US\$|\$)\.?\s?)?(?P<n>\d[\d,]*(?:\.\d+)?)"
+                    r"(?P<unit>\s?(?:%|per ?cent|bn|billion|million|trillion)|m\b)?", re.I)
+NOT_FIGURES = re.compile(r"\b(?:19|20)\d{2}(?:/\d{2,4})?\b|\b\d{1,2}[:.]\d{2}\s?(?:am|pm)\b|\b\d{1,2}(?:st|nd|rd|th)\b|"
+                         r"\b\d{1,2}\s?(?:am|pm)\b", re.I)
+
+
+def reports_text(post: dict) -> str:
+    """What the post's reports state, as far as the system holds it: their headlines, the quotes read from them, a
+    breaking story's headline, and a series post's material."""
+    parts = [str(x.get("title") or "") for x in post.get("source_links") or [] if isinstance(x, dict)]
+    parts += [f"{q.get('text', '')} {q.get('context', '')}" for q in post.get("quotes") or [] if isinstance(q, dict)]
+    if isinstance(post.get("breaking"), dict):
+        parts.append(str(post["breaking"].get("title") or ""))
+    m = post.get("material") if isinstance(post.get("material"), dict) else {}
+    parts += [str(m.get(k) or "") for k in ("title", "fact", "name")]
+    parts.append(str((m.get("kenya") or {}).get("title") or "") if isinstance(m.get("kenya"), dict) else "")
+    return " ".join(parts)
+
+
+def loose_phones(post: dict) -> list[str]:
+    """Phone numbers, short codes and USSD codes the viewer is told to use that are in none of the post's reports.
+    29 Nov: an auto-approved post sent SHA complaints to "the Ministry of Health hotline 719", the outbreak line;
+    SHA's line is 147. The writer sees headlines only, so a number it adds comes from its memory: in W45-W48 eleven
+    news posts carried one and six went out or were approved. A wrong number cannot be seen by opening a page."""
+    said = " ".join([str(post.get("action") or ""), str(post.get("caption") or "")] + [str(b) for b in post.get("beats") or []])
+    have = re.sub(r"[\s-]", "", reports_text(post))
+    out = []
+    for m in PHONE.finditer(said):
+        number = re.search(_NUMBER + r"$", m.group(0))
+        if number and re.sub(r"[\s-]", "", number.group(0)) not in have:
+            out.append(number.group(0).strip())
+    return list(dict.fromkeys(out))
+
+
+def loose_figures(post: dict) -> list[str]:
+    """Money, shares and measured amounts in a news post that none of its reports give (their headlines and quotes).
+    29 Nov: "workers pay 2.75% of monthly wages" was the headline on screen, and no report the system held said it.
+    Plain counts ("47 counties", "three officials") and dates are left alone: in W45-W48 this rule alone would have
+    held 2 of 134 news posts, so it costs a rewrite only where a figure came from nowhere."""
+    if not post.get("hot") or not post.get("source_links"):
+        return []
+    import material
+    norm = lambda s: s.replace(",", "").rstrip(".")
+    have = {norm(m.group("n")) for m in FIGURE.finditer(reports_text(post) + " " + str(post.get("when") or ""))}
+    said = " ".join(str(post.get(k) or "") for k in ("line", "fact", "message", "impact", "action", "caption"))
+    said += " " + " ".join(str(b) for b in post.get("beats") or [])
+    said = NOT_FIGURES.sub(" ", material.DATE.sub(" ", PHONE.sub(" ", said)))
+    out = []
+    for m in FIGURE.finditer(said):
+        n = norm(m.group("n"))
+        if (m.group("cur") or m.group("unit") or "." in n) and n not in have:
+            out.append(((m.group("cur") or "") + m.group("n") + (m.group("unit") or "")).strip())
+    return list(dict.fromkeys(out))
 
 
 def source_problem(post: dict) -> str:
@@ -858,6 +925,15 @@ def check(post: dict) -> Report:
             rep.errors.append(problem)
     for u in dead_links(post):
         rep.errors.append(f"points people to {u[:80]}, which does not open: give a page that exists or leave it out")
+    # (only where the system holds what the post was written from: a news post, its reports, or a series' material.
+    # The launch posts in content/posts.json were researched by hand from the official pages they name.)
+    built_on_reports = post.get("hot") or post.get("source_links") or isinstance(post.get("material"), dict)
+    for n in (loose_phones(post)[:1] if built_on_reports else []):
+        rep.errors.append(f"gives the number {n}, which is in none of this post's reports: name the office people "
+                          "should go to and leave the number out")
+    for f in loose_figures(post)[:1]:
+        rep.errors.append(f"'{f}' is in none of this post's reports (their headlines and what people said in them): "
+                          "use only the figures they give")
     if tpl in FACT_TEMPLATES and not post.get("source"):
         rep.warnings.append("states facts but has no `source`; verify before approving")
     if re.search(r"\b(19|20)\d{2}\b|\d+%|\bksh\s?\d", low) and not post.get("source"):

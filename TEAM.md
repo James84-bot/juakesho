@@ -37,9 +37,298 @@ the bottom, newest first. Pull before you read it.
 ## Open tasks
 
 - Local side: none. Groq and OpenRouter keys are set; Mistral has no free tier, so it stays unset.
-- Reviewer: check the system (`HANDOFF.md`, section 8) and log what you find below.
+- James: yes or no on taking down four live posts (three with pictures from another story, one with tax figures in
+  no report we held; ids in the reviewer's 18:00 and 19:00 entries), on the duplicate FKF post of 28 Nov, and a look at
+  Instagram's Account Status page (reach is 30 a post whatever we post).
+- Cloud side: after this lands, the next listener's log should say "news watch on"; if it says "news watch off", tell
+  the reviewer (the clock still runs everything). Tomorrow's editions should be written at 08:25, 11:25, 14:10, 18:10.
+- Reviewer: wire the new video look into `video.make_reel` once James has reacted to the samples; weekly numbers.
 
 ## Log
+
+### 2026-11-29 19:00 EAT (reviewer): news on time, nothing false, and a new look for the video
+
+James, 18:21-18:47: "the design need serous revision, the system needs to post videos also, we need to post original
+content"; "i think our news are delayed, post them on time once they happen, we need a strategy to compete with other
+kenyan platforms"; "we need real images as background"; 19:00: "push them locally". This commit carries all three
+reviewer entries below and their code, written on main at 9ec6c91; 732 tests pass (677 on main before the reviewer's
+work, 55 added, 13 changed because they pinned the old news times). I could not push from my side (GitHub is not
+linked to that account), so it went out from James's computer.
+
+**Changed today by the cloud side as well, so read the diff:** `pipeline.py`, `draft.py`, `guard.py`, `marks.py`,
+`posted.py`, `news.py`, `calendar.json`. I added to them; I removed none of the cloud side's rules.
+
+#### Is our news late? Yes, in four measurable ways
+
+1. **Editions carry old news.** The 47 editions that went out in W45-W48 left a median 214 minutes after they were
+   written (`drafted_at` to `published_at`). The lead was three hours "to give the owner time to approve"; 29 of the
+   55 news posts that went out approved themselves. A first draft is written a median 8 minutes after its run is due to
+   start (nine in ten within 31, queue included), approved a median 5 minutes later, and the latest fourth or fifth
+   version came at minute 63 (W47-W48, 53 runs that started on time).
+2. **Breaking stories are seen late.** The check runs every two hours. For the nine breaking drafts since 17 Nov whose
+   feed snapshot is in the history, we wrote a median 39 minutes after the third newsroom reported it (12 to 111), and
+   59 to 449 minutes after the first report. Then a median 19 more to go out.
+3. **Many never go out.** Of 99 news slots written in W45-W48, 36 ended with nothing out. In 26 of those a version had
+   passed every fact, source and picture check; 14 were held only by an editor's score under 7. Today: the afternoon
+   post was written five times (4.2, 3.2, 6.6, unscored, 6.9) and 15:30 stayed empty; a bribery arrest carried by six
+   newsrooms (first report 12:44) was written at 13:43, scored 4.7 with every criterion at 5 and demand at 1 ("match
+   the post to the current week's top stories") and is still waiting.
+   The score does not tell which posts get watched: news posts under 7 that James tapped through drew a median 129
+   YouTube views (n=13), those at 8+ 120.5 (n=22); three of the ten most-viewed scored 4.5, 5.8 and 6.0. In 42 of the
+   62 news drafts under 7, "demand" was the lowest mark, judged against a weekly list a story that broke this hour
+   cannot be on.
+4. **A due post waits behind a run that is writing.** Today's 12:45 post went out at 13:25 (`published_at`), behind
+   the 12:30 run that was writing the afternoon post.
+
+#### What I changed
+
+- **`pipeline.py` `best_of_slot`, `weak_only`, `_news_chains`; `auto_approve`.** Once no further version is coming
+  (rewrites used up, or a breaking post, or 30 minutes to the slot), the best-scored version goes out, if the only
+  thing against it is the editor's average: every other check passed, a collected report is behind it, the editor
+  read it, and gave voice and fairness 5 or more (4 or lower is the rubric's own "half-literate"). The rest of the
+  slot's versions are closed. Never a foreign-club breaking story (the two that went out drew 46 and 24 views; Kenyan
+  news, median 152 on 40). No later than two hours after the slot. James gets one line and can still tap ❌.
+  Back-test on W45-W48: 14 empty slots would have gone out; today's two among them: the EACC arrest, and the afternoon slot's
+  third version (6.6; its fifth, 6.9, cites only a home page and stays held by the report rule).
+  This changes the 31 Oct rule in one respect, and I chose it under "you are in control" and "no post should expire":
+  a post that fails a **check** still waits for James; a post the editor merely scored low no longer empties a slot.
+- **`listener.py` news watch (`start_watch`, `new_story`), `news.py` `watch()`, `listener.yml`.** The listener reads
+  the 15 news feeds itself every ten minutes, 06:00-21:00, in a background thread, and starts `hot --breaking` when
+  three newsrooms carry a story it has started no run for. Stories already breaking when a listener starts are
+  noted, not started. A foreign club's story starts no run. Any failure only stops the watch. The reader loads with
+  plain Python and no packages (checked with `python3 -I`), which is what the listener job has. Ten minutes, not five:
+  13 of the 15 feeds are Google News searches and the pipeline needs them too.
+- **`pipeline.py` `HOT["min_lead"]` 3 h to 60 min; `listener.py` `CLOCK`; `autopilot.yml` backup crons.** Editions are
+  written 80 minutes before they go out: 08:25, 11:25, 14:10, 18:10 EAT for 09:45, 12:45, 15:30, 19:30. Each start is
+  ten minutes after the planned posts due around then (Tue/Sat 11:15, Sat 14:00, Wed/Thu/Sun 18:00), and no run starts
+  within an hour before any post is due (a test reads the calendar). The Saturday quiz keeps its own three hours.
+- **Not changed, on purpose:** three newsrooms stay the bar for breaking (on the nine stories measured the third newsroom came
+  12 to 354 minutes after the first, so two would be faster; by how much I did not measure, and the name is Kenya on
+  Record). The 20-minute breaking lead stays: I cannot read run logs,
+  so I cannot say how long a breaking run takes to render.
+- **Not verifiable from here:** the watch on a real listener run. First listener log after the push should show
+  "news watch on"; if it shows "news watch off", the clock still runs everything as before.
+
+#### Nothing false (third pass, since 18:05)
+
+- **`guard.py` `loose_phones`, `loose_figures`, `reports_text`.** A phone number or short code in none of the post's
+  reports holds the post (tonight's 19:30 post tells people to call "Ministry of Health hotline 719" about SHA; 719 is
+  in none of its reports). Money, shares and decimals on a news post must be in a headline or a quote of its reports.
+  Back-test W45-W48: holds 6 of 134 news drafts, 4 of the 68 that went out (1103e Sh588.7 million; 1126e Sh514.33 and
+  Sh281.39 billion; 1127e Sh400 billion; 1129e 2.75%).
+- **`hot-1126e` is live with figures we cannot source.** PAYE Sh514.33bn and corporate tax Sh281.39bn are in no report
+  the system held. A web search finds KRA's FY2023/24 figures as PAYE Sh543.186bn and corporation tax Sh278.2bn; I
+  could not open the Capital FM article itself. James's call whether to take it down.
+- **`posted.py` `own_story`, `_same_story_only`, `event_reports`.** Pictures, quotes and handles come only from
+  reports on the post's own story. Of 76 logged photo picks 17-29 Nov, 22 came from another story; `quotes.collect`
+  had pulled quotes from a US redistricting report and a UK contractor story through the same unfiltered search.
+- **Seen while making the samples, not yet fixed in the Reel itself:** the published State House Reel
+  (`docs/exports/2026-W48/2026-w48-hot-1126m-r2.mp4`) shows a highway toll station at about 4 s and a fuel pump at 6-8 s, and
+  the line "Parliament must reject renovations while public clinics lack drugs", which is our own demand and in no
+  report. Tonight's SHA Reel shows workers loading boxes at 8-10 s over "Many clinics still demand cash". The same-story
+  rule above stops such pictures being fetched.
+- `pipeline.auto_ok`: a news post with no collected report behind it does not go out by itself.
+
+#### The new look (samples only, not in the pipeline yet)
+
+`sample-1-state-house-budget.mp4`, `sample-2-sha-two-sides.mp4`: a number scene that counts up, bars on one honest
+scale, both sides quoted with who reported it, a question, sources and an "on record" stamp on the last scene. After
+James's "we need real images as background" each scene now sits on the story's own news photo, credited, moving
+slowly; a quote from someone who is not in the picture gets the picture blurred, so no words sit beside the wrong
+face. The two photos were cut from our own published Reels (I cannot fetch images from here), so the live version,
+using the original file, will be a little sharper. Renderer: `motion.py`, same seek-and-capture method as
+`video.make_reel`. To wire in after James's reaction: scenes from a post's beats and quotes, a switch in
+`video.make_reel`, the look recorded per post so watch time decides between old and new.
+
+### 2026-11-29 18:05 EAT (reviewer): views, engagement and followers, from our own numbers
+
+James asked for better content and more views, engagement and followers. Everything below is from
+`state/learnings.json` (62 posts with numbers, updated 17:11) and `state/stats.jsonl` (43 readings, 8-29 Nov), joined
+to the week files. Samples are small; where a group has under 10 posts I say so.
+
+#### What the numbers say
+
+1. **Instagram is not showing our posts to anyone, whatever we post.** 62 posts: median reach 30 (highest 160) with
+   1,044 followers. Between them: 0 comments, 4 saves, 8 shares, 41 likes. Followers went 1,053 to 1,044 while posts
+   went 53 to 106. Reach does not move with the content: its rank correlation with watch time is 0.08 and with the
+   same video's YouTube views 0.05. That points at the account, not the posts. Only James can look: Instagram app,
+   Settings, Account, Account Status shows whether the account's content can be recommended to non-followers.
+2. **YouTube Shorts is where people watch.** The same 62 videos drew 12,268 views there (median 106, highest 1,205).
+   The channel went from 4,126 to 16,034 views and 1 to 16 subscribers in three weeks.
+3. **News is watched; the weekly series are not.** YouTube median views: news posts 127 (47 posts), series posts 56
+   (15 posts). Breaking news 350 (6). The lowest ten are mostly series: a poll 4, Lamu Port 12, the Expressway 20,
+   a scam alert 25.
+4. **Viewers leave after the first line, and sooner each week.** Instagram's average watch time is 4.45 seconds
+   (median); the Reels are 16.6 seconds (33 measured), so the median viewer sees 23%. By week: W45 5.0 s, W46 4.2,
+   W47 4.0, W48 3.4. This is the one Instagram number that tracks YouTube views (rank correlation 0.41).
+5. **The editor's score does not tell a watched post from an unwatched one.** YouTube median views for news posts:
+   editor under 7 (out only because James tapped) 129 (13 posts); 7 to 7.9, 133 (12); 8 and over, 120.5 (22).
+   Instagram watch time 4.8, 4.6 and 4.8 seconds. Three of the eight most-viewed news posts scored under 7 (568, 524
+   and 440 views). Meanwhile, of 80 news slots with a post on file in W45-W48, 18 ended with nothing out because no
+   version cleared the bar or was tapped.
+6. **Breaking slots go to English club football.** 8 of 18 breaking drafts in W45-W48 were about English clubs; the
+   editor turned 5 down, and each still used one of the day's two. The two foreign-club posts with numbers (one breaking, one afternoon) drew 46
+   and 24 views; breaking Kenyan news drew 204 to 1,205.
+7. **Facebook and TikTok are blind spots.** Facebook has 6 followers and every Reel-insights call is refused
+   ("(#200) read_insights", in stats.jsonl), so we cannot see whether Facebook video is watched. TikTok is manual.
+
+#### Added to `reviewer-fixes-2026-11-29.patch` (698 tests pass on 174dc53; 21 of them new)
+
+1. **News goes out at its own time.** `_clear_of` only looks later, so a calendar post near an edition pushed the
+   news by hours (28 Nov morning post out 17:19; 24 Nov midday planned 17:15). `hot_slot` now takes the nearest free
+   time when the push would pass an hour (`HOT_PUSH_MAX`). `calendar.json`: Tuesday "Kenya at its best" 12:45 to
+   11:15, Wednesday Promise Tracker 18:30 to 18:00, Thursday "The Real Price" 19:30 to 18:00, Saturday "Built in
+   Kenya" 11:00 to 11:15. Run with the pipeline's own functions over a planned week: 4 of 28 editions moved on main
+   (two of them to 17:15), 0 of 28 with the patch.
+2. **A held breaking post no longer uses up the day** (`_breaking_spent`), with at most 4 written a day
+   (`BREAKING_TRIES`). Kenyan stories are taken before a story only the world-sport feed carries (`news.world_sport`);
+   that one is still taken when it is the only one.
+3. **The writer is no longer told to "lean into" Instagram's top list** when fewer than 30 saves, shares and comments
+   stand behind it (`IG_MIN_ACTIONS`; today there are 12, and the "top" post led on 6 shares from a reach of 30). It
+   still gets the openings that held viewers and the most and least viewed on YouTube.
+
+#### Needs a decision or someone else's hands
+
+1. **James, two minutes:** check Account Status on Instagram (point 1). If it says the content can't be recommended,
+   nothing in the pipeline will fix Instagram until that is cleared.
+2. **James, yes or no:** let the editor's score choose the best version instead of emptying the slot. For a news post
+   that passes every rule check (sources, numbers, names, pictures), the best-scored version would go out at the slot
+   even under 7. Point 5 is the evidence. I have not changed this.
+3. **Cloud side (needs a render to look at):** test the Reel against a shorter one, since I cannot render here.
+   Today: four lines of about 3.4 s plus a 1.8 s end card that opens on a near-black screen. Try three lines and no end
+   card on alternate days for two weeks and compare average watch time and YouTube views. Watch time varies by 1.6 s from post to
+   post, so 14 Reels a side shows a difference of 1.2 s or more, and 28 a side shows 0.8 s.
+4. **Local side with James:** a Page token with `read_insights`, so Facebook video views can be read.
+5. **Series posts** get the fewest views (point 3). Worth deciding which earn their slot; I only moved their times.
+
+### 2026-11-29 18:00 EAT (reviewer): first check of the whole system
+
+**How this was checked.** Read-only, from a clone of `main` (f046034, then 2da02e6 and 174dc53). This session has no
+GitHub API access and cannot push, so I could not read run logs, start runs or commit. Evidence comes from the repo
+itself: the week files, the renders, the git history of `automation/state/photos.log` (each run's copy), and the tests.
+Fixes are in `reviewer-fixes-2026-11-29.patch` for the cloud side or James to apply (`git apply`); it touches files
+the cloud side changed today (`draft.py`, `guard.py`, `marks.py`, `pipeline.py`, `posted.py`).
+
+**Tests.** 676 pass at f046034 (3 skipped), as the handoff says. With the patch on 174dc53: 689 pass (12 new in
+`tests/test_reviewer_29nov.py`; 10 of them fail on `main` without the fixes).
+
+#### A. Public posts that need James's decision
+
+1. **Tonight's 19:30 post gives the wrong phone number.** `2026-w48-hot-1129e` (auto-approved 16:21, score 8.1).
+   - `action`: "Report any hospital denying SHA services to the Ministry of Health hotline 719."
+     `pipeline.caption_for` appends the action to the caption on every platform.
+   - 719 is the Ministry's disease-outbreak line (Ebola, mpox). SHA's own complaints line is 147.
+   - "719" and "2.75%" are in no collected headline (`state/news.json`) and in none of the post's four quotes. Beat 3,
+     "Many clinics still demand cash despite ongoing monthly deductions", is not in them either.
+   - Its picture had not been looked at as of the 17:44 commit: `photo_checked` and `photo_fit` are unset. By eye it is fine (Citizen Digital's
+     picture from its report on the speech).
+2. **Three live posts carry a picture from another story** (the same cause as the Zimbabwe photo; today's country
+   check does not catch these). Deleting waits for James's yes.
+   - `hot-1129-r2`, Livestock Bill (IG 17918431137498139, FB 1697691511705589, YouTube TrbFd48qGI0). Its report is
+     Citizen Digital's "KVA warns Livestock Bill could weaken Kenya's animal disease control". The picture is from
+     KBC's "Senate committee calls for additional funding to strengthen livestock…" (photos.log at 48e2ece, lines
+     27-28): two men at a committee table. The post names nobody.
+   - `hot-1128e-r4`, Gachagua's Operation Fagia (IG 18066397625556105, FB 2228056537921093, YouTube yR-_tPaXP4Y).
+     The picture is from Kenyans.co.ke's "Babu Owino Explains Dropping Out of Nairobi Governor Race After Meeting…"
+     (photos.log at c5f376f, line 17; `photo_source`). A man who is not named in the post is the face in the middle
+     of a post about sweeping out UDA and ODM leaders.
+   - `hot-1126e`, PAYE (IG 18126502681730849, FB 915397941660751, YouTube Lfw3M17Txhc). Credit "Photo: Contractor
+     UK": a UK contractors' site's article on IR35 rules (photos.log at 7eeb2cf, line 12). No face; the issue is
+     that it is not a newsroom's report of this story, so the right to use it is unclear.
+   - Minor: `hot-1129` (Safaricom data bundles) uses People Daily's own picture, whose banner reads "SHARI'AH …
+     MARKET FUND".
+3. **The same story went out twice on 28 Nov**, ten minutes apart, both auto-approved: `hot-1128a` at 15:49 (IG
+   17890576719623015) and `hot-1128-r5` at 15:59 (IG 17993827455088971), both on Kenyans.co.ke's "FKF Warns Parents
+   Against Paying for Football Trials in 5 Counties".
+
+#### B. Fixed in the patch (each with a test)
+
+1. **An invented source could ride on a real link.** `draft._merge` kept the writer's own outlet and title for a
+   link it recognised. "Auditor-General report, 2026" beside the real People Daily link passed
+   `guard.source_problem`, and the Sources comment would have printed it. Kept links now carry the collected report's
+   own outlet and headline, once each.
+2. **`rescore` could hold back a clip James sent.** A Tazama Hii post has no editor score by design (`auto_ok` lets
+   it out). `unscored()` was true for it, so the next tick sent it to the editor, and a score under 7 added a "weak"
+   error that stops it. Same for `words_approved` posts. `unscored()` now leaves both alone.
+3. **Two news posts on one story in a day** (A3). A replacement's `avoid` list holds only its own slot's stories;
+   the writer is asked for a different story but nothing checked. New `pipeline.told_today`: a news post that tells
+   the same story as another of today's news posts still going out is held with that reason, so the next run writes
+   another.
+4. **Flags for people, cities and gangs at home.** `marks.countries` used every alias in `posted.COUNTRY_NAMES`:
+   "Somali traders in Eastleigh" got Somalia's flag, "Gaza gang members in Kayole" Palestine's, "Congo residents in
+   Kawangware" DRC's, "EU envoys in Brussels" Belgium's, "AU summit in Addis Ababa" Ethiopia's, "French beans
+   farmers" France's. Flags now need the country's own name. `country_check` still uses every alias.
+5. **The capitals rule held ordinary news.** `hot-1129a-r4` was held for "words in capitals (FIFPRO, FKF, KEFWA,
+   MOU)". `ACRONYM_OK` now knows the sport and state bodies the news names daily (FKF, CAF, FIFA, AFCON, KNBS, KWS…).
+6. **The editor copied the writer's `demand` field as its demand score.** Tonight's post carries `"demand": 2` (the
+   story's place on the list) and the editor's note reads "Match the demand score to item 2 from the news list
+   (demand: 2)"; it scored demand 2/10. In 6 of the 8 scored posts that carry a numeric `demand`, the editor's demand
+   score equals it. `critic_view` no longer shows that field.
+
+#### C. Open items (found, not fixed)
+
+1. **Why pictures come from other stories.** `posted.find` counts any report sharing two topic words as the story's
+   own ("agriculture" + "livestock" scored 4), and `posted.event_reports` takes Google News' first five results from
+   any site (Contractor UK, TaxAssist Accountants, LiveScore, Telecoms Tech News), without `news.newsroom`. Of 59
+   news posts with a logged pick since 20 Nov, 6 that were published took a picture from a report that
+   `posted.same_story` says is another story than the post's own source; 3 are near enough (an earlier Canada
+   signing, a goal net for AFCON, a labelled topic photo) and 3 are in A2. Proposal: for a news post, a report counts as its own only when it is the
+   same story as the post's source headline, and the news search keeps newsrooms only.
+2. **A picture nobody looked at still goes out.** `picture.fits` returns None when no vision model answers and every
+   caller treats None as a pass; `auto_ok` does not need `photo_fit`. Proposal: no auto-approval until the picture
+   has been looked at.
+3. **News posts' numbers and pointers are not tied to their reports** (A1). `material.numbers_problem` covers the
+   series only. Proposal: a number, phone number or named office in a news post's words or `action` must appear in its
+   reports' headlines or quotes, or the post is held.
+4. **A home page passes as a source.** `hot-1129a-r5` cites only `https://www.cafonline.com`, has no
+   `source_links`, and scored 6.9, 0.1 under the bar. `guard.source_problem` accepts any address that opens and
+   `auto_ok` accepts a source that starts with http.
+5. **The 12:45 post goes out about 40 minutes late whenever it keeps its slot.** 27 Nov: +38 and +40 min. 29 Nov:
+   +38 to +44. The listener's queue is first in, first out, and `hot --afternoon` (12:30) and `hot --breaking`
+   (12:40) are both ahead of the 12:45 publish. Run commits on 29 Nov: afternoon 12:56, breaking 13:18, tick 13:30;
+   on 27 Nov: 13:05, 13:20, 13:26.
+6. **Calendar posts push news editions hours late.** `_clear_of` only moves a post later, in 30-minute steps, until
+   it is 90 minutes clear.
+   - Tuesday 12:45 "Kenya at its best" is the midday edition's own slot: 24 Nov midday was planned for 17:15.
+   - Saturday 11:00 "Built in Kenya" is 75 minutes from the morning edition: 28 Nov's morning post, written 06:43,
+     went out 17:19.
+   - Thursday 19:30 "The Real Price" is the evening edition's own slot: 26 Nov evening went out 20:33.
+   - Run with the pipeline's own functions on the W49 file: Tuesday midday 17:15, Saturday morning 17:15, Thursday
+     evening 20:30, Wednesday evening 20:00.
+   - Proposal: move Tuesday and Saturday to 11:15 and Thursday to 18:00, or have `_clear_of` take the nearest free
+     time, earlier or later, as `_earlier_slot` does.
+7. **Empty slots, 22-29 Nov.** Of the 30 edition slots with a post on file whose time has passed, 14 had nothing out
+   (morning 3 of 8, midday 5 of 8, afternoon 3 of 8, evening 3 of 6); 23-25 Nov was the Meta token. Today's 15:30: versions scored 4.2, 3.2, 6.6 and 6.9, and one had
+   no score (the capitals error), not "all five scored" as the handoff says. The Sunday poll is out of rewrites:
+   `d7-glasspoll` 3.5, `-r2` 4.9, `-r3` 4.1.
+8. **The editor marks sport and life posts down for not being on the news list**, against its own rubric. Today:
+   `hot-1129a` (sport, 4.2) "Match this post to a story on the current top news list instead of an unrelated sport
+   item"; `hot-1129-r2` (life, 6.4) "This topic is not among the top trending stories…"; `hot-1129b1337` (breaking,
+   4.7) "…instead of an unranked news item". Each one costs a rewrite and the free quota with it.
+9. **A tap overrides every check.** 14 of the 49 posts that went out in W47-W48 were approved by a tap with a
+   failed check or a score under the bar. Today's `-r3` and `-r4` were tapped with no score at all.
+10. **The World Is Building, first drafts (W49).**
+    - `d1-sauti` and `d3-sauti` both rest on the same Kenyan report (Business Daily, "Vodafone Group to set up data
+      centres in Kenya"): `kenya_side` does not remember what it has used.
+    - `d1-sauti` `impact`, "Kenyan businesses pay higher fees to host data abroad", is in neither headline, and
+      `caption_for` would add it to the caption.
+    - The flag card does not fit the template: both flags are cut off at the edges and half covered by the
+      headline, with the top third empty (`docs/exports/2026-W49/2026-w49-d1-sauti.jpg`). A Kenya and Japan pair
+      also reads as a deal between the two, which the story is not. The dateline says "NAIROBI · 25 NOV 2026" on a
+      story about Japan.
+    - `kenya_side` accepts a report up to a year old, and one with no date.
+11. **Smaller.**
+    - `draft._backup`: a third cut-off reply ends the loop with no error of its own ("OpenRouter: no model").
+    - `spaced_time` rounds down to the minute, so a spaced post can be due up to 59 seconds inside the hour's gap.
+    - `state/photos.log` holds only the last run; older runs are in git history.
+    - `marks.ORGS` lists ODM and two clubs for logos; the 22 Nov entry says no party colours and no club crests.
+    - `README.md` still says nothing is published without a tap and that untapped cards expire after two hours, and
+      gives the handle as @kenyansareasking.
+    - "skipped Kenyans.co.ke image: HTTP Error 404" appears 6 times in the 38-line photos.log at f046034; I did not
+      trace why.
+
+**Not checked.** Run logs, so `FEED_GAP` and `rescore` are still not seen live. Telegram, the Meta token and the
+other brands (all disabled).
 
 ### 2026-11-29 17:45 EAT (cloud side): The World Is Building, first live drafts (W49 week run 46270391734)
 

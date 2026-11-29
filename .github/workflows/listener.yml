@@ -25,10 +25,17 @@ jobs:
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       LISTEN_MINUTES: "345"
+      NEWS_WATCH: "1"        # read the news feeds every ten minutes and start a breaking run when a story breaks
     steps:
       - uses: actions/checkout@v6
         with:
-          sparse-checkout: automation/listener.py
+          # the listener, and what its news watch reads: the feed reader (standard library only) and the feed list
+          sparse-checkout: |
+            automation/listener.py
+            automation/news.py
+            automation/posted.py
+            automation/brands.py
+            automation/content/news_feeds.json
           sparse-checkout-cone-mode: false
 
       - name: Listen

@@ -557,6 +557,9 @@ def _field_spec(template: str) -> dict:
     return spec
 
 
+IG_MIN_ACTIONS = 30   # saves, shares and comments across the scored posts before Instagram's ranking is shown
+
+
 def learnings_text() -> str:
     """Top and bottom performers from past weeks (written by `pipeline.py learn`)."""
     f = brands.STATE / "learnings.json"
@@ -582,8 +585,15 @@ def learnings_text() -> str:
         held += ("\nMOST VIEWED ON YOUTUBE SHORTS\n" + "\n".join(f"- {x['views']} views: {x['opening']}" for x in yt[:3])
                  + "\nLEAST VIEWED\n" + "\n".join(f"- {x['views']} views: {x['opening']}" for x in yt[-3:])
                  + "\nLearn from the first group.")
-    return (f"\nWHAT WORKED LATELY ON INSTAGRAM (score = saves*3 + shares*4 + comments*2 + likes per 1,000 reached, damped for small reach)\n{top}"
-            f"\nWHAT DIDN'T\n{low}\nLean into what worked; try a new angle on what didn't.\n{held}\n")
+    # Instagram's ranking is only a lesson when people acted on the posts. On 29 Nov the 62 scored posts had 4 saves,
+    # 8 shares and no comments between them, and the "top" post led on 6 shares from a reach of 30: the writer was told
+    # to lean into noise. Watch time and YouTube views (below) are the numbers that move with the content.
+    acts = sum((x.get("saved") or 0) + (x.get("shares") or 0) + (x.get("comments") or 0) for x in data.get("all") or [])
+    lead = ""
+    if acts >= IG_MIN_ACTIONS and top:
+        lead = (f"\nWHAT WORKED LATELY ON INSTAGRAM (score = saves*3 + shares*4 + comments*2 + likes per 1,000 reached, damped for small reach)\n{top}"
+                f"\nWHAT DIDN'T\n{low}\nLean into what worked; try a new angle on what didn't.")
+    return f"{lead}\n{held}\n" if (lead or held) else ""
 
 
 REWRITE_RULES = """You rewrite the Reel script (`beats`) and the Instagram `caption` of one finished post for KENYA ON
@@ -1477,15 +1487,25 @@ def _merge(slots: list[dict], drafted: list[dict]) -> list[dict]:
     out = []
     # a report the writer lists must be one the system collected (or the plan's own): on 29 Nov it added an
     # "Auditor-General report" with a made-up link, and the Sources comment printed it under the post
-    known = {str(x.get("link") or "") for x in table.values()}
+    known = {str(x.get("link") or ""): x for x in table.values()}
     for s in slots:
         d = {k: v for k, v in by_id.get(s["id"], {}).items() if k != "researched"}   # only a person sets that
         if "source_links" in d:
-            ours = known | {str(x.get("link") or "") for x in s.get("source_links") or [] if isinstance(x, dict)}
+            ours = {**known, **{str(x.get("link") or ""): x for x in s.get("source_links") or [] if isinstance(x, dict)}}
+            ours.pop("", None)
             listed = d.pop("source_links")
             listed = listed if isinstance(listed, list) else []
-            kept = [x for x in listed if isinstance(x, dict) and str(x.get("link") or "") in ours]
-            gone = [x for x in listed if x not in kept]
+            # a kept report carries the outlet and headline it was collected with, never the writer's own wording:
+            # "Auditor-General" written beside a real People Daily link would pass as a backed source (29 Nov review)
+            kept, gone = {}, []
+            for x in listed:
+                real = ours.get(str(x.get("link") or "")) if isinstance(x, dict) else None
+                if real:
+                    kept.setdefault(real["link"], {"outlet": real.get("outlet", ""), "title": real.get("title", ""),
+                                                   "link": real["link"], "published": str(real.get("published") or "")[:10]})
+                else:
+                    gone.append(x)
+            kept = list(kept.values())
             if gone:
                 print(f"  sources for {s['id']}: left out {len(gone)} the writer listed but no collected report backs: "
                       + "; ".join(str(x.get("outlet") if isinstance(x, dict) else x)[:40] for x in gone))
@@ -1659,7 +1679,11 @@ CRITIC_SKIP = {"status", "guard", "publish_at", "bg", "seed", "avoid", "quotes",
                "photo_source", "shot_info", "track_credit", "tg_msg", "decided_at", "drafted_at", "published_at",
                "ig_id", "fb_id", "story_id", "fb_story_id", "tt_error", "yt_id", "replaced_by", "version", "fix",
                "photo_checked", "extra_photos", "speaker_shot", "footage_quote", "critic", "auto", "missed_why",
-               "closed_why", "score_tries", "material", "person_file"}
+               "closed_why", "auto_why", "score_tries", "material", "person_file",
+               # the writer sometimes adds its own `demand` (the story's place on the list, or a sentence). The editor
+               # scores a criterion of the same name and copied it: a story second on the list got 2/10 for demand
+               # (29 Nov evening: "Match the demand score to item 2 from the news list (demand: 2)")
+               "demand"}
 
 
 def critic_view(p: dict) -> dict:

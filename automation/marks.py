@@ -112,20 +112,30 @@ def commons_file(title: str, width: int = 900) -> tuple[bytes, dict] | None:
                   "url": info.get("descriptionurl", "")}
 
 
+# Only a country's own name calls for its flag. Its people, a city or a leader tell posted.country_check that a report
+# is about that country, but in a Kenyan headline they are often something at home: Somali traders in Eastleigh, the
+# Gaza and Taliban gangs of Kayole, Congo in Kawangware, EU talks in Brussels, an AU summit in Addis Ababa. A foreign
+# flag on one of those says something the story does not (29 Nov review).
+ALSO_NAMED = {"DR Congo", "Democratic Republic of Congo", "Democratic Republic of the Congo", "United States", "USA",
+              "U.S.", "U.S.A.", "United Kingdom", "U.K.", "Britain", "United Arab Emirates", "Côte d'Ivoire",
+              "Côte d’Ivoire", "Cote d'Ivoire", "Turkiye", "Czechia", "Holland", "Swaziland", "Cabo Verde", "Burma",
+              "Holy See"}
+
+
 def countries(post: dict) -> list[str]:
-    """The flags a story calls for, Kenya first when its headline names Kenya: the countries its headline names."""
+    """The flags a story calls for, Kenya first when its headline names Kenya: the countries its headline names by
+    their own names, in the order it names them."""
     import posted
-    line = posted.story_line(post)
-    found = sorted(posted.countries_in(line), key=lambda c: _first_at(line, c))
+    line = posted.NOT_A_COUNTRY.sub(" ", posted.story_line(post))
+    first: dict[str, int] = {}
+    for m in posted._COUNTRY.finditer(line):
+        country = posted._ALIAS[m.group(0)]
+        if m.group(0) == country or m.group(0) in ALSO_NAMED:
+            first.setdefault(country, m.start())
+    found = sorted(first, key=first.get)
     if not found:
         return []
-    return (["Kenya"] if KENYA.search(posted.NOT_A_COUNTRY.sub(" ", line)) else []) + found[:MAX_FLAGS - 1]
-
-
-def _first_at(text: str, country: str) -> int:
-    import posted
-    hits = [m.start() for m in posted._COUNTRY.finditer(text) if posted._ALIAS[m.group(0)] == country]
-    return min(hits) if hits else len(text)
+    return (["Kenya"] if KENYA.search(line) else []) + found[:MAX_FLAGS - 1]
 
 
 def flag(country: str) -> tuple[bytes, dict] | None:

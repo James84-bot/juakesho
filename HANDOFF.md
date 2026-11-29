@@ -40,8 +40,11 @@ are money, growth, quality, and no day-to-day involvement from him.
 - **Listener** (`.github/workflows/listener.yml`, `automation/listener.py`). It runs all the time, chaining itself every
   345 minutes. It answers Telegram taps, keeps the clock (`CLOCK`, EAT times below), and starts a publish run at each
   approved post's time.
-  - News editions: written 06:35, 09:05, 12:30 and 16:05; out 09:45, 12:45, 15:30 and 19:30.
-  - Breaking-news checks at :40 every two hours, 08:40 to 20:40. A tick every two hours (collects news, taps,
+  - News editions: written 08:25, 11:25, 14:10 and 18:10 (80 minutes ahead, from 29 Nov; before that about three
+    hours); out 09:45, 12:45, 15:30 and 19:30.
+  - Breaking news: the listener reads the news feeds itself every ten minutes, 06:00 to 21:00, and starts a breaking
+    run when three newsrooms carry a new story (from 29 Nov). The checks at :40 every two hours, 08:40 to 20:40, stay
+    as the backup. A tick every two hours (collects news, taps,
     rescoring, auto-approve, publish).
   - Weekly: Sunday 17:00 plans and writes next week; Wednesday 17:10 writes Friday to Sunday; Saturday 09:00 the
     weekly show; Saturday 14:00 and 15:30 the Who Said It quiz; daily 20:00 the "What Kenya is searching" Story.

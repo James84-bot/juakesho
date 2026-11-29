@@ -113,11 +113,13 @@ def _spread(items: list[dict], limit: int) -> list[dict]:
     return out
 
 
-def collect() -> dict:
-    cfg = json.loads(FEEDS.read_text(encoding="utf-8"))
-    now = dt.datetime.now(dt.timezone.utc)
+def _read(feeds: list[dict], now: dt.datetime, series: bool = True) -> tuple[list[dict], dict]:
+    """Every feed's items, newest first, and the feeds that failed. series=False leaves out the feeds read only for
+    the everyday series' material."""
     seen, items, errors = set(), [], {}
-    for feed in cfg["feeds"]:
+    for feed in feeds:
+        if not series and feed.get("topic", "politics") in SERIES_TOPICS:
+            continue
         try:
             for it in parse(_get(feed["url"]), feed["name"]):
                 if it["published"] and now - it["published"] > dt.timedelta(days=feed.get("days", MAX_AGE.days)):
@@ -131,6 +133,13 @@ def collect() -> dict:
         except Exception as e:   # one feed down never stops the week
             errors[feed["name"]] = str(e)[:160]
     items.sort(key=lambda x: x["published"], reverse=True)
+    return items, errors
+
+
+def collect() -> dict:
+    cfg = json.loads(FEEDS.read_text(encoding="utf-8"))
+    now = dt.datetime.now(dt.timezone.utc)
+    items, errors = _read(cfg["feeds"], now)
     # material for the everyday series (material.py) is kept apart, so it never crowds the writer's headlines
     series = [x for x in items if x["topic"] in SERIES_TOPICS][:90]
     general = [x for x in items if x["topic"] not in SERIES_TOPICS]
@@ -139,6 +148,16 @@ def collect() -> dict:
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     return data
+
+
+def watch(now: dt.datetime | None = None) -> list[dict]:
+    """The stories breaking right now, read straight from the feeds and saved nowhere: what a breaking run would find
+    if it started this minute (the same feeds, the same eight newest per topic, the same three newsrooms within three
+    hours). The listener asks every ten minutes, so a story is written minutes after its third newsroom reports it;
+    the two-hourly check wrote it a median 39 minutes after (17-29 Nov, nine stories: 12 to 111 minutes)."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    items, _ = _read(json.loads(FEEDS.read_text(encoding="utf-8"))["feeds"], now, series=False)
+    return breaking(_per_topic(items, PER_TOPIC), now=now)
 
 
 MAX_ITEMS = 18
@@ -213,6 +232,15 @@ def breaking(items: list[dict] | None = None, hours: float = 3.0, min_outlets: i
         if len(outlets) >= min_outlets:
             out.append({"title": c[-1]["title"], "outlets": outlets, "items": c})
     return sorted(out, key=lambda c: -len(c["outlets"]))
+
+
+def world_sport(cluster: dict) -> bool:
+    """A breaking story that only the world-sport feed carries (a foreign club's manager, a red card in England).
+    Those are for the afternoon sport post. The two foreign-club posts measured so far (one breaking, one afternoon)
+    drew 46 and 24 views on YouTube and 3.0 and 2.7 seconds of watching; breaking Kenyan news drew 204 to 1,205
+    (learnings.json, 29 Nov)."""
+    items = cluster.get("items") or []
+    return bool(items) and all(str(x.get("topic") or "") == "sport_world" for x in items)
 
 
 def resolve(post: dict, table: dict[str, dict] | None = None) -> dict:

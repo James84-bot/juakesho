@@ -200,7 +200,12 @@ def _anniversaries(posts: list[dict], year: int, wk: int) -> None:
         target.pop("series", None)
 
 
-HOT = {"time": (12, 45), "template": "sauti", "min_lead": dt.timedelta(hours=3)}
+# min_lead: how long before its time a news edition is written. It was three hours, so that you had time to tap ✅; the
+# 09:45 post carried 06:35's news, and W45-W48 the 47 editions that went out left a median 214 minutes after they were
+# written. Posts approve themselves now, and a run needs far less: the first draft is written a median 8 minutes after
+# the run starts (nine in ten within 31), approved 5 minutes later, and even a fifth version by minute 63 (W47-W48,
+# 53 runs). An hour, with the runs started 80 minutes before each time.
+HOT = {"time": (12, 45), "template": "sauti", "min_lead": dt.timedelta(minutes=60)}
 # News posts every day, each on a different story: morning, lunchtime and evening editions, plus "breaking" posts
 # when several newsrooms report one story at once. A breaking post is due 20 minutes after drafting (time to
 # render), so it goes out on the run your ✅ triggers; unapproved, it expires as usual. At most BREAKING_MAX a day.
@@ -212,7 +217,19 @@ if not brands.MAIN and "editions" in BRAND:   # another brand's own news slots; 
     EDITIONS = {k: {"time": tuple(v["time"]), "suffix": v.get("suffix", ""), "beat": v["beat"]}
                 for k, v in BRAND["editions"].items()}
 BREAKING_LEAD, BREAKING_MAX = dt.timedelta(minutes=20), 2
+HOT_PUSH_MAX = dt.timedelta(minutes=60)   # the most a news post is moved later to stand 90 minutes clear of others
+BREAKING_TRIES = 4   # breaking posts written in a day whatever became of them: each one costs the free writer and editor
 QUIET_FROM = 21   # no news post is planned for 21:00 EAT or later (last week four went out between 22:30 and 01:16 and expired)
+
+
+def _breaking_spent(p: dict) -> bool:
+    """A breaking post that uses one of the day's BREAKING_MAX: it went out, or it can still go out by itself. One a
+    check held back does not: in W45-W48 eight of eighteen breaking drafts were English club football, the editor
+    turned five of them down, and each still used up half the day's allowance (19 Nov: the IEBC walkout, 1,205 views
+    on YouTube, then a held Pochettino post, and the day was full)."""
+    if p["status"] in {"published", "approved", "manual", "removed"}:
+        return True
+    return p["status"] in {"planned", "drafted", "rendered", "awaiting"} and not (p.get("guard") or {}).get("errors")
 
 
 def _taken(posts: list[dict], also: tuple = ()) -> list[dt.datetime]:
@@ -272,8 +289,8 @@ def due_editions(at: dt.datetime | None = None) -> list[str]:
     """News editions whose run should have happened by now and never did. GitHub's schedule is best-effort (19 Nov:
     the 06:35 morning run started at 15:04), a newer queued run cancels an older waiting one, and a run can die
     halfway, so the tick looks for these and writes them itself: a missed run costs minutes, not the post.
-    An edition is due from its slot minus the approval lead (morning 06:45, midday 09:45, afternoon 12:30,
-    evening 16:30 EAT; the listener starts each a little earlier) until it is planned, or tried and skipped."""
+    An edition is due from its slot minus the lead (morning 08:45, midday 11:45, afternoon 14:30, evening 18:30 EAT;
+    the listener starts each 20 minutes earlier) until it is planned, or tried and skipped."""
     at = at or now()
     label = current_week_label(ahead=0)
     ids = {p["id"] for p in load_week(label)["posts"]} if week_file(label).exists() else set()
@@ -312,7 +329,7 @@ def stuck_hot(label: str, at: dt.datetime | None = None) -> list[str]:
 
 def hot_slot(mock: bool = False, evening: bool = False, edition: str | None = None) -> str | None:
     """A news post on the biggest Kenyan story right now, never one already covered today.
-    Editions: morning, midday (lunchtime) and evening, drafted about three hours before they go out; and
+    Editions: morning, midday (lunchtime), afternoon and evening, written 80 minutes before they go out; and
     "breaking", only when three or more newsrooms report one story within three hours and we haven't covered it,
     out as soon as you approve it, at most BREAKING_MAX a day.
     Adds a planned Sauti post to this week's file (made if missing); returns the week label, or None if there is
@@ -332,16 +349,20 @@ def hot_slot(mock: bool = False, evening: bool = False, edition: str | None = No
         if BRAND.get("breaking") is False:
             return None
         import news
-        if sum(1 for p in todays if p.get("breaking")) >= BREAKING_MAX:
+        mine = [p for p in todays if p.get("breaking")]
+        if sum(1 for p in mine if _breaking_spent(p)) >= BREAKING_MAX or len(mine) >= BREAKING_TRIES:
             log("breaking: today's limit reached")
             return None
-        story = next((c for c in news.breaking() if not any(news.same_story(c["title"], x) for x in covered)), None)
+        # Kenyan stories first, world sport last (the order within each is news.breaking's: most newsrooms first)
+        found = sorted(news.breaking(), key=news.world_sport)
+        story = next((c for c in found if not any(news.same_story(c["title"], x) for x in covered)), None)
         if not story:
             log("breaking: nothing new is being reported by several newsrooms at once")
             return None
         hot_id = f"{label.lower()}-hot-{today:%m%d}b{now():%H%M}"
         when = (now() + BREAKING_LEAD).replace(second=0, microsecond=0)
-        extra = {"breaking": {"title": story["title"], "outlets": story["outlets"]},
+        extra = {"breaking": {"title": story["title"], "outlets": story["outlets"],
+                              **({"world_sport": True} if news.world_sport(story) else {})},
                  "source_links": [{"outlet": x["outlet"], "title": x["title"], "link": x["link"],
                                    "published": x.get("published", "")[:10]} for x in story["items"][:4]]}
     else:
@@ -373,11 +394,16 @@ def hot_slot(mock: bool = False, evening: bool = False, edition: str | None = No
                 _skip_edition(edition)
                 return None
         when = dt.datetime(today.year, today.month, today.day, *EDITIONS[edition]["time"], tzinfo=EAT)
-        if when - now() < HOT["min_lead"]:   # late start: give the owner time to approve
+        if when - now() < HOT["min_lead"]:   # late start: time to write it again if the first draft is held, and to stop it
             when = (now() + HOT["min_lead"]).replace(second=0, microsecond=0)
         held = _reserved(data["posts"], today, label, edition)
+        want = when
         when = _clear_of(when, data["posts"], also=held)
-        if when.date() != today or when.hour >= QUIET_FROM:   # pushed into the night: nobody is awake to approve it
+        # pushed into the night (nobody is awake to approve it), or hours past its own time: _clear_of only looks
+        # later, in half-hour steps, for 90 clear minutes. 28 Nov: the morning post, written 06:43, went out 17:19
+        # because Saturday's 11:00 post was 75 minutes away; 24 Nov: the midday post was planned for 17:15. News that
+        # old is not news: the nearest free time is taken instead, 45 minutes clear.
+        if when - want > HOT_PUSH_MAX or when.date() != today or when.hour >= QUIET_FROM:
             when = _earlier_slot(dt.datetime(today.year, today.month, today.day, *EDITIONS[edition]["time"], tzinfo=EAT),
                                  data["posts"], also=held)
             if when is None:
@@ -538,6 +564,27 @@ def plan(label: str) -> dict:
 DRAFT_AHEAD = dt.timedelta(days=4, hours=12)   # Sunday writes Mon-Thu; Wednesday writes Fri-Sun: news stays fresh
 
 
+def told_today(p: dict, posts: list[dict]) -> dict | None:
+    """Another news post of the same day, out or still going out, that tells news post `p`'s story (None if none).
+    28 Nov: the midday slot's fifth version and the afternoon edition both told the FKF football-trials warning and
+    went out ten minutes apart. A replacement's `avoid` list carries only its own slot's earlier stories, and the
+    writer is asked for a different story but nothing checked that it wrote one."""
+    import news
+    line = str(p.get("message") or p.get("line") or "")
+    day = str(p.get("publish_at") or "")[:10]
+    if not p.get("hot") or not line:
+        return None
+    for q in posts:
+        if q["id"] == p["id"] or not q.get("hot") or str(q.get("publish_at") or "")[:10] != day:
+            continue
+        going = q["status"] in {"published", "approved"} or \
+            (q["status"] in {"drafted", "rendered", "awaiting"} and not q.get("replaced_by"))
+        other = str(q.get("message") or q.get("line") or "")
+        if going and other and news.same_story(line, other):
+            return q
+    return None
+
+
 def draft(label: str, mock: bool = False, horizon: dt.timedelta | None = DRAFT_AHEAD) -> dict:
     import draft as drafter
     data = load_week(label)
@@ -560,8 +607,16 @@ def draft(label: str, mock: bool = False, horizon: dt.timedelta | None = DRAFT_A
     drafter.TAKEN = [p for p in data["posts"] if p["status"] not in {"planned", "rejected", "missed", "dropped"}]
     drafted, scripts = drafter.draft_week(label, todo, lanes, mock=mock)
     data_spend = round(drafter.SPEND["usd"], 4)
-    for p in drafted:
+    new_ids = {p["id"] for p in drafted}
+    for i, p in enumerate(drafted):
         p.setdefault("drafted_at", now().isoformat())
+        others = [q for q in data["posts"] if q["id"] not in new_ids] + drafted[:i]   # and the ones just written
+        twin = None if mock or p.get("status") != "drafted" else told_today(p, others)
+        if twin:   # held like any failed check: the next news run writes this slot on another story
+            g = p.setdefault("guard", {"errors": [], "warnings": []})
+            g["errors"] = list(g.get("errors") or []) + [f"same story as {twin['id']}, already written for today: "
+                                                         "pick a different story"]
+            log(f"{p['id']}: the same story as {twin['id']}; held")
     by_id = {p["id"]: p for p in drafted}
     data["posts"] = [by_id.get(p["id"], p) for p in data["posts"]]
     data["scripts"] = scripts or data.get("scripts", {})
@@ -817,7 +872,11 @@ RESCORE_TRIES = 6   # runs that ask the editor again for a post it never read; a
 
 def unscored(p: dict) -> bool:
     """Waiting only because the editor never read it (every free model was busy or used up), not for anything in
-    the post: no failed check and no score."""
+    the post: no failed check and no score. Never a post that goes out without the editor's score by design (auto_ok):
+    a clip you sent (Tazama Hii), words you approved, a Mtaa Mode post. Scoring those could only hold them back."""
+    import mtaa
+    if p.get("template") == "tazama" or p.get("words_approved") or p.get("template") in mtaa.TEMPLATES:
+        return False
     return not (p.get("guard") or {}).get("errors") and (p.get("critic") or {}).get("avg") is None \
         and not p.get("hand") and p.get("template") not in AUTO_NEVER
 
@@ -1812,12 +1871,88 @@ def auto_ok(p: dict) -> str:
         return "the editor's score is under the bar"
     if not (p.get("source_links") or isinstance(p.get("material"), dict) or str(p.get("source") or "").startswith("http")):
         return "no collected report or official page behind it"
+    if p.get("hot") and not (p.get("source_links") or isinstance(p.get("material"), dict)):
+        # 29 Nov: a news post cited only https://www.cafonline.com (a home page opens whatever the post says) and
+        # scored 6.9, 0.1 under the bar. Every one of the 67 news posts that went out in W45-W48 had a collected report.
+        return "a news post with no collected report behind it"
     if _face_beside_allegation(p):
         return "a face beside an allegation"
     # 26 Nov, James: "no post should expire", and he chose "fix it, then post": a political story, or a person's
     # face beside their own story (22 Nov: posts about a person show that person), goes out once it passes every
     # check. They used to wait for a tap that often never came (23-25 Nov: 1123e, 1124e expired).
     return ""
+
+
+BEST_FLOOR = 5      # the editor's own scale: voice at 4 or lower "reads half-literate or like a meme caption"
+BEST_MUST = ("voice", "fair")   # the writing itself and its fairness: under BEST_FLOOR on either, a person decides
+LAST_CALL = dt.timedelta(minutes=30)   # this close to its time a news slot takes the best version it has
+BEST_LATE = dt.timedelta(hours=2)      # and no later than this after it: news older than that is not news
+
+
+def weak_only(p: dict) -> bool:
+    """A news post held by nothing but the editor's average. Every other check passed (its facts are in its reports,
+    its links open, its picture fits, no face beside an allegation), the editor read it, and did not mark the writing
+    itself unreadable or unfair. Never a breaking story only the world-sport feed carries: there the editor's doubt
+    was right (the two foreign-club posts that went out drew 46 and 24 views; Kenyan news, median 152)."""
+    g, crit = p.get("guard") or {}, p.get("critic") or {}
+    errors = [str(e) for e in g.get("errors") or []]
+    if not p.get("hot") or crit.get("avg") is None or any(not e.startswith("weak:") for e in errors):
+        return False
+    if (p.get("breaking") or {}).get("world_sport"):
+        return False
+    if any(not isinstance(crit.get(k), (int, float)) or crit[k] < BEST_FLOOR for k in BEST_MUST):
+        return False
+    return auto_ok({**p, "guard": {**g, "errors": []}, "critic": {**crit, "avg": 10.0}}) == ""
+
+
+def _news_chains(posts: list[dict]) -> list[list[dict]]:
+    """Each news slot's versions, first draft to newest. By id, not by the replaced_by links: a rewrite and a photo swap
+    both add -rN to the slot's id, and on 26 Nov the midday slot's links broke into three runs (…-1126, -r6, -r8), any
+    of which could have been taken for a slot of its own."""
+    slots: dict[str, list[dict]] = {}
+    for p in posts:
+        if p.get("hot") and p.get("status") != "superseded":
+            slots.setdefault(re.sub(r"-r\d+$", "", p["id"]), []).append(p)
+    return [sorted(chain, key=lambda q: (_revision(q["id"]), _version(q))) for chain in slots.values()]
+
+
+def best_of_slot(data: dict, dry_run: bool = False) -> list[tuple[dict, int]]:
+    """A news slot must not sit empty because the editor liked no version enough. W45-W48: 62 of 127 news drafts
+    scored under 7 and 18 of 80 news slots went out empty, yet the score does not tell which posts get watched: the
+    ones under 7 that you tapped through drew a median 129 views on YouTube, the ones at 8 or more 120 (three of the
+    ten most-viewed news posts scored 4.5, 5.8 and 6.0). 29 Nov: a bribery arrest six newsrooms carried scored 4.7
+    ("match the post to the current week's top stories") and never went out; the afternoon post was written five
+    times, the fifth scored 6.9, and 15:30 stayed empty.
+    So the score now chooses between versions instead of emptying the slot. Once no further version is coming (the
+    rewrites are used up, or it is a breaking post, or the slot is LAST_CALL away), the best-scored version that
+    weak_only() passes is approved; the others are closed. A version that passes the bar outright still wins before
+    this (auto_ok). Nothing that failed a fact, source or picture check goes out this way.
+    Returns [(post approved, versions in its slot)]."""
+    done = []
+    t = now()
+    for chain in _news_chains(data["posts"]):
+        if any(q["status"] in {"approved", "published", "manual", "publish_failed"} for q in chain):
+            continue   # the slot has its post
+        last = chain[-1]
+        if last["status"] in {"planned", "drafted", "rendered"}:
+            continue   # the newest version is still being written or made
+        slot = dt.datetime.fromisoformat(last["publish_at"])
+        if t - slot > BEST_LATE or str(last.get("drafted_at") or "")[:10] != t.date().isoformat():
+            continue
+        no_more = bool(last.get("breaking")) or _version(last) >= HOT_RETRIES or slot - t <= LAST_CALL
+        fit = [q for q in chain if q["status"] == "awaiting" and not unscored(q) and weak_only(q)]
+        if not no_more or not fit:
+            continue
+        best = max(fit, key=lambda q: (q["critic"]["avg"], _version(q)))
+        if not dry_run:
+            best.update(status="approved", auto=True, decided_at=t.isoformat(),
+                        auto_why=f"best of {len(chain)} version(s): editor {best['critic']['avg']}/10, every other check passed")
+            best["publish_at"] = max(slot, t + dt.timedelta(minutes=5)).replace(second=0, microsecond=0).isoformat()
+            for q in chain:
+                if q is not best and q["status"] in {"awaiting", "needs_human"}:
+                    q["status"], q["closed_why"] = "replaced", f"{best['id']} went out for this slot"
+        done.append((best, len(chain)))
+    return done
 
 
 def _face_beside_allegation(p: dict) -> bool:
@@ -1863,6 +1998,7 @@ def auto_approve(dry_run: bool = False) -> list[str]:
     if not auto_approve_on():
         return []
     done: list[str] = []
+    picked: list[str] = []   # news slots that took the editor's best version (best_of_slot)
     for f in sorted(WEEKS.glob("*.json"))[-2:]:
         data = json.loads(f.read_text(encoding="utf-8"))
         changed = False
@@ -1890,12 +2026,19 @@ def auto_approve(dry_run: bool = False) -> list[str]:
                     m.update(status="approved", auto=True, decided_at=now().isoformat())
             done.append(f"{gid} (carousel of {len(members)}, {members[0]['publish_at'][5:16].replace('T', ' ')})")
             changed = True
+        for best, n in best_of_slot(data, dry_run=dry_run):
+            picked.append(f"{best['id']} ({best['publish_at'][5:16].replace('T', ' ')}, editor {best['critic']['avg']}/10, "
+                          f"best of {n})")
+            changed = True
         if changed and not dry_run:
             save_week(data)
     if done and not dry_run:
         _notify("🤖 <b>Auto-approved</b> (passed every check): " + "; ".join(_esc(x) for x in done)
                 + ". Tap ❌ on a card before its time to stop it.")
-    return done
+    if picked and not dry_run:
+        _notify("🤖 <b>Going out: the editor's best version</b> (facts, sources and picture passed; only the editor's "
+                "score was under 7): " + "; ".join(_esc(x) for x in picked) + ". Tap ❌ on its card to stop it.")
+    return done + picked
 
 
 def apply_decision(data: dict, key: str, approve: bool | str) -> list[str]:
@@ -3441,6 +3584,7 @@ def reel_samples(n: int = 3, dry_run: bool = False, send: bool = True, ids: list
 
 
 WHOSAID_SLOT = (5, 17, 30)   # Saturday 17:30 EAT: two hours clear of the 15:30 and 19:30 news
+WHOSAID_LEAD = dt.timedelta(hours=3)   # the quiz needs its picture found and checked: its own lead, not the news posts'
 
 
 def whosaid_slot(at: dt.datetime) -> dt.datetime:
@@ -3449,7 +3593,7 @@ def whosaid_slot(at: dt.datetime) -> dt.datetime:
     local = at.astimezone(EAT)
     d = local.date() + dt.timedelta(days=(day - local.weekday()) % 7)
     when = dt.datetime(d.year, d.month, d.day, h, m, tzinfo=EAT)
-    return when if when - local >= HOT["min_lead"] else when + dt.timedelta(days=7)
+    return when if when - local >= WHOSAID_LEAD else when + dt.timedelta(days=7)
 
 
 def make_whosaid(sample: bool = False, dry_run: bool = False) -> str | None:

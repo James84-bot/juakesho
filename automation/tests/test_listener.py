@@ -97,9 +97,9 @@ class ListenerTests(unittest.TestCase):
         sun = listener.dt.datetime(2026, 10, 18, 14, 3, tzinfo=utc)
         self.assertEqual(listener.clock_due(sun, fired), ["week"])
         self.assertEqual(listener.clock_due(sun, fired), [])
-        mon = listener.dt.datetime(2026, 10, 19, 6, 10, tzinfo=utc)
-        self.assertEqual(listener.clock_due(mon, fired), ["hot"])
-        self.assertEqual(listener.clock_due(mon.replace(hour=7, minute=10), set()), [])   # window over
+        mon = listener.dt.datetime(2026, 10, 19, 8, 30, tzinfo=utc)
+        self.assertEqual(listener.clock_due(mon, fired), ["hot", "tick"])   # the midday edition, and the 08:20 tick
+        self.assertEqual(listener.clock_due(mon.replace(hour=9, minute=10), set()), [])   # window over
 
     def test_clock_keeps_every_edition_and_the_two_hourly_tick(self):
         utc = listener.dt.timezone.utc
@@ -108,10 +108,10 @@ class ListenerTests(unittest.TestCase):
         for minute in range(0, 24 * 60, 1):   # a whole day, minute by minute
             got += [(c, f"{(thu + listener.dt.timedelta(minutes=minute)):%H:%M}")
                     for c in listener.clock_due(thu + listener.dt.timedelta(minutes=minute), fired)]
-        self.assertIn(("hot --morning", "03:35"), got)     # 06:35 EAT: on 19 Nov the schedule started it at 15:04
-        self.assertIn(("hot", "06:05"), got)
-        self.assertIn(("hot --afternoon", "09:30"), got)
-        self.assertIn(("hot --evening", "13:05"), got)
+        self.assertIn(("hot --morning", "05:25"), got)     # 08:25 EAT, 80 minutes before it goes out at 09:45
+        self.assertIn(("hot", "08:25"), got)
+        self.assertIn(("hot --afternoon", "11:10"), got)
+        self.assertIn(("hot --evening", "15:10"), got)
         self.assertEqual(sum(1 for c, _ in got if c == "hot --breaking"), 7)
         self.assertEqual(sum(1 for c, _ in got if c == "tick"), 12)
         self.assertNotIn("week", [c for c, _ in got])        # Thursday
@@ -138,7 +138,7 @@ class ListenerTests(unittest.TestCase):
         self.assertEqual(self._run(5, lambda: [("p1#0", 0.0)], lambda: 1), [])
 
     def test_queued_commands_go_one_turn_at_a_time(self):
-        clock_from = int(listener.dt.datetime(2026, 11, 19, 3, 34, tzinfo=listener.dt.timezone.utc).timestamp())
+        clock_from = int(listener.dt.datetime(2026, 11, 19, 5, 24, tzinfo=listener.dt.timezone.utc).timestamp())
         answers = iter([0, 1, 1, 0] + [0] * 1000)
         runs = self._run(6, lambda: [("p1#0", 0.0)], lambda: next(answers), clock_from=clock_from)
         self.assertEqual(runs, ["tick", "hot --morning"])   # both started, never together
