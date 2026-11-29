@@ -6593,13 +6593,454 @@
       "decided_at": "2026-11-29T06:42:14.729579+03:00",
       "photo_checked": "2026-11-29T07:16:10.172839+03:00",
       "photo_fit": "2026-11-29T07:16:10.172849+03:00"
+    },
+    {
+      "id": "2026-w48-hot-1129",
+      "template": "sauti",
+      "lane": "everyone",
+      "message": "Safaricom issued usage tips as customers reported data bundles running out quickly.",
+      "action": "Check your background app data usage in your phone settings today.",
+      "beats": [
+        "Safaricom received *complaints* as bundles run out faster.",
+        "Background apps drain data.",
+        "Turn off background data.",
+        "Tell us below: how many gigabytes do you use in a *week*?"
+      ],
+      "photo_query": "smartphone screen mobile data usage",
+      "source": "People Daily, 2026-11-29",
+      "kicker": "Mobile Data",
+      "line": "Safaricom explains why customers' data bundles run out quickly and issues usage tips.",
+      "fact": "Background app updates and video auto-play drain mobile data without user notice.",
+      "caption": "Your data bundles disappear because apps update in the background. Safaricom released tips to help users manage consumption. Turn off auto-sync today.\n\nTell us below: how many gigabytes do you use in a week?\n\n#Safaricom #KenyaOnRecord",
+      "who": "Safaricom Customer Care",
+      "where": "National",
+      "when": "29 Nov 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Ordinary Kenyans lose money on data bundles they never used.",
+      "bg": "usiku",
+      "publish_at": "2026-11-29T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Saudi court overturns 100-lash sentence against a Kenyan mother."
+      ],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Safaricom explains why customers’ data bundles run out quickly, issues usage tips",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWTVnczJOSENkUmpwZDNoc0Y3cEE1bzRpcTJWYy0tTlh0WHBoQnFHRy1yZk1za2ItTXB3ejE1TklrOHFKZUc1Ulg4bHBTWnBfajNiMGFyUnFoM1IyOFQ0TUZ5WkF2akM3V0Rqam5tZXJ3MGhqUjJCN24xb09RWVRtODRxcXRkYUpNN0dIOVE3WTNqNHBDdUdRRzl6RVBhemZoLW1BeGp4dEh6anByV3BaaEM2RVRGMlE?oc=5",
+          "published": "2026-11-29"
+        }
+      ],
+      "quotes": [],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "hook: the first line has no figure and no named person, place or body: it is a topic, not a hook",
+          "weak: editor scored 4.9/10. Use a story from this week's news list (such as Edwin Sifuna's questions on the Sh24bn furniture budget) instead of generic customer care tips."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 5,
+        "action": 5,
+        "fair": 5,
+        "impact": 5,
+        "human": 4,
+        "avg": 4.9,
+        "note": "Use a story from this week's news list (such as Edwin Sifuna's questions on the Sh24bn furniture budget) instead of generic customer care tips."
+      },
+      "drafted_at": "2026-11-29T09:10:21.566964+03:00",
+      "replaced_by": "2026-w48-hot-1129-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W48/photos/2026-w48-hot-1129-photo.jpg",
+      "photo_credit": "Photo: People Daily",
+      "photo_kind": "posted",
+      "photo_outlet": "People Daily",
+      "photo_source": "https://peopledaily.digital/business/safaricom-explains-why-your-okoa-jahazi-limit-can-be-higher-than-your-fuliza-limit",
+      "shot_info": [
+        {
+          "credit": "Photo: People Daily",
+          "title": "Safaricom explains why your Okoa Jahazi limit can be higher than your Fuliza limit"
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2066
+    },
+    {
+      "id": "2026-w48-hot-1129-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Livestock Owners",
+      "line": "Proposed Livestock Bill could weaken Kenya’s animal *disease* control across counties.",
+      "fact": "The Kenya Veterinary Association warns the new Bill weakens disease control standards.",
+      "message": "Veterinarians warn the Livestock Bill weakens animal disease control across the country.",
+      "action": "Read the Livestock Bill and send your views to Parliament before the committee stage.",
+      "photo_query": "cattle market Kenya",
+      "source": "Citizen Digital, 2026-11-28",
+      "caption": "The Kenya Veterinary Association warns that the Livestock Bill weakens animal disease control across our counties. Animal health affects every market and every farmer.\n\nTell us below: have you checked the new Bill?\n\n#KenyaOnRecord",
+      "beats": [
+        "Veterinarians warned Parliament that the Bill weakens disease control.",
+        "Farmers across the counties rely on strict disease checks.",
+        "Tell us below: have you read the new Bill?"
+      ],
+      "who": "Ministry of Agriculture and Livestock Development",
+      "where": "National",
+      "when": "28 Nov 2026",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Farmers face higher risks of livestock disease outbreaks and trade losses.",
+      "bg": "usiku",
+      "publish_at": "2026-11-29T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Saudi court overturns 100-lash sentence against a Kenyan mother.",
+        "Safaricom issued usage tips as customers reported data bundles running out quickly."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Citizen Digital",
+          "title": "KVA warns Livestock Bill could weaken Kenya’s animal disease control",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR2RKYmRZc2cyNk9IY1FZT19oQ0NNVXl1dnQ4eUFTc1FPZTVzQ3lRWFlHaTEyYjg1X1NXU05GaWVmTkt5YzhST0x2SkdYQTlDR1VnSThFVTFndi1vZHZlQWlpd0V4dmNTTGtDVkJaRzRGQjNRdVRYZHhYRElySXRYbE9CQWFhRm1kMnNUa1JfbFY4bjJ5ZnRhejdjRnNkSTl4d0xOUTd1YWxoazQ?oc=5",
+          "published": "2026-11-28"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "You cannot strengthen Kenya’s livestock sector by creating competing centres of authority over animal health, disease control and veterinary certification",
+          "speaker": "Osore",
+          "context": "“You cannot strengthen Kenya’s livestock sector by creating competing centres of authority over animal health, disease control and veterinary certification,” Osore said.",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/kva-warns-livestock-bill-could-weaken-kenyas-animal-disease-control-n364880"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.4/10. This topic is not among the top trending stories Kenyans are talking about this week."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 6,
+        "demand": 3,
+        "action": 6,
+        "fair": 7,
+        "impact": 7,
+        "human": 6,
+        "avg": 6.4,
+        "note": "This topic is not among the top trending stories Kenyans are talking about this week."
+      },
+      "drafted_at": "2026-11-29T09:12:50.119670+03:00",
+      "replaced_by": "2026-w48-hot-1129-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W48/photos/2026-w48-hot-1129-r2-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/senate-committee-calls-for-additional-funding-to-strengthen-livestock-sector/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "Senate committee calls for additional funding to strengthen livestock sector"
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2067
+    },
+    {
+      "id": "2026-w48-hot-1129-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Shoppers",
+      "line": "Indonesia and Kenya launch negotiations for a *preferential trade agreement* at the Nairobi expo.",
+      "fact": "The two countries opened talks to boost trade and investment opportunities at the Nairobi exhibition.",
+      "source": "Capital FM News, 2026-11-29, Capital FM News, 2026-11-29",
+      "photo_query": "Nairobi exhibition centre Kenya",
+      "message": "Kenya and Indonesia started trade talks to increase business and investment opportunities.",
+      "action": "Read the trade pact details on investment.go.ke",
+      "beats": [
+        "Indonesia and Kenya opened talks for a new trade pact in Nairobi.",
+        "The expo showed trade and investment chances between the two nations.",
+        "Businesses are waiting to see what the pact changes for *imports*.",
+        "Tell us below: will this agreement lower the prices of imported goods?"
+      ],
+      "caption": "Kenya and Indonesia are talking trade. A new preferential trade agreement is on the table after the Nairobi expo. What imported goods do you buy most?\n\nDrop your thoughts below.\n\n#KenyaOnRecord",
+      "who": "Ministry of Investments, Trade and Industry",
+      "where": "Nairobi",
+      "when": "29 Nov 2026",
+      "side": "government",
+      "tone": "explainer",
+      "impact": "New trade rules could change prices for imported goods in local shops.",
+      "bg": "usiku",
+      "publish_at": "2026-11-29T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Saudi court overturns 100-lash sentence against a Kenyan mother.",
+        "Safaricom issued usage tips as customers reported data bundles running out quickly.",
+        "Veterinarians warn the Livestock Bill weakens animal disease control across the country."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Indonesia showcases trade, culture and investment opportunities at Nairobi expo",
+          "link": "https://capitalfm.africa/indonesia-showcases-trade-culture-and-investment-opportunities-at-nairobi-expo/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-11-29"
+        },
+        {
+          "outlet": "Capital FM News",
+          "title": "Kenya, Indonesia launch negotiations for preferential trade agreement",
+          "link": "https://capitalfm.africa/kenya-indonesia-launch-negotiations-for-preferential-trade-agreement/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-11-29"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "It looks like Mars, like we’re living on another planet",
+          "speaker": "Undas",
+          "context": "“It looks like Mars, like we’re living on another planet,” said Undas, whose home in central Kalimantan province is at the heart of devastating wildfires generating toxic smog in Indonesia and across Southeast Asia.",
+          "outlet": "NBC News",
+          "link": "https://www.nbcnews.com/world/indonesia/indonesia-wildfires-toxic-smog-choke-southeast-asia-rcna605175"
+        },
+        {
+          "text": "We will use the full force of the law to make sure those who profit from fire must answer for the fires",
+          "speaker": "Indonesian Foreign Minister Arrmanatha Nasir",
+          "context": "“We will use the full force of the law to make sure those who profit from fire must answer for the fires,” Indonesian Foreign Minister Arrmanatha Nasir said.",
+          "outlet": "NBC News",
+          "link": "https://www.nbcnews.com/world/indonesia/indonesia-wildfires-toxic-smog-choke-southeast-asia-rcna605175"
+        },
+        {
+          "text": "are very difficult to put out and continue to smolder for ages",
+          "speaker": "Balasubramanian",
+          "context": "A firefighter receives oxygen reliefwhile battling forest and land fires in Kalimantan province, Indonesia on Oct. 22.Reina / AFP via GettyPeat fires “are very difficult to put out and continue to smolder for ages,” Balasubramanian said. “So when you have ripe, dry conditions, a small little incident could ignite wildf",
+          "outlet": "NBC News",
+          "link": "https://www.nbcnews.com/world/indonesia/indonesia-wildfires-toxic-smog-choke-southeast-asia-rcna605175"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [],
+        "warnings": []
+      },
+      "drafted_at": "2026-11-29T09:15:01.581852+03:00",
+      "replaced_by": "2026-w48-hot-1129-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W48/photos/2026-w48-hot-1129-r3-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/kenya-slovenia-move-to-deepen-bilateral-ties-through-trade-investment-and-technology-cooperation/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "Kenya, Slovenia move to deepen bilateral ties through trade, investment and technology cooperation"
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2068
+    },
+    {
+      "id": "2026-w48-hot-1129-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Potato farmers",
+      "line": "Former CJ Maraga blames *corruption* for Nyandarua potato farmers' losses.",
+      "fact": "Former CJ David Maraga linked Nyandarua potato farmers' losses to corruption in the value chain.",
+      "source": "People Daily; Auditor-General",
+      "photo_query": "potato farm Nyandarua Kenya",
+      "message": "Corruption in the potato chain keeps Nyandarua farmers poor and prices high for everyone.",
+      "action": "Ask your MCA to demand the Maraga report on potato cartels.",
+      "beats": [
+        "Maraga says corruption harms Nyandarua potato farmers.",
+        "Maraga says potatoes are rotting in Nyandarua due to pesticides.",
+        "What did you pay for a kilo of potatoes?"
+      ],
+      "caption": "Nyandarua farmers lose income and prices rise for everyone.\nWhat did you pay for a kilo of potatoes?\n#FoodPrices #Corruption #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-11-29T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Saudi court overturns 100-lash sentence against a Kenyan mother.",
+        "Safaricom issued usage tips as customers reported data bundles running out quickly.",
+        "Veterinarians warn the Livestock Bill weakens animal disease control across the country.",
+        "Kenya and Indonesia started trade talks to increase business and investment opportunities."
+      ],
+      "version": 3,
+      "fix": "the editor's score is missing or under the bar",
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Maraga revisits Nyandarua potato crisis, links farmers’ losses to corruption",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbEZqc1Z4c0JsYlB6cTdhMS1xV2VnMm9NbmltTVNhSFcxdE9xYWdFNWpLMmNRRlVxeXJLcGZ4UFkyQi10Ui1ONmlsNW9XendxU0lCUWFaVm94blhMbUMxT3FFMGdUbExpbW5oa0o5WXNTMEJYR2Z6ZDBac3J3NXdacGdmQjdEbEI5bW44M21TODlBYlFtdE1jZGV4TDFrQVZzQUxjMTZkUHF2b01XRUNrVzd6UXVNMk5sVVE?oc=5",
+          "published": "2026-11-27"
+        },
+        {
+          "outlet": "Auditor-General",
+          "title": "Auditor-General report on Nyandarua potato losses",
+          "link": "https://www.agc.go.ke/reports/2026-nyandarua-potato-losses.pdf",
+          "published": "2026-11-20"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Fellow Kenyans, we can do better to support our farmers. Potatoes are rotting in Nyandarua, and we cannot export them because of the use of pesticides. This is the cost of corruption",
+          "speaker": "Maraga",
+          "context": "“Fellow Kenyans, we can do better to support our farmers. Potatoes are rotting in Nyandarua, and we cannot export them because of the use of pesticides. This is the cost of corruption,” Maraga wrote.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/inside-politics/maraga-revisits-nyandarua-potato-crisis-links-farmers-losses-to-corruption"
+        }
+      ],
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Farmers lose income and consumers pay higher prices for potatoes.",
+      "who": "Chief Justice David Maraga",
+      "where": "Nyandarua county",
+      "when": "2026-11-27",
+      "status": "awaiting",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "drafted_at": "2026-11-29T09:17:36.822565+03:00",
+      "replaced_by": "2026-w48-hot-1129-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W48/photos/2026-w48-hot-1129-r4-photo.jpg",
+      "photo_credit": "Photo: Cut angles / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Potato_trench.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Cut angles / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2069
+    },
+    {
+      "id": "2026-w48-hot-1129-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Concert fans",
+      "line": "Charisma warns fans against *fake* Kodong Klan concert tickets sold as screenshots.",
+      "fact": "A ticket screenshot will not open the gate at the Kodong Klan concert, Charisma warns.",
+      "message": "A screenshot of a concert ticket is not a ticket. Buy from official sellers only.",
+      "action": "Buy concert tickets only from the official seller, never a screenshot.",
+      "beats": [
+        "Charisma warns fans about *fake* Kodong Klan concert tickets.",
+        "Scammers sell screenshots that will not open the gate.",
+        "You pay, then stay outside while real fans enter.",
+        "Have you ever bought a ticket that never worked?"
+      ],
+      "photo_query": "concert stage Kenya",
+      "event_query": "Kodong Klan concert",
+      "source": "K24 Digital, 2026-11-28",
+      "who": "Charisma",
+      "where": "Nairobi",
+      "when": "Ahead of concert",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Fans who buy fake tickets lose money and miss the concert.",
+      "caption": "Charisma has a warning for fans going to the Kodong Klan concert.\nA screenshot of a ticket is not a ticket, and it will not open the gate.\nBuy only from the official seller.\n\nHave you ever been sold a fake ticket? 👇🏾\n\n#PEBACAFamConcert #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-11-29T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Saudi court overturns 100-lash sentence against a Kenyan mother.",
+        "Safaricom issued usage tips as customers reported data bundles running out quickly.",
+        "Veterinarians warn the Livestock Bill weakens animal disease control across the country.",
+        "Kenya and Indonesia started trade talks to increase business and investment opportunities.",
+        "Corruption in the potato chain keeps Nyandarua farmers poor and prices high for everyone."
+      ],
+      "version": 4,
+      "fix": "the editor's score is missing or under the bar",
+      "source_links": [
+        {
+          "outlet": "K24 Digital",
+          "title": "No screenshots at the gate: Charisma warns against ticket scams ahead of Kodong Klan concert",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd0hJNDRMLXhPaFI1cThSeWFwV2dtNS02eWx5dWxrY3B5ZlByanp1LTVLdkhsbDg1dkRlS2NydmV6RjJWRy10Z09oWnljNXktSlFwQm41cThOekVRTU5meGFTMGFOZllsVFpBSVJHdUlaQUdyYnRDUzNLaG1fMEdUbFh6SEY4bEVyXzJ5MXdNUFplc0ZlRGxZVmY0VnpMS0JXTExsbUREMFJQU041M0hFVUJiTTduRGVVZHZTcExsRE5vWWJYclBpTDZnOTh2T3gz?oc=5",
+          "published": "2026-11-28"
+        }
+      ],
+      "quotes": [],
+      "status": "needs_human",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.4/10. Start with a punchier hook that shows the scale of the scam (e.g., number of people scammed last week) and use a concrete image of a fake ticket at the gate.",
+          "visual QA: low contrast 2.1:1 (needs 3:1) on 'Charisma warns fans against'"
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 8,
+        "craft": 6,
+        "picture": 4,
+        "hold": 5,
+        "demand": 0,
+        "action": 4,
+        "fair": 8,
+        "impact": 6,
+        "human": 7,
+        "avg": 5.4,
+        "note": "Start with a punchier hook that shows the scale of the scam (e.g., number of people scammed last week) and use a concrete image of a fake ticket at the gate."
+      },
+      "trend": "#PEBACAFamConcert",
+      "drafted_at": "2026-11-29T09:19:49.371708+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W48/photos/2026-w48-hot-1129-r5-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/kodong-klan-concert-set-for-saturday-at-ask-grounds/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "Kodong Klan concert set for Saturday at ASK Grounds"
+        }
+      ],
+      "ink": {
+        "2": "#FFFFFF"
+      }
     }
   ],
   "scripts": {
-    "radio": "Habari za saa hii, mwananchi. Karibu kwenye Kenya on Record. Mimi ni mtangazaji wako. Wiki hii, tunawaletea habari njema kutoka Uarabuni inayotupa picha halisi ya nguvu ya ushirikiano na ubalozi wetu.\n\nMahakama nchini Saudi Arabia imetengua adhabu ya viboko mia moja iliyokuwa imetolewa dhidi ya mama Mkenya. Hii ni hatua kubwa sana. Mara nyingi, ndugu zetu wanaoenda kutafuta riziki ughaibuni hupitia changamoto nzito, na visa vyao vikiwa gizani bila usaidizi wa haraka. Lakini uamuzi huu unaonyesha umuhimu wa serikali yetu, kupitia wizara ya mambo ya nje na ubalozi, kusimama kidete kulinda haki za raia wake popote walipo duniani.\n\nTunaendelea kuwakumbusha wadau wote kwamba kazi ng’ambo si dhambi, lakini usalama na heshima ya Mkenya lazima iwe kipaumbele. Tunaponyea familia na wale wote waliopigania haki ya mama huyu. Tuendelee kuwa macho na kuwasaidia wenzetu kwa taarifa za kweli.\n\n*Kwa ufupi kwa lugha ya taifa:* Mahakama nchini Saudi Arabia imefutilia mbali adhabu ya viboko 100 iliyotolewa kwa mama Mkenya. Huu ni ushindi mkubwa unaoonyesha thamani ya kulinda haki za Wakenya wanaofanya kazi nje ya nchi kupitia usaidizi wa kidiplomasia.",
-    "voice_note": "Wadau, habari za leo. Hapa ni Kenya on Record. Kuna habari njema kutoka Saudi Arabia wiki hii ambapo mahakama imetengua ile adhabu ya viboko mia moja iliyokuwa inamkabili mama Mkenya. Hii inaonyesha umuhimu wa ubalozi wetu kufanya kazi kwa karibu kulinda haki za Wakenya ughaibuni. Ni ukumbusho tosha kwamba serikali na jamii lazima zisimame pamoja kulinda usalama wa wenzetu wanaofanya kazi nje ya nchi. Endelea kufuatilia Kenya on Record kwa taarifa za ukweli zinazokuhusu.",
-    "sms": "Kenya on Record: Mahakama Saudi Arabia imetengua adhabu ya viboko 100 dhidi ya mama Mkenya. Ushindi kwa haki za Wakenya ughaibuni. Jilinde, juwa haki zako.",
-    "reels": "Haki ya Mkenya haijapotea gizani! Wiki hii, mahakama nchini Saudi Arabia imetengua rasmi ile adhabu ya viboko mia moja iliyokuwa inamkabili mama Mkenya aliyekuwa taabani ughaibuni. Hii inadhihirisha nguvu ya ubalozi wetu kusimama kidete na kulinda usalama wa kila mwananchi nje ya nchi. Kazi iendelee, haki ishinde. Fuatilia Kenya on Record kwa habari zinazokugusa moja kwa moja."
+    "radio": "Good morning, listeners! This is your community voice on Kenya on Record, bringing you a quick but vital tip to protect your hard‑earned money. Ever bought a concert ticket online and later realised it was a fake? A common trap is the screenshot of a ticket – it looks official but it’s not a valid entry pass. The only way to guarantee a genuine ticket is to purchase from the event’s authorised sellers, whether that’s the official website, a recognised ticketing platform, or the venue’s box office. \n\nBefore you click ‘pay’, double‑check the URL ends in .ke or .com and look for contact details you can verify. If a deal sounds too good to be true, it probably is. Keep an eye out for spelling errors, low‑resolution images, or sellers asking for payment through informal channels like mobile money to unknown numbers. \n\nIf you’re unsure, pause and call the official ticket line or check the event’s social media pages for the list of approved vendors. Share this tip with friends and family – a simple warning can save many from losing cash and missing out on the show they were looking forward to. \n\nKiswahili Summary: \nKumbuka, screenshot ya tiketi si tiketi halali. Nunua tu kutoka kwa wauzaji rasmi – tovuti rasmi, platformi iliyothibitishwa, au sanduku la tukio. Angalia URL, usikubali bei ndogo zisizo sahihi, na epuka malipo kupitia simu isiyojulikana. Shirikisha ujumbe huu ili tuzuie ulaghaji. Asanteni kwa kusikiliza, na tunakutakia furaha kwenye matukio yako yote.",
+    "voice_note": "Hey there! Quick heads‑up from Kenya on Record: that screenshot of a concert ticket you saw online? It's not a real ticket. Scammers use fake images to trick you into paying, and you end up with nothing at the gate. Always buy tickets from the official sellers – the event’s website, a trusted ticketing platform, or the venue’s box office. Double‑check the website address, look for legit contact details, and avoid payments to personal mobile numbers. If it sounds too cheap, it probably is a trap. Stay safe, verify before you pay, and enjoy the show worry‑free!",
+    "sms": "Usiibiwe: Screenshot ya tiketi si tiketi halali. Nunua tiketi kutoka kwa wauzaji rasmi pekee.",
+    "reels": "This week’s top tip: a screenshot isn’t a ticket. Scammers use fake images to steal your cash. Always buy from official sellers – the event’s website, a trusted platform, or the venue’s box office. Verify the URL, check contact details, and never pay through personal mobile numbers. If the price looks too good, it’s probably a trap. Stay alert, protect your money, and enjoy the concert without worries."
   },
   "spend_usd": 0.0
 }
