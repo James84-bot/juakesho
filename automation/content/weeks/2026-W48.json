@@ -3779,7 +3779,7 @@
           "link": "https://www.contractoruk.com/news/government-substitution-rules-ir35-contractors"
         }
       ],
-      "status": "published",
+      "status": "removed",
       "guard": {
         "errors": [],
         "warnings": []
@@ -3826,7 +3826,16 @@
       "story_id": "18100449356124152",
       "fb_story_id": "1193771429882632",
       "yt_id": "Lfw3M17Txhc",
-      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/",
+      "removed_at": "2026-11-29T22:58:01.923066+03:00",
+      "removed_why": "wrong picture unsourced figures",
+      "removed": {
+        "Instagram": "removed",
+        "Instagram story": "not removed: DELETE https://graph.facebook.com/v26.0/18100449356124152 → 400: {\"error\":{\"message\":\"Unsupported delete request. Object with ID '18100449356124152' does not ex",
+        "Facebook": "removed",
+        "Facebook story": "not removed: DELETE https://graph.facebook.com/v26.0/1193771429882632 → 400: {\"error\":{\"message\":\"Unsupported delete request. Object with ID '1193771429882632' does not exis",
+        "YouTube": "removed"
+      }
     },
     {
       "id": "2026-w48-hot-1126b1642",
