@@ -345,16 +345,129 @@ def _ranked(post: dict) -> list[tuple[int, dict]]:
     return [(s, x) for s, x in ranked if s > 0 and (not story or same_story(x["title"], story))][:5]
 
 
-COUNTRIES = ("Uganda", "Tanzania", "Rwanda", "Burundi", "Ethiopia", "Somalia", "South Sudan", "Sudan", "DRC", "Congo",
-             "Nigeria", "Ghana", "South Africa", "Egypt", "Zambia", "Zimbabwe", "Malawi", "Mozambique", "Eritrea",
-             "Djibouti", "Senegal", "Ivory Coast", "Cameroon", "Morocco", "Algeria", "Libya", "Tunisia", "Angola",
-             "Namibia", "Botswana", "US", "USA", "America", "UK", "Britain", "China", "India", "Russia", "Ukraine",
-             "Israel", "Gaza", "Iran", "Haiti", "Qatar", "Saudi Arabia", "UAE", "Dubai", "Germany", "France", "Japan")
+# Every country by the names headlines use for it: the country, its people, its capital or main city, a few leaders.
+# Left out on purpose, because in Kenyan news they are often something else: Mali (Swahili for wealth), Jordan and
+# Chad (first names), Turkey (the bird), Paris (the climate deal), Rome and The Hague (the ICC), Jerusalem (a Nairobi
+# church), Washington and Sydney (Kenyan first names). Swahili names count (Marekani, Uchina). Case is kept, so "us"
+# is never the US.
+COUNTRY_NAMES = {
+    # Africa
+    "Algeria": "Algeria|Algerian", "Angola": "Angola|Angolan|Luanda", "Benin": "Benin|Beninese",
+    "Botswana": "Botswana|Motswana|Batswana|Gaborone", "Burkina Faso": "Burkina Faso|Burkinabe",
+    "Burundi": "Burundi|Burundian|Bujumbura|Ndayishimiye", "Cameroon": "Cameroon|Cameroonian|Yaoundé",
+    "Cape Verde": "Cape Verde|Cabo Verde", "Central African Republic": "Central African Republic",
+    "Chad": "Chadian|N'Djamena", "Comoros": "Comoros|Comorian",
+    "DRC": "DRC|DR Congo|Kongo|Democratic Republic of Congo|Democratic Republic of the Congo|Congo|Congolese|Kinshasa|"
+           "Goma|Tshisekedi",
+    "Djibouti": "Djibouti|Djiboutian|Guelleh", "Egypt": "Egypt|Misri|Egyptian|Cairo",
+    "Equatorial Guinea": "Equatorial Guinea", "Eritrea": "Eritrea|Eritrean|Asmara|Afwerki",
+    "Eswatini": "Eswatini|Swaziland|Swazi", "Ethiopia": "Ethiopia|Ethiopian|Addis Ababa|Abiy",
+    "Gabon": "Gabon|Gabonese", "Gambia": "Gambia|Gambian", "Ghana": "Ghana|Ghanaian|Accra|Mahama",
+    "Guinea-Bissau": "Guinea-Bissau", "Ivory Coast": "Ivory Coast|Ivorian|Côte d'Ivoire|Côte d’Ivoire|Cote d'Ivoire",
+    "Lesotho": "Lesotho|Basotho", "Liberia": "Liberia|Liberian|Monrovia", "Libya": "Libya|Libyan|Tripoli",
+    "Madagascar": "Madagascar|Malagasy", "Malawi": "Malawi|Malawian|Lilongwe", "Mali": "Malian|Bamako",
+    "Mauritania": "Mauritania|Mauritanian", "Mauritius": "Mauritius|Mauritian",
+    "Morocco": "Morocco|Moroccan|Rabat", "Mozambique": "Mozambique|Msumbiji|Mozambican|Maputo",
+    "Namibia": "Namibia|Namibian|Windhoek", "Niger": "Niger|Nigerien|Niamey",
+    "Nigeria": "Nigeria|Nigerian|Nigerians|Abuja|Lagos|Tinubu", "Rwanda": "Rwanda|Rwandan|Kigali|Kagame",
+    "Senegal": "Senegal|Senegalese|Dakar", "Seychelles": "Seychelles|Seychellois",
+    "Sierra Leone": "Sierra Leone|Sierra Leonean", "Somalia": "Somalia|Somali|Somaliland|Puntland|Jubaland|Mogadishu",
+    "South Africa": "South Africa|Afrika Kusini|South African|South Africans|Pretoria|Johannesburg|Cape Town|Ramaphosa",
+    "South Sudan": "South Sudan|Sudan Kusini|South Sudanese|Juba|Kiir", "Sudan": "Sudan|Sudanese|Khartoum",
+    "Tanzania": "Tanzania|Tanzanian|Tanzanians|Dodoma|Dar es Salaam|Zanzibar|Suluhu",
+    "Togo": "Togo|Togolese|Lomé", "Tunisia": "Tunisia|Tunisian|Tunis",
+    "Uganda": "Uganda|Ugandan|Ugandans|Kampala|Museveni|Bobi Wine", "Zambia": "Zambia|Zambian|Lusaka|Hichilema",
+    "Zimbabwe": "Zimbabwe|Zimbabwean|Zimbabweans|Harare|Mnangagwa",
+    # Middle East
+    "Bahrain": "Bahrain|Bahraini", "Iran": "Iran|Iranian|Tehran", "Iraq": "Iraq|Iraqi|Baghdad",
+    "Israel": "Israel|Israeli|Tel Aviv|Netanyahu", "Jordan": "Jordanian|Amman", "Kuwait": "Kuwait|Kuwaiti",
+    "Lebanon": "Lebanon|Lebanese|Beirut", "Oman": "Oman|Omani|Muscat",
+    "Palestine": "Palestine|Palestina|Palestinian|Palestinians|Gaza|West Bank|Hamas", "Qatar": "Qatar|Qatari|Doha",
+    "Saudi Arabia": "Saudi Arabia|Saudia|Saudi|Riyadh|Jeddah", "Syria": "Syria|Syrian|Damascus",
+    "UAE": "UAE|United Arab Emirates|Emirati|Dubai|Abu Dhabi", "Yemen": "Yemen|Yemeni",
+    "Türkiye": "Türkiye|Turkiye|Uturuki|Turkish|Ankara|Istanbul|Erdogan|Erdoğan",
+    # Europe
+    "Albania": "Albania|Albanian", "Andorra": "Andorra", "Austria": "Austria|Austrian|Vienna",
+    "Belarus": "Belarus|Belarusian", "Belgium": "Belgium|Belgian|Brussels", "Bosnia": "Bosnia|Bosnian",
+    "Bulgaria": "Bulgaria|Bulgarian", "Croatia": "Croatia|Croatian", "Cyprus": "Cyprus|Cypriot",
+    "Czech Republic": "Czech Republic|Czechia|Czech|Prague", "Denmark": "Denmark|Danish|Copenhagen",
+    "Estonia": "Estonia|Estonian", "Finland": "Finland|Finnish|Helsinki", "France": "France|Ufaransa|French|Macron",
+    "Germany": "Germany|Ujerumani|German|Germans|Berlin|Merz|Scholz", "Greece": "Greece|Ugiriki|Greek|Athens",
+    "Hungary": "Hungary|Hungarian|Budapest", "Iceland": "Iceland|Icelandic", "Ireland": "Ireland|Irish|Dublin",
+    "Italy": "Italy|Italia|Italian|Meloni", "Kosovo": "Kosovo", "Latvia": "Latvia|Latvian",
+    "Liechtenstein": "Liechtenstein", "Lithuania": "Lithuania|Lithuanian", "Luxembourg": "Luxembourg",
+    "Malta": "Malta|Maltese", "Moldova": "Moldova|Moldovan", "Monaco": "Monaco", "Montenegro": "Montenegro",
+    "Netherlands": "Netherlands|Uholanzi|Dutch|Holland|Amsterdam", "North Macedonia": "North Macedonia",
+    "Norway": "Norway|Norwegian|Oslo", "Poland": "Poland|Warsaw", "Portugal": "Portugal|Portuguese|Lisbon",
+    "Romania": "Romania|Romanian", "Russia": "Russia|Urusi|Russian|Russians|Moscow|Kremlin|Putin",
+    "Serbia": "Serbia|Serbian|Belgrade", "Slovakia": "Slovakia|Slovak", "Slovenia": "Slovenia|Slovenian|Ljubljana",
+    "Spain": "Spain|Uhispania|Spanish|Madrid", "Sweden": "Sweden|Swedish|Stockholm",
+    "Switzerland": "Switzerland|Uswisi|Swiss|Geneva|Zurich", "Ukraine": "Ukraine|Ukrainian|Kyiv|Kiev|Zelensky|Zelenskyy",
+    "UK": "UK|U.K.|United Kingdom|Uingereza|Britain|British|England|Scotland|Wales|London|Starmer",
+    "Vatican": "Vatican|Holy See",
+    # Asia and the Pacific
+    "Afghanistan": "Afghanistan|Afghan|Kabul|Taliban", "Australia": "Australia|Australian|Canberra",
+    "Bangladesh": "Bangladesh|Bangladeshi|Dhaka", "Bhutan": "Bhutan", "Brunei": "Brunei",
+    "Cambodia": "Cambodia|Cambodian", "China": "China|Uchina|Chinese|Beijing|Shanghai|Xi Jinping",
+    "Fiji": "Fiji|Fijian", "Hong Kong": "Hong Kong", "India": "India|Uhindi|Indian|Indians|New Delhi|Mumbai|Modi",
+    "Indonesia": "Indonesia|Indonesian|Jakarta|Prabowo", "Japan": "Japan|Japani|Japanese|Tokyo",
+    "Kazakhstan": "Kazakhstan", "Kyrgyzstan": "Kyrgyzstan", "Laos": "Laos", "Malaysia": "Malaysia|Malaysian|Kuala Lumpur",
+    "Maldives": "Maldives|Maldivian", "Mongolia": "Mongolia|Mongolian", "Myanmar": "Myanmar|Burma|Burmese",
+    "Nepal": "Nepal|Nepalese|Nepali", "New Zealand": "New Zealand", "North Korea": "North Korea|Korea Kaskazini|North Korean|Pyongyang",
+    "Pakistan": "Pakistan|Pakistani|Islamabad", "Papua New Guinea": "Papua New Guinea",
+    "Philippines": "Philippines|Philippine|Filipino|Manila", "Singapore": "Singapore|Singaporean",
+    "South Korea": "South Korea|Korea Kusini|South Korean|Korea|Korean|Seoul", "Sri Lanka": "Sri Lanka|Sri Lankan",
+    "Taiwan": "Taiwan|Taiwanese", "Tajikistan": "Tajikistan", "Thailand": "Thailand|Thai|Bangkok",
+    "Turkmenistan": "Turkmenistan", "Uzbekistan": "Uzbekistan", "Vietnam": "Vietnam|Vietnamese|Hanoi",
+    # the Americas
+    "Argentina": "Argentina|Argentine|Argentinian|Buenos Aires", "Bahamas": "Bahamas|Bahamian",
+    "Barbados": "Barbados", "Belize": "Belize", "Bolivia": "Bolivia|Bolivian", "Brazil": "Brazil|Brazilian",
+    "Canada": "Canada|Kanada|Canadian|Ottawa|Toronto", "Chile": "Chile|Chilean", "Colombia": "Colombia|Colombian|Bogotá",
+    "Costa Rica": "Costa Rica", "Cuba": "Cuba|Cuban|Havana", "Dominican Republic": "Dominican Republic",
+    "Ecuador": "Ecuador|Ecuadorian", "El Salvador": "El Salvador", "Guatemala": "Guatemala", "Guyana": "Guyana",
+    "Haiti": "Haiti|Haitian|Port-au-Prince", "Honduras": "Honduras", "Jamaica": "Jamaica|Jamaican",
+    "Mexico": "Mexico|Mexican", "Nicaragua": "Nicaragua", "Panama": "Panama", "Paraguay": "Paraguay",
+    "Peru": "Peru|Peruvian", "Suriname": "Suriname", "Trinidad and Tobago": "Trinidad and Tobago|Trinidad",
+    "US": "US|U.S.|USA|U.S.A.|United States|Marekani|America|American|Americans|Trump|White House|Pentagon",
+    "Uruguay": "Uruguay", "Venezuela": "Venezuela|Venezuelan|Caracas|Maduro",
+}
+# phrases that name a country's word but are not about that country
+NOT_A_COUNTRY = re.compile(r"Indian Ocean|Irish potato(?:es)?|French fries|British American Tobacco|German Shepherds?|"
+                           r"(?:US|U\.S\.|American) dollars?")
+_ALIAS = {a: c for c, names in COUNTRY_NAMES.items() for a in names.split("|")}
+_COUNTRY = re.compile(r"(?<!\w)(?:" + "|".join(re.escape(a) for a in sorted(_ALIAS, key=len, reverse=True)) + r")(?![\w$])")
+COUNTRIES = tuple(COUNTRY_NAMES)
+
+
+def countries_in(text: str) -> set[str]:
+    """The countries a text names ('Slovenian envoy' -> {'Slovenia'}; 'South Sudan' is not also Sudan). Kenya is not
+    one of them: every post is about Kenya."""
+    return {_ALIAS[m.group(0)] for m in _COUNTRY.finditer(NOT_A_COUNTRY.sub(" ", str(text or "")))}
 
 
 def guard_text(post: dict) -> str:
     import guard
     return guard._all_text(post)
+
+
+def country_check(post: dict, same_story: bool = True):
+    """A test for one report, `check(report) -> why not`, '' when its picture may belong to this post's story. A
+    report is another country's story when its headline names a country this post never names, or (`same_story`:
+    the report is meant to be this story's own) when the story is about a country (Indonesia) and the report never
+    names it. A file picture of a person or a topic only needs the first. 29 Nov: an Indonesia trade post took its photo from
+    KBC's 'Kenya, Slovenia move to deepen bilateral ties...', a picture of Zimbabwe's president with Mudavadi: the
+    two shared only 'trade' and 'investment', and the fit check saw 'two officials in ornate chairs'."""
+    told, about = countries_in(guard_text(post)), countries_in(story_line(post))
+
+    def check(report: dict) -> str:
+        named = countries_in(report.get("title", ""))
+        extra = sorted(named - told)
+        if extra:
+            return f"about {extra[0]}"
+        if same_story and about and not about & (named | countries_in(report.get("text", ""))):
+            return f"not about {sorted(about)[0]}"
+        return ""
+    return check
 
 
 def find_more(post: dict, have: list[str], n: int = 2, lead: bytes | None = None) -> list[tuple[bytes, dict]]:
@@ -367,13 +480,13 @@ def find_more(post: dict, have: list[str], n: int = 2, lead: bytes | None = None
     out, seen_links = [], set(have)
     seen = [picture.dhash(lead)] if lead else []
     seen_bytes = {hashlib.sha1(lead).hexdigest()} if lead else set()
-    told = guard_text(post)
+    elsewhere = country_check(post)
     for s, item in _ranked(post):
         if len(out) >= n or item["link"] in seen_links:
             continue
-        elsewhere = [c for c in COUNTRIES if re.search(rf"\b{c}\b", item["title"], re.I) and not re.search(rf"\b{c}\b", told, re.I)]
-        if elsewhere:   # "Nigeria records first Ebola case" is another country's picture, not this story's
-            _note(f"    not {item['outlet']}: about {elsewhere[0]} ({item['title'][:60]})")
+        why = elsewhere(item)
+        if why:   # "Nigeria records first Ebola case" is another country's picture, not this story's
+            _note(f"    not {item['outlet']}: {why} ({item['title'][:60]})")
             continue
         got = _photo_of(item)
         if not got:
@@ -408,7 +521,12 @@ def find(post: dict) -> tuple[bytes, dict] | None:
     _note(f"  posted for {post.get('id')}: {len(ranked)} matching reports (person '{surname}', names {names_for(post)[:4]}, "
           f"words {words[:5]})")
     import picture
+    elsewhere = country_check(post)
     for s, item in ranked:
+        why = elsewhere(item)
+        if why:   # another country's story is another story, whatever words it shares with this one
+            _note(f"    not {item['outlet']}: {why} ({item['title'][:60]})")
+            continue
         got = _photo_of(item)
         if got:
             if picture.fits(got[0], story_line(post), person=photos.lead_person(post)):   # a clear "no"; unlooked, trusted
@@ -492,14 +610,13 @@ def find_topic(post: dict, n: int = 2, have: list[str] | None = None, seen: list
     used = set(have or [])
     hashes = [picture.dhash(b) for b in seen or []]
     digests = {hashlib.sha1(b).hexdigest() for b in seen or []}
-    told = guard_text(post)
+    elsewhere = country_check(post, same_story=False)
     hits = []
     for x in feed_items():
         if x["link"] in used or (x["when"] is not None and now - x["when"] > dt.timedelta(days=FILE_DAYS)):
             continue
         k = sum(_has(x["title"].lower(), w) for w in words)
-        elsewhere = any(re.search(rf"\b{c}\b", x["title"]) and not re.search(rf"\b{c}\b", told) for c in COUNTRIES)
-        if k and not elsewhere:
+        if k and not elsewhere(x):
             hits.append((k, x["when"] or now, x))
     hits.sort(key=lambda t: (-t[0], -t[1].timestamp()))
     _note(f"  topic photos for {post.get('id')}: {len(hits)} recent reports on {words}")
@@ -587,8 +704,13 @@ def search_event(post: dict, have: list[str] | None = None) -> tuple[bytes, dict
     import picture
     if _accused_text(post):
         return None
+    elsewhere = country_check(post)
     for item in event_reports(post):
         if item["link"] in (have or []):
+            continue
+        why = elsewhere(item)
+        if why:
+            _note(f"    not {item['outlet']}: {why} ({item['title'][:60]})")
             continue
         got = _photo_of(item)
         if not got:
@@ -632,9 +754,11 @@ def find_named(post: dict) -> tuple[bytes, dict] | None:
             if m.group(1)[0].isupper() and w != first and w not in photos.TITLES and not photos.INSTITUTION.match(w):
                 return False
         return True
+    elsewhere = country_check(post, same_story=False)   # Mudavadi with Zimbabwe's president is not a file photo of him
     for key in keys:
         hits = [x for x in feed_items()
-                if names_it(x, key) and (x["when"] is None or now - x["when"] <= dt.timedelta(days=FILE_DAYS))]
+                if names_it(x, key) and (x["when"] is None or now - x["when"] <= dt.timedelta(days=FILE_DAYS))
+                and not elsewhere(x)]
         hits.sort(key=lambda x: (x["when"] or now), reverse=True)
         _note(f"  file photo for {post.get('id')}: {len(hits)} recent reports name '{key}'")
         for item in hits[:4]:

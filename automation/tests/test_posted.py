@@ -393,6 +393,65 @@ class NewsSearch(unittest.TestCase):
         self.assertTrue(asked and all(asked))   # the lead picture had to show the singer himself
 
 
+
+class OtherCountries(unittest.TestCase):
+    """29 Nov: an Indonesia trade post showed Zimbabwe's president with Mudavadi, a photo from KBC's report on Kenya
+    and Slovenia. The two reports shared only 'trade' and 'investment'; the fit check saw 'two officials'."""
+    POST = {"id": "2026-w48-hot-1129-r3", "template": "sauti", "hot": True, "who": "Musalia Mudavadi",
+            "beats": ["Indonesia and Kenya opened talks for a new trade pact in Nairobi.",
+                      "Mudavadi says both sides want more trade.", "What imported goods do you buy most?"],
+            "caption": "Kenya and Indonesia are talking trade. A new preferential trade agreement is on the table."}
+    SLOVENIA = {"outlet": "KBC", "link": "https://kbc/1", "text": "",
+                "title": "Kenya, Slovenia move to deepen bilateral ties through trade, investment and technology cooperation"}
+    LOCAL = {"outlet": "KBC", "link": "https://kbc/2", "text": "", "title": "Kenya signs new trade pact"}
+    INDONESIA = {"outlet": "The Standard", "link": "https://std/3", "text": "",
+                 "title": "Indonesia eyes Kenyan tea and coffee as trade talks open"}
+
+    def setUp(self):
+        for target, kw in (("picture.fits", {"return_value": ""}),
+                           ("posted._photo_of", {"side_effect": lambda it, *a: (_photo(1), {"credit": it["outlet"], "url": it["link"]})})):
+            p = mock.patch(target, **kw)
+            p.start()
+            self.addCleanup(p.stop)
+
+    def test_the_lead_photo_never_comes_from_another_countrys_story(self):
+        items = [(4, self.SLOVENIA), (3, self.LOCAL), (2, self.INDONESIA)]
+        with mock.patch.object(posted, "_ranked", lambda p: items):
+            got = posted.find(dict(self.POST))
+        self.assertEqual(got[1]["url"], "https://std/3")   # not Slovenia's, not a report that never names Indonesia
+
+    def test_the_news_search_and_extra_pictures_follow_the_same_rule(self):
+        with mock.patch.object(posted, "event_reports", lambda p: [self.SLOVENIA, self.LOCAL, self.INDONESIA]):
+            self.assertEqual(posted.search_event(dict(self.POST))[1]["url"], "https://std/3")
+        with mock.patch.object(posted, "_ranked", lambda p: [(4, self.SLOVENIA), (3, self.LOCAL), (2, self.INDONESIA)]):
+            got = posted.find_more(dict(self.POST), [], n=3)
+        self.assertEqual([info["url"] for _, info in got], ["https://std/3"])
+
+    def test_a_file_photo_of_the_person_may_come_from_any_story_but_not_another_countrys(self):
+        abroad = {"outlet": "KBC", "link": "https://kbc/4", "text": "", "when": None,
+                  "title": "Mudavadi meets Zimbabwe's Mnangagwa in Harare"}
+        home = {"outlet": "Citizen Digital", "link": "https://cit/5", "text": "", "when": None,
+                "title": "Mudavadi opens new county offices"}
+        with mock.patch.object(posted, "feed_items", lambda: [abroad, home]):
+            got = posted.find_named(dict(self.POST))
+        self.assertEqual(got[1]["url"], "https://cit/5")
+
+    def test_country_names_nationalities_and_words_that_are_not_countries(self):
+        named = posted.countries_in
+        self.assertEqual(named("Slovenian envoy meets Mudavadi"), {"Slovenia"})
+        self.assertEqual(named("South Sudan peace talks"), {"South Sudan"})   # not also Sudan
+        self.assertEqual(named("Ruto hosts Museveni"), {"Uganda"})
+        self.assertEqual(named("Rais wa Marekani"), {"US"})
+        for text in ("Shilling at 129 to the US dollar", "US$1.2bn loan", "Irish potato prices fall in Nyandarua",
+                     "Fishermen on the Indian Ocean", "Mali ya umma", "Woman arrested", "USAID cuts", "us and them"):
+            self.assertEqual(named(text), set(), text)
+
+    def test_a_story_about_kenya_alone_still_takes_kenyan_reports(self):
+        check = posted.country_check({"beats": ["Fuel prices rise in Nairobi.", "EPRA set new prices."]})
+        self.assertEqual(check({"title": "EPRA raises fuel prices"}), "")
+        self.assertEqual(check({"title": "Uganda raises fuel prices"}), "about Uganda")
+
+
 def _photo(seed: int, soft: bool = False) -> bytes:
     """A test photo with real detail (shapes and grain); soft=True: the same kind of picture blown up 3x."""
     import io

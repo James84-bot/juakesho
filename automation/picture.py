@@ -144,11 +144,12 @@ def outlet_edit(data: bytes) -> str | None:
 
 
 FIT_ASK = """This photo may appear in a Kenyan news Reel about: "{about}"
-First say what the photo shows. It fits only when a reader would take it as a fair picture for that story: the same
-subject, place, institution or kind of scene.
+First say what the photo shows, naming any national flag or national colours in it. It fits only when a reader would
+take it as a fair picture for that story: the same subject, place, institution or kind of scene.
 It does NOT fit when it shows something the story is not about: armed people, soldiers or police in action, guns,
-violence, injured or dead people, a protest or riot, a crime scene, a funeral; or a person whom readers could take to
-be part of this story when the story does not name them.
+violence, injured or dead people, a protest or riot, a crime scene, a funeral; a person whom readers could take to
+be part of this story when the story does not name them; or the flag, national colours (on a scarf, sash or
+backdrop) or leader of a country other than Kenya that the story does not name.
 Return ONLY JSON: {{"shows": "under 15 words", "fits": true or false, "why": "under 12 words"}}"""
 
 
