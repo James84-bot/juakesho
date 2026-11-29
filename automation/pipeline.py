@@ -2864,7 +2864,8 @@ def weekly_script(dry_run: bool = False) -> bool:
         if not dry_run:
             _notify(f"🎬 No <b>{weekly.SHOW}</b> this week: only {len(chosen)} stories went out (it needs 4).")
         return False
-    week_name = f"{t - dt.timedelta(days=6):%-d %b} to {t:%-d %b %Y}"
+    first = t - dt.timedelta(days=6)   # the day without a leading zero, on Windows too (%-d is Linux-only)
+    week_name = f"{first.day} {first:%b} to {t.day} {t:%b %Y}"
     script, problems = weekly.write(chosen, week_name)
     if not script:
         log(f"weekly show {label}: script failed its checks: {problems}")

@@ -69,7 +69,7 @@ def message(posts: list[dict], now: dt.datetime, brand: dict) -> str:
     items = [story_line(p) for p in posts[:MAX_ITEMS]]
     items = [x for x in items if x]
     tag = "#" + re.sub(r"\W", "", str(brand.get("name") or "KenyaOnRecord").title())
-    return (f"Kenya today, {now:%A %-d %B} 🇰🇪\n\n" + "\n\n".join(f"▪️ {x}" for x in items)
+    return (f"Kenya today, {now:%A} {now.day} {now:%B} 🇰🇪\n\n" + "\n\n".join(f"▪️ {x}" for x in items)
             + "\n\nWhich of these affects you most? Tell us below 👇"
             + "\n\nThe sources for every story are in the first comment under its post on this Page."
             + f"\n\n{tag}")

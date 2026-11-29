@@ -277,7 +277,8 @@ def chart_songs(key: str | None = None, now: dt.datetime | None = None, get=None
                       "days": round(days, 1), "url": f"https://www.youtube.com/watch?v={v['id']}",
                       "channel": s.get("channelTitle", "")})
     songs.sort(key=lambda x: -x["per_day"])
-    return songs[:n], now.astimezone(EAT).strftime("%-d %b %Y, %H:%M EAT")
+    local = now.astimezone(EAT)   # the day without a leading zero, on Windows too (%-d is Linux-only)
+    return songs[:n], f"{local.day} {local:%b %Y, %H:%M} EAT"
 
 
 def short_number(n: int) -> str:
