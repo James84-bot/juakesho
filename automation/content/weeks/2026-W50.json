@@ -1,0 +1,102 @@
+{
+  "collection": "2026-W50",
+  "created": "2026-11-30T00:38:42.220876+03:00",
+  "posts": [
+    {
+      "id": "2026-w50-d1-money",
+      "template": "money",
+      "bg": "shuka",
+      "lane": "everyone",
+      "publish_at": "2026-12-07T07:30:00+03:00",
+      "status": "planned",
+      "angle": "real_price",
+      "series": "The Real Price"
+    },
+    {
+      "id": "2026-w50-d2-kenya",
+      "template": "kenya",
+      "bg": "usiku",
+      "lane": "young_pro",
+      "publish_at": "2026-12-08T11:15:00+03:00",
+      "status": "planned",
+      "series": "Kenya at its best"
+    },
+    {
+      "id": "2026-w50-d3-promise",
+      "template": "promise",
+      "bg": "usiku",
+      "lane": "everyone",
+      "publish_at": "2026-12-09T18:00:00+03:00",
+      "status": "planned"
+    },
+    {
+      "id": "2026-w50-d4-money",
+      "template": "money",
+      "bg": "usiku",
+      "lane": "young_pro",
+      "publish_at": "2026-12-10T18:00:00+03:00",
+      "status": "planned",
+      "angle": "real_price",
+      "series": "The Real Price"
+    },
+    {
+      "id": "2026-w50-d5-straight",
+      "template": "straight",
+      "bg": "usiku",
+      "lane": "hustle",
+      "publish_at": "2026-12-11T17:00:00+03:00",
+      "status": "planned",
+      "angle": "myth",
+      "series": "Myth or Fact"
+    },
+    {
+      "id": "2026-w50-d6-kenya",
+      "template": "kenya",
+      "bg": "usiku",
+      "lane": "diaspora",
+      "publish_at": "2026-12-12T11:15:00+03:00",
+      "status": "planned",
+      "series": "Built in Kenya"
+    },
+    {
+      "id": "2026-w50-d7-glasspoll",
+      "template": "glasspoll",
+      "bg": "usiku",
+      "lane": "everyone",
+      "publish_at": "2026-12-13T18:00:00+03:00",
+      "status": "planned",
+      "size": "story"
+    },
+    {
+      "id": "2026-w50-d1-sauti",
+      "template": "sauti",
+      "bg": "usiku",
+      "lane": "everyone",
+      "publish_at": "2026-12-07T17:30:00+03:00",
+      "status": "planned",
+      "angle": "future",
+      "series": "The World Is Building"
+    },
+    {
+      "id": "2026-w50-d3-sauti",
+      "template": "sauti",
+      "bg": "usiku",
+      "lane": "everyone",
+      "publish_at": "2026-12-09T16:45:00+03:00",
+      "status": "planned",
+      "angle": "future",
+      "series": "The World Is Building"
+    },
+    {
+      "id": "2026-w50-d6-sauti",
+      "template": "sauti",
+      "bg": "usiku",
+      "lane": "everyone",
+      "publish_at": "2026-12-12T14:00:00+03:00",
+      "status": "planned",
+      "angle": "future",
+      "series": "The World Is Building"
+    }
+  ],
+  "scripts": {}
+}
