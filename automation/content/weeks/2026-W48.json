@@ -6641,7 +6641,7 @@
         }
       ],
       "quotes": [],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [
           "hook: the first line has no figure and no named person, place or body: it is a topic, not a hook",
@@ -6684,7 +6684,14 @@
       "tg_msg": 2066,
       "photo_checked": "2026-11-29T09:31:50.005955+03:00",
       "photo_fit": "2026-11-29T09:31:50.005972+03:00",
-      "decided_at": "2026-11-29T09:38:52.102618+03:00"
+      "decided_at": "2026-11-29T09:38:52.102618+03:00",
+      "published_at": "2026-11-29T13:22:41.570157+03:00",
+      "ig_id": "18199887142399252",
+      "fb_id": "1406352901325274",
+      "story_id": "18132652294885859",
+      "fb_story_id": "2181761975830661",
+      "yt_id": "AOv05DZ38co",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w48-hot-1129-r2",
@@ -6736,7 +6743,7 @@
           "link": "https://citizen.digital/article/kva-warns-livestock-bill-could-weaken-kenyas-animal-disease-control-n364880"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [
           "weak: editor scored 6.4/10. This topic is not among the top trending stories Kenyans are talking about this week."
@@ -6778,7 +6785,14 @@
       "tg_msg": 2067,
       "photo_checked": "2026-11-29T09:31:51.576057+03:00",
       "photo_fit": "2026-11-29T09:31:51.576076+03:00",
-      "decided_at": "2026-11-29T09:38:52.684929+03:00"
+      "decided_at": "2026-11-29T09:38:52.684929+03:00",
+      "published_at": "2026-11-29T13:25:11.385315+03:00",
+      "ig_id": "17918431137498139",
+      "fb_id": "1697691511705589",
+      "story_id": "17995018160861358",
+      "fb_story_id": "29896350649969124",
+      "yt_id": "TrbFd48qGI0",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w48-hot-1129-r3",
@@ -6852,7 +6866,7 @@
           "link": "https://www.nbcnews.com/world/indonesia/indonesia-wildfires-toxic-smog-choke-southeast-asia-rcna605175"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": []
@@ -6875,7 +6889,14 @@
       "tg_msg": 2068,
       "photo_checked": "2026-11-29T09:31:55.098616+03:00",
       "photo_fit": "2026-11-29T09:31:55.098632+03:00",
-      "decided_at": "2026-11-29T09:38:53.272126+03:00"
+      "decided_at": "2026-11-29T09:38:53.272126+03:00",
+      "published_at": "2026-11-29T13:26:51.679668+03:00",
+      "ig_id": "18499963285105260",
+      "fb_id": "1781370572975681",
+      "story_id": "18184421455430502",
+      "fb_story_id": "3330325633830059",
+      "yt_id": "66uLndvMAD8",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w48-hot-1129-r4",
@@ -6935,7 +6956,7 @@
       "who": "Chief Justice David Maraga",
       "where": "Nyandarua county",
       "when": "2026-11-27",
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": [
@@ -6959,7 +6980,13 @@
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
       "tg_msg": 2069,
-      "decided_at": "2026-11-29T09:38:53.836408+03:00"
+      "decided_at": "2026-11-29T09:38:53.836408+03:00",
+      "published_at": "2026-11-29T13:28:59.892612+03:00",
+      "ig_id": "18083871665384358",
+      "fb_id": "1540151044618036",
+      "story_id": "18117518338843812",
+      "fb_story_id": "2315192042658151",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w48-hot-1129-r5",
@@ -7136,7 +7163,9 @@
       ],
       "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2083
+      "tg_msg": 2083,
+      "photo_checked": "2026-11-29T13:20:52.754282+03:00",
+      "photo_fit": "2026-11-29T13:20:52.754299+03:00"
     },
     {
       "id": "2026-w48-hot-1129a-r2",
@@ -7506,7 +7535,9 @@
       ],
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2089
+      "tg_msg": 2089,
+      "photo_checked": "2026-11-29T13:21:01.404594+03:00",
+      "photo_fit": "2026-11-29T13:21:01.404610+03:00"
     }
   ],
   "scripts": {
