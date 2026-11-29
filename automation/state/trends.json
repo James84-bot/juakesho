@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-29T09:32:31.705702+00:00",
+  "fetched": "2026-11-29T09:58:57.199426+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -7,19 +7,19 @@
       "traffic": "500+",
       "news": [
         {
-          "title": "Brief break in rain before storms return Sunday",
-          "url": "https://www.koin.com/weather/weather-blog/brief-break-in-rain-before-storms-returns-sunday/",
-          "source": "KOIN.com"
+          "title": "Rain Chances Rise Before a Big Warmup",
+          "url": "https://www.winknews.com/weather/rain-chances-rise-before-a-big-warmup/article_407a802f-338c-4dd5-80dd-5158216e1160.html",
+          "source": "WINK News - Southwest Florida"
         },
         {
-          "title": "Hoping for Colder Temperatures in December",
-          "url": "https://opensnow.com/dailysnow/oregon/post/45165",
-          "source": "OpenSnow"
+          "title": "Mostly dry for the Gulf Coast Saturday night as moisture increases on Sunday",
+          "url": "https://www.gulfcoastnewsnow.com/article/gulf-coast-dry-saturday-night-moisture-increases-sunday/74554444",
+          "source": "Gulf Coast News and Weather"
         },
         {
-          "title": "⛅Enjoy a dry Saturday before the rain returns Sunday - Kris",
-          "url": "https://www.kxly.com/video/enjoy-a-dry-saturday-before-the-rain-returns-sunday---kris/video_dbeecf00-5eb8-5400-a592-6fd490c64f3e.html",
-          "source": "KXLY.com"
+          "title": "Warmer & cloudy for Sunday Funday ahead of a cold front",
+          "url": "https://www.clickorlando.com/weather/2026/11/29/warmer-cloudy-for-sunday-funday-ahead-of-a-cold-front/",
+          "source": "WKMG"
         }
       ]
     },
@@ -69,6 +69,28 @@
     },
     {
       "geo": "KE",
+      "title": "boeing 747-8",
+      "traffic": "100+",
+      "news": [
+        {
+          "title": "A Lufthansa Boeing 747-8 from Frankfurt to Miami just diverted to Iceland",
+          "url": "https://airlive.net/news/2026/11/28/a-lufthansa-boeing-747-8-from-frankfurt-to-miami-just-diverted-to-iceland/",
+          "source": "airlive"
+        },
+        {
+          "title": "Emirates Nearly Bought Boeing 747-8 Passenger Jets",
+          "url": "https://demokratis.co.id/en/emirates-boeing-747-8-deal",
+          "source": "Demokratis.co.id"
+        },
+        {
+          "title": "Emirates Almost Ordered The Boeing 747-8",
+          "url": "https://djsaviation.net/emirates-almost-ordered-the-boeing-747-8/",
+          "source": "Dj's Aviation"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
       "title": "farmer",
       "traffic": "100+",
       "news": [
@@ -78,14 +100,14 @@
           "source": "Daily Nation"
         },
         {
-          "title": "American farmers are paying the price for US aid cuts halfway across the world",
-          "url": "https://www.cnn.com/2026/11/27/world/american-farmers-food-aid-usda-intl",
-          "source": "CNN"
+          "title": "Farmers demand cheaper vaccines as livestock disease threatens herds",
+          "url": "https://capitalfm.africa/farmers-demand-cheaper-vaccines-as-livestock-disease-threatens-herds/",
+          "source": "Capital FM Africa"
         },
         {
-          "title": "US Aid Cuts Hit Nebraska Farmers and Global Food Programs",
-          "url": "https://suaragarut.id/en/us-aid-cuts-nebraska-farmers",
-          "source": "SuaraGarut.ID"
+          "title": "𝐌𝐚𝐤𝐮𝐞𝐧𝐢 𝐈𝐧𝐣𝐞𝐜𝐭𝐬 𝐊𝐬𝐡 𝟑𝟗.𝟔𝐌 𝐈𝐧𝐭𝐨 𝐅𝐚𝐫𝐦𝐞𝐫 𝐆𝐫𝐨𝐮𝐩𝐬",
+          "url": "https://makueni.go.ke/2026/news/%F0%9D%90%8C%F0%9D%90%9A%F0%9D%90%A4%F0%9D%90%AE%F0%9D%90%9E%F0%9D%90%A7%F0%9D%90%A2-%F0%9D%90%88%F0%9D%90%A7%F0%9D%90%A3%F0%9D%90%9E%F0%9D%90%9C%F0%9D%90%AD%F0%9D%90%AC-%F0%9D%90%8A%F0%9D%90%AC/",
+          "source": "Makueni County Government"
         }
       ]
     },
@@ -114,8 +136,12 @@
   ],
   "dropped": [
     {
-      "title": "arsenal vs man city prediction",
+      "title": "man city vs arsenal",
       "why": "unsafe: 'Odds'"
+    },
+    {
+      "title": "feyenoord vs ajax",
+      "why": "unsafe: 'Betting'"
     },
     {
       "title": "toulouse vs rennes prediction",
@@ -123,14 +149,6 @@
     },
     {
       "title": "sunderland vs tottenham",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "brighton vs newcastle",
-      "why": "unsafe: 'Odds'"
-    },
-    {
-      "title": "crystal palace vs hull city",
       "why": "unsafe: 'Betting'"
     }
   ],

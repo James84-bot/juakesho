@@ -7418,12 +7418,30 @@
       "id": "2026-w48-hot-1129a-r5",
       "template": "sauti",
       "lane": "everyone",
+      "kicker": "Football fans",
+      "line": "CAF selected Nairobi as Kenya's *sole host city* for AFCON 2027 matches.",
+      "fact": "CAF confirmed Nairobi will host all AFCON 2027 matches in Kenya at Kasarani and Nyayo stadiums.",
+      "source": "https://www.cafonline.com",
+      "message": "CAF selected Nairobi as the sole Kenyan host city for AFCON 2027 matches.",
+      "action": "Should stadiums outside Nairobi host AFCON matches too?",
+      "photo_query": "Kasarani Stadium Nairobi Kenya",
+      "beats": [
+        "CAF chose Nairobi as Kenya's *sole host city* for AFCON 2027.",
+        "Matches will take place at Kasarani Stadium and Nyayo Stadium.",
+        "Stadiums in other counties were not selected for the tournament.",
+        "Should stadiums outside Nairobi host AFCON matches too?"
+      ],
+      "who": "Ministry of Sports and CAF",
+      "where": "Nairobi",
+      "when": "AFCON 2027",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Football fans in Kenya will watch AFCON matches in Nairobi stadiums.",
+      "caption": "CAF selected Nairobi as Kenya's sole host city for AFCON 2027 matches. Kasarani and Nyayo stadiums will host all games allocated to Kenya.\n\nShare this with a football fan. Should stadiums outside Nairobi host AFCON matches too?\n\n#AFCON2027 #KenyaOnRecord",
       "bg": "usiku",
       "publish_at": "2026-11-29T15:32:00+03:00",
       "hot": true,
       "beat": "sport",
-      "version": 4,
-      "status": "planned",
       "avoid": [
         "Saudi court overturns 100-lash sentence against a Kenyan mother.",
         "Safaricom issued usage tips as customers reported data bundles running out quickly.",
@@ -7434,14 +7452,68 @@
         "Menengai Oilers and Kabras Sugar set the pace in Week Two of the Kenya Cup.",
         "Football Kenya Federation and players union signed an agreement to protect player welfare."
       ],
-      "fix": "failed a guard rule"
+      "version": 4,
+      "fix": "failed a guard rule",
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.9/10. Replace the generic action question with a concrete comment prompt about stadium readiness."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 6,
+        "demand": 8,
+        "action": 7,
+        "fair": 7,
+        "impact": 6,
+        "human": 7,
+        "avg": 6.9,
+        "note": "Replace the generic action question with a concrete comment prompt about stadium readiness."
+      },
+      "drafted_at": "2026-11-29T13:14:03.577626+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W48/photos/2026-w48-hot-1129a-r5-photo.jpg",
+      "photo_credit": "Photo: KBC · Photo: Kenyans.co.ke · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/caf-confederation-cup-group-matches-gets-underway-today/",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W48/photos/2026-w48-hot-1129a-r5-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W48/photos/2026-w48-hot-1129a-r5-photo-3.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "CAF Confederation Cup group matches gets underway  today"
+        },
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Bayern vs Ajax Match in Kenya Hits First Roadblock as Petitioners Move to Court"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "First Games at Talanta Stadium Complex Revealed"
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2089
     }
   ],
   "scripts": {
-    "radio": "Good morning listeners, welcome to Kenya on Record. Today, we turn our spotlight onto sports accountability and the welfare of the hardworking talent on our pitches.\n\nThe Football Kenya Federation, FKF, and the Kenya Footballers Welfare Association, KEFWA, have officially signed an agreement aimed at safeguarding player welfare and elevating standards across our domestic leagues.\n\nFor years, local football has been shadowed by reports of players going months without pay, lack of emergency medical care during injuries, and contracts that offer zero legal protection. You cannot build a strong sports economy or a patriotic national team when the core talent is mistreated.\n\nThis new partnership focuses on essential protections: standard contracts, guaranteed healthcare cover, prompt salary payments, and proper dispute channels for players. It gives our footballers a recognized voice and sets basic compliance standards for all participating clubs.\n\nWhile this is a commendable step, signing a document is only the beginning. The real test lies in enforcement. FKF and club officials must be held accountable to every single clause. Professional football requires professional governance.\n\nKwa ufupi: FKF na KEFWA wametia saini mkataba wa kulinda maslahi ya wachezaji wa soka nchini. Mkataba huu unalenga kuhakikisha wachezaji wanapata mikataba halali, bima za afya, na malipo ya haki kwa wakati. Ni muhimu sasa ahadi hizi zitekelezwe kikamilifu badala ya kubaki kwenye karatasi.",
-    "voice_note": "Habari zenu. This is Kenya on Record with a quick update on local sports governance. FKF and the Kenya Footballers Welfare Association, KEFWA, have signed a joint agreement to protect player welfare and raise standards in our domestic football leagues. For a long time, Kenyan players have endured delayed salaries, unfulfilled contracts, and zero medical safety nets. This deal sets clear expectations around contracts, healthcare, and fair pay. But paper promises mean nothing without action. We need to see strict enforcement across all clubs so our players can focus on performing, not surviving. Share this audio, talk to your local sports leaders, and let’s keep Kenyan football accountable.",
-    "sms": "Usiibiwe tip: FKF & KEFWA signed a player welfare deal. Athletes deserve signed contracts, health cover & timely pay. Demand professional standards.",
-    "reels": "FKF and KEFWA have signed an agreement to protect player welfare and raise Kenyan league standards. For years, our footballers have dealt with delayed pay, poor pitch conditions, and zero medical cover. This deal must deliver real change—standard contracts, prompt pay, and health insurance for players. Let's make sure these promises are enforced, on and off the pitch."
+    "radio": "Good day and welcome to Kenya on Record, your weekly platform for civic clarity and public accountability.\n\nThis week, the Confederation of African Football, CAF, announced that Nairobi will be the sole host city for Kenya’s portion of the AFCON 2027 tournament. Kasarani and Nyayo national stadiums will carry our national flag for the games.\n\nWhile this is a milestone for local football, it raises urgent accountability questions. For years, county and national leaders pledged that regional facilities—specifically Kipchoge Keino Stadium in Eldoret—would be modernized to host continental matches. Countless budgetary allocations and promises were made to decentralize sports infrastructure so that local businesses, sports fans, and youth outside the capital could share in the economic benefits of AFCON.\n\nNow that CAF has officially concentrated the tournament in Nairobi, we must ask: what happened to the public funds allocated for regional stadium upgrades? Where are the progress reports on those stalled facilities outside the capital?\n\nHosting AFCON shouldn't just be about shiny venues in Nairobi; it must mean transparent spending across every county. As taxpayers, we must demand a clear audit of all stadium funds spent so far.\n\nKwa ufupi: CAF imeteua Nairobi pekee kuwa mji wa kuandaa mechi za AFCON 2027 nchini Kenya. Swali letu kuu leo ni: Je, mabilioni ya fedha zilizotengwa kukarabati viwanja vya mashambani kama Eldoret yalienda wapi? Ni lazima tuwajibishe viongozi wetu kwa kila shilingi ya umma.",
+    "voice_note": "Habari zenu, family. Quick update on AFCON 2027. CAF has officially selected Nairobi as the only host city for Kenya’s matches. That means Kasarani and Nyayo take the entire budget and spotlight. But here is the real issue: what happened to the regional promises? We were told stadiums in towns like Eldoret would be upgraded to international standards so local vendors, hotels, and young athletes outside Nairobi could benefit from this tournament. Billions in public funds have been discussed for sports infrastructure nationwide over the past few budget cycles. Now that Nairobi is taking it all, we must ask our leaders: where did those regional stadium funds go, and why were those projects left behind? Stay sharp, ask questions, and let’s keep our public officers accountable. This is Kenya on Record.",
+    "sms": "CAF picked Nairobi as sole AFCON 2027 host city. Demand to know where regional stadium upgrade budgets went. Accountability starts locally.",
+    "reels": "CAF just named Nairobi as the sole Kenyan host city for AFCON 2027. Kasarani gets the spotlight, but what happened to Eldoret and the regional stadiums promised major upgrades? Decentralization wasn't supposed to stop at the capital's borders. We must track every single shilling allocated for sports infrastructure nationwide. Follow Kenya on Record to keep our leaders accountable."
   },
   "spend_usd": 0.0
 }
