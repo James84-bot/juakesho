@@ -540,106 +540,109 @@
       "tg_msg": 2172
     },
     {
-      "id": "2026-w49-d1-sauti-r3",
+      "id": "2026-w49-d1-sauti-r4",
       "template": "sauti",
       "lane": "young_pro",
       "series": "The World Is Building",
-      "kicker": "The World Is Building",
-      "line": "Nikkei Asia reports Japan's JERA aims to build *data centres* near power plants for AI players.",
-      "fact": "Vodafone Group plans to set up new data centres in Kenya for digital growth.",
-      "beats": [
-        "Japan's JERA aims to build *data centres* near power plants.",
-        "Data centres are massive buildings full of computers running apps.",
-        "Vodafone Group is also setting up new data centres in Kenya.",
-        "Should Kenya build its own AI hubs or rent abroad?"
-      ],
-      "message": "Japan builds data centres near power plants while Vodafone expands in Kenya.",
-      "action": "Share your thoughts on Kenya's digital infrastructure plans",
-      "photo_query": "modern data centre server room",
-      "source": "Nikkei Asia, 2026-11-26; Business Daily, 2026-11-25",
-      "caption": "The World Is Building: Japan's JERA aims to build data centres near power plants, while Vodafone plans data centres in Kenya.\n\nShould Kenya build its own AI data centres, or keep renting from other countries?\n\n#TheWorldIsBuilding #KenyaOnRecord",
-      "bg": "usiku",
-      "publish_at": "2026-11-30T17:30:00+03:00",
       "angle": "future",
+      "kicker": "Tech Future",
+      "line": "Vodacom wants to build *Kenya’s* AI infrastructure, but who pays?",
+      "fact": "Vodacom wants to build AI infrastructure in Kenya while the UK rethinks AI strategy for jobs.",
+      "message": "Vodacom plans AI infrastructure in Kenya while nations debate who pays and who benefits.",
+      "action": "Read the TechCabal report on Vodacom's plans for Kenya",
+      "beats": [
+        "Vodacom wants to build AI *infrastructure* in Kenya.",
+        "A data centre is a building full of computers that run apps.",
+        "The big question is who pays for the *cost* of the servers.",
+        "What did you pay for internet data this week?"
+      ],
+      "photo_query": "server room data centre",
+      "source": "The Guardian, 2026-11-30; TechCabal, 2026-11-29",
+      "caption": "Vodacom wants to build AI infrastructure in Kenya. Who pays for the servers and power? What did you pay for internet data this week?\n\n#Tech #MatiangiTrackRecord #KenyaOnRecord",
+      "who": "Vodacom and Ministry of ICT",
+      "where": "",
+      "when": "30 Nov 2026",
       "side": "none",
       "tone": "explainer",
-      "impact": "",
-      "who": "Vodafone Group",
-      "where": "Japan",
-      "when": "26 Nov 2026",
+      "bg": "usiku",
+      "publish_at": "2026-11-30T17:34:00+03:00",
+      "version": 1,
+      "fix": "the editor's score is missing or under the bar",
       "material": {
         "kind": "future",
-        "key": "news:https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNjltUWRpMDVMNGNsbGdQdFhVNVFlUEQ1ZnV0REEzSFdNLWxDR1Z1c2hyNDFROFZvVXlYbmxFLTZTSlFWUGdhNk1RMzlaLThVSTdMOFZqNEdKLWM0ZllYcWRySU9mdWthWFBBcHVHVGxBZmVOcFBCZXJLTmlkaExmUjBvaFhqSnRnUFJKQ0hHSXh0RnR2cURoUXctUEh4LTJzUVRaNzdIanZCLXVOSmdNdmhHQk9UY2F1NGd4UUZYQmd5TTlvcXNOeGIwaDNuTTBncnBSRXdNaUJhdFlVZ1I3dExZd3E3RGFVRU9zcw?oc=5",
-        "title": "Japan's JERA aims to build data centers for Anthropic, other AI players near power plants",
-        "outlet": "Nikkei Asia",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNjltUWRpMDVMNGNsbGdQdFhVNVFlUEQ1ZnV0REEzSFdNLWxDR1Z1c2hyNDFROFZvVXlYbmxFLTZTSlFWUGdhNk1RMzlaLThVSTdMOFZqNEdKLWM0ZllYcWRySU9mdWthWFBBcHVHVGxBZmVOcFBCZXJLTmlkaExmUjBvaFhqSnRnUFJKQ0hHSXh0RnR2cURoUXctUEh4LTJzUVRaNzdIanZCLXVOSmdNdmhHQk9UY2F1NGd4UUZYQmd5TTlvcXNOeGIwaDNuTTBncnBSRXdNaUJhdFlVZ1I3dExZd3E3RGFVRU9zcw?oc=5",
-        "published": "2026-11-26",
+        "key": "news:https://news.google.com/rss/articles/CBMitgFBVV95cUxQbzZ6N3k3Q3pLRC1hSlZWUE5VdUZWTV9ZVWtJaDZJRWpZVGlFeDRmX1ZwZko2N1VWYk5CQUVCU2ljYk02TmpXOXBBend2ZUE2MkZhMDI0bHU5NDdsRzhoZTVoMHlMSWxUR2dPYTFRUnAwcHJrQ1NyRlB6WmpkeVFGalJfYnlSeXZZUFo5bTdOV3l3eWQyclUxMzhjQkticFFmekV2RmJHMlVSUDBRWk5pVU5mRmdLdw?oc=5",
+        "title": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
+        "outlet": "The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbzZ6N3k3Q3pLRC1hSlZWUE5VdUZWTV9ZVWtJaDZJRWpZVGlFeDRmX1ZwZko2N1VWYk5CQUVCU2ljYk02TmpXOXBBend2ZUE2MkZhMDI0bHU5NDdsRzhoZTVoMHlMSWxUR2dPYTFRUnAwcHJrQ1NyRlB6WmpkeVFGalJfYnlSeXZZUFo5bTdOV3l3eWQyclUxMzhjQkticFFmekV2RmJHMlVSUDBRWk5pVU5mRmdLdw?oc=5",
+        "published": "2026-11-30",
         "kenya": {
-          "title": "Vodafone Group to set up data centres in Kenya",
-          "outlet": "Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMkt0R054UnRlcWpvai1LVVd3U29iNU5nVjZ3dDRqUjA3czExZDF2ZEVkSmhUSlFraHA4S0tLZ3hSTk9laUZGeWE5VXNtTFhrdmFpYnM3WFhWTlN5U1RXQzBZdEZxeTZEODlYOGJ1RXZRTzVDWUtGMjF5endVRzBGREFCanh5OEVIWF9rQUhSb3dmSHcwUExnLVVtaEQ0bXdVaTdHTlVFeS1rbEdmeUVMUG5VWQ?oc=5",
-          "published": "2026-11-25"
-        }
+          "title": "The Next Wave: Vodacom wants to build Kenya’s AI infrastructure. Who will pay for it?",
+          "outlet": "TechCabal",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdTNuZnJVNXlrM0g0ZDF2M0ZCeG9WTHMyTWY4dWp5aE16aTUxWUJSV3NjLWpnQklyTDJZV3ZmSWNJd2cxc1RQNVZULUxiWlRGM2RQRl9vd0RzMTRRRnRGcUM0Q1J6dzY3WjdzWDBHQzVIOGxWWlBTcnllc0R6eEZnVlI5MkcyRlBhMmJlbGRhcDFESmFWdldmWEk1cTkxZHd0bEhGV25DaGw1VWc0UXM1d21oNlBQdw?oc=5",
+          "published": "2026-11-29"
+        },
+        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMitgFBVV95cUxQdTNuZnJVNXlrM0g0ZDF2M0ZCeG9WTHMyTWY4dWp5aE16aTUxWUJSV3NjLWpnQklyTDJZV3ZmSWNJd2cxc1RQNVZULUxiWlRGM2RQRl9vd0RzMTRRRnRGcUM0Q1J6dzY3WjdzWDBHQzVIOGxWWlBTcnllc0R6eEZnVlI5MkcyRlBhMmJlbGRhcDFESmFWdldmWEk1cTkxZHd0bEhGV25DaGw1VWc0UXM1d21oNlBQdw?oc=5"
       },
+      "event_query": "Burnham must change AI strategy protect British",
+      "impact": "",
       "source_links": [
         {
-          "outlet": "Nikkei Asia",
-          "title": "Japan's JERA aims to build data centers for Anthropic, other AI players near power plants",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNjltUWRpMDVMNGNsbGdQdFhVNVFlUEQ1ZnV0REEzSFdNLWxDR1Z1c2hyNDFROFZvVXlYbmxFLTZTSlFWUGdhNk1RMzlaLThVSTdMOFZqNEdKLWM0ZllYcWRySU9mdWthWFBBcHVHVGxBZmVOcFBCZXJLTmlkaExmUjBvaFhqSnRnUFJKQ0hHSXh0RnR2cURoUXctUEh4LTJzUVRaNzdIanZCLXVOSmdNdmhHQk9UY2F1NGd4UUZYQmd5TTlvcXNOeGIwaDNuTTBncnBSRXdNaUJhdFlVZ1I3dExZd3E3RGFVRU9zcw?oc=5",
-          "published": "2026-11-26"
+          "outlet": "The Guardian",
+          "title": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbzZ6N3k3Q3pLRC1hSlZWUE5VdUZWTV9ZVWtJaDZJRWpZVGlFeDRmX1ZwZko2N1VWYk5CQUVCU2ljYk02TmpXOXBBend2ZUE2MkZhMDI0bHU5NDdsRzhoZTVoMHlMSWxUR2dPYTFRUnAwcHJrQ1NyRlB6WmpkeVFGalJfYnlSeXZZUFo5bTdOV3l3eWQyclUxMzhjQkticFFmekV2RmJHMlVSUDBRWk5pVU5mRmdLdw?oc=5",
+          "published": "2026-11-30"
         },
         {
-          "outlet": "Business Daily",
-          "title": "Vodafone Group to set up data centres in Kenya",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMkt0R054UnRlcWpvai1LVVd3U29iNU5nVjZ3dDRqUjA3czExZDF2ZEVkSmhUSlFraHA4S0tLZ3hSTk9laUZGeWE5VXNtTFhrdmFpYnM3WFhWTlN5U1RXQzBZdEZxeTZEODlYOGJ1RXZRTzVDWUtGMjF5endVRzBGREFCanh5OEVIWF9rQUhSb3dmSHcwUExnLVVtaEQ0bXdVaTdHTlVFeS1rbEdmeUVMUG5VWQ?oc=5",
-          "published": "2026-11-25"
+          "outlet": "TechCabal",
+          "title": "The Next Wave: Vodacom wants to build Kenya’s AI infrastructure. Who will pay for it?",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdTNuZnJVNXlrM0g0ZDF2M0ZCeG9WTHMyTWY4dWp5aE16aTUxWUJSV3NjLWpnQklyTDJZV3ZmSWNJd2cxc1RQNVZULUxiWlRGM2RQRl9vd0RzMTRRRnRGcUM0Q1J6dzY3WjdzWDBHQzVIOGxWWlBTcnllc0R6eEZnVlI5MkcyRlBhMmJlbGRhcDFESmFWdldmWEk1cTkxZHd0bEhGV25DaGw1VWc0UXM1d21oNlBQdw?oc=5",
+          "published": "2026-11-29"
         }
       ],
       "status": "awaiting",
       "guard": {
-        "errors": [],
+        "errors": [
+          "no `where`: say where (county, town or national)",
+          "weak: editor scored 4.2/10. Remove textbook definitions like 'A data centre is a building full of computers' and base the post on an active Kenyan news topic from the list."
+        ],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
           "caption has no send/share/save call: sends and saves drive reach"
         ]
       },
       "critic": {
-        "hook": 7,
-        "send": 7,
-        "clarity": 8,
-        "fresh": 8,
-        "voice": 8,
-        "craft": 7,
-        "picture": 7,
-        "hold": 7,
-        "demand": 8,
-        "action": 7,
-        "fair": 9,
-        "impact": 8,
-        "human": 8,
-        "avg": 7.6,
-        "note": "Simplify the tech explanation to hook younger readers faster."
+        "hook": 5,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 6,
+        "voice": 5,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 3,
+        "action": 2,
+        "fair": 6,
+        "impact": 4,
+        "human": 3,
+        "avg": 4.2,
+        "note": "Remove textbook definitions like 'A data centre is a building full of computers' and base the post on an active Kenyan news topic from the list."
       },
-      "drafted_at": "2026-11-29T17:20:07.914724+03:00",
-      "photo_source": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-jera-aims-to-build-data-centers-for-anthropic-other-ai-players-near-power-plants",
-      "reel": true,
-      "event_query": "Japan JERA build data centers Anthropic AI players",
-      "version": 0,
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d1-sauti-r3-photo.jpg",
-      "photo_credit": "Photo: Nikkei Asia",
-      "photo_kind": "posted",
-      "photo_outlet": "Nikkei Asia",
+      "trend": "#MatiangiTrackRecord",
+      "drafted_at": "2026-11-30T16:51:39.181640+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d1-sauti-r4-photo.jpg",
+      "photo_credit": "Photo: unknown / Rawpixel, CC0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://www.rawpixel.com/image/5906639/photo-image-light-desktop-wallpapers-public-domain",
       "shot_info": [
         {
-          "credit": "Photo: Nikkei Asia",
-          "title": "Japan's JERA aims to build data centers for Anthropic, other AI players near power plants"
+          "credit": "Photo: unknown / Rawpixel, CC0",
+          "title": ""
         }
       ],
-      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "tg_msg": 2144,
-      "photo_checked": "2026-11-29T20:01:58.901604+03:00",
-      "photo_fit": "2026-11-29T20:01:58.901616+03:00",
-      "fresh_checked": "2026-11-30T13:26:59.245925+03:00"
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2211
     },
     {
       "id": "2026-w49-d3-sauti",
@@ -1964,13 +1967,118 @@
       "reel": true,
       "tg_msg": 2203,
       "closed_why": "2026-w49-hot-1130a-r2 went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1130b1642",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Hospitals",
+      "line": "A clinical officer was *charged* in court for using a forged certificate to secure a job.",
+      "fact": "The suspect was arraigned in court over allegations of using fake academic papers to get hired.",
+      "source": "Kenyans.co.ke, 2026-11-30",
+      "photo_query": "Kenyan court building Nairobi",
+      "message": "A clinical officer was charged for securing a hospital job using a forged certificate.",
+      "action": "Report suspicious medical qualifications to the Clinical Officers Council",
+      "who": "The Directorate of Criminal Investigations",
+      "where": "Nairobi",
+      "when": "30 November 2026",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Fake certificates put patients at risk in public hospitals.",
+      "caption": "A clinical officer was charged in Nairobi for using a forged certificate. Fake papers put lives at risk in our wards. Tell us below: how many more fake papers are in our hospitals?\n\n#MatiangiTrackRecord #KenyaOnRecord",
+      "beats": [
+        "A clinical officer appeared in a Nairobi court on 30 November.",
+        "The suspect used fake academic papers to secure a hospital job.",
+        "Patient safety depends on genuine medical qualifications.",
+        "Tell us below: how many more fake certificates are in our hospitals?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-11-30T17:02:00+03:00",
+      "hot": true,
+      "avoid": [
+        "Miscellaneous revenue jumped 161 percent to reach Sh272.7 billion.",
+        "MP Salasya says poor Kenyans still struggle to access care under SHA.",
+        "Mumias Sugar farmers earn Sh484 million in bonuses after production increased.",
+        "New HIV infections in Kenya fell 37% in three years toward the 2030 elimination goal."
+      ],
+      "breaking": {
+        "title": "Clinical Officer Charged for Using Forged Certificate to Secure Job",
+        "outlets": [
+          "Kenyans.co.ke",
+          "The Star, Kenya",
+          "Tuko News"
+        ]
+      },
+      "source_links": [
+        {
+          "outlet": "Tuko News",
+          "title": "Earned huge salary: Clinical officer charged over alleged forged certificate",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc3hfR1AwcTVsY3NBZGtIT090a0ljOTdOc3p4WWZxY0NMUjFRVU1IX0lOZFdKcUtuSWp3S2lYeDF4UWMxazJOc3VVcEtvSXNIUFZDaEFVU0pGa2JRc2dzMm5EYl9fMlpBUG9QVi1rWHdIX01HbzFiSEg2UXdXOXRUeGM4eWpDdF9FZGVqU3RYRmowYlU2NHFsLWhfd1JnSlpQZENjVUlZMHZ1TDBjbkkzY2V4dFZKcXdLZXg1ZkVIZnVENDNN?oc=5",
+          "published": "2026-11-30"
+        },
+        {
+          "outlet": "The Star, Kenya",
+          "title": "Clinical officer arraigned over alleged use of forged certificate to secure hospital job",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcVV6bmpzekE0MGpFWGwwWnlraFYwMl9GaU91T0Q4c1pKZlZKZGc3WUZJRGg1NmthUldjajl6X285cFZwak5NMG1lS1ZoR0MzTXFHWnVaRDRXa21IeW8wRWl3bmR3ZmcwN3VmYTUwZVJhNkZ4NzR0dGZqbTNNSjY5V1ZxdEd2aXk4SGRUMTdtZTdFT1hwYngwTldGX194V2czQU5VeXBwZlRVSkN1azQtYVplekIxU3UzYUZFTERDOTZnT2lT?oc=5",
+          "published": "2026-11-30"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Clinical Officer Charged for Using Forged Certificate to Secure Job",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOHRod05RNTN0WlFRUzF2VjlOMTR4U3k4VWRRSnpINFBhbjZ5cG93OUVGNEs4NmRCYVkybWNoa1ZJWWd5X3RTbUVqNmlQcjFTZWZ3R1JwZ1NYamVtZnQ4MkVkX0l2Q3RCSll2NDhWaC1DVW84MjZYVDJMREVkcC1Sd0t6UkZBTXUyeEE0UHl6RFN0b1NXNS1BTlQxODlmekhOXzVlWWJQTVJrUEdxXzNiT25FVmt6MlZW?oc=5",
+          "published": "2026-11-30"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.8/10. Use a story from the active news list (1-10) instead of an unranked item."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 4,
+        "voice": 5,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 4,
+        "action": 5,
+        "fair": 5,
+        "impact": 5,
+        "human": 4,
+        "avg": 4.8,
+        "note": "Use a story from the active news list (1-10) instead of an unranked item."
+      },
+      "trend": "#MatiangiTrackRecord",
+      "drafted_at": "2026-11-30T16:49:40.189061+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1130b1642-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129799-clinical-officer-charged-over-alleged-forged-certificate-used-secure-kutrrh-job",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Clinical Officer Charged for Using Forged Certificate to Secure Job"
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2212,
+      "auto": true,
+      "decided_at": "2026-11-30T16:55:16.452085+03:00",
+      "auto_why": "best of 1 version(s): editor 4.8/10, every other check passed"
     }
   ],
   "scripts": {
-    "radio": "Sasa, wananchi. Hapa ndipo tunapoweka rekodi sawa. Leo tunazungumzia soka yetu na maandalizi ya AFCON ya 2027. Habari kutoka mpira wa miguu ni kwamba shirikisho letu la FKF liko mbioni kumtimua kocha Benni McCarthy huku maandalizi ya michuano ya AFCON ya 2027 yakianza kwa kishindo. Swali la kujiuliza ni hili: Je, kubadilisha makocha kila wakati ndio suluhisho la soka letu, au ni dalili tu ya ukosefu wa mpango thabiti? Mamilioni ya pesa za umma yanaelekezwa kwenye maandalizi haya. Kama walipa kodi, tunastahili uwazi kutoka kwa viongozi wa FKF kuhusu mikataba hii na sababu za kufanya maamuzi haya ya ghafla. Soka sio tu mchezo, ni fahari ya nchi yetu. Tunataka kuona matokeo uwanjani, sio siasa za ofisini. Weka rekodi yako sawa.\n\n[Swahili Summary]\nFKF inapania kumtoa kocha Benni McCarthy ili kujiandaa na AFCON 2027. Wananchi wanataka uwazi kuhusu matumizi ya pesa za umma na mwelekeo wa soka letu.",
-    "voice_note": "Sasa mabingwa. Hapa Kenya on Record. Habari kuu wiki hii ni kwamba FKF inasemekana iko mbioni kumreplace kocha Benni McCarthy wakati maandalizi ya AFCON ya 2027 yakianza kuchukua mkondo. Sasa, swali ni je: Hii ni hatua ya busara au ni dharura ingine ya kawaida ya viongozi wetu kushtuka dakika za mwisho? Mamilioni ya pesa za umma yanatumika kwenye huu mpango. Kama mashabiki na walipa kodi, tunahitaji kuona mpango thabiti, sio kubadilisha makocha kama nguo bila sababu za kueleweka. Tukumbuke, uwazi ndio msingi wa maendeleo. Weka rekodi yako sawa.",
-    "sms": "FKF yabadili kocha Benni McCarthy kuelekea AFCON 2027. Mamilioni ya umma yanatumika; je, kuna mpango thabiti au ni usanii mtupu? Dai uwazi leo!",
-    "reels": "Wakati maandalizi ya AFCON 2027 yakianza, FKF sasa inatafuta njia ya kumbandua kocha Benni McCarthy. Mamilioni ya pesa za umma yanahusika, lakini ni lini tutakuwa na mpango wa maana badala ya kubadilisha makocha kila kukicha? Hii sio sawa. Tunataka matokeo na uwazi kwenye soka yetu. Fuatilia Kenya on Record uweke rekodi sawa."
+    "radio": "Habari za wiki, msikilizaji wa Kenya on Record. Hapa Nairobi, masikio yote yako kwa habari mpya: Vodacom inaleta miundombinu ya AI hapa Kenya. Hii sio tu teknolojia ya kawaida; ni uwekezaji mkubwa sana unaoweka nchi yetu kwenye ramani ya dunia ya kidijitali. Lakini wakati kampuni kubwa zinapiga hesabu za mamilioni, swali kuu ambalo kila mkenya anafaa kujiuliza ni hili: Nani analipa gharama, na nani anafaidika mwishoni?\n\nKumbuka, miundombinu hii inahitaji nguvu kubwa ya umeme, ardhi, na data yetu ya kibinafsi. Je, ni sisi wananchi wa kawaida tutakaobeba mzigo wa bili za umeme na ukosefu wa uwazi, wakati faida inaenda nje ya nchi? Teknolojia ni nzuri, lakini uwajibikaji ndio msingi. Serikali na kampuni lazima ziwe wazi kuhusu mikataba hii.\n\nSimama kidete, uliza maswali, na usikubali kuachwa nyuma kwenye maamuzi yanayoathiri maisha yako.\n\n***\n\n*Muhtasari wa Kiswahili:* Vodacom inapanga kuleta miundombinu ya AI nchini Kenya. Wakati huu teknolojia inapanuka, ni muhimu wananchi kuhoji nani analipa gharama halisi na nani anayenufaika zaidi na rasilimali zetu.",
+    "voice_note": "Wadau, mambo vipi? Hapa Kenya on Record tunaangazia mpango wa Vodacom kuleta AI nchini. Sasa, teknolojia ni nzuri na inaleta ajira, lakini swali ni moja tu: nani analipia hii miundombinu na faida inaenda wapi? Data yetu na umeme wetu vitatumika, kwa hivyo ni lazima tuhoji uwazi kabla mambo hayajachemka. Sikiliza kwa makini, usiwe mtazamaji tu!",
+    "sms": "Kenya on Record: Vodacom inaleta AI nchini. Huku teknolojia ikija, hoji: Nani analipia gharama na nani anafaidika na data yetu? Simamia haki yako!",
+    "reels": "Makampuni makubwa yanapanga kuleta AI hapa Kenya. Lakini wakati kelele za teknolojia zikipigwa, swali linabaki: Nani analipa gharama za umeme na data, na nani anafaidika? Hii sio ya kuachwa. Fuatilia Kenya on Record ujue ukweli wote."
   },
   "spend_usd": 0.0
 }
