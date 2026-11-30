@@ -978,7 +978,7 @@
           "link": "https://peopledaily.digital/inside-politics/salasya-raises-3-concerns-over-sha-says-poor-kenyans-still-struggle-to-access-healthcare"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": [
@@ -1021,7 +1021,14 @@
       "auto": true,
       "decided_at": "2026-11-30T08:52:01.265626+03:00",
       "photo_checked": "2026-11-30T09:22:11.551315+03:00",
-      "photo_fit": "2026-11-30T09:22:11.551329+03:00"
+      "photo_fit": "2026-11-30T09:22:11.551329+03:00",
+      "published_at": "2026-11-30T09:48:14.961110+03:00",
+      "ig_id": "18133639846913146",
+      "fb_id": "29196017050063239",
+      "story_id": "18149827192600099",
+      "fb_story_id": "1408476981117255",
+      "yt_id": "0yPsbS2wfXQ",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
