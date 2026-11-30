@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-30T17:17:24.639788+00:00",
+  "fetched": "2026-11-30T17:26:48.611786+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -47,9 +47,36 @@
     },
     {
       "geo": "KE",
+      "title": "wilson airport",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "JKIA, Wilson airports to close temporarily ahead of Jamhuri Day celebrations",
+          "url": "https://citizen.digital/article/jkia-wilson-airports-to-close-temporarily-ahead-of-jamhuri-day-celebrations-n394812",
+          "source": "Citizen Digital"
+        },
+        {
+          "title": "KQ announces Nairobi airspace closures ahead of Jamhuri Day",
+          "url": "https://nation.africa/kenya/news/kq-announces-nairobi-airspace-closures-ahead-of-jamhuri-day-5686420",
+          "source": "Daily Nation"
+        },
+        {
+          "title": "KCAA Issues New Advisory Ahead of Temporary Closure of 2 Airports",
+          "url": "https://www.kenyans.co.ke/news/129797-kcaa-announces-flight-restrictions-jkia-wilson-ahead-jamhuri-day",
+          "source": "Kenyans.co.ke"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
       "title": "kplc",
       "traffic": "200+",
       "news": [
+        {
+          "title": "KPLC explains how to retrieve your token after accidentally deleting the SMS",
+          "url": "https://peopledaily.digital/news/kplc-explains-how-to-retrieve-your-token-after-accidentally-deleting-the-sms",
+          "source": "People Daily"
+        },
         {
           "title": "Watu wajipange: Kenya Power announces outages in 11 counties on December 1",
           "url": "https://www.tuko.co.ke/kenya/648282-kenya-power-lists-nairobi-10-counties-face-electricity-cuts-tuesday-december-1/",
@@ -59,11 +86,6 @@
           "title": "Tuesday Blackout: Kenya Power lists areas to face 10-hour power outages in 5 counties",
           "url": "https://chagua.co.ke/news/tuesday-blackout-kenya-power-lists-areas-to-face-10-hour-power-outages-in-5-counties/",
           "source": "chagua.co.ke"
-        },
-        {
-          "title": "KPLC Announces Power Shutdowns in 11 Counties on Tuesday",
-          "url": "https://nairobileo.co.ke/news/article/31774/kplc-announces-power-shutdowns-in-11-counties-on-tuesday",
-          "source": "Nairobi Leo"
         }
       ]
     },
@@ -96,19 +118,19 @@
       "traffic": "200+",
       "news": [
         {
-          "title": "Xabi Alonso sees only one way to fix Chelsea, ‘to work and try again’",
-          "url": "https://weaintgotnohistory.sbnation.com/premier-league/174446/xabi-alonso-sees-only-one-way-to-fix-chelsea-to-work-and-try-again",
-          "source": "We Ain't Got No History"
+          "title": "The 4 players who need to step up most for Chelsea now the time has got rough",
+          "url": "https://www.livescore.com/en/news/football/premier-league/the-4-players-who-need-to-step-up-most-for-chelsea-now-the-time-has-got-rough-the-pride-of-london/",
+          "source": "LiveScore"
         },
         {
-          "title": "'Fragile' and 'miles off it' - Alonso's Chelsea honeymoon is over",
-          "url": "https://www.bbc.com/sport/football/articles/cwe8944d004yo",
-          "source": "BBC"
+          "title": "(Video): “Atrocious” Chelsea unable to win without this perfect setup claims pundit",
+          "url": "https://onefootball.com/en/news/video-atrocious-chelsea-unable-to-win-without-this-perfect-setup-claims-pundit-43827847",
+          "source": "OneFootball"
         },
         {
-          "title": "Match report: Chelsea 1-4 Leeds | News | Official Site",
-          "url": "https://www.chelseafc.com/en/news/article/match-report-chelsea-1-4-leeds",
-          "source": "Chelsea Football Club"
+          "title": "Paul Merson gives damning verdict on Cole Palmer and Morgan Rogers after Leeds defeat (and he's right)",
+          "url": "https://theprideoflondon.com/paul-merson-gives-damning-verdict-on-cole-palmer-and-morgan-rogers-after-leeds-defeat",
+          "source": "The Pride of London"
         }
       ]
     },
@@ -182,10 +204,6 @@
   "dropped": [
     {
       "title": "cagliari vs milan",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "lecce vs atalanta",
       "why": "unsafe: 'Betting'"
     }
   ],
