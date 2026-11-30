@@ -1552,7 +1552,7 @@
           "published": "2026-11-30"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 4.5/10. Replace the generic 'greatest athlete' closing question with a specific detail about Sawe's race or record time."
@@ -1591,7 +1591,8 @@
       ],
       "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2197
+      "tg_msg": 2197,
+      "closed_why": "2026-w49-hot-1130a-r2 went out for this slot"
     },
     {
       "id": "2026-w49-hot-1130a-r2",
@@ -1647,7 +1648,7 @@
           "link": "https://www.bbc.com/sport/athletics/articles/cje39x7y57n2o"
         }
       ],
-      "status": "awaiting",
+      "status": "approved",
       "guard": {
         "errors": [
           "weak: editor scored 6.3/10. Remove the generic hashtag and replace the weak closing question with a specific detail about his time or race location."
@@ -1688,7 +1689,10 @@
       ],
       "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2198
+      "tg_msg": 2198,
+      "auto": true,
+      "decided_at": "2026-11-30T15:03:07.618889+03:00",
+      "auto_why": "best of 5 version(s): editor 6.3/10, every other check passed"
     },
     {
       "id": "2026-w49-hot-1130a-r3",
@@ -1737,7 +1741,7 @@
           "link": "https://www.tv47.digital/first-ever-male-world-boxing-title-fight-set-for-kenya-as-javan-buyu-faces-pakistani-opponent-169352/"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 4.7/10. This post relies on an out-of-date or fictional future date (November 2026) and contains machine-like phrasing."
@@ -1784,18 +1788,32 @@
       ],
       "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2199
+      "tg_msg": 2199,
+      "closed_why": "2026-w49-hot-1130a-r2 went out for this slot"
     },
     {
       "id": "2026-w49-hot-1130a-r4",
       "template": "sauti",
       "lane": "everyone",
+      "kicker": "Football fans",
+      "line": "FKF has moved to *sack* head coach Benni McCarthy ahead of the 2027 AFCON.",
+      "fact": "FKF initiated contract termination proceedings ahead of Kenya hosting AFCON 2027.",
+      "source": "https://www.capitalfm.co.ke",
+      "message": "FKF has moved to replace head coach Benni McCarthy as preparations for AFCON 2027 begin.",
+      "action": "Tag your preferred coach for Harambee Stars in the comments below.",
+      "photo_query": "football stadium pitch Kenya",
+      "trend": "benni mccarthy",
+      "beats": [
+        "FKF has moved to *sack* coach Benni McCarthy ahead of AFCON 2027.",
+        "Kenya will host the tournament alongside *Uganda* and Tanzania.",
+        "The federation is seeking a new technical team for *Harambee Stars*.",
+        "Who should replace him as coach for *AFCON 2027*?"
+      ],
+      "caption": "FKF has moved to terminate head coach Benni McCarthy's contract ahead of AFCON 2027. Kenya will co-host the tournament alongside Uganda and Tanzania. Who should replace him as coach for AFCON 2027?\n\n#HarambeeStars #AFCON2027 #KenyaOnRecord",
       "bg": "usiku",
       "publish_at": "2026-11-30T15:30:00+03:00",
       "hot": true,
       "beat": "sport",
-      "version": 3,
-      "status": "planned",
       "avoid": [
         "Miscellaneous revenue jumped 161 percent to reach Sh272.7 billion.",
         "MP Salasya says poor Kenyans still struggle to access care under SHA.",
@@ -1805,14 +1823,146 @@
         "Sabastian Sawe won World Athletics' Moment of the Year for his sub-two-hour marathon.",
         "Kenyan boxer Javan Buyu won the world lightweight title in Nairobi."
       ],
-      "fix": "failed a guard rule"
+      "version": 3,
+      "fix": "failed a guard rule",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Changes national football team management and tournament readiness.",
+      "who": "FKF President",
+      "where": "Nairobi",
+      "when": "30 Nov 2026",
+      "status": "replaced",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 7,
+        "send": 8,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 7,
+        "craft": 8,
+        "picture": 8,
+        "hold": 8,
+        "demand": 8,
+        "action": 8,
+        "fair": 7,
+        "impact": 7,
+        "human": 7,
+        "avg": 7.5,
+        "note": "Ensure the demand score evaluates sport posts based on whether fans are actively discussing the topic on the ground."
+      },
+      "drafted_at": "2026-11-30T14:53:33.713675+03:00",
+      "replaced_by": "2026-w49-hot-1130a-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1130a-r4-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129062-petition-filed-block-govt-funding-bayern-munich-ajax-match-raila-odinga-stadium",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Bayern vs Ajax Match in Kenya Hits First Roadblock as Petitioners Move to Court"
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2202,
+      "closed_why": "2026-w49-hot-1130a-r2 went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1130a-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Football fans",
+      "line": "FKF moves to sack Benni *McCarthy* ahead of AFCON 2027.",
+      "fact": "Football Kenya Federation initiates leadership changes for the national team.",
+      "source": "https://www.standardmedia.co.ke/sports/football",
+      "trend": "benni mccarthy",
+      "photo_query": "football stadium Nairobi Kenya",
+      "message": "FKF moves to replace coach Benni McCarthy as 2027 AFCON preparations begin.",
+      "action": "Check the FKF official site for updates on the new coach appointment",
+      "beats": [
+        "FKF moves to replace head coach Benni *McCarthy* ahead of AFCON 2027.",
+        "Preparations for the continental tournament are now in *full* swing.",
+        "Fans demand a team that can compete at the *highest* level.",
+        "Tell us below: who should take over as the new *coach*?"
+      ],
+      "caption": "FKF moves to replace head coach Benni McCarthy as preparations for AFCON 2027 begin. Fans demand a team that delivers on the pitch.\n\nTell us below: who should take over as the new coach?\n\n#FKF #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-11-30T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Changes how the national team prepares for the 2027 Africa Cup of Nations tournament.",
+      "who": "FKF President",
+      "where": "Nairobi",
+      "when": "30 Nov 2026",
+      "avoid": [
+        "Miscellaneous revenue jumped 161 percent to reach Sh272.7 billion.",
+        "MP Salasya says poor Kenyans still struggle to access care under SHA.",
+        "Mumias Sugar farmers earn Sh484 million in bonuses after production increased.",
+        "New HIV infections in Kenya fell 37% in three years toward the 2030 elimination goal.",
+        "Sabastian Sawe won World Athletics' Moment of the Year for his sub-two-hour marathon.",
+        "Sabastian Sawe won World Athletics' Moment of the Year for his sub-two-hour marathon.",
+        "Kenyan boxer Javan Buyu won the world lightweight title in Nairobi.",
+        "FKF has moved to replace head coach Benni McCarthy as preparations for AFCON 2027 begin."
+      ],
+      "version": 4,
+      "fix": "a news post with no collected report behind it",
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "source link does not open (https://www.standardmedia.co.ke/sports/football): use a real page or a headline id",
+          "weak: editor scored 4.3/10. Replace the generic web link call-to-action with a real football debate about local tactical experience."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 4,
+        "voice": 5,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 3,
+        "action": 3,
+        "fair": 7,
+        "impact": 4,
+        "human": 4,
+        "avg": 4.3,
+        "note": "Replace the generic web link call-to-action with a real football debate about local tactical experience."
+      },
+      "drafted_at": "2026-11-30T14:55:17.778302+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1130a-r5-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129062-petition-filed-block-govt-funding-bayern-munich-ajax-match-raila-odinga-stadium",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Bayern vs Ajax Match in Kenya Hits First Roadblock as Petitioners Move to Court"
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2203,
+      "closed_why": "2026-w49-hot-1130a-r2 went out for this slot"
     }
   ],
   "scripts": {
-    "radio": "Sasa, wasikilizaji wangu wa Kenya on Record. Leo tunapiga msasa habari kubwa kutoka kwa mwanasubra wetu, Javan Buyu. Wiki hii, ulingo wa kimataifa ulishuhudia bendera yetu ya Kenya ikipepea juu baada ya Javan Buyu kutawazwa bingwa mpya wa dunia wa uzani wa lightweight. Hii sio tu ushindi wa medali; ni ushahidi kwamba jitihada, nidhamu na kujituma zinalipa, hata pale ambapo mazingira ya mazoezi yanakuwa magumu.\n\nBuyu alipambana na upinzani mkali, akasimama imara raundi baada ya raundi, na kuonyesha dunia kuwa wanamichezo wetu wana uwezo mkubwa wa kufanya mambo makubwa. Lakini ndugu zangu, mafanikio haya yanatukumbusha pia jukumu letu kama jamii. Je, serikali na wizara husika zinatoa usaidizi wa kutosha kwa vijana wetu wanaoinukia kwenye michezo? Hatuwezi kutegemea vipaji vyao pekee bila kuweka miundombinu bora na ufadhili wa maana.\n\nTunapongeza Javan Buyu kwa kuleta heshima nchini. Tunawataka viongozi wetu kuwekeza kwa dhati ili tuweze kutoa mabingwa wengi zaidi kesho.\n\n[Kiswahili Summary]\nLeo kwenye Kenya on Record, tunamsifu bondia Javan Buyu kwa kutwaa ubingwa wa dunia wa lightweight. Ushindi wake ni fahari kwa taifa, lakini pia ni ukumbusho kwa serikali kuwekeza zaidi katika miundombinu ya michezo ili kusaidia vipaji vya vijana wetu.",
-    "voice_note": "Mazee, mko vipi? Hapa ni Kenya on Record na habari za kutia moyo wiki hii. Bonge la ushindi limetufikia kutoka ulingoni ambapo mwanasubra wetu mahiri, Javan Buyu, amejinyakulia taji la dunia la uzani wa lightweight baada ya pambano kali sana! Javan alisimama imara na kuonyesha uthabiti wa hali ya juu, akileta heshima kubwa hapa nyumbani Kenya. Lakini sasa, swali ni moja: wakati vijana wetu wanatuletea sifa hizi kimataifa, je, viongozi wetu wanawapa sapoti inayofaa? Tunahitaji kuona uwekezaji wa maana kwa michezo ili vipaji visipotelee hewani. Hongera sana Javan Buyu kwa kupepea bendera yetu juu!",
-    "sms": "Usiibiwe na ahadi za uongo! Kama Javan Buyu alivyoshinda taji la dunia kwa jasho na nidhamu,simamia haki zako kazini na kwa jamii. Usikubali rushwa.",
-    "reels": "Ulimwengu ulishuhudia historia! Mwanasubra wetu Javan Buyu amevunja rekodi na kutawazwa bingwa mpya wa dunia wa lightweight baada ya kuonyesha ujasiri usio kifani ulingoni. Huyu ndiye Kenya halisi—mwenye nguvu, asiyekata tamaa, na anayewajibika kufika kileleni. Lakini swali linabaki: wakati mabingwa wetu wanatoa jasho kupepea bendera, je, serikali inatimiza wajibu wake kuwapa mazingira bora ya mafunzo? Pongezi tele Javan Buyu kwa kuonyesha dunia kuwa Mkenya hajawahi kushindwa kirahisi. Kenya on Record, tunasimama na ukweli!"
+    "radio": "Sasa, wananchi. Hapa ndipo tunapoweka rekodi sawa. Leo tunazungumzia soka yetu na maandalizi ya AFCON ya 2027. Habari kutoka mpira wa miguu ni kwamba shirikisho letu la FKF liko mbioni kumtimua kocha Benni McCarthy huku maandalizi ya michuano ya AFCON ya 2027 yakianza kwa kishindo. Swali la kujiuliza ni hili: Je, kubadilisha makocha kila wakati ndio suluhisho la soka letu, au ni dalili tu ya ukosefu wa mpango thabiti? Mamilioni ya pesa za umma yanaelekezwa kwenye maandalizi haya. Kama walipa kodi, tunastahili uwazi kutoka kwa viongozi wa FKF kuhusu mikataba hii na sababu za kufanya maamuzi haya ya ghafla. Soka sio tu mchezo, ni fahari ya nchi yetu. Tunataka kuona matokeo uwanjani, sio siasa za ofisini. Weka rekodi yako sawa.\n\n[Swahili Summary]\nFKF inapania kumtoa kocha Benni McCarthy ili kujiandaa na AFCON 2027. Wananchi wanataka uwazi kuhusu matumizi ya pesa za umma na mwelekeo wa soka letu.",
+    "voice_note": "Sasa mabingwa. Hapa Kenya on Record. Habari kuu wiki hii ni kwamba FKF inasemekana iko mbioni kumreplace kocha Benni McCarthy wakati maandalizi ya AFCON ya 2027 yakianza kuchukua mkondo. Sasa, swali ni je: Hii ni hatua ya busara au ni dharura ingine ya kawaida ya viongozi wetu kushtuka dakika za mwisho? Mamilioni ya pesa za umma yanatumika kwenye huu mpango. Kama mashabiki na walipa kodi, tunahitaji kuona mpango thabiti, sio kubadilisha makocha kama nguo bila sababu za kueleweka. Tukumbuke, uwazi ndio msingi wa maendeleo. Weka rekodi yako sawa.",
+    "sms": "FKF yabadili kocha Benni McCarthy kuelekea AFCON 2027. Mamilioni ya umma yanatumika; je, kuna mpango thabiti au ni usanii mtupu? Dai uwazi leo!",
+    "reels": "Wakati maandalizi ya AFCON 2027 yakianza, FKF sasa inatafuta njia ya kumbandua kocha Benni McCarthy. Mamilioni ya pesa za umma yanahusika, lakini ni lini tutakuwa na mpango wa maana badala ya kubadilisha makocha kila kukicha? Hii sio sawa. Tunataka matokeo na uwazi kwenye soka yetu. Fuatilia Kenya on Record uweke rekodi sawa."
   },
   "spend_usd": 0.0
 }
