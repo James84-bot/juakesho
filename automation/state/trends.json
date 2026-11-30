@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-30T05:28:06.548480+00:00",
+  "fetched": "2026-11-30T05:54:42.811179+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -18,7 +18,7 @@
         },
         {
           "title": "Bundesliga - Borussia Dortmund v Bayer Leverkusen",
-          "url": "https://www.reutersconnect.com/item/bundesliga-borussia-dortmund-v-bayer-leverkusen/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlQxSEVIWDQ",
+          "url": "https://www.reutersconnect.com/item/bundesliga-borussia-dortmund-v-bayer-leverkusen/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlQxTDJWMTg",
           "source": "Reuters Connect"
         }
       ]
@@ -26,7 +26,7 @@
     {
       "geo": "KE",
       "title": "the waterfront karen",
-      "traffic": "500+",
+      "traffic": "1000+",
       "news": [
         {
           "title": "TZ tycoon buys Sh7.5bn Waterfront Karen mall",
@@ -46,19 +46,19 @@
       "traffic": "200+",
       "news": [
         {
-          "title": "Brandin Podziemski Reveals Warriors Ran Play 'Completely Wrong' on Santos' Game-Winner vs. Clippers",
-          "url": "https://bleacherreport.com/articles/25539309-brandin-podziemski-reveals-warriors-ran-play-completely-wrong-santos-game-winner-vs-clippers",
-          "source": "Bleacher Report"
-        },
-        {
-          "title": "Yaxel Lendeborg has 26/8/6 line in win over Clips",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/yaxel-lendeborg-has-26-8-6-line-in-win-over-clips",
-          "source": "NBC Sports"
+          "title": "Warriors 105-103 Clippers (Nov 29, 2026) Game Recap",
+          "url": "https://www.espn.com/nba/recap?gameId=401910059",
+          "source": "ESPN"
         },
         {
           "title": "Fantastic Finish: Gui Santos prevents overtime in the Bay on the buzzer-beater",
           "url": "https://www.nba.com/watch/video/fantastic-finish-gui-santos-prevents-overtime-in-the-bay-on-the-buzzer-beater",
           "source": "NBA.com"
+        },
+        {
+          "title": "Yaxel Lendeborg has 26/8/6 line in win over Clips",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/yaxel-lendeborg-has-26-8-6-line-in-win-over-clips",
+          "source": "NBC Sports"
         }
       ]
     },
@@ -78,9 +78,9 @@
           "source": "Yahoo"
         },
         {
-          "title": "LAL 103, MEM 95: Luka Dončić Postgame Media Availability",
-          "url": "https://www.nba.com/watch/video/press-conference-by-luka-doncic-19?plsrc=nba&collection=luka-doncic",
-          "source": "NBA.com"
+          "title": "Luka Dončić records 38/7/6/1/2 line vs. Memphis",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/luka-doncic-records-38-7-6-1-2-line-vs-memphis",
+          "source": "NBC Sports"
         }
       ]
     },
@@ -95,36 +95,14 @@
           "source": "La Gazzetta dello Sport"
         },
         {
-          "title": "\"Siamo tutti responsabili\": Bremer ci mette la faccia ma non molla: \"La stagione è ancora lunga\"",
-          "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/11/29-152942773/siamo_tutti_responsabili_bremer_ci_mette_la_faccia_ma_non_molla_la_stagione_ancora_lunga",
-          "source": "Tuttosport"
+          "title": "Fabregas: \"Continuare a crescere senza mai perdere umiltà\"",
+          "url": "https://sport.sky.it/calcio/serie-a/video/2026/11/30/fabregas-como-juventus-intervista-1144099",
+          "source": "Sky Sport"
         },
         {
-          "title": "Fabregas: «Non riesco a divertirmi, ho sempre l’ansia di vincere»",
-          "url": "https://www.espansionetv.it/2026/11/30/fabregas-non-riesco-a-divertirmi-ho-sempre-lansia-di-vincere/",
-          "source": "Espansione TV"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "mikel arteta",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "Mikel Arteta suspended for Arsenal’s next match after breaking Premier League rule",
-          "url": "https://www.independent.co.uk/sport/football/mikel-arteta-suspension-booking-arsenal-brentford-premier-league-b3093501.html",
-          "source": "The Independent"
-        },
-        {
-          "title": "How many Arsenal games Arteta is suspended for after third yellow card",
-          "url": "https://www.standard.co.uk/sport/football/mikel-arteta-arsenal-fc-suspension-b1306910.html",
-          "source": "London Evening Standard"
-        },
-        {
-          "title": "Why Mikel Arteta will miss Brentford vs. Arsenal after Man City incident",
-          "url": "https://www.sportsmole.co.uk/football/arsenal/news/why-arteta-will-miss-brentford-vs-arsenal-after-man-city-incident_610141.html",
-          "source": "Sports Mole"
+          "title": "Bremer dopo il ko di Sinigaglia: «L'espulsione ci ha condizionato, ma le colpe sono di tutti»",
+          "url": "https://m.dongqiudi.com/it/news/289542",
+          "source": "懂球帝"
         }
       ]
     },
@@ -174,6 +152,10 @@
     }
   ],
   "dropped": [
+    {
+      "title": "pastor",
+      "why": "unsafe: 'death'"
+    },
     {
       "title": "fc porto vs sporting cp standings",
       "why": "unsafe: 'war'"
