@@ -1063,7 +1063,7 @@
         "Miscellaneous revenue jumped 161 percent to reach Sh272.7 billion.",
         "MP Salasya says poor Kenyans still struggle to access care under SHA."
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [],
         "warnings": [
@@ -1107,7 +1107,8 @@
       },
       "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2183
+      "tg_msg": 2183,
+      "closed_why": "2026-w49-hot-1130-r5 went out for this slot"
     },
     {
       "id": "2026-w49-hot-1130-r2",
@@ -1153,7 +1154,7 @@
         }
       ],
       "quotes": [],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "shouting reads as clickbait: words in capitals (AIDS, DFID, HIV, SAHN) (let the numbers carry the urgency)"
@@ -1196,14 +1197,302 @@
       "broll_credit": "Footage: SAHN_VIT / Pixabay",
       "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2184
+      "tg_msg": 2184,
+      "replaced_by": "2026-w49-hot-1130-r3",
+      "closed_why": "2026-w49-hot-1130-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1130-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Athletics fans",
+      "line": "World Athletics named Sabastian Sawe's historic *sub-two-hour* marathon as the Moment of the Year.",
+      "fact": "Sawe became the first runner to win Moment of the Year for a sub-two-hour marathon.",
+      "source": "NTV Kenya, 2026-11-30, The Eastleigh Voice, 2026-11-30",
+      "photo_query": "marathon runner Kenya race track",
+      "message": "Sabastian Sawe won World Athletics' Moment of the Year award for running a marathon in under two hours.",
+      "action": "Support local athletics events and follow Kenyan runners as they break records.",
+      "who": "World Athletics",
+      "where": "Global",
+      "when": "30 Nov 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Kenyan athletes showcase world-class talent and inspire the next generation.",
+      "beats": [
+        "Sabastian Sawe won World Athletics' *Moment of the Year* award.",
+        "He finished a marathon in *under two hours* to set the record.",
+        "Kenyan runners continue to excel on the *global stage*.",
+        "Did you watch Sawe's *historic race* live?"
+      ],
+      "caption": "Sabastian Sawe won World Athletics' Moment of the Year for his historic sub-two-hour marathon. Kenyan runners continue to lead global athletics. Did you watch the race live? Tell us below.\n\n#SabastianSawe #KenyaAthletics #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-11-30T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Miscellaneous revenue jumped 161 percent to reach Sh272.7 billion.",
+        "MP Salasya says poor Kenyans still struggle to access care under SHA.",
+        "Mumias Sugar farmers earn Sh484 million in bonuses after production increased.",
+        "New HIV infections in Kenya fell 37% in three years toward the 2030 elimination goal."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "NTV Kenya",
+          "title": "Sabastian Sawe’s historic sub-two-hour marathon named World Athletics’ moment of the year",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcVVMdjhvOVNxa2hzb2Q0TzY0SFpjUzRGVnE1RnlPRnlqN1pHQWNZZG1USmwyUlltMHFyQUVuMWRFdER2amlVYW1NVXNYbnV3YjlZNmlablpDcjFyTk5yQkJrZFJwYmVoejZOXy0ySnFlU3NMdlZaTUEwYnNsblhpWkhvR3NobFptNk90YWwtU2gzN3ZnRFBEVkIzNEtkdlJ5d1FlUV9kMmxQY2tOcTJhWVkxVWpHV0U?oc=5",
+          "published": "2026-11-30"
+        },
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Kenya’s Sabastian Sawe wins World Athletics Moment of the Year for historic sub-two-hour marathon",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNDkzb1pFa19GMzRLUXlKbUwwa2NaX01wNldiWkhiZF9JWEh1N2JGTUVJUGRQSjlJWWdMOFJDN0JvYy1sVmJJMW5NbmFtRUtnS2NXRElJSFJtcndHN29oSVZId3ZGaXVMcHFuVHpFYzBIY240aWJSU2IzcUducGpZR0xhS043bnF3SHpBRmZncDd0ejBRZUNDZ2tDdXBja0FSOGZaTEIxaGZLcXVjU3FDTjJBRmx0bXlNa3IwTkZNUkw2TU93bDJScmY3ZEpRYnJQeGpjejVndWhidw?oc=5",
+          "published": "2026-11-30"
+        }
+      ],
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.0/10. Sport post is off this week's active demand list and the action beats use a weak plea rather than a specific community question."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 7,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 3,
+        "action": 2,
+        "fair": 6,
+        "impact": 4,
+        "human": 2,
+        "avg": 5.0,
+        "note": "Sport post is off this week's active demand list and the action beats use a weak plea rather than a specific community question."
+      },
+      "drafted_at": "2026-11-30T12:09:46.000388+03:00",
+      "replaced_by": "2026-w49-hot-1130-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1130-r3-photo.jpg",
+      "photo_credit": "Photo: NTV Kenya",
+      "photo_kind": "posted",
+      "photo_outlet": "NTV Kenya",
+      "photo_source": "https://ntvkenya.co.ke/news/sabastian-sawes-historic-sub-two-hour-marathon-named-world-athletics-moment-of-the-year/",
+      "shot_info": [
+        {
+          "credit": "Photo: NTV Kenya",
+          "title": "Sabastian Sawe’s historic sub-two-hour marathon named World Athletics’ moment of the year"
+        }
+      ],
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/videos/2026-w49-hot-1130-r3-broll.mp4",
+      "broll_credit": "Footage: aerofotografialincoln / Pixabay",
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2187,
+      "closed_why": "2026-w49-hot-1130-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1130-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Sports fans",
+      "line": "Kenyan boxer *Javan Buyu* held his nerve to win the world lightweight championship title.",
+      "fact": "Javan Buyu won the world lightweight title after holding his nerve in the final rounds.",
+      "source": "Daily Nation, 2026-11-30",
+      "photo_query": "boxing gloves Kenya",
+      "message": "Kenyan boxer Javan Buyu has won the world lightweight title.",
+      "action": "Follow local boxing events and support Kenyan athletes.",
+      "beats": [
+        "Buyu: “I’m going for history!”",
+        "Kenyan boxer *Javan Buyu* won the world lightweight title.",
+        "His victory puts Kenyan *boxing* back on the global stage.",
+        "Which Kenyan sport should get more support next?"
+      ],
+      "who": "Javan Buyu",
+      "where": "National",
+      "when": "30 Nov 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Kenyan athletes continue to prove their talent on the world stage.",
+      "caption": "Kenyan boxer Javan Buyu has won the world lightweight title after a tough championship fight. Our athletes continue to raise the flag high.\n\nWhich Kenyan sport should get more support next?\n\n#KenyaOnRecord #KenyanSports",
+      "bg": "usiku",
+      "publish_at": "2026-11-30T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Miscellaneous revenue jumped 161 percent to reach Sh272.7 billion.",
+        "MP Salasya says poor Kenyans still struggle to access care under SHA.",
+        "Mumias Sugar farmers earn Sh484 million in bonuses after production increased.",
+        "New HIV infections in Kenya fell 37% in three years toward the 2030 elimination goal.",
+        "Sabastian Sawe won World Athletics' Moment of the Year award for running a marathon in under two hours."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "How Kenyan boxer Javan Buyu held his nerve to clinch world lightweight title",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzZsbHY5TDdtNkJETEFtZ3lxQ0djYndueXgxcjlyazJCLTl2SUZ3WnprMW9GNVN2WjFVQmE5N1k1TEc5d3gtUnB0N2VfSTZMaUc2X3B3SjBBSGhMakhVNEVlaDJBVXMtcGp3RHpOVi03VHJ1WXJOeElhOEZzVnJzamRuaWJiTDk2WmJDZTEwV3RtWWp1Vmd3TDNUQUtWZDBIaG1FamlSaXhtNVVucFE?oc=5",
+          "published": "2026-11-30"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "This is the first male world boxing title to be held on Kenyan soil; I promise my fans that I will not let them down. I’m going for history!",
+          "speaker": "Buyu",
+          "context": "“This is the first male world boxing title to be held on Kenyan soil; I promise my fans that I will not let them down. I’m going for history!” Buyu said.",
+          "outlet": "TV47 Digital",
+          "link": "https://www.tv47.digital/first-ever-male-world-boxing-title-fight-set-for-kenya-as-javan-buyu-faces-pakistani-opponent-169352/"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.3/10. Fix the action beat to ask a direct, personal question and drop the generic hashtag filler."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 4,
+        "hold": 5,
+        "demand": 3,
+        "action": 2,
+        "fair": 6,
+        "impact": 4,
+        "human": 3,
+        "avg": 4.3,
+        "note": "Fix the action beat to ask a direct, personal question and drop the generic hashtag filler."
+      },
+      "drafted_at": "2026-11-30T12:16:05.466653+03:00",
+      "replaced_by": "2026-w49-hot-1130-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1130-r4-photo.jpg",
+      "photo_credit": "Photo: Republic of Kenya / Wikimedia Commons, CC0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Example_of_a_blank_Kenyan_Deed_Title.png",
+      "shot_info": [
+        {
+          "credit": "Photo: Republic of Kenya / Wikimedia Commons, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2188,
+      "closed_why": "2026-w49-hot-1130-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1130-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Business Owners",
+      "line": "BAT Kenya warns proposed tobacco *laws* could force factory closure",
+      "fact": "British American Tobacco warns that strict new tobacco regulations risk shutting down operations.",
+      "source": "Capital FM News, 2026-11-30",
+      "photo_query": "Nairobi industrial area factory Kenya",
+      "message": "BAT Kenya warns new tobacco laws risk closing local factories and jobs.",
+      "action": "Read the tobacco bill proposals on parliament.go.ke before public hearings.",
+      "beats": [
+        "BAT Kenya warns proposed tobacco *laws* could force factory closure.",
+        "The manufacturer says the new rules threaten local industrial jobs.",
+        "Factories support thousands of livelihoods across the country.",
+        "Tell us below: will this bill *protect* public health or kill jobs?"
+      ],
+      "caption": "BAT Kenya warns that proposed tobacco laws could force local factory closures. We need jobs and health, but what does the record show? Tell us below: will this bill protect public health or kill local jobs?\n\n#KenyaOnRecord",
+      "who": "Ministry of Health and Parliament",
+      "where": "Nairobi",
+      "when": "30 November 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Factory closures risk thousands of jobs and manufacturing revenue.",
+      "bg": "usiku",
+      "publish_at": "2026-11-30T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Miscellaneous revenue jumped 161 percent to reach Sh272.7 billion.",
+        "MP Salasya says poor Kenyans still struggle to access care under SHA.",
+        "Mumias Sugar farmers earn Sh484 million in bonuses after production increased.",
+        "New HIV infections in Kenya fell 37% in three years toward the 2030 elimination goal.",
+        "Sabastian Sawe won World Athletics' Moment of the Year award for running a marathon in under two hours.",
+        "Kenyan boxer Javan Buyu has won the world lightweight title."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "BAT Kenya warns proposed tobacco laws could force factory closure",
+          "link": "https://capitalfm.africa/bat-kenya-warns-proposed-tobacco-laws-could-force-factory-closure/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-11-30"
+        }
+      ],
+      "quotes": [],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.1/10. Ground this in the specific regulatory changes BAT is objecting to rather than a broad warning."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 7,
+        "hold": 6,
+        "demand": 4,
+        "action": 5,
+        "fair": 6,
+        "impact": 7,
+        "human": 6,
+        "avg": 6.1,
+        "note": "Ground this in the specific regulatory changes BAT is objecting to rather than a broad warning."
+      },
+      "drafted_at": "2026-11-30T12:18:09.647346+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1130-r5-photo.jpg",
+      "photo_credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:KES0100r.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2189,
+      "auto": true,
+      "decided_at": "2026-11-30T12:28:10.639630+03:00",
+      "auto_why": "best of 5 version(s): editor 6.1/10, every other check passed"
     }
   ],
   "scripts": {
-    "radio": "Jambo na karibu kwa Kenya on Record, sauti yako ya uwajibikaji. Today we have encouraging news from our public health sector. According to official reports, new HIV infections in Kenya dropped by 37 percent over the past three years. This brings us significantly closer to the global goal of eliminating HIV as a public health threat by 2030.\n\nThis decline is proof of what happens when community awareness, consistent distribution of preventive measures, and reliable access to antiretroviral therapy work together. It shows that public health programs deliver real results when properly managed.\n\nHowever, progress is not a reason to sit back. For Kenya to hit the 2030 target, national and county governments must protect health budgets, fix supply chain bottlenecks, and ensure local dispensaries never run out of testing kits or medication.\n\nKwa kifupi: Maambukizi mapya ya VVU nchini Kenya yameshuka kwa asilimia 37 katika kipindi cha miaka mitatu iliyopita, hatua kubwa kuelekea lengo la 2030. Ili kudumisha mafanikio haya, ni lazima serikali zetu za kaunti zihakikishe dawa na vifaa vya afya vinawafikia wananchi bila kukatizwa. Mimi ni host wako, tuendelee kulinda afya na haki zetu.",
-    "voice_note": "Hujambo, hapa ni Kenya on Record na update ya afya wiki hii. Data mpya inaonyesha kuwa maambukizi mapya ya HIV nchini Kenya yameshuka kwa 37% katika miaka mitatu iliyopita. Hii ni hatua kubwa kuelekea lengo la kutokomeza janga hili ifikapo mwaka 2030.\n\nMafanikio haya yanasukumwa na elimu kwa jamii na kupatikana kwa ARVs katika viwango vya nyanjani. Lakini accountability check ni hii: ili tusirudi nyuma, county governments lazima zihakikishe bajeti za afya hazikatwi na dawa hazikosekani mashinani. Progress is real, lakini lazima tuendelee kufuatilia jinsi rasilimali za afya zinavyotumika. Share voice note hii kwa group yako, na ukae na amani.",
-    "sms": "Usiibiwe Tip: HIV drop of 37% shows health programs work. Ensure your local county clinic maintains full stocks of essential medication and testing kits.",
-    "reels": "New HIV infections in Kenya have fallen by 37% in three years, steering us closer to the 2030 elimination goal. This drop proves that accessible healthcare and community awareness save lives. But to sustain this progress, county health budgets must remain fully funded and protected from leakages. Progress is real, but vigilance is key. Track the record with Kenya on Record."
+    "radio": "Sasa, welcome to Kenya on Record. I'm your host, and today tunaongelea issue ya tobacco industry yetu. British American Tobacco Kenya has sounded the alarm this week. Sasa, BAT is warning that the new tobacco control laws and proposed tax increases might just force them to close local manufacturing plants. And what does that mean? Job losses for thousands of Kenyans, from the farmers in the mashinani growing the leaf to the workers on the Nairobi factory floor. \n\nNow, as a country, tulia tuchambue. On one hand, public health is paramount. We must protect our youth and citizens from smoking-related diseases. But on the other hand, we have an economy struggling to create jobs, where manufacturing is already under pressure from high electricity costs and cheap imports. If a major taxpayer packs up and leaves, that is a massive blow to KRA revenue and livelihoods.\n\nThe real question is: Can we find a middle ground? Can we regulate public health strictly without killing the legal manufacturing sector and pushing consumers straight into the arms of unregulated, tax-evading contraband? Let's demand balanced policymaking that protects both our lungs and our jobs.\n\n[Kiswahili Summary]\nLeo kwenye Kenya on Record, tunatazama onyo kutoka kwa kampuni ya BAT Kenya kwamba sheria mpya za tumbaku na ushuru zinaweza kufunga viwanda vya hapa nchini na kupoteza ajira. Wakati kulinda afya ya umma ni muhimu, serikali lazima ipate usawa ili kulinda pia nafasi za kazi na mapato ya nchi bila kuua sekta ya utengenezaji.",
+    "voice_note": "Mazee, listen up. Habari mjini ni kwamba BAT Kenya wametoa onyo kali sana wiki hii. Wanasema hizi sheria mpya za tobacco na taxes zinazokuja ziko na uwezo wa kufunga kabisa viwanda vyao hapa Kenya. Think about the farmers, think about the factory workers—thousands of jobs ziko line. Sure, afya ya umma ni muhimu, lakini serikali ikipandisha ushuru ovyo ovyo, viwanda zinafunga na contraband inachukua nafasi. Tunataka sheria zinazofikiria afya bila kuua uchumi wetu. Share hii ujumbe na mwingine.",
+    "sms": "Usiibiwe na sera kipofu! BAT Kenya warns new tobacco laws risk closing local plants & jobs. Let's demand balanced policies protecting health & livelihoods.",
+    "reels": "[Visual: Factory machinery running, transitioning to serious workers, then a close-up of a proposed tax document]\n\nVoice-over (steady, engaging): \n'When a manufacturing giant warns it might shut down local operations, we all need to pay attention. BAT Kenya says new tobacco laws and steep taxes could close factories and kill thousands of jobs. True, public health is priority number one—but what happens when legal industries leave, and unregulated contraband takes over? We can’t afford to lose jobs and revenue at the same time. Kenya on Record: Let's demand smart policies that protect our people AND our economy. What do you think? Drop a comment below.'"
   },
   "spend_usd": 0.0
 }

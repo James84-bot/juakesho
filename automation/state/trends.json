@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-30T08:28:15.766168+00:00",
+  "fetched": "2026-11-30T09:00:35.420621+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -22,6 +22,29 @@
           "source": "Goal.com"
         }
       ]
+    },
+    {
+      "geo": "KE",
+      "title": "bribery",
+      "traffic": "500+",
+      "news": [
+        {
+          "title": "Two arrested for attempting to bribe KRA officer",
+          "url": "https://www.kbc.co.ke/two-arrested-for-attempting-to-bribe-kra-officer/",
+          "source": "KBC Digital"
+        },
+        {
+          "title": "EACC Arrests 2 After KRA Officer Refuses Ksh500,000 Bribe",
+          "url": "https://www.kenyans.co.ke/news/129774-eacc-arrests-2-suspects-over-attempt-conceal-kra-tax-query",
+          "source": "Kenyans.co.ke"
+        },
+        {
+          "title": "Corruption cases lined up in court this week.",
+          "url": "https://www.the-star.co.ke/news/2026-11-30-corruption-cases-lined-up-in-court-this-week",
+          "source": "The Star, Kenya"
+        }
+      ],
+      "civic": true
     },
     {
       "geo": "KE",
@@ -91,26 +114,25 @@
     },
     {
       "geo": "KE",
-      "title": "bribery",
+      "title": "kenya pipeline company",
       "traffic": "200+",
       "news": [
         {
-          "title": "Two arrested for attempting to bribe KRA officer",
-          "url": "https://www.kbc.co.ke/two-arrested-for-attempting-to-bribe-kra-officer/",
-          "source": "KBC Digital"
+          "title": "Kenya Pipeline puts 11-member board proposal before shareholders",
+          "url": "https://5050markets.com/ke/news/kenya-pipeline-proposed-board-directors",
+          "source": "5050 Markets"
         },
         {
-          "title": "EACC Arrests 2 After KRA Officer Refuses Ksh500,000 Bribe",
-          "url": "https://www.kenyans.co.ke/news/129774-eacc-arrests-2-suspects-over-attempt-conceal-kra-tax-query",
-          "source": "Kenyans.co.ke"
+          "title": "KPC unveils proposed board lineup ahead of AGM after major shareholding shift",
+          "url": "https://hapakenya.com/2026/11/29/kpc-unveils-proposed-board-lineup-ahead-of-agm-after-major-shareholding-shift/",
+          "source": "HapaKenya -"
         },
         {
-          "title": "Key corruption cases in courts this week",
-          "url": "https://www.the-star.co.ke/news/infographics/2026-11-23-key-corruption-cases-in-court-this-wee",
-          "source": "The Star, Kenya"
+          "title": "Dangote executive, ex-Safaricom HR chief, among 11 proposed for Kenya Pipeline board",
+          "url": "https://peopledaily.digital/business/dangote-executive-ex-safaricom-hr-chief-among-11-proposed-for-kenya-pipeline-board",
+          "source": "People Daily"
         }
-      ],
-      "civic": true
+      ]
     },
     {
       "geo": "KE",
@@ -136,23 +158,23 @@
     },
     {
       "geo": "KE",
-      "title": "kenya pipeline company",
+      "title": "mikel arteta arsenal touchline ban",
       "traffic": "100+",
       "news": [
         {
-          "title": "Kenya Pipeline puts 11-member board proposal before shareholders",
-          "url": "https://5050markets.com/ke/news/kenya-pipeline-proposed-board-directors",
-          "source": "5050 Markets"
+          "title": "Mikel Arteta suspended for Arsenal’s next match after breaking Premier League rule",
+          "url": "https://www.independent.co.uk/sport/football/mikel-arteta-suspension-booking-arsenal-brentford-premier-league-b3093501.html",
+          "source": "The Independent"
         },
         {
-          "title": "KPC unveils proposed board lineup ahead of AGM after major shareholding shift",
-          "url": "https://hapakenya.com/2026/11/29/kpc-unveils-proposed-board-lineup-ahead-of-agm-after-major-shareholding-shift/",
-          "source": "HapaKenya -"
+          "title": "How many Arsenal games Arteta is suspended for after third yellow card",
+          "url": "https://www.standard.co.uk/sport/football/mikel-arteta-arsenal-fc-suspension-b1306910.html",
+          "source": "London Evening Standard"
         },
         {
-          "title": "Dangote executive, ex-Safaricom HR chief, among 11 proposed for Kenya Pipeline board",
-          "url": "https://peopledaily.digital/business/dangote-executive-ex-safaricom-hr-chief-among-11-proposed-for-kenya-pipeline-board",
-          "source": "People Daily"
+          "title": "Arteta Banned From Touchline at Brentford After Yellow Card Against City",
+          "url": "https://aroundprague.cz/en/news/sport/arteta-banned-from-touchline-at-brentford-after-yellow-card-against-city",
+          "source": "Around Prague"
         }
       ]
     },
@@ -183,10 +205,6 @@
     {
       "title": "pastor",
       "why": "unsafe: 'death'"
-    },
-    {
-      "title": "fc porto vs sporting cp standings",
-      "why": "unsafe: 'war'"
     }
   ],
   "errors": {}
