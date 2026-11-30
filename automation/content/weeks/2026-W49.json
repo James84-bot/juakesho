@@ -286,30 +286,255 @@
     {
       "id": "2026-w49-d5-straight",
       "template": "straight",
-      "bg": "usiku",
       "lane": "campus",
+      "series": "Myth or Fact",
+      "message": "Africa Check found Ruto's state address had specific figures.",
+      "action": "Read the full Africa Check report on their website",
+      "beats": [
+        "Africa Check fact-checked *10* claims from the state address.",
+        "Every official claim must face public scrutiny.",
+        "Check the document before you share it.",
+        "Did you read the full fact-check report *yet*?"
+      ],
+      "photo_query": "Kenya National Assembly",
+      "claim": "President Ruto's 2026 state of the nation address contained 10 claims checked by experts.",
+      "who": "William Ruto, President of Kenya",
+      "where": "Nairobi",
+      "when": "23 Nov 2026",
+      "truth": "Africa Check verified 10 specific statements from the address.",
+      "pride": "Verify every claim before sharing it.",
+      "claim_source": "Africa Check report on President William Ruto's 2026 state of the nation address",
+      "source": "Africa Check, 2026-11-23",
+      "proof": [
+        "Experts verified figures presented during the address.",
+        "The report examined 10 distinct claims from the speech."
+      ],
+      "verdict": "missing_context",
+      "caption": "Africa Check tested 10 claims from the state address. Read the facts before you forward them. Did you read the report yet?\n\n#MythOrFact #KenyaOnRecord",
+      "bg": "usiku",
       "publish_at": "2026-12-04T17:00:00+03:00",
-      "status": "planned",
       "angle": "myth",
-      "series": "Myth or Fact"
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Informs citizens on the accuracy of official statements before public debates.",
+      "material": {
+        "kind": "myth",
+        "key": "news:https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ0VTOE9QMVBHczNOVVdkSExjaUZXaUtQWG1wdmwxMjVKWG8tSmN4cXlqckthU0xRcWtGekswWklmVFdsQm9NNkl4X0tmWk9VaFlSQTgxQzVELUxJeDV6MEhubVZDRW5SVVRGdGhScm9sTWZJRTBYRGd2V09DdzhnbkxLYXVlVjQxNEZjb0FQZzQxSzJNMjRNaE1JbThGQW5MQjY1T29yOGhORmI4U2U2UE9BZEhOSHliR1ZDeXdn?oc=5",
+        "title": "Fact-check: 10 claims from Kenyan president William Ruto’s 2026 state of the nation address",
+        "outlet": "Africa Check",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ0VTOE9QMVBHczNOVVdkSExjaUZXaUtQWG1wdmwxMjVKWG8tSmN4cXlqckthU0xRcWtGekswWklmVFdsQm9NNkl4X0tmWk9VaFlSQTgxQzVELUxJeDV6MEhubVZDRW5SVVRGdGhScm9sTWZJRTBYRGd2V09DdzhnbkxLYXVlVjQxNEZjb0FQZzQxSzJNMjRNaE1JbThGQW5MQjY1T29yOGhORmI4U2U2UE9BZEhOSHliR1ZDeXdn?oc=5",
+        "published": "2026-11-23"
+      },
+      "source_links": [
+        {
+          "outlet": "Africa Check",
+          "title": "Fact-check: 10 claims from Kenyan president William Ruto’s 2026 state of the nation address",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ0VTOE9QMVBHczNOVVdkSExjaUZXaUtQWG1wdmwxMjVKWG8tSmN4cXlqckthU0xRcWtGekswWklmVFdsQm9NNkl4X0tmWk9VaFlSQTgxQzVELUxJeDV6MEhubVZDRW5SVVRGdGhScm9sTWZJRTBYRGd2V09DdzhnbkxLYXVlVjQxNEZjb0FQZzQxSzJNMjRNaE1JbThGQW5MQjY1T29yOGhORmI4U2U2UE9BZEhOSHliR1ZDeXdn?oc=5",
+          "published": "2026-11-23"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 3.2/10. Use an actual trending news item from the list instead of generic fact-check templates."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 3,
+        "send": 2,
+        "clarity": 4,
+        "fresh": 3,
+        "voice": 3,
+        "craft": 4,
+        "picture": 3,
+        "hold": 3,
+        "demand": 2,
+        "action": 2,
+        "fair": 6,
+        "impact": 4,
+        "human": 2,
+        "avg": 3.2,
+        "note": "Use an actual trending news item from the list instead of generic fact-check templates."
+      },
+      "drafted_at": "2026-11-30T08:36:26.347263+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d5-straight-photo.jpg",
+      "photo_credit": "Photo: The Standard · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "The Standard",
+      "photo_source": "https://www.standardmedia.co.ke/politics/article/2001562643/ruto-reform-claims-meet-the-test-of-reality",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d5-straight-photo-2.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: The Standard",
+          "title": "Ruto reform claims meet the test of reality"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Govt Reveals What New World Bank-Funded County Assembly Tracker Will Monitor"
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2170
     },
     {
       "id": "2026-w49-d6-kenya",
       "template": "kenya",
-      "bg": "usiku",
       "lane": "hustle",
+      "series": "Built in Kenya",
+      "message": "Consolidated Bank announced new jobs for Kenyans with an application deadline of December 14.",
+      "action": "Check the job requirements on the bank's portal before December 14",
+      "beats": [
+        "Consolidated Bank opened *new* jobs for Kenyans this week.",
+        "Applications close on December 14.",
+        "Have you prepared your CV for the *deadline*?"
+      ],
+      "photo_query": "Madaraka Express SGR train Mombasa Nairobi Kenya",
+      "place": "Mombasa to Nairobi",
+      "line": "Consolidated Bank announced new jobs for Kenyans, setting a December 14 application deadline.",
+      "fact": "The standard gauge railway runs 472 kilometres from Mombasa to Nairobi; the Madaraka Express began on 31 May 2017.",
+      "source": "https://www.citizen.digital/news/uhuru-launches-madaraka-express-sgr-amid-death-warning-to-vandals-167127",
+      "caption": "Consolidated Bank announced new jobs for Kenyans, setting a December 14 application deadline. Check the job requirements on the bank's portal before December 14.\n\n#BuiltInKenya #KenyaOnRecord",
+      "bg": "usiku",
       "publish_at": "2026-12-05T11:00:00+03:00",
-      "status": "planned",
-      "series": "Built in Kenya"
+      "side": "government",
+      "tone": "credit",
+      "material": {
+        "kind": "bank",
+        "key": "bank:sgr",
+        "id": "sgr",
+        "series": "Built in Kenya",
+        "place": "Mombasa to Nairobi",
+        "name": "Madaraka Express (SGR)",
+        "fact": "The standard gauge railway runs 472 kilometres from Mombasa to Nairobi; the Madaraka Express began on 31 May 2017.",
+        "source": "https://www.citizen.digital/news/uhuru-launches-madaraka-express-sgr-amid-death-warning-to-vandals-167127",
+        "outlet": "Citizen Digital",
+        "photo_query": "Madaraka Express SGR train Mombasa Nairobi Kenya"
+      },
+      "source_links": [
+        {
+          "outlet": "Citizen Digital",
+          "title": "Madaraka Express (SGR): The standard gauge railway runs 472 kilometres from Mombasa to Nairobi; the Madaraka Express began on 31 May 2017.",
+          "link": "https://www.citizen.digital/news/uhuru-launches-madaraka-express-sgr-amid-death-warning-to-vandals-167127",
+          "published": ""
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "source names 'https://www.citizen.digital/news/uhuru-launches-madaraka-exp' but no collected report or record backs it: cite its headline id (n3) or its exact web address, or leave it out",
+          "'14' is not in this post's material (The standard gauge railway runs 472 kilometres from Mombasa to Nairobi; the Madaraka Expre): use only the numbers it gives",
+          "the linked report is not about this story (Madaraka Express (SGR): The standard gauge railway runs 472 kilometres from Momb): use the headline id of the report this post is really based on",
+          "weak: editor scored 2.8/10. Match the photo query and facts to the actual story instead of mixing SGR facts with bank jobs."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 3,
+        "send": 3,
+        "clarity": 3,
+        "fresh": 2,
+        "voice": 3,
+        "craft": 3,
+        "picture": 2,
+        "hold": 3,
+        "demand": 2,
+        "action": 2,
+        "fair": 6,
+        "impact": 3,
+        "human": 2,
+        "avg": 2.8,
+        "note": "Match the photo query and facts to the actual story instead of mixing SGR facts with bank jobs."
+      },
+      "drafted_at": "2026-11-30T08:36:26.347281+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d6-kenya-photo.jpg",
+      "photo_credit": "Photo: Erasmus Kamugisha / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "place",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:New_SGR_train_Nairobi.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Erasmus Kamugisha / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Aerosol of my Love\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2171
     },
     {
       "id": "2026-w49-d7-glasspoll",
       "template": "glasspoll",
-      "bg": "usiku",
       "lane": "everyone",
+      "message": "Kenyans debate development records ahead of 2027.",
+      "action": "Comment A or B to cast your vote",
+      "beats": [
+        "Development records take centre stage ahead of *2027*.",
+        "Every voter has a view on local projects.",
+        "Cast your vote in the comments right now.",
+        "Who has delivered more for your county: A or B?"
+      ],
+      "photo_query": "ballot box Kenya",
+      "hook": "Your say on 2027",
+      "question": "Who delivered more for your county?",
+      "cta": "Comment A or B",
+      "options": [
+        "A: National Government",
+        "B: County Government"
+      ],
+      "caption": "Development records take centre stage as 2027 approaches. Who has delivered more for your county? Vote A or B in the comments.\n\n#KenyaOnRecord",
+      "bg": "usiku",
       "publish_at": "2026-12-06T18:00:00+03:00",
-      "status": "planned",
-      "size": "story"
+      "size": "story",
+      "side": "both",
+      "tone": "explainer",
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 3.8/10. Ground the poll in a specific current debate, such as the Ruto vs. opposition development claims."
+        ],
+        "warnings": [
+          "contains a year, % or amount with no `source`"
+        ]
+      },
+      "critic": {
+        "hook": 4,
+        "send": 3,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 4,
+        "craft": 4,
+        "picture": 4,
+        "hold": 3,
+        "demand": 3,
+        "action": 4,
+        "fair": 6,
+        "impact": 4,
+        "human": 3,
+        "avg": 3.8,
+        "note": "Ground the poll in a specific current debate, such as the Ruto vs. opposition development claims."
+      },
+      "drafted_at": "2026-11-30T08:36:26.347285+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d7-glasspoll-photo.jpg",
+      "photo_credit": "Photo: Khaleedasa / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Official_Kenyan_Presidential_Election_Result.png",
+      "shot_info": [
+        {
+          "credit": "Photo: Khaleedasa / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Newer Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2172
     },
     {
       "id": "2026-w49-d1-sauti-r3",
@@ -516,19 +741,290 @@
     {
       "id": "2026-w49-d6-sauti",
       "template": "sauti",
-      "bg": "usiku",
       "lane": "young_pro",
+      "series": "The World Is Building",
+      "message": "ICT PS Tanui says Kenya has no dedicated AI budget.",
+      "action": "The Ministry of ICT must publish a funded strategy for local AI infrastructure by January",
+      "beats": [
+        "ICT PS Tanui says Kenya has *no* dedicated AI budget.",
+        "Global tech investments are driving up data infrastructure costs.",
+        "We need local data centres to compete globally.",
+        "ICT Ministry must publish a funded strategy for local AI infrastructure."
+      ],
+      "photo_query": "Nairobi skyline",
+      "kicker": "The World Is Building",
+      "line": "ICT PS Tanui says Kenya has *no* dedicated AI budget.",
+      "fact": "ICT PS Tanui warns that Kenya lacks a dedicated AI budget.",
+      "source": "Semafor, 2026-11-27; Capital FM Africa, 2026-11-29",
+      "caption": "ICT PS Tanui says Kenya has no dedicated AI budget while global tech costs rise. The Ministry of ICT must publish a funded strategy for local AI infrastructure by January.\n\n#Tech #KenyaOnRecord",
+      "bg": "usiku",
       "publish_at": "2026-12-05T14:00:00+03:00",
-      "status": "planned",
       "angle": "future",
-      "series": "The World Is Building"
+      "who": "ICT PS Tanui",
+      "where": "South Africa",
+      "when": "27 Nov 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "",
+      "material": {
+        "kind": "future",
+        "key": "news:https://news.google.com/rss/articles/CBMivwFBVV95cUxQal9uMDRBY3ZFcXJaZVBnQzFCOWUyMDltdXZoQ0YzWWJNZ2N6Z3F5YXdsY25fV2RGeVBzdWFMQWlpc2J1ZFhOaXVBZVpzNnhoTUtESEduaTV6b1RaQ1pQMHJZZHFnNmZ3ZkZuRndwVENucEU4cGRLb3hPRkhOYzJ0bjRMV2VVdzJxZEd1V2NSMUQwa1k0RTN3VGxweHdqVTNlSXpZR2hjOUZMc0dPbnJ2MWEwT09zdHFrWmhlVkFsUQ?oc=5",
+        "title": "AI debt boom could push up funding costs for South Africa",
+        "outlet": "Semafor",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQal9uMDRBY3ZFcXJaZVBnQzFCOWUyMDltdXZoQ0YzWWJNZ2N6Z3F5YXdsY25fV2RGeVBzdWFMQWlpc2J1ZFhOaXVBZVpzNnhoTUtESEduaTV6b1RaQ1pQMHJZZHFnNmZ3ZkZuRndwVENucEU4cGRLb3hPRkhOYzJ0bjRMV2VVdzJxZEd1V2NSMUQwa1k0RTN3VGxweHdqVTNlSXpZR2hjOUZMc0dPbnJ2MWEwT09zdHFrWmhlVkFsUQ?oc=5",
+        "published": "2026-11-27",
+        "kenya": {
+          "title": "Kenya has no dedicated AI budget, ICT PS Tanui warns",
+          "outlet": "Capital FM Africa",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMk5wOHY4SEthTTVLZnAta09jN19pZl9CRjhiLURwVnlSbnZjVF9BVlA5dTQ0SVdFellOVm44NmdmcFZQdmxRN014QW9DNk4wMVowQmJyNTRHZ010UUhaNjZLU2QxenNpdFpSUmdNZkYycldIYWZ0SEp6TlRvdEhZWG9Vcw?oc=5",
+          "published": "2026-11-29"
+        },
+        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMigwFBVV95cUxPMk5wOHY4SEthTTVLZnAta09jN19pZl9CRjhiLURwVnlSbnZjVF9BVlA5dTQ0SVdFellOVm44NmdmcFZQdmxRN014QW9DNk4wMVowQmJyNTRHZ010UUhaNjZLU2QxenNpdFpSUmdNZkYycldIYWZ0SEp6TlRvdEhZWG9Vcw?oc=5"
+      },
+      "event_query": "AI debt boom could push funding costs South Africa",
+      "status": "awaiting",
+      "source_links": [
+        {
+          "outlet": "Semafor",
+          "title": "AI debt boom could push up funding costs for South Africa",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQal9uMDRBY3ZFcXJaZVBnQzFCOWUyMDltdXZoQ0YzWWJNZ2N6Z3F5YXdsY25fV2RGeVBzdWFMQWlpc2J1ZFhOaXVBZVpzNnhoTUtESEduaTV6b1RaQ1pQMHJZZHFnNmZ3ZkZuRndwVENucEU4cGRLb3hPRkhOYzJ0bjRMV2VVdzJxZEd1V2NSMUQwa1k0RTN3VGxweHdqVTNlSXpZR2hjOUZMc0dPbnJ2MWEwT09zdHFrWmhlVkFsUQ?oc=5",
+          "published": "2026-11-27"
+        },
+        {
+          "outlet": "Capital FM Africa",
+          "title": "Kenya has no dedicated AI budget, ICT PS Tanui warns",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMk5wOHY4SEthTTVLZnAta09jN19pZl9CRjhiLURwVnlSbnZjVF9BVlA5dTQ0SVdFellOVm44NmdmcFZQdmxRN014QW9DNk4wMVowQmJyNTRHZ010UUhaNjZLU2QxenNpdFpSUmdNZkYycldIYWZ0SEp6TlRvdEhZWG9Vcw?oc=5",
+          "published": "2026-11-29"
+        }
+      ],
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.8/10. Match post demand to the top Kenyan news trends of the week."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 3,
+        "action": 5,
+        "fair": 5,
+        "impact": 5,
+        "human": 5,
+        "avg": 4.8,
+        "note": "Match post demand to the top Kenyan news trends of the week."
+      },
+      "drafted_at": "2026-11-30T08:36:26.347287+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d6-sauti-photo.jpg",
+      "photo_credit": "Flags: Wikimedia Commons (public domain)",
+      "photo_kind": "mark",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg",
+      "shot_info": [
+        {
+          "credit": "Flags: Wikimedia Commons (public domain)",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2173
+    },
+    {
+      "id": "2026-w49-hot-1130m",
+      "template": "sauti",
+      "lane": "everyone",
+      "message": "Miscellaneous revenue jumped 161 percent to reach Sh272.7 billion.",
+      "action": "Check how your local county revenue is spent",
+      "beats": [
+        "The National Treasury collected *Sh272.7bn* in miscellaneous revenue.",
+        "Collections surged by 161 percent over previous periods.",
+        "Extra funds reduce reliance on external borrowing.",
+        "Where do you want to see this extra money *spent*?"
+      ],
+      "photo_query": "Kenyan shilling banknotes",
+      "kicker": "Taxpayers",
+      "line": "The National Treasury collected *Sh272.7bn* in miscellaneous revenue.",
+      "fact": "Report shows miscellaneous revenue surged to Sh272.7 billion.",
+      "source": "Capital FM Africa, 2026-11-30",
+      "caption": "Miscellaneous revenue jumped 161% to Sh272.7 billion. The money is coming in, but services must match the collection. Save this post to track public revenue.\n\n#FollowTheMoney #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-11-30T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "who": "National Treasury",
+      "where": "Nairobi",
+      "when": "30 Nov 2026",
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Increases available public funds that should directly improve government services.",
+      "quotes": [],
+      "status": "awaiting",
+      "source_links": [
+        {
+          "outlet": "Capital FM Africa",
+          "title": "Report: Kenya’s miscellaneous revenue jumps 161pc to Sh272.7bn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHBJZmZsM05GWVc3cHhNRmJKSUlhMEZEMmZvUzhpemNpNWhiNjZtUHR0d2V6dWpUOFgzMTJZYXBWSmtnM194M2UwQVBOWTJiVl93UXdjUEhLRUQyOVNrazBGSFdqVno5WERPZXc5OGpRekhFb0hLbmM0QW8xYjVNVUplS0J4dlZ6VGQzanJHWQ?oc=5",
+          "published": "2026-11-30"
+        }
+      ],
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.2/10. Ensure beat 1 states the core news clearly and the demand score aligns with the active news cycle."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 6,
+        "fresh": 6,
+        "voice": 6,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 8,
+        "action": 6,
+        "fair": 6,
+        "impact": 6,
+        "human": 6,
+        "avg": 6.2,
+        "note": "Ensure beat 1 states the core news clearly and the demand score aligns with the active news cycle."
+      },
+      "drafted_at": "2026-11-30T08:36:26.347290+03:00",
+      "replaced_by": "2026-w49-hot-1130m-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1130m-photo.jpg",
+      "photo_credit": "Photo: Jlewistexas / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Kenya_50_Shilling_bill,_reverse.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Jlewistexas / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2174
+    },
+    {
+      "id": "2026-w49-hot-1130m-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Healthcare",
+      "line": "Poor Kenyans still struggle to access care despite *SHA* rollout.",
+      "fact": "Salasya raised three key concerns over SHA access in Parliament.",
+      "message": "MP Salasya says poor Kenyans still struggle to access care under SHA.",
+      "photo_query": "hospital waiting room Kenya",
+      "source": "People Daily, 2026-11-30",
+      "caption": "Healthcare access remains a daily hurdle for ordinary families under SHA. We pay, but clinics turn people away. 👇🏾\n\nHave you managed to use your SHA cover successfully this month?\n\n#KenyaOnRecord",
+      "beats": [
+        "Poor Kenyans still struggle to access care under *SHA*.",
+        "Salasya: “There is a gap between what SHA promises and what ordinary Kenyans experience”",
+        "Families report long queues and missing medicines.",
+        "Have you managed to use your *SHA* cover this month?"
+      ],
+      "action": "Ask your MP to table the full list of accredited SHA clinics",
+      "who": "Ministry of Health",
+      "where": "National",
+      "when": "30 Nov 2026",
+      "side": "opposition",
+      "tone": "criticism",
+      "impact": "Ordinary Kenyans struggle to access basic healthcare when coverage fails.",
+      "bg": "usiku",
+      "publish_at": "2026-11-30T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Miscellaneous revenue jumped 161 percent to reach Sh272.7 billion."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Salasya raises 3 concerns over SHA, says poor Kenyans still struggle to access healthcare",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMFdtalRRcGE2Wk9xMENpOG1yb3FsVTE5UGVwS1hzMnkwR2UzXzRGLW1xNzhQc0RYWENHalc1MnRLU1BnS2JlTnJkM1ZjOGViTzlYRVZqLTIzVmdCZUxhLVVyWHNPR0k3NjNnRmhhU1NKZ0lYTkNGRDZBOGsxaXlYdktoUmNMd2NwQTBSZFRHMldPWWJoOXAwM01VaEEwWkRIZ3FGRUFfY0U0WVN5RXd4SmtES1phYVh0QnRJQ1oyT3NRRXhRMTNBWENLLWI?oc=5",
+          "published": "2026-11-30"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "There is a gap between what SHA promises and what ordinary Kenyans experience",
+          "speaker": "Salasya",
+          "context": "“There is a gap between what SHA promises and what ordinary Kenyans experience,” Salasya said.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/inside-politics/salasya-raises-3-concerns-over-sha-says-poor-kenyans-still-struggle-to-access-healthcare"
+        },
+        {
+          "text": "There is a gap between what SHA promises and what ordinary Kenyans experience",
+          "speaker": "Salasya",
+          "context": "“There is a gap between what SHA promises and what ordinary Kenyans experience,” Salasya said.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/inside-politics/salasya-raises-3-concerns-over-sha-says-poor-kenyans-still-struggle-to-access-healthcare"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 7,
+        "demand": 8,
+        "action": 6,
+        "fair": 7,
+        "impact": 8,
+        "human": 6,
+        "avg": 7.2,
+        "note": "Replace the generic hashtag and standard prompt with a concrete local detail to lift the human score."
+      },
+      "drafted_at": "2026-11-30T08:37:42.909156+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1130m-r2-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/128877-sha-details-how-kenyans-can-get-cover-despite-struggling-pay-premiums",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "SHA Explains How Kenyans Unable to Pay Contributions Can Access Healthcare"
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2175,
+      "auto": true,
+      "decided_at": "2026-11-30T08:52:01.265626+03:00"
     }
   ],
   "scripts": {
-    "radio": "Habari za leo, mwananchi. Welcome to Kenya on Record. Let’s break down what matters this week.\n\nFirst, a serious warning from the DCI: usiibiwe. Con artists are promising fake jobs in the US through briefcase agencies, taking hard-earned cash from desperate job seekers. Before you pay anyone a single shilling for overseas placement, verify with the National Employment Authority. Usikubali kupoteza pesa yako kwa uongo.\n\nIn our economy, a worrying paradox: despite producing medicines locally, treatment costs for Kenyan patients remain stubbornly high. Safiri hadi viwandani au hospitalini, bei bado iko juu. The Ministry of Health must address why local production isn't translating to affordable healthcare.\n\nOn the brighter side, tech investments are booming. Japan is building green data centres near our geothermal power plants, while Starlink and Vodafone are positioning Kenya as Africa’s premier digital hub. Power and connectivity are meeting in exciting new ways.\n\nAnd did you know? Lake Turkana isn’t just Africa’s most saline large lake; it’s a cradle of human history, packed with rich fossil deposits that tell the story of our origins.\n\nStay alert, stay informed, and demand accountability.\n\n[Sauti ya Mwananchi - Muhtasari kwa Kiswahili]:\nWiki hii kupitia Kenya on Record: DCI inatahadharisha Wakenya dhidi ya ulaghai wa kazi za Marekani. Bei za dawa za humu nchini bado ziko juu licha ya kutengenezwa hapa. Wakati huo huo, uwekezaji wa kiteknolojia kutoka Japan, Starlink na Vodafone unazidi kuimarika nchini, wakati Ziwa Turkana likisalia kuwa hazina kubwa ya akiolojia.",
-    "voice_note": "Mambo vipi, mwananchi. Wiki hii kwenye Kenya on Record, kuna mambo mazito na ya kuelimisha. Kwanza kabisa, DCI inatoa onyo kali kuhusu utapeli wa kazi za ng’ambo. Usiibiwe na mawakala feki wa US! Pili, licha ya kutengeneza dawa humu nchini, bei za matibabu kwa Wakenya bado ziko juu sana—hili linapaswa kuchunguzwa. Kwenye upande wa teknolojia, Kenya inazidi kung'aa: Japan inajenga vituo vya data karibu na mitambo ya umeme, huku Starlink na Vodafone zikipanua shughuli zao nchini. Na tukumbuke, Ziwa Turkana ndilo ziwa lenye chumvi nyingi kupita yote Afrika na lina hazina kubwa ya mafaki ya kale. Kuwa mwangalifu na utunzaji pesa yako. Tukutane wiki ijayo.",
-    "sms": "Onyo kutoka DCI: Usiibiwe! Usilipe wakala yeyote pesa za kazi za US kabla ya kuhakikisha ziko halali kupitia NEA. Linda pesa zako dhidi ya matapeli.",
-    "reels": "Wakenya, mnaambiwa wazi: Usiibiwe! DCI imetoa onyo kali kuhusu matapeli wanaowapiga chenga Wakenya kwa kisingizio cha kazi za Marekani kupitia mawakala feki. Unatoa laki zako tatu au nne kwa ahadi za uongo, halafu huna kazi wala pesa! Kabla hujatoa hata shilingi moja, kwanza kagua uhalali wa wakala kupitia National Employment Authority. Usikubali kufanya kazi ya kutajirisha matapeli. Kuwa mwangalifu, linda jasho lako. Endelea kufuatilia Kenya on Record kwa ukweli mtupu."
+    "radio": "Habari za jioni, mwananchi. Karibu kwenye Kenya on Record. Hii wiki, kero ya afya bado inatuma mshtuko kwenye vichochoro vya vijijini hadi mitaani.\n\nMbunge wa Mumias Mashariki, Peter Salasya, amefunguka wazi kuhusu hali halisi ya mfumo mpya wa afya, SHA. Salasya anasema Wakenya wa chini bado wanateseka kupata matibabu hospitalini. Anasisitiza kwamba ahadi ya bima ya bei nafuu bado ni kitendawili kwa mwananchi wa kawaida anayekosa pesa za kununua dawa hata baada ya kusajiliwa.\n\nKumbuka, afya bora si upendeleo; ni haki ya kikatiba. Wakati viongozi wanapiga kelele bungeni, sisi tunauliza: huduma iko wapi kwa mama wa kijijini?\n\n*Na sasa, ujumbe kwa ufupi kwa lugha ya taifa:* Mbunge Peter Salasya amedokeza kuwa Wakenya maskini wangali wanapata shida kupata huduma za afya chini ya mfumo wa SHA, hali inayozua maswali kuhusu utekelezaji wake mashinani.",
+    "voice_note": "Mambo vipi mkuu? Ni mimi tena wa Kenya on Record. Hii wiki tunazungumzia mambo mazito ya afya. Mbunge Peter Salasya amesema wazi kuwa Wakenya wa chini bado wanapata tabu kupata huduma za afya kupitia SHA. Yaani bima mpya bado ni kitendawili kwa yule mtu wa kawaida anayenyong'onyea hospitalini. Si tumeambiwa kila kitu kiko sawa? Mbona hospitali bado zinaliza wananchi? Sikiza kwa makini, simamia haki yako, na usikubali kudanganywa na makaratasi. Tuko pamoja.",
+    "sms": "Usiibiwe na bima ya hewa! Hakikisha SHA inafanya kazi kweli kabla ya kutoa pesa zako. Jua haki yako ya afya. Kenya on Record.",
+    "reels": "Wakenya bado wanalia hospitalini chini ya SHA! Mbunge Peter Salasya amekiri ukweli mchungu—wananchi wa chini wangali wanateseka kupata matibabu. Bima iko wapi wakati mgonjwa anakosa dawa? Fuatilia Kenya on Record ujue ukweli. Usiibiwe!"
   },
   "spend_usd": 0.0
 }
