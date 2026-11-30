@@ -2562,6 +2562,93 @@
       "fb_story_id": "1884216319376691",
       "yt_id": "Ctj-soH6dCI",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w49-searching-1130",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Monday 30 November",
+      "rows": [
+        {
+          "query": "chelsea f.c.",
+          "label": "200+",
+          "title": "Xabi Alonso confirms Chelsea team news for Nottingham Forest | News | Official Site",
+          "source": "Chelsea Football Club",
+          "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-nottingham-forest"
+        },
+        {
+          "query": "sacco societies regulatory authority",
+          "label": "200+",
+          "title": "SASRA tightens fit-and-proper requirements for SACCO officers",
+          "source": "Sacco Review",
+          "url": "https://saccoreview.co.ke/sasra-tightens-fit-and-proper-requirements-for-sacco-officers/"
+        },
+        {
+          "query": "dangote refinery",
+          "label": "200+",
+          "title": "Nigeria's Dangote oil refinery raises $2 billion in Africa's biggest IPO",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/business/energy/nigerias-dangote-oil-refinery-says-ipo-gets-272-subscription-rate-2026-11-30/"
+        },
+        {
+          "query": "trabzonspor",
+          "label": "100+",
+          "title": "Göztepe-Trabzonspor muhtemel 11'ler: Onana ve Onuachu sahada mı?",
+          "source": "Haberci TV",
+          "url": "https://www.habercitv.com.tr/goztepe-trabzonspor-muhtemel-11ler-onana-ve-onuachu-sahada-mi"
+        },
+        {
+          "query": "neymar",
+          "label": "100+",
+          "title": "Neymar supera, según sus cuentas, los 500 goles en su carrera: \"Para un extremo no es fácil\"",
+          "source": "MARCA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/11/30/neymar-supera-cuentas-500-goles-carrera-contento-cifra.html"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "Chelsea Football Club",
+          "link": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-nottingham-forest",
+          "title": "Xabi Alonso confirms Chelsea team news for Nottingham Forest | News | Official Site"
+        },
+        {
+          "outlet": "Sacco Review",
+          "link": "https://saccoreview.co.ke/sasra-tightens-fit-and-proper-requirements-for-sacco-officers/",
+          "title": "SASRA tightens fit-and-proper requirements for SACCO officers"
+        },
+        {
+          "outlet": "Reuters",
+          "link": "https://www.reuters.com/business/energy/nigerias-dangote-oil-refinery-says-ipo-gets-272-subscription-rate-2026-11-30/",
+          "title": "Nigeria's Dangote oil refinery raises $2 billion in Africa's biggest IPO"
+        },
+        {
+          "outlet": "Haberci TV",
+          "link": "https://www.habercitv.com.tr/goztepe-trabzonspor-muhtemel-11ler-onana-ve-onuachu-sahada-mi",
+          "title": "Göztepe-Trabzonspor muhtemel 11'ler: Onana ve Onuachu sahada mı?"
+        },
+        {
+          "outlet": "MARCA",
+          "link": "https://www.marca.com/futbol/barcelona/2026/11/30/neymar-supera-cuentas-500-goles-carrera-contento-cifra.html",
+          "title": "Neymar supera, según sus cuentas, los 500 goles en su carrera: \"Para un extremo no es fácil\""
+        }
+      ],
+      "publish_at": "2026-11-30T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-11-30T20:02:08+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 2235,
+      "auto": true,
+      "decided_at": "2026-11-30T20:02:11.603456+03:00"
     }
   ],
   "scripts": {
