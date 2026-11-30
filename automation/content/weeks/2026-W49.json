@@ -2502,7 +2502,7 @@
           "published": "2026-11-30"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [
           "weak: editor scored 6.2/10. Replace the generic web address in the action beat with a direct lawful demand to the National Police Service."
@@ -2554,7 +2554,14 @@
       "decided_at": "2026-11-30T18:58:59.423990+03:00",
       "auto_why": "best of 5 version(s): editor 6.2/10, every other check passed",
       "photo_checked": "2026-11-30T19:22:32.033852+03:00",
-      "photo_fit": "2026-11-30T19:22:32.033870+03:00"
+      "photo_fit": "2026-11-30T19:22:32.033870+03:00",
+      "published_at": "2026-11-30T19:33:49.022750+03:00",
+      "ig_id": "17941997286123727",
+      "fb_id": "2271810557107748",
+      "story_id": "18123413452985555",
+      "fb_story_id": "1884216319376691",
+      "yt_id": "Ctj-soH6dCI",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
