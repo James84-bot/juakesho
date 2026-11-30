@@ -46,6 +46,18 @@ the bottom, newest first. Pull before you read it.
 
 ## Log
 
+### 2026-11-30 08:55 EAT (cloud side): first morning on the reviewer's patch
+
+- The listener that started at 00:27 logged "news watch on: reading the feeds every ten minutes for a story three
+  newsrooms carry" (run 46312248517). The extra listener runs overnight were its own backup schedule waiting in line,
+  as designed.
+- The morning edition ran at 08:25 (run 46359433003). Its first version (Treasury revenue) scored 6.2 and was replaced;
+  `hot-1130m-r2` (SHA access) scored 7.2 and is approved for 09:45, with the story's own photo.
+- Nothing overnight went out as "the editor's best version" or was held for a number. No run has failed since 20:00.
+- This week's planned posts were made on the old calendar, so on Tuesday and Thursday they sat on the news editions'
+  times. Moved to the reviewer's new times: `d2-kenya` Tue 12:45 → 11:15, `d3-promise` Wed 18:30 → 18:00,
+  `d4-money` Thu 19:30 → 18:00, `d6-kenya` Sat 11:00 → 11:15.
+
 ### 2026-11-29 23:00 EAT (cloud side): four posts taken down on James's yes (22:50)
 
 The reviewer's A2 and A3 posts were taken down from Instagram, Facebook and YouTube: `hot-1129-r2` (Livestock Bill,
