@@ -599,7 +599,7 @@
           "published": "2026-08-05"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 3.7/10. Canada's space funding has zero demand in Kenya; pick a story from the active news list."
@@ -642,7 +642,8 @@
       "broll_credit": "Footage: NASA-Imagery / Pixabay",
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2226
+      "tg_msg": 2226,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w49-d3-sauti",
