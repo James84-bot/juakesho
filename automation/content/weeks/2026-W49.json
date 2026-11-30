@@ -1495,13 +1495,324 @@
       "fb_story_id": "1631584914707038",
       "yt_id": "4Ff70WMgOtk",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w49-hot-1130a",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Athletes",
+      "line": "World Athletics named Sabastian Sawe's historic *sub-two-hour* marathon the moment of the year.",
+      "fact": "Sawe ran the marathon distance in under two hours to claim the global award.",
+      "message": "Sabastian Sawe won World Athletics' Moment of the Year for his sub-two-hour marathon.",
+      "action": "Share Sawe's win with a runner who needs to see what is possible",
+      "beats": [
+        "Sabastian Sawe won the global award.",
+        "Kenyan runners continue to set the standard for the entire world.",
+        "Tell us below: who is Kenya's greatest athlete of all time?"
+      ],
+      "photo_query": "athletics stadium track Kenya",
+      "source": "NTV Kenya, 2026-11-30, The Eastleigh Voice, 2026-11-30",
+      "caption": "Sabastian Sawe took World Athletics' Moment of the Year for his historic sub-two-hour marathon. Proof of what happens when dedication meets discipline.\n\nTell us below: who is Kenya's greatest athlete of all time?\n\n#KenyaOnRecord",
+      "who": "World Athletics",
+      "where": "National",
+      "when": "30 Nov 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Kenyan athletes continue to set the global standard for long-distance running.",
+      "bg": "usiku",
+      "publish_at": "2026-11-30T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Miscellaneous revenue jumped 161 percent to reach Sh272.7 billion.",
+        "MP Salasya says poor Kenyans still struggle to access care under SHA.",
+        "Mumias Sugar farmers earn Sh484 million in bonuses after production increased.",
+        "New HIV infections in Kenya fell 37% in three years toward the 2030 elimination goal."
+      ],
+      "quotes": [
+        {
+          "text": "What we achieved was something unbelievable, beyond even what I had imagined. To run a world record, and go sub-two, I was so happy. I was so, so emotional",
+          "speaker": "Sawe",
+          "context": "\"What we achieved was something unbelievable, beyond even what I had imagined. To run a world record, and go sub-two, I was so happy. I was so, so emotional,\" said Sawe.",
+          "outlet": "BBC",
+          "link": "https://www.bbc.com/sport/athletics/articles/cje39x7y57n2o"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "NTV Kenya",
+          "title": "Sabastian Sawe’s historic sub-two-hour marathon named World Athletics’ moment of the year",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcVVMdjhvOVNxa2hzb2Q0TzY0SFpjUzRGVnE1RnlPRnlqN1pHQWNZZG1USmwyUlltMHFyQUVuMWRFdER2amlVYW1NVXNYbnV3YjlZNmlablpDcjFyTk5yQkJrZFJwYmVoejZOXy0ySnFlU3NMdlZaTUEwYnNsblhpWkhvR3NobFptNk90YWwtU2gzN3ZnRFBEVkIzNEtkdlJ5d1FlUV9kMmxQY2tOcTJhWVkxVWpHV0U?oc=5",
+          "published": "2026-11-30"
+        },
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Kenya’s Sabastian Sawe wins World Athletics Moment of the Year for historic sub-two-hour marathon",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTFRaLVRDNGdSRTdueTM2ZWRKeF83LS1kTF9RQ0hLdkxHT0FHUWplVlc2dHA3UkdyTVVmZlBWMmFVT3FJaVFYRkpkMWY3eVhKRkZzTzNuTUl0c2ZBb2xKV1g2eFk1NjFaSEV1ZnZNUzdzYWdNbkRtMTBmZmZackFGSDNyOS1BV200amd1Wi03TG1mZlBFTU9BWHFSYjM2U0tpWnlKMXJfb0NuRHQ0SVV0bHhiLW0yT1RUVHAtZ0xnVEp6Mzd3UjhZQzhFel95b0dPUkxvczRn?oc=5",
+          "published": "2026-11-30"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.5/10. Replace the generic 'greatest athlete' closing question with a specific detail about Sawe's race or record time."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 6,
+        "clarity": 5,
+        "fresh": 4,
+        "voice": 4,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 3,
+        "action": 5,
+        "fair": 7,
+        "impact": 4,
+        "human": 4,
+        "avg": 4.5,
+        "note": "Replace the generic 'greatest athlete' closing question with a specific detail about Sawe's race or record time."
+      },
+      "drafted_at": "2026-11-30T14:19:44.659702+03:00",
+      "replaced_by": "2026-w49-hot-1130a-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1130a-photo.jpg",
+      "photo_credit": "File photo: Leonhard Lenz / Wikimedia Commons, CC0",
+      "photo_kind": "file",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Sabastian_Sawe_at_Berlin-Marathon_2025-09-21_06.jpg",
+      "shot_info": [
+        {
+          "credit": "File photo: Leonhard Lenz / Wikimedia Commons, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2197
+    },
+    {
+      "id": "2026-w49-hot-1130a-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Athletics",
+      "line": "World Athletics named Sabastian Sawe's sub-two-hour *marathon* its moment of the year.",
+      "fact": "Sawe completed the historic run under two hours, taking the top global honour for 2026.",
+      "source": "NTV Kenya, 2026-11-30",
+      "photo_query": "athletics running track Kenya stadium",
+      "message": "Sabastian Sawe won World Athletics' Moment of the Year for his sub-two-hour marathon.",
+      "action": "Share this with a friend who loves Kenyan athletics",
+      "beats": [
+        "Sawe: “What we achieved was something unbelievable”",
+        "Sabastian Sawe ran a historic sub-two-hour marathon this year.",
+        "World Athletics named his incredible feat moment of the year.",
+        "Did you watch Sawe break the two-hour barrier?"
+      ],
+      "caption": "World Athletics named Sabastian Sawe's sub-two-hour marathon its moment of the year. Absolute excellence from Kenya. Send this to a friend who loves our athletics.\n\n#Athletics #KenyaOnRecord",
+      "who": "World Athletics",
+      "where": "National",
+      "when": "30 Nov 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Kenyan athletes fly our flag high on the global stage.",
+      "bg": "usiku",
+      "publish_at": "2026-11-30T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Miscellaneous revenue jumped 161 percent to reach Sh272.7 billion.",
+        "MP Salasya says poor Kenyans still struggle to access care under SHA.",
+        "Mumias Sugar farmers earn Sh484 million in bonuses after production increased.",
+        "New HIV infections in Kenya fell 37% in three years toward the 2030 elimination goal.",
+        "Sabastian Sawe won World Athletics' Moment of the Year for his sub-two-hour marathon."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "NTV Kenya",
+          "title": "Sabastian Sawe’s historic sub-two-hour marathon named World Athletics’ moment of the year",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcVVMdjhvOVNxa2hzb2Q0TzY0SFpjUzRGVnE1RnlPRnlqN1pHQWNZZG1USmwyUlltMHFyQUVuMWRFdER2amlVYW1NVXNYbnV3YjlZNmlablpDcjFyTk5yQkJrZFJwYmVoejZOXy0ySnFlU3NMdlZaTUEwYnNsblhpWkhvR3NobFptNk90YWwtU2gzN3ZnRFBEVkIzNEtkdlJ5d1FlUV9kMmxQY2tOcTJhWVkxVWpHV0U?oc=5",
+          "published": "2026-11-30"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "What we achieved was something unbelievable, beyond even what I had imagined. To run a world record, and go sub-two, I was so happy. I was so, so emotional",
+          "speaker": "Sawe",
+          "context": "\"What we achieved was something unbelievable, beyond even what I had imagined. To run a world record, and go sub-two, I was so happy. I was so, so emotional,\" said Sawe.",
+          "outlet": "BBC",
+          "link": "https://www.bbc.com/sport/athletics/articles/cje39x7y57n2o"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.3/10. Remove the generic hashtag and replace the weak closing question with a specific detail about his time or race location."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 7,
+        "demand": 5,
+        "action": 6,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 6.3,
+        "note": "Remove the generic hashtag and replace the weak closing question with a specific detail about his time or race location."
+      },
+      "drafted_at": "2026-11-30T14:20:58.387024+03:00",
+      "replaced_by": "2026-w49-hot-1130a-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1130a-r2-photo.jpg",
+      "photo_credit": "File photo: Leonhard Lenz / Wikimedia Commons, CC0",
+      "photo_kind": "file",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Sabastian_Sawe_at_Berlin-Marathon_2025-09-21_06.jpg",
+      "shot_info": [
+        {
+          "credit": "File photo: Leonhard Lenz / Wikimedia Commons, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2198
+    },
+    {
+      "id": "2026-w49-hot-1130a-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Boxers",
+      "line": "Kenyan boxer Javan Buyu *clinched* the world lightweight title in Nairobi.",
+      "fact": "Javan Buyu won the first-ever male world boxing title on Kenyan soil on 30 November 2026.",
+      "source": "Daily Nation, 2026-11-30",
+      "photo_query": "boxing ring Nairobi",
+      "message": "Kenyan boxer Javan Buyu won the world lightweight title in Nairobi.",
+      "action": "Share Javan Buyu's historic victory with your friends today",
+      "beats": [
+        "Javan Buyu *clinched* the world lightweight title in Nairobi.",
+        "He secured the first male world boxing title held on Kenyan soil.",
+        "He held his nerve through tough rounds to claim the belt.",
+        "Tell us below: did you watch Javan Buyu's title fight?"
+      ],
+      "caption": "Javan Buyu brought the world lightweight title home to Nairobi. Hard work pays off in the ring. Send this to a friend who loves boxing.\n\n#Boxing #KenyaOnRecord",
+      "who": "Kenyan boxer Javan Buyu",
+      "where": "Nairobi",
+      "when": "30 Nov 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "A Kenyan athlete claims a global title through grit and discipline on home soil.",
+      "bg": "usiku",
+      "publish_at": "2026-11-30T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Miscellaneous revenue jumped 161 percent to reach Sh272.7 billion.",
+        "MP Salasya says poor Kenyans still struggle to access care under SHA.",
+        "Mumias Sugar farmers earn Sh484 million in bonuses after production increased.",
+        "New HIV infections in Kenya fell 37% in three years toward the 2030 elimination goal.",
+        "Sabastian Sawe won World Athletics' Moment of the Year for his sub-two-hour marathon.",
+        "Sabastian Sawe won World Athletics' Moment of the Year for his sub-two-hour marathon."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "This is the first male world boxing title to be held on Kenyan soil; I promise my fans that I will not let them down. I’m going for history!",
+          "speaker": "Buyu",
+          "context": "“This is the first male world boxing title to be held on Kenyan soil; I promise my fans that I will not let them down. I’m going for history!” Buyu said.",
+          "outlet": "TV47 Digital",
+          "link": "https://www.tv47.digital/first-ever-male-world-boxing-title-fight-set-for-kenya-as-javan-buyu-faces-pakistani-opponent-169352/"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.7/10. This post relies on an out-of-date or fictional future date (November 2026) and contains machine-like phrasing."
+        ],
+        "warnings": []
+      },
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "How Kenyan boxer Javan Buyu held his nerve to clinch world lightweight title",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzZsbHY5TDdtNkJETEFtZ3lxQ0djYndueXgxcjlyazJCLTl2SUZ3WnprMW9GNVN2WjFVQmE5N1k1TEc5d3gtUnB0N2VfSTZMaUc2X3B3SjBBSGhMakhVNEVlaDJBVXMtcGp3RHpOVi03VHJ1WXJOeElhOEZzVnJzamRuaWJiTDk2WmJDZTEwV3RtWWp1Vmd3TDNUQUtWZDBIaG1FamlSaXhtNVVucFE?oc=5",
+          "published": "2026-11-30"
+        }
+      ],
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 3,
+        "action": 3,
+        "fair": 7,
+        "impact": 5,
+        "human": 3,
+        "avg": 4.7,
+        "note": "This post relies on an out-of-date or fictional future date (November 2026) and contains machine-like phrasing."
+      },
+      "drafted_at": "2026-11-30T14:22:27.186793+03:00",
+      "replaced_by": "2026-w49-hot-1130a-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1130a-r3-photo.jpg",
+      "photo_credit": "Photo: Republic of Kenya / Wikimedia Commons, CC0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Example_of_a_blank_Kenyan_Deed_Title.png",
+      "shot_info": [
+        {
+          "credit": "Photo: Republic of Kenya / Wikimedia Commons, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2199
+    },
+    {
+      "id": "2026-w49-hot-1130a-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "bg": "usiku",
+      "publish_at": "2026-11-30T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "version": 3,
+      "status": "planned",
+      "avoid": [
+        "Miscellaneous revenue jumped 161 percent to reach Sh272.7 billion.",
+        "MP Salasya says poor Kenyans still struggle to access care under SHA.",
+        "Mumias Sugar farmers earn Sh484 million in bonuses after production increased.",
+        "New HIV infections in Kenya fell 37% in three years toward the 2030 elimination goal.",
+        "Sabastian Sawe won World Athletics' Moment of the Year for his sub-two-hour marathon.",
+        "Sabastian Sawe won World Athletics' Moment of the Year for his sub-two-hour marathon.",
+        "Kenyan boxer Javan Buyu won the world lightweight title in Nairobi."
+      ],
+      "fix": "failed a guard rule"
     }
   ],
   "scripts": {
-    "radio": "Sasa, welcome to Kenya on Record. I'm your host, and today tunaongelea issue ya tobacco industry yetu. British American Tobacco Kenya has sounded the alarm this week. Sasa, BAT is warning that the new tobacco control laws and proposed tax increases might just force them to close local manufacturing plants. And what does that mean? Job losses for thousands of Kenyans, from the farmers in the mashinani growing the leaf to the workers on the Nairobi factory floor. \n\nNow, as a country, tulia tuchambue. On one hand, public health is paramount. We must protect our youth and citizens from smoking-related diseases. But on the other hand, we have an economy struggling to create jobs, where manufacturing is already under pressure from high electricity costs and cheap imports. If a major taxpayer packs up and leaves, that is a massive blow to KRA revenue and livelihoods.\n\nThe real question is: Can we find a middle ground? Can we regulate public health strictly without killing the legal manufacturing sector and pushing consumers straight into the arms of unregulated, tax-evading contraband? Let's demand balanced policymaking that protects both our lungs and our jobs.\n\n[Kiswahili Summary]\nLeo kwenye Kenya on Record, tunatazama onyo kutoka kwa kampuni ya BAT Kenya kwamba sheria mpya za tumbaku na ushuru zinaweza kufunga viwanda vya hapa nchini na kupoteza ajira. Wakati kulinda afya ya umma ni muhimu, serikali lazima ipate usawa ili kulinda pia nafasi za kazi na mapato ya nchi bila kuua sekta ya utengenezaji.",
-    "voice_note": "Mazee, listen up. Habari mjini ni kwamba BAT Kenya wametoa onyo kali sana wiki hii. Wanasema hizi sheria mpya za tobacco na taxes zinazokuja ziko na uwezo wa kufunga kabisa viwanda vyao hapa Kenya. Think about the farmers, think about the factory workers—thousands of jobs ziko line. Sure, afya ya umma ni muhimu, lakini serikali ikipandisha ushuru ovyo ovyo, viwanda zinafunga na contraband inachukua nafasi. Tunataka sheria zinazofikiria afya bila kuua uchumi wetu. Share hii ujumbe na mwingine.",
-    "sms": "Usiibiwe na sera kipofu! BAT Kenya warns new tobacco laws risk closing local plants & jobs. Let's demand balanced policies protecting health & livelihoods.",
-    "reels": "[Visual: Factory machinery running, transitioning to serious workers, then a close-up of a proposed tax document]\n\nVoice-over (steady, engaging): \n'When a manufacturing giant warns it might shut down local operations, we all need to pay attention. BAT Kenya says new tobacco laws and steep taxes could close factories and kill thousands of jobs. True, public health is priority number one—but what happens when legal industries leave, and unregulated contraband takes over? We can’t afford to lose jobs and revenue at the same time. Kenya on Record: Let's demand smart policies that protect our people AND our economy. What do you think? Drop a comment below.'"
+    "radio": "Sasa, wasikilizaji wangu wa Kenya on Record. Leo tunapiga msasa habari kubwa kutoka kwa mwanasubra wetu, Javan Buyu. Wiki hii, ulingo wa kimataifa ulishuhudia bendera yetu ya Kenya ikipepea juu baada ya Javan Buyu kutawazwa bingwa mpya wa dunia wa uzani wa lightweight. Hii sio tu ushindi wa medali; ni ushahidi kwamba jitihada, nidhamu na kujituma zinalipa, hata pale ambapo mazingira ya mazoezi yanakuwa magumu.\n\nBuyu alipambana na upinzani mkali, akasimama imara raundi baada ya raundi, na kuonyesha dunia kuwa wanamichezo wetu wana uwezo mkubwa wa kufanya mambo makubwa. Lakini ndugu zangu, mafanikio haya yanatukumbusha pia jukumu letu kama jamii. Je, serikali na wizara husika zinatoa usaidizi wa kutosha kwa vijana wetu wanaoinukia kwenye michezo? Hatuwezi kutegemea vipaji vyao pekee bila kuweka miundombinu bora na ufadhili wa maana.\n\nTunapongeza Javan Buyu kwa kuleta heshima nchini. Tunawataka viongozi wetu kuwekeza kwa dhati ili tuweze kutoa mabingwa wengi zaidi kesho.\n\n[Kiswahili Summary]\nLeo kwenye Kenya on Record, tunamsifu bondia Javan Buyu kwa kutwaa ubingwa wa dunia wa lightweight. Ushindi wake ni fahari kwa taifa, lakini pia ni ukumbusho kwa serikali kuwekeza zaidi katika miundombinu ya michezo ili kusaidia vipaji vya vijana wetu.",
+    "voice_note": "Mazee, mko vipi? Hapa ni Kenya on Record na habari za kutia moyo wiki hii. Bonge la ushindi limetufikia kutoka ulingoni ambapo mwanasubra wetu mahiri, Javan Buyu, amejinyakulia taji la dunia la uzani wa lightweight baada ya pambano kali sana! Javan alisimama imara na kuonyesha uthabiti wa hali ya juu, akileta heshima kubwa hapa nyumbani Kenya. Lakini sasa, swali ni moja: wakati vijana wetu wanatuletea sifa hizi kimataifa, je, viongozi wetu wanawapa sapoti inayofaa? Tunahitaji kuona uwekezaji wa maana kwa michezo ili vipaji visipotelee hewani. Hongera sana Javan Buyu kwa kupepea bendera yetu juu!",
+    "sms": "Usiibiwe na ahadi za uongo! Kama Javan Buyu alivyoshinda taji la dunia kwa jasho na nidhamu,simamia haki zako kazini na kwa jamii. Usikubali rushwa.",
+    "reels": "Ulimwengu ulishuhudia historia! Mwanasubra wetu Javan Buyu amevunja rekodi na kutawazwa bingwa mpya wa dunia wa lightweight baada ya kuonyesha ujasiri usio kifani ulingoni. Huyu ndiye Kenya halisi—mwenye nguvu, asiyekata tamaa, na anayewajibika kufika kileleni. Lakini swali linabaki: wakati mabingwa wetu wanatoa jasho kupepea bendera, je, serikali inatimiza wajibu wake kuwapa mazingira bora ya mafunzo? Pongezi tele Javan Buyu kwa kuonyesha dunia kuwa Mkenya hajawahi kushindwa kirahisi. Kenya on Record, tunasimama na ukweli!"
   },
   "spend_usd": 0.0
 }
