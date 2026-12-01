@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-01T15:56:48.149630+00:00",
+  "fetched": "2026-12-01T16:08:31.077219+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -23,28 +23,6 @@
         }
       ],
       "civic": true
-    },
-    {
-      "geo": "KE",
-      "title": "manchester city f.c.",
-      "traffic": "500+",
-      "news": [
-        {
-          "title": "Manchester City write to Pro Ref over five incidents in Arsenal draw",
-          "url": "https://www.bbc.com/sport/football/articles/c68x019reje4o",
-          "source": "BBC"
-        },
-        {
-          "title": "Watch a full match replay of our City clash",
-          "url": "https://www.arsenal.com/news/watch-a-full-match-replay-of-our-city-clash-aOhXD0L7vkli",
-          "source": "Arsenal.com"
-        },
-        {
-          "title": "'Any man and his dog sees that' - Steven Gerrard insists Viktor Gyokeres handball was a penalty as he blasts VAR over Man City decision",
-          "url": "https://www.goal.com/en-ke/news/any-man-dog-sees-steven-gerrard-insists-viktor-gyokeres-handball-penalty-blasts-var-man-city-decision/blt8dd8634904825455",
-          "source": "Goal.com"
-        }
-      ]
     },
     {
       "geo": "KE",
@@ -202,6 +180,10 @@
     }
   ],
   "dropped": [
+    {
+      "title": "manchester city f.c.",
+      "why": "unsafe: 'Betting'"
+    },
     {
       "title": "barnsley vs wycombe",
       "why": "unsafe: 'Betting'"
