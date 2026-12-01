@@ -2786,7 +2786,7 @@
       "version": 1,
       "fix": "failed a guard rule",
       "quotes": [],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 5.5/10. Remove the generic hashtag block and tie the action beat to an accountability demand rather than generic sharing advice."
@@ -2837,7 +2837,8 @@
       "reel": true,
       "tg_msg": 2246,
       "photo_checked": "2026-12-01T09:21:50.418623+03:00",
-      "photo_fit": "2026-12-01T09:21:50.418638+03:00"
+      "photo_fit": "2026-12-01T09:21:50.418638+03:00",
+      "closed_why": "2026-w49-hot-1201m-r3 went out for this slot"
     },
     {
       "id": "2026-w49-hot-1201m-r3",
@@ -3263,7 +3264,9 @@
       "tg_msg": 2270,
       "auto": true,
       "decided_at": "2026-12-01T14:35:18.534888+03:00",
-      "auto_why": "best of 5 version(s): editor 6.8/10, every other check passed"
+      "auto_why": "best of 5 version(s): editor 6.8/10, every other check passed",
+      "photo_checked": "2026-12-01T15:21:50.542490+03:00",
+      "photo_fit": "2026-12-01T15:21:50.542502+03:00"
     },
     {
       "id": "2026-w49-hot-1201a-r3",
