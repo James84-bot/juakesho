@@ -3739,7 +3739,7 @@
           "link": "https://www.kbc.co.ke/kisumu-traders-decry-potential-double-taxation-under-proposed-tobacco-bill/"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 5.3/10. Tobacco Bill protests in Kisumu are not on this week's top trends; pick a story from the priority list."
@@ -3778,7 +3778,8 @@
       ],
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2284
+      "tg_msg": 2284,
+      "closed_why": "2026-w49-hot-1201e-r2 went out for this slot"
     },
     {
       "id": "2026-w49-hot-1201e-r2",
@@ -3841,7 +3842,7 @@
           "published": "2026-12-01"
         }
       ],
-      "status": "awaiting",
+      "status": "approved",
       "guard": {
         "errors": [
           "weak: editor scored 6.0/10. Replace the generic voter registration call to action with a direct question to the user about their county's current governor."
@@ -3880,7 +3881,10 @@
       ],
       "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2285
+      "tg_msg": 2285,
+      "auto": true,
+      "decided_at": "2026-12-01T19:04:37.311160+03:00",
+      "auto_why": "best of 5 version(s): editor 6.0/10, every other check passed"
     },
     {
       "id": "2026-w49-hot-1201e-r3",
@@ -3929,7 +3933,7 @@
           "published": "2026-12-01"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "the linked report is not about this story (\"Baby daddy\": Ce'Cile's Kriss Darlin joke divides Kenyan fans): use the headline id of the report this post is really based on",
@@ -3970,18 +3974,37 @@
       ],
       "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2286
+      "tg_msg": 2286,
+      "closed_why": "2026-w49-hot-1201e-r2 went out for this slot"
     },
     {
       "id": "2026-w49-hot-1201e-r4",
       "template": "sauti",
       "lane": "everyone",
+      "kicker": "Infotrak Poll",
+      "line": "Infotrak poll shows *42%* of voters rank Kindiki as Ruto's top running mate choice.",
+      "fact": "The latest Infotrak survey places Kindiki at 42% and Wanga at 14% for 2027 running mate preferences.",
+      "source": "https://capitalfm.africa/kindiki-strengthens-lead-as-rutos-preferred-running-mate-infotrak-poll/",
+      "photo_query": "Kenyan politicians press conference Nairobi",
+      "message": "Infotrak poll places Kindiki at 42% for the 2027 running mate choice.",
+      "action": "Check the full poll details on Capital FM and share your view",
+      "beats": [
+        "Kindiki leads at *42%* in the latest survey.",
+        "Wanga follows at 14% in the national poll.",
+        "Voters are weighing their political choices.",
+        "Does this poll match what you see?"
+      ],
+      "caption": "Infotrak poll results are out. Kindiki leads running mate preferences at 42%, followed by Wanga at 14%. What does the ground say? 👇🏾\n\n#Infotrak #RutoKindiki2027 #KenyaOnRecord",
+      "who": "Infotrak",
+      "where": "National",
+      "when": "1 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Voters gauge political alignments ahead of 2027.",
       "bg": "usiku",
       "publish_at": "2026-12-01T19:30:00+03:00",
       "hot": true,
       "beat": "politics",
-      "version": 3,
-      "status": "planned",
       "avoid": [
         "KRA provides free guidance to help taxpayers resolve outstanding debts before December.",
         "A suspected Ebola case at JKIA tested negative, confirming proper health checks.",
@@ -3991,14 +4014,169 @@
         "ODM targets all 47 governor seats and a parliamentary majority in the 2027 elections.",
         "Murang'a Governor Nyoro speaks out on his political fallout with President Ruto."
       ],
-      "fix": "failed a guard rule"
+      "version": 3,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.0/10. Rewrite the script into sharp, specific sentences without textbook phrasing or generic hashtags."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 3,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 3,
+        "craft": 4,
+        "picture": 3,
+        "hold": 3,
+        "demand": 10,
+        "action": 2,
+        "fair": 6,
+        "impact": 4,
+        "human": 2,
+        "avg": 4.0,
+        "note": "Rewrite the script into sharp, specific sentences without textbook phrasing or generic hashtags."
+      },
+      "trend": "#RutoKindiki2027",
+      "drafted_at": "2026-12-01T19:00:12.163323+03:00",
+      "replaced_by": "2026-w49-hot-1201e-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1201e-r4-photo.jpg",
+      "photo_credit": "Photo: The Standard",
+      "photo_kind": "posted",
+      "photo_outlet": "The Standard",
+      "photo_source": "https://www.standardmedia.co.ke/politics/article/2001562634/kindiki-ruto-ending-nyanza-marginalisation",
+      "shot_info": [
+        {
+          "credit": "Photo: The Standard",
+          "title": "Kindiki: Ruto ending Nyanza marginalisation"
+        }
+      ],
+      "tv_clip": {
+        "channel": "NTV Kenya",
+        "title": "Infotrak puts Kindiki ahead in Ruto's 2027 running mate race, with Wanga and Oburu trailing behind",
+        "url": "https://www.youtube.com/watch?v=KQm7HqVszrg"
+      },
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2289,
+      "closed_why": "2026-w49-hot-1201e-r2 went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1201e-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Justice",
+      "line": "Justice Njoki Ndung’u elected as an International Criminal Court *judge*.",
+      "fact": "Justice Njoki Ndung'u was elected to the International Criminal Court by member states.",
+      "source": "People Daily, 2026-12-01",
+      "photo_query": "Supreme Court of Kenya",
+      "message": "Justice Njoki Ndung'u takes a seat at the ICC bench after election by member states.",
+      "action": "Read the ICC announcement on the official court portal",
+      "beats": [
+        "Justice Martha Koome called it a historic milestone for our judiciary.",
+        "Justice Njoki Ndung’u was elected as an ICC *judge*.",
+        "Member states voted to confirm her election to the international court.",
+        "Tell us below: which Kenyan ruling do you *remember* best?"
+      ],
+      "caption": "Justice Njoki Ndung’u takes her oath at the International Criminal Court. A historic moment for Kenyan jurisprudence, People Daily reports.\n\nTell us below: which Kenyan ruling do you remember best?\n\n#JusticeNjokiNdungu #KenyaOnRecord",
+      "who": "ICC",
+      "where": "The Hague",
+      "when": "01 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Kenyan legal expertise reaches the highest global court bench.",
+      "bg": "usiku",
+      "publish_at": "2026-12-01T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "KRA provides free guidance to help taxpayers resolve outstanding debts before December.",
+        "A suspected Ebola case at JKIA tested negative, confirming proper health checks.",
+        "KRA offers free guidance sessions to help taxpayers clear outstanding debts before December 31.",
+        "NTSA and police launched a joint compliance crackdown causing heavy traffic delays across Nairobi routes.",
+        "Kisumu traders want MPs to listen before passing the Tobacco Bill.",
+        "ODM targets all 47 governor seats and a parliamentary majority in the 2027 elections.",
+        "Murang'a Governor Nyoro speaks out on his political fallout with President Ruto.",
+        "Infotrak poll places Kindiki at 42% for the 2027 running mate choice."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "historic milestone for the Kenyan judiciary",
+          "speaker": "Kenya’s Chief Justice Martha Koome",
+          "context": "Kenya’s Chief Justice Martha Koome said Ndung’u’s victory marked a “historic milestone for the Kenyan judiciary”, saying it showed Kenya was contributing to the advancement of international justice and the rule of law.",
+          "outlet": "The EastAfrican",
+          "link": "https://www.theeastafrican.co.ke/tea/news/east-africa/kenyan-njoki-ndung-u-elected-icc-judge-5690846"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Justice Njoki Ndung’u elected International Criminal Court (ICC) judge",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMUdjLTVNbHV6VjBZY08xRElheEE5SHpxVlQ4TWM4N0UzZXM1TUdrWkRrekpCd1FZT1M3aURXQ1c5OV9MV0pPSWdBb2o1VWh0WEc3LXdRZDg4dUlhZTFnenhtVkMxUjdCWkxWMVo1ZUNUTzRoMUZBWUFhdXVXWHhzYmRNelhxbzRyQWhYbktBY1pNS3JOSFJINTI2UEtqU0dzVHc?oc=5",
+          "published": "2026-12-01"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.2/10. Machine-generated tells in the caption and a weak action beat that asks for memories instead of a proper comment or demand."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 4,
+        "voice": 4,
+        "craft": 4,
+        "picture": 4,
+        "hold": 5,
+        "demand": 2,
+        "action": 3,
+        "fair": 7,
+        "impact": 4,
+        "human": 3,
+        "avg": 4.2,
+        "note": "Machine-generated tells in the caption and a weak action beat that asks for memories instead of a proper comment or demand."
+      },
+      "drafted_at": "2026-12-01T19:02:05.123756+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1201e-r5-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129826-kenyas-njoki-ndungu-elected-international-criminal-court-judge",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Justice Njoki Ndung’u Elected ICC Judge"
+        }
+      ],
+      "tv_clip": {
+        "channel": "Citizen TV",
+        "title": "Justice Njoki Ndung'u elected to International Criminal Court",
+        "url": "https://www.youtube.com/watch?v=6f7-ZDizSUU"
+      },
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2290,
+      "closed_why": "2026-w49-hot-1201e-r2 went out for this slot"
     }
   ],
   "scripts": {
-    "radio": "Habari za leo, mwananchi wa Kenya on Record. Mimi ni wako wa ukweli, na leo tunachambua siasa za ugavi wa mamlaka na msimamo wa ugatuzi. Wiki hii, Gavana wa Murang'a, Irungu Nyoro, amevunja ukimya wake kuhusu mzozo wake wa kisiasa na Rais William Ruto. \n\nKwa muda mrefu, minong'ono imekuwa ikisambaa kwamba uhusiano kati ya Ikulu na ngome ya Mlima Kenya umeanza kupata mchafulio. Nyoro, ambaye amekuwa mwandani wa karibu wa rais, amejitokeza kusema wazi kuhusu shinikizo zinazowakabili viongozi wa chini. Swali kuu hapa si tu kuhusu urafiki wa kisiasa; ni kuhusu nini kinatokea kwa maendeleo ya wananchi wakati vigogo wanapokorofishana. Wananchi wa Murang'a na kote nchini wanataka kujua: je, hii ni siasa ya maslahi binafsi, au ni kutetea rasilimali za umma? \n\nKumbuka, wajibu wetu si kushabikia pande mbili, bali ni kuuliza maswali magumu kuhusu uwajibikaji wa viongozi wetu. Usikubali kutumiwa kama ngazi ya kisiasa bila kuona matokeo ya maendeleo.\n\n[Kiswahili Summary]\nLeo kwenye Kenya on Record, tunaangazia kauli ya Gavana Irungu Nyoro wa Murang'a kuhusu mzozo wake wa kisiasa na Rais Ruto. Tunawakumbusha wananchi kusimamia uwajibikaji badala ya kushabikia migawanyiko ya kisiasa.",
-    "voice_note": "Mambo vipi, mwananchi wa Kenya on Record? Hii ni sauti yako ya wiki. Siasa za Mlima Kenya zimepata mtikisiko baada ya Gavana Irungu Nyoro wa Murang'a kuzungumza wazi kuhusu ugomvi wake na Rais Ruto. Wakati viongozi wanapokorofishana juu ya mamlaka, kumbuka ni rasilimali zako zinazochezewa. Usikubali kutumiwa kwenye siasa za kugawanya wananchi. Pima matendo yao, sio maneno yao. Endelea kufuatilia Kenya on Record kwa ukweli mtupu.",
-    "sms": "Usiibiwe na siasa za migawanyiko! Viongozi wakikosana juu ya mamlaka, dai maendeleo na uwajibikaji wako. Jicho letu liko hapa.",
-    "reels": "Wakati viongozi wakubwa wanapokorofishana juu ya mamlaka, nani analipia gharama? Gavana wa Murang'a, Irungu Nyoro, amevunja ukimya kuhusu mzozo wake na Rais Ruto. Lakini hapa Kenya on Record, hatuangalii picha ya kisiasa tu; tunaangalia maendeleo yako. Je, hii ni vita ya wananchi au ni maslahi ya wanasiasa? Usiwe mpiga kura wa kawaida tu—dai uwajibikaji!"
+    "radio": "Sasa, wakenya. Welcome to Kenya on Record. I'm your host, and today tunamulika a historic moment for our judiciary and the continent at large.\n\nJustice Njoki Ndung’u has officially taken her seat at the International Criminal Court, the ICC, bench in The Hague. This comes after an election by member states where she secured a mandate representing Kenya and the global stage.\n\nNow, for those of us who have followed her career locally, Justice Njoki Ndung’u is no stranger to landmark decisions. From her days in Parliament pushing for crucial family and gender laws, to her rigorous rulings at the Supreme Court of Kenya—including her famous dissenting and concurring opinions that shaped our electoral jurisprudence—she brings a heavy portfolio of legal intellect to the international arena.\n\nHer election to the ICC is not just a personal win; it’s a testament to the calibre of legal minds we produce right here in Kenya. As she steps onto the global bench, she carries the hopes of many who believe in international justice, institutional integrity, and the rule of law. We wish her the very best as she flies the Kenyan flag high in The Hague.\n\n***\n\n*Kwa ufupi: Jaji Njoki Ndung’u amechaguliwa rasmi na kuanza kazi katika benchi la Mahakama ya Kimataifa ya Uhalifu (ICC) kule The Hague. Hii ni hatua kubwa sio tu kwake binafsi, bali pia kwa mfumo wetu wa kisheria hapa Kenya. Tunamtakia kila la heri katika jukumu hili jipya la kimataifa.*",
+    "voice_note": "Wadau, habari za wiki? Hapa ni Kenya on Record na kuna mwangaza mkubwa kutoka The Hague. Justice Njoki Ndung’u ametua rasmi kwenye kiti cha uamuzi katika ICC, baada ya kuchaguliwa na nchi wanachama. Huyu ni jaji ambaye ametupatia maamuzi mazito hapa nyumbani, na sasa anapeleka hiyo uzito wa kisheria kwenye jukwaa la kimataifa. Kazi safi kabisa inayotuweka kwenye ramani kwa njia chanya. Sambaza ujumbe huu kwa mtaa ujue kinachoendelea!",
+    "sms": "Kenya on Record: Jaji Njoki Ndung’u amechaguliwa rasmi kwenye benchi la ICC kule The Hague. Kiburi cha Kenya kimeng'aa kimataifa! Usiibiwe na habari za uongo.",
+    "reels": "[Visual: Striking portrait of Justice Njoki Ndung’u blending into a subtle Kenyan flag and the ICC courtroom in The Hague]\n\n[Audio - Steady, serious, proud tone]\nFrom the corridors of our Supreme Court to the global stage at The Hague!\n\nJustice Njoki Ndung’u has officially taken her seat on the ICC bench, elected by member states.\n\nA monumental win for Kenyan jurisprudence and a proud moment for the continent.\n\nKenya on Record. Keeping them honest, keeping it factual."
   },
   "spend_usd": 0.0
 }
