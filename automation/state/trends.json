@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-01T13:41:56.619179+00:00",
+  "fetched": "2026-12-01T13:46:34.272724+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -118,19 +118,41 @@
       "traffic": "200+",
       "news": [
         {
-          "title": "Kim Jong Un in China for talks with Xi Jinping",
+          "title": "North Korea's Kim Jong Un arrives in Beijing by armoured train for first state visit to China",
           "url": "https://www.bbc.com/news/live/cxj0572756gyt",
           "source": "BBC"
         },
         {
-          "title": "North Korea's Kim arrives in Beijing by armoured train for state visit",
-          "url": "https://www.reuters.com/world/china/north-koreas-kim-jong-un-leaves-china-visit-kcna-reports-2026-11-30/",
-          "source": "Reuters"
+          "title": "China’s Xi Jinping will host North Korea’s Kim Jong Un in state visit",
+          "url": "https://apnews.com/article/north-korea-china-kim-jong-un-xi-jinping-d9b01e30b718a21fc57fc0971faea288",
+          "source": "AP News"
         },
         {
           "title": "North Korea’s Kim Jong Un in China for first state visit",
           "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
           "source": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "treasury",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "Assets of Treasury officials frozen in Sh1.5bn theft probe",
+          "url": "https://www.businessdailyafrica.com/bd/economy/assets-of-treasury-officials-frozen-in-sh1-5bn-theft-probe-5689954",
+          "source": "Business Daily"
+        },
+        {
+          "title": "EACC secures temporary orders preserving assets in Ksh.1.55B fraud case",
+          "url": "https://citizen.digital/article/eacc-secures-temporary-orders-preserving-assets-in-ksh155b-fraud-case-n394790",
+          "source": "Citizen Digital"
+        },
+        {
+          "title": "EACC Targets Multi-Million Properties in Ksh1.5 Billion Case",
+          "url": "https://www.kenyans.co.ke/news/129789-court-freezes-8-houses-eldoret-hotel-ksh15-billion-treasury-theft-case",
+          "source": "Kenyans.co.ke"
         }
       ]
     },
@@ -180,32 +202,27 @@
     },
     {
       "geo": "KE",
-      "title": "treasury",
+      "title": "el niño",
       "traffic": "100+",
       "news": [
         {
-          "title": "Assets of Treasury officials frozen in Sh1.5bn theft probe",
-          "url": "https://www.businessdailyafrica.com/bd/economy/assets-of-treasury-officials-frozen-in-sh1-5bn-theft-probe-5689954",
-          "source": "Business Daily"
+          "title": "Southern California faces threat of ‘life-threatening flash flooding’",
+          "url": "https://www.latimes.com/california/live/southern-california-flash-flooding-2026",
+          "source": "Los Angeles Times"
         },
         {
-          "title": "EACC secures temporary orders preserving assets in Ksh.1.55B fraud case",
-          "url": "https://citizen.digital/article/eacc-secures-temporary-orders-preserving-assets-in-ksh155b-fraud-case-n394790",
-          "source": "Citizen Digital"
+          "title": "Live updates: Major storm brings heavy rain, flooding to Los Angeles",
+          "url": "https://ktla.com/weather/los-angeles-storm-live-updates/",
+          "source": "KTLA"
         },
         {
-          "title": "EACC Targets Multi-Million Properties in Ksh1.5 Billion Case",
-          "url": "https://www.kenyans.co.ke/news/129789-court-freezes-8-houses-eldoret-hotel-ksh15-billion-treasury-theft-case",
-          "source": "Kenyans.co.ke"
+          "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+          "url": "https://www.bbc.com/news/articles/cvze760e47ddo",
+          "source": "BBC"
         }
       ]
     }
   ],
-  "dropped": [
-    {
-      "title": "el niño",
-      "why": "unsafe: 'flood'"
-    }
-  ],
+  "dropped": [],
   "errors": {}
 }
