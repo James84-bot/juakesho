@@ -7974,7 +7974,7 @@
           "published": "2026-11-29"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 4.5/10. Remove generic hashtags, textbook phrasing, and the vague action prompt to sound like an informed local editor."
@@ -8012,7 +8012,8 @@
       ],
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2135
+      "tg_msg": 2135,
+      "closed_why": "37 h past its slot: the story is old"
     },
     {
       "id": "2026-w48-searching-1129",
