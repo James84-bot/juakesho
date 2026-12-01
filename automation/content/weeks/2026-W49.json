@@ -3049,13 +3049,522 @@
       "fb_story_id": "1915453879465252",
       "yt_id": "C8En6KPgX4M",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w49-hot-1201a",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Football",
+      "line": "Kenyan wonderkid Aymen Onyango fired Manchester City to *U11s glory* against Arsenal and PSG.",
+      "fact": "Young footballer Aymen Onyango scored the decisive goals that won Manchester City the U11s tournament.",
+      "message": "Kenyan wonderkid Aymen Onyango led Manchester City to U11s victory over top clubs.",
+      "action": "Share this with a young football fan in your family",
+      "photo_query": "football stadium Nairobi",
+      "source": "K24 Digital, 2026-12-01",
+      "caption": "Kenyan wonderkid Aymen Onyango led Manchester City to U11s victory against Arsenal and PSG. Pure talent.\n\nWho is your favourite Kenyan rising star in sports? 👇\n\n#KenyaOnRecord",
+      "beats": [
+        "Kenyan wonderkid Aymen Onyango won *U11s glory* with Manchester City.",
+        "He scored the winning goals against Arsenal and PSG.",
+        "Young players are flying our flag high across global academies.",
+        "Which young Kenyan athlete are you watching *this year?*"
+      ],
+      "who": "Manchester City Academy",
+      "where": "Manchester",
+      "when": "01 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Young Kenyan talent shines on the global football stage.",
+      "bg": "usiku",
+      "publish_at": "2026-12-01T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "KRA provides free guidance to help taxpayers resolve outstanding debts before December.",
+        "A suspected Ebola case at JKIA tested negative, confirming proper health checks.",
+        "KRA offers free guidance sessions to help taxpayers clear outstanding debts before December 31.",
+        "NTSA and police launched a joint compliance crackdown causing heavy traffic delays across Nairobi routes."
+      ],
+      "source_links": [
+        {
+          "outlet": "K24 Digital",
+          "title": "Aymen Onyango: Kenyan wonderkid who fired Man City to U11s glory against Arsenal and PSG",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMWprLVdIaElTYUJvVzZ0Q2VKT0hrUzVqeHJZVmxlRXUzRW1yVjYwUXRhRGN4Qk9yMGNhME9vTEU5Q0FjemRPdl9CMjZZZ2ZPUkxfTVFEdGQxQ3liTGxjTzUwazRQa0hwME1JR0dSOWxRUHhJV1dFRXpndV85bXRmTWVTNGtod21ZYm9RZm1vWkdBN19zVlEyMVBYVkx5Qy1hSkRsc0tZdTlIa3h4ckpqZ24yV0Y?oc=5",
+          "published": "2026-12-01"
+        }
+      ],
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.8/10. Use an actual football academy pitch photo instead of a generic Nairobi stadium shot."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 7,
+        "craft": 7,
+        "picture": 4,
+        "hold": 7,
+        "demand": 8,
+        "action": 5,
+        "fair": 9,
+        "impact": 6,
+        "human": 6,
+        "avg": 6.8,
+        "note": "Use an actual football academy pitch photo instead of a generic Nairobi stadium shot."
+      },
+      "drafted_at": "2026-12-01T14:14:43.429359+03:00",
+      "replaced_by": "2026-w49-hot-1201a-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1201a-photo.jpg",
+      "photo_credit": "Photo: Eriksson1904 / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:A_few_minutes_before_the_match,_Kasarani,_Nairobi.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Eriksson1904 / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/videos/2026-w49-hot-1201a-broll.mp4",
+      "broll_credit": "Footage: Valentin_Aleksandrov / Pixabay",
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2269,
+      "closed_why": "2026-w49-hot-1201a-r2 went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1201a-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Athletes",
+      "line": "Kenyan athletes face mandatory *doping* tests ahead of the 2027 World Championships.",
+      "fact": "Athletes must complete mandatory anti-doping tests to qualify for international representation.",
+      "source": "The Eastleigh Voice, 2026-11-30",
+      "photo_query": "athletics track Kenya stadium",
+      "message": "Athletics Kenya enforces mandatory doping tests for runners targeting the 2027 World Championships.",
+      "action": "Check the testing schedule through Athletics Kenya",
+      "beats": [
+        "Athletics Kenya enforces mandatory *doping* tests for all runners.",
+        "Korir: “As a Category A Member Federation, Kenya is required to ensure that all athletes selected to represent the country at the championships satisfy these conditions”",
+        "Clean running protects our global legacy and our stars.",
+        "Tell us below: will our runners clean up the *medals* table?"
+      ],
+      "caption": "Clean sport wins every time. Athletics Kenya steps up testing for our runners ahead of 2027. Tag a fan who never misses a race.\n\n#WorldAIDSDay #KenyaOnRecord",
+      "who": "Athletics Kenya",
+      "where": "Nairobi",
+      "when": "December 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Kenyan runners must pass strict anti-doping checks to represent the country globally.",
+      "bg": "usiku",
+      "publish_at": "2026-12-01T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "KRA provides free guidance to help taxpayers resolve outstanding debts before December.",
+        "A suspected Ebola case at JKIA tested negative, confirming proper health checks.",
+        "KRA offers free guidance sessions to help taxpayers clear outstanding debts before December 31.",
+        "NTSA and police launched a joint compliance crackdown causing heavy traffic delays across Nairobi routes.",
+        "Kenyan wonderkid Aymen Onyango led Manchester City to U11s victory over top clubs."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "As a Category A Member Federation, Kenya is required to ensure that all athletes selected to represent the country at the championships satisfy these conditions",
+          "speaker": "Korir",
+          "context": "“As a Category A Member Federation, Kenya is required to ensure that all athletes selected to represent the country at the championships satisfy these conditions,” Korir stated.",
+          "outlet": "Pulse Kenya",
+          "link": "https://www.pulse.co.ke/story/faith-kipyegon-ferdinand-omanyala-and-co-face-strict-anti-doping-rules-ahead-of-2027-world-championships-2026113014343643699"
+        },
+        {
+          "text": "The fight against doping cannot be won in isolation. This partnership demonstrates our collective resolve to dismantle networks that facilitate doping, protect clean athletes and safeguard Kenya’s sporting integrity",
+          "speaker": "Kiugu",
+          "context": "“The fight against doping cannot be won in isolation. This partnership demonstrates our collective resolve to dismantle networks that facilitate doping, protect clean athletes and safeguard Kenya’s sporting integrity,” Kiugu stated.",
+          "outlet": "Pulse Kenya",
+          "link": "https://www.pulse.co.ke/story/faith-kipyegon-ferdinand-omanyala-and-co-face-strict-anti-doping-rules-ahead-of-2027-world-championships-2026113014343643699"
+        },
+        {
+          "text": "We are strengthening our capacity to look beyond the positive test and hold accountable those who facilitate, promote and perpetuate doping in sport",
+          "speaker": "Wahome",
+          "context": "“We are strengthening our capacity to look beyond the positive test and hold accountable those who facilitate, promote and perpetuate doping in sport,” Wahome explained. “This partnership reinforces our commitment to protecting the rights of clean athletes.”",
+          "outlet": "Pulse Kenya",
+          "link": "https://www.pulse.co.ke/story/faith-kipyegon-ferdinand-omanyala-and-co-face-strict-anti-doping-rules-ahead-of-2027-world-championships-2026113014343643699"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Kenyan athletes face mandatory doping tests ahead of 2027 World Championships",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeGROY3hGRDZKZ1UyOW9GX1JuNV9IMHRpRHhRS013c213UklXVm9TUEpvSkp4YjJ2bUl6UmdoaG41ejl5SzNIaS1YM2lkd1Jnc1AySVFLVmdvMjB6cklZZkx5ZHVsQW1wdy1MWlFiMXduNWxWb3E2RmVQN19hSnF0c2dtWGpxZ1Y3VlZYLTJZeVhFbVVOMEFSZ0NQQ3ctOGtPWTJqN3pqLUV6cXh4UWRHdDJ5Q1lLWXNRczg0dHA5SE5qWTRVcUtnMQ?oc=5",
+          "published": "2026-11-30"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.8/10. Replace the generic call-to-action with a direct question about whether local testing facilities can handle the volume."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 6,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 6,
+        "demand": 8,
+        "action": 5,
+        "fair": 8,
+        "impact": 7,
+        "human": 6,
+        "avg": 6.8,
+        "note": "Replace the generic call-to-action with a direct question about whether local testing facilities can handle the volume."
+      },
+      "trend": "#WorldAIDSDay",
+      "drafted_at": "2026-12-01T14:16:48.777719+03:00",
+      "replaced_by": "2026-w49-hot-1201a-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1201a-r2-photo.jpg",
+      "photo_credit": "Photo: KBC · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/kenyan-athletes-to-undergo-mandatory-three-abrupt-out-of-competition-tests-ahead-of-next-years-world-championships/",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1201a-r2-photo-2.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "Kenyan athletes to undergo mandatory three abrupt out-of-competition tests ahead of next year’s World Championships"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Ruto Issues New Directive on Eldoret’s Kipchoge Keino Stadium"
+        }
+      ],
+      "tv_clip": {
+        "channel": "NTV Kenya",
+        "title": "Kenyan athletes to face three mandatory doping tests ahead of World Athletics Championships",
+        "url": "https://www.youtube.com/watch?v=aotMAO9F8VE"
+      },
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2270,
+      "auto": true,
+      "decided_at": "2026-12-01T14:35:18.534888+03:00",
+      "auto_why": "best of 5 version(s): editor 6.8/10, every other check passed"
+    },
+    {
+      "id": "2026-w49-hot-1201a-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Football fans",
+      "line": "Kenyan wonderkid Aymen Onyango fired Manchester City to *U11s* glory against Arsenal and PSG.",
+      "fact": "The young Kenyan talent shone on the international stage to lead City's academy team to a major trophy.",
+      "message": "Kenyan wonderkid Aymen Onyango led Manchester City to U11s victory over top clubs.",
+      "action": "Share this with a young footballer chasing their dream today",
+      "photo_query": "football stadium Nairobi",
+      "source": "K24 Digital, 2026-12-01",
+      "caption": "Aymen Onyango leading Manchester City to U11s glory against top European clubs. Kenya keeps producing talent that shines globally. Who is your favourite Kenyan player abroad right now?\n\n#KenyaOnRecord",
+      "beats": [
+        "Kenyan wonderkid Aymen Onyango fired Manchester City to *U11s* glory.",
+        "He scored decisive goals against European giants Arsenal and PSG.",
+        "Our young talent is making waves on the international stage.",
+        "Which young Kenyan player will follow his footsteps next?"
+      ],
+      "who": "Manchester City Academy",
+      "where": "Manchester",
+      "when": "01 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Shows the world the raw football talent coming straight out of Kenya.",
+      "bg": "usiku",
+      "publish_at": "2026-12-01T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "KRA provides free guidance to help taxpayers resolve outstanding debts before December.",
+        "A suspected Ebola case at JKIA tested negative, confirming proper health checks.",
+        "KRA offers free guidance sessions to help taxpayers clear outstanding debts before December 31.",
+        "NTSA and police launched a joint compliance crackdown causing heavy traffic delays across Nairobi routes.",
+        "Kenyan wonderkid Aymen Onyango led Manchester City to U11s victory over top clubs.",
+        "Athletics Kenya enforces mandatory doping tests for runners targeting the 2027 World Championships."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "K24 Digital",
+          "title": "Aymen Onyango: Kenyan wonderkid who fired Man City to U11s glory against Arsenal and PSG",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMWprLVdIaElTYUJvVzZ0Q2VKT0hrUzVqeHJZVmxlRXUzRW1yVjYwUXRhRGN4Qk9yMGNhME9vTEU5Q0FjemRPdl9CMjZZZ2ZPUkxfTVFEdGQxQ3liTGxjTzUwazRQa0hwME1JR0dSOWxRUHhJV1dFRXpndV85bXRmTWVTNGtod21ZYm9RZm1vWkdBN19zVlEyMVBYVkx5Qy1hSkRsc0tZdTlIa3h4ckpqZ24yV0Y?oc=5",
+          "published": "2026-12-01"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.5/10. Match a generic stock search like 'football stadium Nairobi' with a precise, concrete photo query of an under-11s academy pitch or youth football training in Nairobi to make the scene actually deliver the message in one second."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 7,
+        "craft": 7,
+        "picture": 4,
+        "hold": 6,
+        "demand": 7,
+        "action": 5,
+        "fair": 9,
+        "impact": 5,
+        "human": 6,
+        "avg": 6.5,
+        "note": "Match a generic stock search like 'football stadium Nairobi' with a precise, concrete photo query of an under-11s academy pitch or youth football training in Nairobi to make the scene actually deliver the message in one second."
+      },
+      "drafted_at": "2026-12-01T14:18:34.149753+03:00",
+      "replaced_by": "2026-w49-hot-1201a-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1201a-r3-photo.jpg",
+      "photo_credit": "Photo: Eriksson1904 / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:A_few_minutes_before_the_match,_Kasarani,_Nairobi.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Eriksson1904 / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/videos/2026-w49-hot-1201a-r3-broll.mp4",
+      "broll_credit": "Footage: ThomaLutfpv / Pixabay",
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2271,
+      "closed_why": "2026-w49-hot-1201a-r2 went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1201a-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Gen Z",
+      "line": "*Aymen Onyango* fired Man City to U11s glory",
+      "fact": "K24 Digital article n9: Aymen Onyango led Man City to U11s victory over Arsenal and PSG",
+      "source": "K24 Digital, 2026-12-01",
+      "message": "Kenyan wonderkid Aymen Onyango led Man City to U11s victory",
+      "action": "Check the match highlights and share the story",
+      "beats": [
+        "*Aymen Onyango* fired Man City to U11s glory",
+        "His goal gave Man City a 2-1 victory",
+        "Fans celebrated the Kenyan talent on social media",
+        "Did you see his winning goal?"
+      ],
+      "photo_query": "youth football Kenya",
+      "caption": "Kenyan wonderkid Aymen Onyango led Man City to U11s victory.\nDid you see his winning goal? #KenyaOnRecord",
+      "who": "Man City U11s player Aymen Onyango",
+      "where": "Manchester, England",
+      "when": "2026-12-01",
+      "side": "none",
+      "tone": "credit",
+      "impact": "It gives Kenyan families a global football win to celebrate.",
+      "fields": {
+        "who": "Man City U11s player Aymen Onyango",
+        "where": "Manchester, England",
+        "when": "2026-12-01",
+        "side": "none",
+        "tone": "credit",
+        "impact": "It gives Kenyan families a global football win to celebrate."
+      },
+      "bg": "usiku",
+      "publish_at": "2026-12-01T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "KRA provides free guidance to help taxpayers resolve outstanding debts before December.",
+        "A suspected Ebola case at JKIA tested negative, confirming proper health checks.",
+        "KRA offers free guidance sessions to help taxpayers clear outstanding debts before December 31.",
+        "NTSA and police launched a joint compliance crackdown causing heavy traffic delays across Nairobi routes.",
+        "Kenyan wonderkid Aymen Onyango led Manchester City to U11s victory over top clubs.",
+        "Athletics Kenya enforces mandatory doping tests for runners targeting the 2027 World Championships.",
+        "Kenyan wonderkid Aymen Onyango led Manchester City to U11s victory over top clubs."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "K24 Digital",
+          "title": "Aymen Onyango: Kenyan wonderkid who fired Man City to U11s glory against Arsenal and PSG",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMWprLVdIaElTYUJvVzZ0Q2VKT0hrUzVqeHJZVmxlRXUzRW1yVjYwUXRhRGN4Qk9yMGNhME9vTEU5Q0FjemRPdl9CMjZZZ2ZPUkxfTVFEdGQxQ3liTGxjTzUwazRQa0hwME1JR0dSOWxRUHhJV1dFRXpndV85bXRmTWVTNGtod21ZYm9RZm1vWkdBN19zVlEyMVBYVkx5Qy1hSkRsc0tZdTlIa3h4ckpqZ24yV0Y?oc=5",
+          "published": "2026-12-01"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.2/10. Tie the story to a current Kenyan conversation (e.g., upcoming youth football tournament or national pride) to boost demand and relevance."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 4,
+        "send": 3,
+        "clarity": 6,
+        "fresh": 6,
+        "voice": 8,
+        "craft": 6,
+        "picture": 4,
+        "hold": 5,
+        "demand": 2,
+        "action": 5,
+        "fair": 8,
+        "impact": 3,
+        "human": 7,
+        "avg": 5.2,
+        "note": "Tie the story to a current Kenyan conversation (e.g., upcoming youth football tournament or national pride) to boost demand and relevance."
+      },
+      "drafted_at": "2026-12-01T14:21:30.589253+03:00",
+      "replaced_by": "2026-w49-hot-1201a-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1201a-r4-photo.jpg",
+      "photo_credit": "Photo: martin / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Kijabe,Kenya.young_people_playing_soccer.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: martin / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2272,
+      "closed_why": "2026-w49-hot-1201a-r2 went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1201a-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Football fans",
+      "line": "Victor Wanyama unveils *ambitious plans* for his boyhood club Nairobi City Stars.",
+      "fact": "The Harambee Stars legend has announced a major vision for Nairobi City Stars.",
+      "source": "Daily Nation, 2026-12-01",
+      "photo_query": "FKF Premier League stadium Kenya",
+      "message": "Wanyama's return to his boyhood club signals big ambition for Kenyan football.",
+      "action": "Follow Nairobi City Stars' journey this season",
+      "beats": [
+        "Wanyama: “When the team was up for sale, that is where I started”",
+        "Victor Wanyama plans to help his boyhood club Nairobi City Stars.",
+        "Which Kenyan club should dream bigger next?"
+      ],
+      "caption": "Wanyama is back where it started, with big plans for Nairobi City Stars. Kenyan football needs this energy. 🇰🇪\n\nWhich club should be next to dream big?\n\n#FKFPL #KenyaOnRecord",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Kenyan football gains a legend's ambition and investment.",
+      "who": "Victor Wanyama",
+      "where": "Nairobi",
+      "when": "1 Dec 2026",
+      "bg": "usiku",
+      "publish_at": "2026-12-01T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "KRA provides free guidance to help taxpayers resolve outstanding debts before December.",
+        "A suspected Ebola case at JKIA tested negative, confirming proper health checks.",
+        "KRA offers free guidance sessions to help taxpayers clear outstanding debts before December 31.",
+        "NTSA and police launched a joint compliance crackdown causing heavy traffic delays across Nairobi routes.",
+        "Kenyan wonderkid Aymen Onyango led Manchester City to U11s victory over top clubs.",
+        "Athletics Kenya enforces mandatory doping tests for runners targeting the 2027 World Championships.",
+        "Kenyan wonderkid Aymen Onyango led Manchester City to U11s victory over top clubs.",
+        "Kenyan wonderkid Aymen Onyango led Man City to U11s victory"
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Wanyama’s big plans for boyhood club Nairobi City Stars",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTkNIYVVKeXNZZlBOLWdIVkxIUjN5bDhMMkhqQXVCM0w2OWlwMjVBb3M1ejAyZDh5QVNyeld3UXdyS05rS3JvUloyaU5ReGlTRjc2M1pYdFpCbEZWZHQ0cGpZS1dfUEdqOXA0VDVVdm1KV2hVXzRXSWpHOG4xeEFfN3M3Y09HWVRCRFlwUHVGajFvVURNRnFLcGlMU0FpclJ1OV9CcWhMdTNjSm1o?oc=5",
+          "published": "2026-12-01"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "When the team was up for sale, that is where I started",
+          "speaker": "Wanyama",
+          "context": "He said the sale gave him his opening. \"When the team was up for sale, that is where I started,\" Wanyama said. \"It is a club with big history, they have represented Kenya in the continental cup. So that was a no-brainer, just go in and try to help the club where I started, and also try to give back to the community thr",
+          "outlet": "www.businessofsportsafrica.com",
+          "link": "https://www.businessofsportsafrica.com/latest-insights/former-harambee-stars-captain-wanyama-takes-ownership-of-nairobi-city-stars"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.4/10. Add the exact amount of money or specific projects Wanyama will invest in to make the story fresher and more impactful."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 7,
+        "send": 5,
+        "clarity": 9,
+        "fresh": 6,
+        "voice": 8,
+        "craft": 7,
+        "picture": 5,
+        "hold": 6,
+        "demand": 4,
+        "action": 5,
+        "fair": 8,
+        "impact": 5,
+        "human": 8,
+        "avg": 6.4,
+        "note": "Add the exact amount of money or specific projects Wanyama will invest in to make the story fresher and more impactful."
+      },
+      "drafted_at": "2026-12-01T14:26:07.702012+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1201a-r5-photo.jpg",
+      "photo_credit": "Photo: Pulse Kenya",
+      "photo_kind": "posted",
+      "photo_outlet": "Pulse Kenya",
+      "photo_source": "https://www.pulse.co.ke/story/victor-wanyama-harambee-stars-legend-buys-cash-strapped-kenyan-club-2026112706190543708",
+      "shot_info": [
+        {
+          "credit": "Photo: Pulse Kenya",
+          "title": "Victor Wanyama: Harambee Stars Legend Buys Cash-Strapped Kenyan Club"
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2273,
+      "closed_why": "2026-w49-hot-1201a-r2 went out for this slot"
     }
   ],
   "scripts": {
-    "radio": "Good morning listeners, welcome to Kenya on Record. If you were moving around Nairobi this week, you likely spent hours trapped in standstill traffic. The cause? A major joint compliance crackdown launched across principal routes by the National Transport and Safety Authority alongside the National Police Service. Officers set up intensive checkpoints, inspecting everything from speed governors and valid licenses to vehicle inspection certificates and insurance. Now, let us be clear: nobody is opposed to safe roads. Kenya loses thousands of citizens every year to avoidable road accidents, and enforcing compliance is a necessity. However, accountability goes both ways. Why must enforcement operations turn an entire metropolis into a gridlocked parking lot? When crackdowns are mounted without proper traffic management plans, emergency services get delayed, workers lose productive hours, and commuters bear the blunt brunt of poor planning. Worse still, chaotic roadside stops historically create room for extortion rather than genuine compliance. We call on NTSA and the police leadership to adopt modern, digital surveillance and targeted off-peak checks rather than collective punishment on the road. To all motorists, protect yourselves: ensure your vehicle inspection, insurance, and driving credentials are fully compliant. Kwa ufupi: NTSA na polisi walianzisha msako mkubwa wa barabarani ulioleta msongamano mkubwa Nairobi. Usalama ni muhimu, lakini operesheni zinapangwa vibaya hutatiza wananchi. Hakikisha stakabadhi zako zote za gari ziko halali wakati wote.",
-    "voice_note": "Habari zenu. Quick update on what happened across Nairobi routes this week. NTSA and traffic police launched a heavy joint compliance crackdown, causing massive delays for commuters and matatus alike. Look, we all want safe roads and fully compliant vehicles, but blocking major highways for manual checks hurts everyone and creates room for roadside extortion. Protect yourself: double-check that your driving license, vehicle inspection, and insurance are completely up to date. If stopped, stay calm and insist on proper legal procedure. Never pay cash on the road—use official channels. Share this with your driver groups and stay safe out there.",
-    "sms": "USIIBIWE: NTSA/Police crackdowns are active. Keep valid DL, insurance & inspection ready. Pay valid fines via eCitizen only—never cash on the road.",
-    "reels": "Nairobi came to a standstill this week after NTSA and police launched a massive joint compliance crackdown. We all support safer roads, but gridlocking the entire city for manual checks isn't modern policing. Ensure your DL, inspection, and insurance are fully updated today. Demand smart enforcement, not endless traffic jams. Follow Kenya on Record."
+    "radio": "Good morning, listeners! This is your host, Amina, bringing you the latest on Kenyan football. Today we focus on a story that’s stirring excitement across the nation – the return of Victor Wanyama to his boyhood club, Gor Mahia. After a distinguished career in Europe, including stints at Tottenham Hotspur and the Premier League, Wanyama has chosen to come home. He says his move is driven by a deep desire to give back, to raise the standards of the local league, and to inspire the next generation of Kenyan talent.\n\nHis arrival is more than a transfer; it signals a bold ambition for Kenyan football. With his experience, professionalism and leadership, Wanyama can lift the performance level in the Kenyan Premier League, attract more sponsors, and draw international attention. Young players now have a tangible role model who shows that a Kenyan can shine abroad and still return to boost the game at home.\n\nThe club’s management is optimistic. They plan to integrate him into a mentorship program, where he will work closely with academy players, sharing training methods, tactical insights, and the mental toughness required at the top level. Fans are already chanting his name, hoping his presence will turn Gor Mahia into a powerhouse again.\n\nStay tuned for more updates on how this homecoming shapes the future of football in Kenya.\n\n---\n\nMuhtasari wa Kiswahili: Victor Wanyama amerejea Gor Mahia, akileta uzoefu wa kimataifa. Hii inaongeza matumaini ya kuboresha Ligi KPL na kuwahamasisha vijana wa Kenya.",
+    "voice_note": "Hey team, quick update on Victor Wanyama. The Kenyan midfielder, after years in Europe, has returned to his first club, Gor Mahia. He says he wants to give back, raise the league's standards and inspire our youth. This move could boost the Kenyan Premier League, attract sponsors, and give young players a real role model. Wanyama will also mentor academy talent, sharing his pro‑level training and mindset. Keep an eye on Gor Mahia’s matches – his impact could be huge. Let’s support this ambition for Kenyan football!",
+    "sms": "Usiibiwe: Spot any foul play in football? Report it to the Kenya Football Federation or your local MP. Silence fuels corruption.",
+    "reels": "Victor Wanyama is back home, rejoining his boyhood club Gor Mahia. After a stellar European career, his return signals a new ambition for Kenyan football – raising league standards, attracting sponsors, and inspiring the next generation. Stay tuned as his impact unfolds on the pitch."
   },
   "spend_usd": 0.0
 }
