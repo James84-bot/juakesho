@@ -4177,6 +4177,93 @@
       "reel": true,
       "tg_msg": 2290,
       "closed_why": "2026-w49-hot-1201e-r2 went out for this slot"
+    },
+    {
+      "id": "2026-w49-searching-1201",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Tuesday 1 December",
+      "rows": [
+        {
+          "query": "manchester city f.c.",
+          "label": "1K+",
+          "title": "Manchester City write to Pro Ref over five incidents in Arsenal draw",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/articles/c68x019reje4o"
+        },
+        {
+          "query": "njoki ndungu",
+          "label": "1K+",
+          "title": "Kenyan Njoki Ndung’u elected ICC judge",
+          "source": "The EastAfrican",
+          "url": "https://www.theeastafrican.co.ke/tea/news/east-africa/kenyan-njoki-ndung-u-elected-icc-judge-5690846"
+        },
+        {
+          "query": "jason wilcox",
+          "label": "500+",
+          "title": "Jason Wilcox sacked as Manchester United director of football with the club in the Premier League relegation z",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone"
+        },
+        {
+          "query": "delisting",
+          "label": "200+",
+          "title": "40pc of firms face delisting for keeping owners secret",
+          "source": "Business Daily",
+          "url": "https://www.businessdailyafrica.com/bd/economy/40pc-of-firms-face-delisting-for-keeping-owners-secret-5690032"
+        },
+        {
+          "query": "eliud kipchoge",
+          "label": "100+",
+          "title": "Kipchoge responds to Thai marathon director's apology over skin colour remarks",
+          "source": "Khaosod English",
+          "url": "https://www.khaosodenglish.com/news/2026/11/30/kipchoge-responds-to-thai-marathon-directors-apology-over-skin-colour-remarks/"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "BBC",
+          "link": "https://www.bbc.com/sport/football/articles/c68x019reje4o",
+          "title": "Manchester City write to Pro Ref over five incidents in Arsenal draw"
+        },
+        {
+          "outlet": "The EastAfrican",
+          "link": "https://www.theeastafrican.co.ke/tea/news/east-africa/kenyan-njoki-ndung-u-elected-icc-judge-5690846",
+          "title": "Kenyan Njoki Ndung’u elected ICC judge"
+        },
+        {
+          "outlet": "Sky Sports",
+          "link": "https://www.skysports.com/football/news/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone",
+          "title": "Jason Wilcox sacked as Manchester United director of football with the club in the Premier League relegation z"
+        },
+        {
+          "outlet": "Business Daily",
+          "link": "https://www.businessdailyafrica.com/bd/economy/40pc-of-firms-face-delisting-for-keeping-owners-secret-5690032",
+          "title": "40pc of firms face delisting for keeping owners secret"
+        },
+        {
+          "outlet": "Khaosod English",
+          "link": "https://www.khaosodenglish.com/news/2026/11/30/kipchoge-responds-to-thai-marathon-directors-apology-over-skin-colour-remarks/",
+          "title": "Kipchoge responds to Thai marathon director's apology over skin colour remarks"
+        }
+      ],
+      "publish_at": "2026-12-01T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-01T20:02:46+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 2298,
+      "auto": true,
+      "decided_at": "2026-12-01T20:02:50.832687+03:00"
     }
   ],
   "scripts": {
