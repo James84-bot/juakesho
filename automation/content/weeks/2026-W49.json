@@ -2654,13 +2654,277 @@
       "ig_id": "18147755479608605",
       "fb_id": null,
       "fb_story_id": "1634916651035554"
+    },
+    {
+      "id": "2026-w49-hot-1201m",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "KRA offers *free sessions* for taxpayers to clear outstanding debts before the December deadline.",
+      "fact": "KRA provides free compliance support across Kenya to help taxpayers settle tax debts before December.",
+      "source": "People Daily, 2026-12-01",
+      "message": "KRA provides free guidance to help taxpayers resolve outstanding debts before December.",
+      "action": "Visit a KRA centre or iTax portal to resolve outstanding tax debts before December",
+      "beats": [
+        "KRA offers free help to Kenyans clearing tax debts before December.",
+        "KRA: “now is the time to take advantage of the opportunity to clear your outstanding tax obligations”",
+        "The support aims to clear unresolved liabilities before the cutoff.",
+        "Have you checked your iTax account status this year?"
+      ],
+      "photo_query": "National Treasury Nairobi",
+      "who": "Kenya Revenue Authority",
+      "where": "National",
+      "when": "1 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Taxpayers get free help to clear tax obligations before the deadline.",
+      "caption": "KRA has launched free support sessions to assist taxpayers in resolving outstanding tax debts ahead of the December deadline. Visit a KRA desk or check your portal for help.\n\nHave you checked your iTax account status this year?\n\n#KRA #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-01T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "KRA announces free sessions for Kenyans with outstanding tax debts ahead of December deadline",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMG0zc2ZGakFmUTJ3VGVUQV9OZnNFLTFVb1ljemllODlsZG1pWVI1TjdlcDVRcy1iTGxmaWMxWlkwMWhQRzA1YkQ0R1AyYVhDUmM3cHJkcXY3LVFCY1pyOS1oMmF2Z1RBTWpnSWQ1UF9QSUFDOWdiYW91TFAyUWhXTkNTTTctVG9UQ1JTNnBiU1d1dWxJR3UxMG9CeFBfUmxTdDJ5eFNvY2VrYU9LVG4yaUpyZEgxSGJqcXBWQ2dfbTUxQUc5?oc=5",
+          "published": "2026-12-01"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "With the Tax Amnesty Programme coming to an end on 31st December 2026, now is the time to take advantage of the opportunity to clear your outstanding tax obligations",
+          "speaker": "KRA",
+          "context": "“With the Tax Amnesty Programme coming to an end on 31st December 2026, now is the time to take advantage of the opportunity to clear your outstanding tax obligations,” KRA stated.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/news/kra-announces-free-sessions-for-kenyans-with-outstanding-tax-debts-ahead-of-december-deadline"
+        }
+      ],
+      "status": "needs_human",
+      "guard": {
+        "errors": [
+          "weak: editor scored 3.1/10. This post uses textbook phrasing ('KRA offers free help...') and generic National Treasury b-roll instead of reporting on the actual hot stories Kenyans are talking about this week.",
+          "visual QA: low contrast 1.6:1 (needs 3:1) on 'KRA offers'"
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 3,
+        "send": 2,
+        "clarity": 4,
+        "fresh": 2,
+        "voice": 3,
+        "craft": 3,
+        "picture": 2,
+        "hold": 3,
+        "demand": 2,
+        "action": 3,
+        "fair": 7,
+        "impact": 3,
+        "human": 3,
+        "avg": 3.1,
+        "note": "This post uses textbook phrasing ('KRA offers free help...') and generic National Treasury b-roll instead of reporting on the actual hot stories Kenyans are talking about this week."
+      },
+      "drafted_at": "2026-12-01T08:29:29.760303+03:00",
+      "replaced_by": "2026-w49-hot-1201m-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1201m-photo.jpg",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "file",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127884-ruto-signs-law-giving-kpa-boss-seat-kra-board",
+      "shot_info": [
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Ruto Signs Law Introducing Changes to KRA Board"
+        }
+      ],
+      "ink": {
+        "2": "#FFFFFF"
+      }
+    },
+    {
+      "id": "2026-w49-hot-1201m-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Travel safety",
+      "line": "A suspected Ebola case at JKIA tested *negative* after health checks.",
+      "fact": "The Ministry of Health confirmed the passenger tested negative after isolation protocols at JKIA.",
+      "message": "A suspected Ebola case at JKIA tested negative, confirming proper health checks.",
+      "action": "Verify health alerts through official Ministry updates before sharing",
+      "beats": [
+        "A suspected Ebola case at JKIA tested *negative* after checks.",
+        "The Health Ministry isolated and cleared the passenger at the airport.",
+        "Screening teams handled the alert according to set health protocols.",
+        "How many minutes did your last airport screening take?"
+      ],
+      "photo_query": "JKIA airport terminal Nairobi",
+      "source": "Capital FM News, 2026-12-01",
+      "caption": "A suspected Ebola case at JKIA tested negative, the Health Ministry confirms. Screening protocols worked. Verify before you share, Capital FM News reports.\n\nHow many minutes did your last airport screening take?\n\n#Health #KenyaOnRecord",
+      "who": "Ministry of Health",
+      "where": "Nairobi",
+      "when": "01 Dec 2026",
+      "side": "government",
+      "tone": "credit",
+      "impact": "Public health safety remains assured at major ports of entry.",
+      "bg": "usiku",
+      "publish_at": "2026-12-01T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "KRA provides free guidance to help taxpayers resolve outstanding debts before December."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.5/10. Remove the generic hashtag block and tie the action beat to an accountability demand rather than generic sharing advice."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Suspected Ebola Case at JKIA Tests Negative, Health Ministry Confirms",
+          "link": "https://capitalfm.africa/suspected-ebola-case-at-jkia-tests-negative-health-ministry-confirms/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-01"
+        }
+      ],
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 5,
+        "craft": 6,
+        "picture": 7,
+        "hold": 6,
+        "demand": 2,
+        "action": 3,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.5,
+        "note": "Remove the generic hashtag block and tie the action beat to an accountability demand rather than generic sharing advice."
+      },
+      "drafted_at": "2026-12-01T08:30:45.539939+03:00",
+      "replaced_by": "2026-w49-hot-1201m-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1201m-r2-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127844-kenya-confirms-second-ebola-case-death-toll-remains-one",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Ministry of Health Confirms Second Ebola Case in Kenya"
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2246
+    },
+    {
+      "id": "2026-w49-hot-1201m-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "KRA gives taxpayers until *December 31* to clear debts before the amnesty ends.",
+      "fact": "Tax amnesty programme ends on December 31, 2026, with free guidance sessions offered at KRA offices.",
+      "message": "KRA offers free guidance sessions to help taxpayers clear outstanding debts before December 31.",
+      "action": "Check your KRA portal and visit the nearest office before December 31.",
+      "photo_query": "Kenyan revenue authority office Nairobi",
+      "source": "People Daily, 2026-12-01",
+      "caption": "The tax amnesty ends on December 31, 2026, and KRA is holding free guidance sessions for anyone with outstanding debts.\n\nSend this to a friend who needs to check their KRA portal today.\n\n#KRA #KenyaOnRecord",
+      "beats": [
+        "The KRA tax amnesty ends on *December 31*, 2026.",
+        "KRA is holding free guidance sessions to help taxpayers clear debts.",
+        "Have you checked your KRA portal balance this week?"
+      ],
+      "who": "Commissioner General, KRA",
+      "where": "National",
+      "when": "December 2026",
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Taxpayers get a final chance to clear old tax debts without heavy penalties.",
+      "bg": "usiku",
+      "publish_at": "2026-12-01T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "KRA provides free guidance to help taxpayers resolve outstanding debts before December.",
+        "A suspected Ebola case at JKIA tested negative, confirming proper health checks."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "With the Tax Amnesty Programme coming to an end on 31st December 2026, now is the time to take advantage of the opportunity to clear your outstanding tax obligations",
+          "speaker": "KRA",
+          "context": "“With the Tax Amnesty Programme coming to an end on 31st December 2026, now is the time to take advantage of the opportunity to clear your outstanding tax obligations,” KRA stated.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/news/kra-announces-free-sessions-for-kenyans-with-outstanding-tax-debts-ahead-of-december-deadline"
+        }
+      ],
+      "status": "approved",
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "KRA announces free sessions for Kenyans with outstanding tax debts ahead of December deadline",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMG0zc2ZGakFmUTJ3VGVUQV9OZnNFLTFVb1ljemllODlsZG1pWVI1TjdlcDVRcy1iTGxmaWMxWlkwMWhQRzA1YkQ0R1AyYVhDUmM3cHJkcXY3LVFCY1pyOS1oMmF2Z1RBTWpnSWQ1UF9QSUFDOWdiYW91TFAyUWhXTkNTTTctVG9UQ1JTNnBiU1d1dWxJR3UxMG9CeFBfUmxTdDJ5eFNvY2VrYU9LVG4yaUpyZEgxSGJqcXBWQ2dfbTUxQUc5?oc=5",
+          "published": "2026-12-01"
+        }
+      ],
+      "guard": {
+        "errors": [],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 9,
+        "send": 9,
+        "clarity": 10,
+        "fresh": 9,
+        "voice": 9,
+        "craft": 9,
+        "picture": 9,
+        "hold": 9,
+        "demand": 10,
+        "action": 9,
+        "fair": 9,
+        "impact": 9,
+        "human": 9,
+        "avg": 9.2,
+        "note": "Clear deadline and concrete action with no machine tells."
+      },
+      "drafted_at": "2026-12-01T08:32:16.153373+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1201m-r3-photo.jpg",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "file",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127884-ruto-signs-law-giving-kpa-boss-seat-kra-board",
+      "shot_info": [
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Ruto Signs Law Introducing Changes to KRA Board"
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2247,
+      "auto": true,
+      "decided_at": "2026-12-01T08:36:37.085953+03:00"
     }
   ],
   "scripts": {
-    "radio": "Habari za leo, mwananchi. Welcome to Kenya on Record, where we keep a close eye on our public resources and constitutional rights. Today, we are looking at two very different spaces—the skies above us and the streets right here at home.\n\nFirst, let’s talk tech. Global space infrastructure is expanding rapidly, bringing high-speed satellite internet and data connectivity to every corner of the world. Kenya is plugging into this digital grid, which means better opportunities for our youth, digital work, and improved communication. But as we reach for the stars, we must ask: are our local policies and digital investments aligned to benefit ordinary Kenyans, or are we just consumers in a global game?\n\nCloser to home, we look at accountability on our streets. The law is clear: police deployments across our counties must uphold constitutional standards of fair regional representation. National security is for everyone, and our security forces should reflect the face of Kenya. Diversity in our service is not a favor; it is a constitutional requirement that builds public trust and unity.\n\n*Na kwa ufupi kwa lugha ya Kiswahili:* Sekta ya anga na teknolojia ya satelaiti inakua duniani kote, ikileta mawasiliano bora, huku vikosi vyetu vya usalama vikitakiwa kufuata misingi ya kikatiba katika usawa wa kikanda wakati wa kuwapeleka kazini. Hii ni Kenya on Record, ukweli mtupu bila kificho.",
-    "voice_note": "Mambo vipi, mwananchi? Wiki hii kwenye Kenya on Record tunajadili mambo mawili muhimu. Kwanza, teknolojia ya satelaiti inazidi kupanuka duniani, ikileta mtandao na mawasiliano ya kasi. Ni vizuri tujiulize kama Kenya inayonufaika na hii nafasi kidijitali. Pili, tuko wazi kuhusu usalama wetu: polisi wetu wanapopelekwa kulinda nchi, lazima kuwe na usawa wa kikanda kulingana na Katiba yetu. Usalama si wa kabila fulani pekee, ni wa Wakenya wote. Tukutane wiki ijayo kwa udondozi zaidi.",
-    "sms": "Usiibiwe! Wakati teknolojia na satelaiti zikileta mawasiliano mapya, linda data yako. Usitume nambari za siri au pesa kwa watu usiowajua mtandaoni.",
-    "reels": "Dunia inabadilika kupitia teknolojia ya anga na satelaiti zinazounganisha kila pembe ya dunia. Lakini hapa nyumbani, misingi ya nchi yetu lazimaisimame. Polisi wetu wanapopelekwa kulinda usalama, Katiba inataka kuona uwakilishi wa haki kutoka kila kona ya Kenya. Angani juu au chini mitaani, uwajibikaji na sheria ndiyo nguzo yetu. Fuatilia Kenya on Record ujue ukweli."
+    "radio": "Sasa wasikilizaji wetu wa Kenya on Record. Wiki hii tunazungumzia mambo ya KRA na ushuru wako. Ukweli ni kwamba, mzigo wa deni la KRA unaweza kukosa usingizi usiku, lakini kuna afueni kabla mwaka uishe.\n\nKRA wametoa nafasi ya bure kabisa ya kupata mwongozo na ushauri wa ana kwa ana kwa wananchi wote walio na malimbikizo ya ushuru au deni linaloning'inia. Hii sio mitego ya kukamata watu; ni fursa ya kurekebisha mambo yako kabla ya mwezi wa Desemba kuisha na kabla ya adhabu na riba hazijafanya hali kuwa mbaya zaidi.\n\nKama umekuwa ukikwepa kuangalia akaunti yako ya iTax kwa sababu ya hofu, sasa ndio wakati wa kusimama kidete kama Mkenya mzalendo na kuweka mambo sawa. Tembelea ofisi za KRA zilizo karibu nawe au utumie madawati yao ya huduma ili wataalamu wawaelekeze jinsi ya kulipa kidogo kidogo au kuomba msamaha wa adhabu pale inapowezekana.\n\nUsisubiri mpaka Januari ndipo ukumbuke kuwa ulikuwa na deni. Tumia wiki hii kutatua mambo ya kodi yako uwe na amani ya roho.\n\n*Ujumbe kwa ufupi:* KRA inatoa mwongozo wa bure wa kusuluhisha madeni ya ushuru kabla ya Desemba. Tembelea ofisi zao urekebishe iTax yako leo.",
+    "voice_note": "Wadau, habari za leo kutoka Kenya on Record. Kama una deni la KRA linalokusumbua kichwa, kuna habari njema wiki hii. KRA wanafanya vikao vya bure vya kutoa mwongozo kwa watoa ushuru ili muweze kusuluhisha na kulipa madeni yenu kabla ya mwezi huu wa Desemba kuisha. Usikae na hofu ya iTax au kuficha kichwa kwenye mchanga. Hii ni nafasi yako ya kuweka rekodi zako safi bila kushtuliwa na adhabu au kufungiwa akaunti. Panga muda wako wiki hii, tembelea ofisi ya KRA iliyo karibu, naongea na wataalamu wao upate suluhu ya amani. Fanya hivyo leo usije ukajuta mwakani.",
+    "sms": "Usiibiwe na wamachinga wa kodi! KRA inatoa mwongozo wa BURE wa kusuluhisha madeni yako ya ushuru kabla ya Desemba. Tembelea ofisi zao leo uweke iTax safi.",
+    "reels": "Una deni la KRA na unatamani usingizi ukose? Sikiliza hapa! Wiki hii, Mamlaka ya Ushuru imefungua milango na inatoa mwongozo wa BURE kabisa wa kukusaidia kusuluhisha na kulipa madeni yako kabla ya Desemba kuisha. Usisubiri mpaka akaunti zako zizuiliwe au ulipe riba za ajabu. Tembelea ofisi za KRA wiki hii, ongea na wataalamu wao uso kwa uso, na urekebishe iTax yako bila kusumbuliwa. Chukua hatua leo, linda biashara yako, na uanze mwaka ujao ukiwa huru kabisa. Kenya on Record tunakupa ukweli mtupu!"
   },
   "spend_usd": 0.0
 }
