@@ -3842,7 +3842,7 @@
           "published": "2026-12-01"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [
           "weak: editor scored 6.0/10. Replace the generic voter registration call to action with a direct question to the user about their county's current governor."
@@ -3884,7 +3884,14 @@
       "tg_msg": 2285,
       "auto": true,
       "decided_at": "2026-12-01T19:04:37.311160+03:00",
-      "auto_why": "best of 5 version(s): editor 6.0/10, every other check passed"
+      "auto_why": "best of 5 version(s): editor 6.0/10, every other check passed",
+      "published_at": "2026-12-01T19:33:13.433474+03:00",
+      "ig_id": "18068579783518817",
+      "fb_id": "1677612231076919",
+      "story_id": "18458194789120841",
+      "fb_story_id": "1063819813405250",
+      "yt_id": "g2fUUtqRNQA",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w49-hot-1201e-r3",
