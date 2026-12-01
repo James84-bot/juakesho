@@ -1,25 +1,71 @@
 {
-  "fetched": "2026-12-01T05:48:35.306144+00:00",
+  "fetched": "2026-12-01T07:41:45.640742+00:00",
   "safe": [
     {
       "geo": "KE",
-      "title": "driving",
-      "traffic": "2000+",
+      "title": "supreme court",
+      "traffic": "500+",
       "news": [
         {
-          "title": "Crackdown: NTSA to suspend 300,000 driving licences",
-          "url": "https://nation.africa/kenya/news/crackdown-ntsa-to-suspend-300-000-driving-licences-5685066",
+          "title": "The Supreme Court is about to decide whether to gut countless federal laws, in Crowther v. University of Georgia",
+          "url": "https://www.vox.com/politics/510249/supreme-court-crowther-university-georgia-title-ix",
+          "source": "Vox"
+        },
+        {
+          "title": "Conservative Justices Struggle to Find Coherent Reason to Block School Employees’ Sex Discrimination Lawsuits",
+          "url": "https://ballsandstrikes.org/scotus/crowther-v-regents-oral-argument-supreme-court/",
+          "source": "Balls and Strikes"
+        },
+        {
+          "title": "Sex discrimination suit for university staff gives SCOTUS déjà vu",
+          "url": "https://courthousenews.com/sex-discrimination-suit-for-university-staff-gives-scotus-deja-vu/",
+          "source": "Courthouse News"
+        }
+      ],
+      "civic": true
+    },
+    {
+      "geo": "KE",
+      "title": "athi water works development agency",
+      "traffic": "500+",
+      "news": [
+        {
+          "title": "Court summons Athi Water CEO over threat made to Kiambu firms",
+          "url": "https://nation.africa/kenya/news/court-summons-athi-water-ceo-over-threat-made-to-kiambu-firms-5689948",
           "source": "Daily Nation"
         },
         {
-          "title": "Explained: How to Check if Your Driving Licence Is Among 300,000 Facing Suspension",
-          "url": "https://www.kenyans.co.ke/news/129771-explained-how-check-if-your-driving-licence-among-300000-facing-suspension",
+          "title": "Athi Water shuts down 72 million litres of daily water supply to Kiambu",
+          "url": "https://citizen.digital/article/athi-water-shuts-down-72-million-litres-of-daily-water-supply-to-kiambu-n394693",
+          "source": "Citizen Digital"
+        },
+        {
+          "title": "Kiambu faces acute water shortage as court order halts 72 million litres daily supply",
+          "url": "https://www.standardmedia.co.ke/central/article/2001563242/kiambu-faces-acute-water-shortage-as-court-order-halts-72-million-litres-daily-supply",
+          "source": "The Standard"
+        }
+      ],
+      "civic": true
+    },
+    {
+      "geo": "KE",
+      "title": "electricity",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "Kenya Power Unveils New Plan to Address Evening Blackouts",
+          "url": "https://www.kenyans.co.ke/news/129808-kenya-power-seeks-firms-supply-360mw-address-evening-power-shortages",
           "source": "Kenyans.co.ke"
         },
         {
-          "title": "Step up road safety push ahead of festive season",
-          "url": "https://www.standardmedia.co.ke/editorial/article/2001563213/step-up-road-safety-push-ahead-of-festive-season",
-          "source": "The Standard"
+          "title": "Kenya needs extra 860MW evening power capacity by 2028, Kenya Power says",
+          "url": "https://capitalfm.africa/kenya-needs-extra-860mw-evening-power-capacity-by-2028-kenya-power-says/",
+          "source": "Capital FM Africa"
+        },
+        {
+          "title": "Kenya Power invites firms to supply evening electricity between 6 pm and 10 pm",
+          "url": "https://peopledaily.digital/business/kenya-power-invites-firms-to-supply-evening-electricity-between-6-pm-and-10-pm",
+          "source": "People Daily"
         }
       ]
     },
@@ -39,98 +85,54 @@
           "source": "France 24"
         },
         {
-          "title": "\"We've got nine wickets to get\": Jacob Oram stresses positive attitude as rain interrupts India's 418-run chase in Christchurch",
-          "url": "https://www.indiagazette.com/news/279476115/weve-got-nine-wickets-to-get-jacob-oram-stresses-positive-attitude-as-rain-interrupts-india-418-run-chase-in-christchurch",
-          "source": "www.indiagazette.com"
+          "title": "How does the WTC points table read after India's 0-0 draw against NZ?",
+          "url": "https://inshorts.com/en/news/how-does-the-wtc-points-table-read-after-india-s-0-0-draw-against-nz--1796097936601",
+          "source": "Inshorts"
         }
       ]
     },
     {
       "geo": "KE",
-      "title": "athi water works development agency",
-      "traffic": "200+",
+      "title": "dj nicks",
+      "traffic": "100+",
       "news": [
         {
-          "title": "Court summons Athi Water CEO over threat made to Kiambu firms",
-          "url": "https://nation.africa/kenya/news/court-summons-athi-water-ceo-over-threat-made-to-kiambu-firms-5689948",
-          "source": "Daily Nation"
+          "title": "“Wewe”: DJ Nicks's wife breaks down and speaks to him at his body viewing",
+          "url": "https://www.tuko.co.ke/entertainment/celebrities/648378-dj-nickss-wife-painfully-addresses-remains-body-viewing-wewe/",
+          "source": "Tuko News"
         },
         {
-          "title": "Kiambu faces acute water shortage as court order halts 72 million litres daily supply",
-          "url": "https://www.standardmedia.co.ke/central/article/2001563242/kiambu-faces-acute-water-shortage-as-court-order-halts-72-million-litres-daily-supply",
-          "source": "The Standard"
+          "title": "Unatrend ukiwa kwa coffin: DJ Nicks The President’s wife breaks down during emotional body viewing",
+          "url": "https://k24.digital/entertainment/celebrity/unatrend-ukiwa-kwa-coffin-dj-nicks-the-presidents-wife-breaks-down-during-emotional-body-viewing",
+          "source": "K24 Digital"
         },
         {
-          "title": "Kiambu water dispute: Judge summons Athi Water boss over press statement",
-          "url": "https://www.the-star.co.ke/news/2026-11-30-kiambu-water-dispute-judge-summons-athi-water-boss",
-          "source": "The Star, Kenya"
+          "title": "DJ Nicks the President's Postmortem Results Revealed as DJ Mo Issues Touching Tribute",
+          "url": "https://www.mpasho.co.ke/entertainment/2026-11-26-dj-nicks-the-presidents-postmortem-results-revealed",
+          "source": "Mpasho"
         }
       ],
       "civic": true
     },
     {
       "geo": "KE",
-      "title": "declan rice",
-      "traffic": "200+",
-      "news": [
-        {
-          "title": "Declan Rice has silenced the haters without even playing",
-          "url": "https://inews.co.uk/sport/football/declan-rice-arsenal-4940496",
-          "source": "The i Paper"
-        },
-        {
-          "title": "Arsenal injury update: Rice, Saka, Zubimendi latest return dates",
-          "url": "https://www.standard.co.uk/sport/football/arsenal-fc-injury-update-rice-saka-zubimendi-latest-news-return-dates-b1306927.html",
-          "source": "London Evening Standard"
-        },
-        {
-          "title": "Why Declan Rice is Arsenal’s most important player - with England international at a ‘different level’ & pushing towards £200m on the transfer valuation front",
-          "url": "https://www.goal.com/en/news/declan-rice-arsenal-most-important-player-england-different-level-200m-transfer-valuation/blt6a3beeb4ac519447",
-          "source": "Goal.com"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "braga",
-      "traffic": "200+",
-      "news": [
-        {
-          "title": "Bombeiros Sapadores treinam salvamento na roda gigante de Braga",
-          "url": "https://ominho.pt/bombeiros-sapadores-treinam-salvamento-na-roda-gigante-de-braga/",
-          "source": "O MINHO"
-        },
-        {
-          "title": "Parada de Natal volta a encher de magia as ruas do centro histórico de Braga",
-          "url": "https://bragatv.pt/parada-de-natal-volta-a-encher-de-magia-as-ruas-do-centro-historico-de-braga/",
-          "source": "Braga TV"
-        },
-        {
-          "title": "O autocarro mais natalício de Braga está de volta",
-          "url": "https://newinbraga.nit.pt/fora-de-casa/o-autocarro-mais-natalicio-de-braga-esta-de-volta",
-          "source": "New in Braga"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "electricity",
+      "title": "bucks vs spurs",
       "traffic": "100+",
       "news": [
         {
-          "title": "Reliable electricity reduces deaths in health facilities: DRC study shows how much is enough to save lives",
-          "url": "https://eastleighvoice.co.ke/health/429780/reliable-electricity-reduces-deaths-in-health-facilities-drc-study-shows-how-much-is-enough-to-save-lives",
-          "source": "The Eastleigh Voice"
+          "title": "Bucks Vs Spurs: Victor Wembanyama and Dylan Harper out vs. Bucks",
+          "url": "https://twaslnews1.twaslnews.com/8578268/",
+          "source": "شبكة تواصل الإخبارية"
         },
         {
-          "title": "Sioux Falls councilors get assurances on data center water, electricity usage",
-          "url": "https://www.thedakotascout.com/p/sioux-falls-councilors-get-assurances-on-data-center-water-electricity-usage",
-          "source": "The Dakota Scout"
+          "title": "Game Recap: Bucks 132, Spurs 125 (Nov. 30)",
+          "url": "https://www.nba.com/watch/video/game-recap-bucks-132-spurs-125-nov-30",
+          "source": "NBA.com"
         },
         {
-          "title": "2nd oversight meeting for data centers Monday",
-          "url": "https://www.keloland.com/news/local-news/2nd-oversight-meeting-for-data-centers-monday/",
-          "source": "KELOLAND.com"
+          "title": "Spurs Bucks Basketball",
+          "url": "https://www.corsicanadailysun.com/sports/national_sports/spurs-bucks-basketball/image_3789f2fe-1d2e-532d-9d1b-c16caa48db8d.html",
+          "source": "Corsicana Daily Sun"
         }
       ]
     },
@@ -150,9 +152,9 @@
           "source": "Space City Scoop"
         },
         {
-          "title": "Nov 30, 2026; Houston, Texas, USA; Houston Rockets center Alperen Sengun (28) celebrates after scoring during the fourth quarter against the Los Angeles Lakers at Toyota Center. Mandatory Credit: Troy Taormina-Imagn Images",
-          "url": "https://lufkindailynews.com/news_reuters/state/nov-30-2026-houston-texas-usa-houston-rockets-center-alperen-sengun-28-celebrates-after-scoring/image_4777b339-3aee-528a-97c2-400b92d8f758.html",
-          "source": "The Lufkin Daily News"
+          "title": "Houston Rockets vs. Los Angeles Lakers - 4th Quarter Highlights",
+          "url": "https://www.nba.com/watch/video/houston-rockets-vs-los-angeles-lakers-4th-quarter-highlights-6?plsrc=nba&collection=luka-doncic",
+          "source": "NBA.com"
         }
       ]
     }
