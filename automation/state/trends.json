@@ -1,10 +1,10 @@
 {
-  "fetched": "2026-12-02T05:45:34.401654+00:00",
+  "fetched": "2026-12-02T06:19:02.157567+00:00",
   "safe": [
     {
       "geo": "KE",
       "title": "coventry city fc vs ipswich town standings",
-      "traffic": "2000+",
+      "traffic": "5000+",
       "news": [
         {
           "title": "Brandon Thomas-Asante: Striker's rise from non-league to Premier League complete after double",
@@ -66,28 +66,6 @@
           "source": "Flashscore.co.za"
         }
       ]
-    },
-    {
-      "geo": "KE",
-      "title": "nvidia ceo jensen huang",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-          "url": "https://www.bbc.com/news/articles/cj5y12ge4rd3o",
-          "source": "BBC"
-        },
-        {
-          "title": "Top Republican accuses Jensen Huang of ‘wilful blindness’ after Nvidia CEO appears before House members",
-          "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
-          "source": "The Guardian"
-        },
-        {
-          "title": "House Intel Committee removed from Jensen Huang hearing",
-          "url": "https://www.politico.com/live-updates/2026/11/30/congress/house-intel-committee-dropped-from-jensen-huang-hearing-01184859",
-          "source": "Politico"
-        }
-      ]
     }
   ],
   "dropped": [
@@ -96,8 +74,8 @@
       "why": "unsafe: 'Odds'"
     },
     {
-      "title": "brentford vs arsenal",
-      "why": "unsafe: 'Betting'"
+      "title": "aston villa vs everton",
+      "why": "unsafe: 'Bet'"
     },
     {
       "title": "warriors vs jazz",
@@ -114,6 +92,10 @@
     {
       "title": "jose chameleone",
       "why": "unsafe: 'dies'"
+    },
+    {
+      "title": "nvidia ceo jensen huang",
+      "why": "unsafe: 'scandal'"
     }
   ],
   "errors": {}
