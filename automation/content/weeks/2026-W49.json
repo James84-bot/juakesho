@@ -4984,13 +4984,308 @@
       "fb_story_id": "2249220648990883",
       "yt_id": "ocyOZf6W6lQ",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w49-hot-1202a",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Athletics fans",
+      "line": "Agnes Ngetich breaks the *half marathon world record*.",
+      "fact": "Agnes Ngetich sets a new world record in the half marathon.",
+      "source": "Daily Nation, 2026-12-02",
+      "message": "Agnes Ngetich has smashed the women's half marathon world record for Kenya.",
+      "action": "Celebrate Kenyan runners and support local athletics development.",
+      "impact": "Kenyan athletics dominance reinforces national pride and inspires the next generation of distance runners.",
+      "who": "Agnes Ngetich",
+      "where": "National",
+      "when": "2 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "photo_query": "athletics running track Kenya",
+      "beats": [
+        "Agnes Ngetich has broken the *half marathon world record*.",
+        "She delivers another historic road race victory for Kenya.",
+        "Kenyan runners continue to lead global distance running.",
+        "Do you run or jog every week?"
+      ],
+      "caption": "Agnes Ngetich has smashed the half marathon world record, delivering another historic milestone for Kenya on the global road racing stage.\n\nDo you run or jog every week?\n\n#Athletics #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-02T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Kenyans recorded a 27.1 percent gain on their first trading day of the Dangote refinery IPO.",
+        "A KNH strike highlights severe gaps in our universal healthcare system.",
+        "Digital training gives youth an alternative as formal jobs remain scarce.",
+        "Night traffic compliance checks are underway along the Nairobi-Mombasa road."
+      ],
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Kenya’s Agnes Ngetich smashes half marathon world record",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXVOOXpaVTQ4WlhaQVdVV0N1OHB1eFg3c0NnWjdRTVQ3WVRlaWhkNUJUbTdhWHN3R3YzTC1YRy1vU2Y4cUdsVFBFOEd5cHJDaFRlcDRkNEpzQ0lBSjJiNU5IUXE1M1dJUFZkQS1LNHR0ampkRE5IQS1uY0duaWNxT3VadkNodGh1OWowc0NHRy02X3FYRlp6QU9OMDZrYlRZYjBETU56UzlZRUlZ?oc=5",
+          "published": "2026-12-02"
+        }
+      ],
+      "quotes": [],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.0/10. Remove textbook framing like 'delivers another historic milestone' and use specific race facts."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 7,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 7,
+        "hold": 6,
+        "demand": 5,
+        "action": 5,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 6.0,
+        "note": "Remove textbook framing like 'delivers another historic milestone' and use specific race facts."
+      },
+      "drafted_at": "2026-12-02T14:35:59.160803+03:00",
+      "replaced_by": "2026-w49-hot-1202a-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1202a-photo.jpg",
+      "photo_credit": "Photo: Nick Webb from London, United Kingdom / Wikimedia Commons, CC BY 2.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:2012_Summer_Olympics_%E2%80%93_Womens_5000_metres_heat_1_-_1.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Nick Webb from London, United Kingdom / Wikimedia Commons, CC BY 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2327
+    },
+    {
+      "id": "2026-w49-hot-1202a-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Athletics",
+      "line": "Ferdinand Omanyala ends season early after suffering an *injury*.",
+      "fact": "An injury forced Ferdinand Omanyala out of the Diamond League final.",
+      "source": "Daily Nation, 2026-12-02",
+      "photo_query": "athletics running track stadium Kenya",
+      "message": "Ferdinand Omanyala ends his season ranked third globally after an injury forced him out of the final races.",
+      "action": "Send a message of support to back Omanyala as he recovers.",
+      "who": "Athletics Kenya",
+      "where": "National",
+      "when": "2 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Kenyan fans will miss seeing our top sprinter in the season finale.",
+      "caption": "Ferdinand Omanyala has ended his season early due to injury. He closes the year ranked third in the Diamond League standings. Send this to a sports fan who tracks Kenya's sprinters.\n\n#Omanyala #KenyaOnRecord",
+      "beats": [
+        "Ferdinand Omanyala ended his season *ranked third* globally.",
+        "An injury ruled him out of two final races.",
+        "He had secured direct entry to the Ultimate Championship.",
+        "Will Omanyala claim the world title next year?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-02T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Kenyans recorded a 27.1 percent gain on their first trading day of the Dangote refinery IPO.",
+        "A KNH strike highlights severe gaps in our universal healthcare system.",
+        "Digital training gives youth an alternative as formal jobs remain scarce.",
+        "Night traffic compliance checks are underway along the Nairobi-Mombasa road.",
+        "Agnes Ngetich has smashed the women's half marathon world record for Kenya."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "Closing the season ranked No. 3 in the Diamond League standings and earning a direct qualification for the inaugural Ultimate Championship is something to be proud of",
+          "speaker": "Omanyala",
+          "context": "“Closing the season ranked No. 3 in the Diamond League standings and earning a direct qualification for the inaugural Ultimate Championship is something to be proud of,” said Omanyala.",
+          "outlet": "Daily Nation",
+          "link": "https://nation.africa/kenya/sports/athletics/injured-omanyala-pulls-out-of-diamond-league-final-and-world-ultimate-championships-11125204"
+        },
+        {
+          "text": "That is why I won't be able to compete in my final two races of the season",
+          "speaker": "Omanyala",
+          "context": "“That is why I won't be able to compete in my final two races of the season,” said Omanyala, regretting that it’s not the way he had planned to finish the season. “But there is so much from this season to celebrate and be grateful for,” he said.",
+          "outlet": "Daily Nation",
+          "link": "https://nation.africa/kenya/sports/athletics/injured-omanyala-pulls-out-of-diamond-league-final-and-world-ultimate-championships-11125204"
+        }
+      ],
+      "status": "awaiting",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Injured Omanyala pulls out of Diamond League final and World Ultimate Championships",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQmlTNFExNHViRjdOWG14b2hYSUhBT3JNczZtaENWcDcxa0RjbnF3aml6VlNUVEhueUNSb3JzV05ucFBtOXlsZlFrM0t0dkdFM001Uk5tMzRWUFBnYVc3b01nenBmYWppQWpTZVBCOU96Y0NZZmtqbEpYcmZYSm5pQmxmNWpzVkhwUmdEd2NqbmFKNXdOakZqZUZJMzBwRzAyczh3UGxYTDNIdUk2UmRSa0NRY1ZUOXZjNE1BRktBWXg3X0FhQ2NocDB6blkxWFo5b09n?oc=5",
+          "published": "2026-12-02"
+        }
+      ],
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.4/10. Replace the generic action beat with a genuine question about his recovery timeline or next season."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 6,
+        "demand": 5,
+        "action": 4,
+        "fair": 9,
+        "impact": 5,
+        "human": 6,
+        "avg": 6.4,
+        "note": "Replace the generic action beat with a genuine question about his recovery timeline or next season."
+      },
+      "drafted_at": "2026-12-02T14:41:28.741665+03:00",
+      "replaced_by": "2026-w49-hot-1202a-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1202a-r2-photo.jpg",
+      "photo_credit": "File photo: Aeltegop / Wikimedia Commons, CC BY 4.0",
+      "photo_kind": "file",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Ferdinand_Omanyala_JO_03.08.2024.jpg",
+      "shot_info": [
+        {
+          "credit": "File photo: Aeltegop / Wikimedia Commons, CC BY 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2328
+    },
+    {
+      "id": "2026-w49-hot-1202a-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Football Fans",
+      "line": "Parliament issued a fresh deadline for the *Sh1.2 billion* Kasarani Stadium renovation.",
+      "fact": "MPs set a strict deadline to complete the Sh1.2 billion Kasarani Stadium upgrades before AFCON 2027.",
+      "message": "MPs set a fresh deadline for contractors to complete the Sh1.2 billion Kasarani Stadium project.",
+      "action": "Track the Ministry of Sports progress on Kasarani Stadium ahead of AFCON 2027.",
+      "photo_query": "Kasarani stadium Nairobi Kenya",
+      "source": "Kenyans.co.ke, 2026-12-02",
+      "who": "Ministry of Sports",
+      "where": "Nairobi",
+      "when": "2 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Kenyan sports fans await standard stadium facilities ahead of AFCON 2027.",
+      "beats": [
+        "MPs set a fresh deadline for *Kasarani* upgrades.",
+        "Musonye: “By December 30, we will hand over these facilities to CAF.”",
+        "Contractors must finish renovations before *AFCON* begins.",
+        "Will Kasarani Stadium be completed on time?"
+      ],
+      "caption": "MPs have set a fresh deadline for the Sh1.2 billion Kasarani Stadium renovation project.\n\nContractors face increased pressure to finish infrastructure upgrades before CAF conducts official site inspections.\n\nThe Ministry of Sports must complete Kasarani Stadium on time as promised.\n\nDo you think Kasarani will be fully ready on time? Drop your answer below.\n\n#AFCON2027 #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-02T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Kenyans recorded a 27.1 percent gain on their first trading day of the Dangote refinery IPO.",
+        "A KNH strike highlights severe gaps in our universal healthcare system.",
+        "Digital training gives youth an alternative as formal jobs remain scarce.",
+        "Night traffic compliance checks are underway along the Nairobi-Mombasa road.",
+        "Agnes Ngetich has smashed the women's half marathon world record for Kenya.",
+        "Ferdinand Omanyala ends his season ranked third globally after an injury forced him out of the final races."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "The explanation does not establish what consultancy amounts were paid or how they were determined. We need to compare the original contract with the amounts paid and clarify the discrepancies",
+          "speaker": "Saboti MP Caleb Hamisi",
+          "context": "“The explanation does not establish what consultancy amounts were paid or how they were determined. We need to compare the original contract with the amounts paid and clarify the discrepancies,” stated Saboti MP Caleb Hamisi.",
+          "outlet": "Kenyans.co.ke",
+          "link": "https://www.kenyans.co.ke/news/129849-mps-give-sports-academy-14-days-account-ksh12-billion-project"
+        },
+        {
+          "text": "By December 30, we will hand over these facilities to CAF. Talanta Stadium will be ready by then as well. If a match is slated for January 5, it means the venue is already fit for use",
+          "speaker": "Musonye",
+          "context": "\"By December 30, we will hand over these facilities to CAF. Talanta Stadium will be ready by then as well. If a match is slated for January 5, it means the venue is already fit for use,\" Musonye stated.",
+          "outlet": "Pulse Kenya",
+          "link": "https://www.pulse.co.ke/story/afcon-2027-kenya-reveals-kasarani-and-talanta-stadium-completion-and-handover-dates-to-caf-2026111708221219087"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "MPs Issue Fresh Deadline Over Ksh1.2 Billion Kasarani Stadium Project",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ1VfNDdRT29mVlFQT0xWc3FpNHNsZENTOXFkVWs0dnVSR2YzVW1EUnNzQlFzeGtoQkFHeUFjMEppMnFIaXRKTDRTQWI2UThOVzdtZFhmakxqRFBvcm5NbmVQNl9yZnRHS2VvTk9MRG9JWmt1ODZBbW1ib2RmRnE0SjJYY1dzQmNJY1VpclN2LTBueHRoZzVWXy1jZFpnZThG?oc=5",
+          "published": "2026-12-02"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 7,
+        "craft": 8,
+        "picture": 8,
+        "hold": 8,
+        "demand": 8,
+        "action": 7,
+        "fair": 7,
+        "impact": 8,
+        "human": 6,
+        "avg": 7.5,
+        "note": "Remove the generic hashtag block and tie the accountability demand directly to the Ministry of Sports."
+      },
+      "drafted_at": "2026-12-02T14:46:34.029755+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1202a-r3-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129849-mps-give-sports-academy-14-days-account-ksh12-billion-project",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "MPs Issue Fresh Deadline Over Ksh1.2 Billion Kasarani Stadium Project"
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2329,
+      "auto": true,
+      "decided_at": "2026-12-02T14:53:25.680940+03:00"
     }
   ],
   "scripts": {
-    "radio": "Good morning, listeners, and welcome to Kenya on Record. Today, we are addressing a deadly hazard hiding in plain sight across Nairobi County: open sewer manholes.\n\nWalk through almost any neighbourhood—from Pipeline and Kayole to Dagoretti, Kibera, and even sections of the CBD—and you will spot them. Deep, exposed gaps right on public footpaths, overflowing with raw sewage. During heavy rains, these manholes submerge entirely, becoming invisible. To a child walking home from school, an elderly resident, or a commuter at night, they are instant death traps.\n\nHow many injury reports or lost lives must accumulate before City Hall treats this as an emergency? Leaving sewer manholes uncovered for months on end is not a minor oversight; it is gross negligence. Nairobi County collects revenue every day. Securing basic public walkways is the absolute minimum duty owed to residents.\n\nWe are calling on Nairobi County leadership and the Department of Roads and Infrastructure to audit every ward and cover all open manholes immediately. Public safety cannot wait for next year's budget cycle.\n\nKwa ufupi: Serikali ya Kaunti ya Nairobi lazima izibe mashimo yote ya maji taka yaliyo wazi mara moja. Mashimo haya ni hatari kubwa kwa maisha ya wananchi, utotoni na ukubwani, hasa wakati wa mvua. Hatuwezi kupoteza maisha kwa uzembe unaoweza kuepukika. Piga picha shimo lililo wazi mtaani kwako, na umtaka MCA wako kuchukua hatua sasa.",
-    "voice_note": "Hujambo. This is Kenya on Record. Let’s talk about something putting lives at risk every single day in Nairobi: open sewer manholes. Whether you are in Eastlands, Westlands, or the CBD, you have seen them. Deep, gaping concrete holes right on the pedestrian paths. When it rains, they fill up and disappear, turning into invisible death traps for kids and night commuters. Leaving these holes open for months is unacceptable negligence. Nairobi County must cover every single open manhole immediately. Do not just walk past them. Take a photo, note the exact location, and post it online tagging your MCA and Nairobi County. Let’s force them to act before another life is lost. Share this message.",
-    "sms": "Usiibiwe: Open sewer manholes in Nairobi are death traps, not accidents. Report uncovered hazards in your ward to your MCA & demand immediate county action.",
-    "reels": "Walking down a street in Nairobi shouldn't be a gamble with your life. Open sewer manholes are scattered across our wards—unmarked death traps waiting for the next rainstorm or a child walking home. County officials pass them daily, yet nothing moves. Nairobi County must cover every open manhole immediately. Human life is not cheap. Demand action from your MCA today."
+    "radio": "Jambo and welcome to Kenya on Record, your trusted segment for civic transparency and accountability. I am your host, bringing you the facts on how your tax money is spent.\n\nThis week, Members of Parliament stepped in once again, issuing a fresh deadline for contractors to complete the 1.2 billion shilling Kasarani Stadium upgrade. While parliamentary oversight is necessary, citizens need to pay close attention to this pattern. How many deadlines have been set and missed on this single project?\n\nIn public infrastructure, delayed time almost always translates to inflated costs. When projects stall, we often see quiet requests for budget variations, extended consultancy fees, and lost opportunities for local vendors and sports fans who depend on the facility. Why are penalty clauses for failing contractors rarely enforced? Oversight shouldn't just be about setting new dates; it must be about strict consequence management. If public money has been released, work must reflect true value on the ground.\n\nKwa ufupi: Wabunge wamewapa wakandarasi tarehe mpya ya kukamilisha ukarabati wa Uwanja wa Kasarani wa Shilingi bilioni 1.2. Lakini swali ni: mbona mikataba inapochelewa, wakandarasi hawachukuliwi hatua? Pesa za ushuru hazipaswi kutumiwa bila uwajibikaji. Lazima tufuatilie hadi mradi ukamilike kikamilifu.\n\nThank you for listening. Stay vigilant, ask the tough questions, and keep Kenya on record.",
+    "voice_note": "Habari zenu. Here is your weekly accountability update from Kenya on Record. This week, MPs set yet another deadline for contractors to complete the 1.2 billion shilling Kasarani Stadium renovation. We have seen this pattern too many times—deadlines are set, missed, and then pushed back while the public waits. The danger with delayed public projects isn't just missing deadlines; it's the risk of cost overruns and extra variation fees quieted down behind closed doors. When private contractors fail to deliver on public money, there must be consequences. Why are penalty clauses rarely enforced? We must track Kasarani closely. Share this audio with your group, stay vigilant, and demand value for every shilling spent.",
+    "sms": "Usiibiwe Tip: Repeated delays on public projects like Kasarani Stadium often lead to cost overruns. Demand full audit of contractor timelines and payments.",
+    "reels": "1.2 billion shillings. That’s how much of your tax money is tied up in the Kasarani Stadium renovation. Now, MPs have issued yet another deadline for contractors to finish the job. But here is the question: how many 'final deadlines' will we pay for before someone is actually held accountable? Delayed projects don't just waste time; they inflate costs. Keep your eye on Kasarani. This is Kenya on Record."
   },
   "spend_usd": 0.0
 }
