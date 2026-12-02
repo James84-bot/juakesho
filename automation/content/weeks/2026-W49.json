@@ -4878,13 +4878,111 @@
       "fb_story_id": "1658801306273895",
       "yt_id": "fg8Y4FatvtM",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w49-hot-1202",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Nairobi residents",
+      "line": "City Hall ordered a *seven-day* safety audit after a child died in an open manhole.",
+      "fact": "A five-year-old boy died after falling into an open sewer manhole near Bunyala Road in Nairobi.",
+      "source": "Capital FM News, 2026-12-02, Capital FM News, 2026-12-02",
+      "photo_query": "open manhole street Nairobi",
+      "message": "Nairobi County must cover all open sewer manholes immediately to protect lives.",
+      "action": "Report open manholes on your street to your local MCA and county hotline.",
+      "who": "Nairobi City County Government",
+      "where": "Nairobi",
+      "when": "02 Dec 2026",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Uncovered sewer manholes put city residents and young children in daily danger.",
+      "demand": 7,
+      "beats": [
+        "City Hall ordered a *seven-day* safety audit after a child died.",
+        "A five-year-old boy fell into an open manhole near Bunyala Road.",
+        "Nairobi County must cover all open *manholes* immediately.",
+        "Are there open manholes in your neighbourhood?"
+      ],
+      "caption": "A five-year-old boy died after falling into an open sewer manhole near Bunyala Road. City Hall has ordered a seven-day safety audit across the city. Uncovered drains have put pedestrians in danger for years. Nairobi County must cover all open manholes across the city immediately. Are there open manholes in your neighbourhood?\n\n#Nairobi #SafetyFirst #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-02T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Kenyans recorded a 27.1 percent gain on their first trading day of the Dangote refinery IPO.",
+        "A KNH strike highlights severe gaps in our universal healthcare system.",
+        "Digital training gives youth an alternative as formal jobs remain scarce.",
+        "Night traffic compliance checks are underway along the Nairobi-Mombasa road."
+      ],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Sakaja Orders Seven-Day Safety Audit After Nairobi Manhole Death",
+          "link": "https://capitalfm.africa/sakaja-orders-seven-day-safety-audit-after-nairobi-manhole-death/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-02"
+        },
+        {
+          "outlet": "Capital FM News",
+          "title": "Havi faults Sakaja’s funeral pledge, demands accountability over boy’s death.",
+          "link": "https://capitalfm.africa/havi-faults-sakajas-funeral-pledge-demands-accountability-over-boys-death/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-02"
+        }
+      ],
+      "quotes": [],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 9,
+        "send": 9,
+        "clarity": 9,
+        "fresh": 9,
+        "voice": 9,
+        "craft": 9,
+        "picture": 9,
+        "hold": 9,
+        "demand": 9,
+        "action": 9,
+        "fair": 9,
+        "impact": 9,
+        "human": 9,
+        "avg": 9.0,
+        "note": "none"
+      },
+      "drafted_at": "2026-12-02T11:41:48.101070+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1202-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129840-sakaja-orders-citywide-manhole-inspection-after-boys-death",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Sakaja Issues New Orders After Child Dies in Open Manhole"
+        }
+      ],
+      "tv_clip": {
+        "channel": "NTV Kenya",
+        "title": "Sakaja reacts following death of five year old boy who fell in a manhole sewer near Bunyala Road",
+        "url": "https://www.youtube.com/watch?v=EiaEVtByEsI"
+      },
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2319,
+      "auto": true,
+      "decided_at": "2026-12-02T11:43:05.827695+03:00"
     }
   ],
   "scripts": {
-    "radio": "Good morning, listeners of Community Radio. I'm your host, Grace, bringing you the latest on Kenya’s payments landscape. Today we focus on Payaza, a fintech firm that has just cleared a major hurdle – it has repaid Sh8.5 billion to Nigerian investors, settling a long‑standing dispute and paving the way for its entry into Kenya’s payments market.\n\nPayaza says the repayment demonstrates its financial strength and commitment to transparency. The company has secured approval from the Central Bank of Kenya and is preparing to launch a suite of services, from mobile money transfers to merchant payments, targeting both urban and rural users.\n\nWhat does this mean for you? More competition could drive lower fees and faster transaction times, but it also calls for vigilance. As new players join, regulators will need to enforce strict data‑security standards, and consumers should check that any new app is licensed by the CBK before sharing personal details.\n\nStay tuned as we continue to monitor Payaza’s rollout and its impact on everyday transactions.\n\n---\nKwa ufupi, Payaza imerejesha Sh8.5 bilioni kwa wawekezaji wa Nigeria, ikijumuisha leseni kutoka Benki Kuu ya Kenya. Inapanga kuanzisha huduma za malipo za simu, ikilenga kupunguza ada na kuongeza kasi. Watumiaji wanahimizwa kuangalia leseni na usalama wa data kabla ya kutumia huduma mpya.",
-    "voice_note": "Hey there! Quick update on Kenya’s payments scene: Payaza has just paid back Sh8.5 billion to its Nigerian investors, clearing a big financial snag. With that settled, the fintech is now cleared by the Central Bank to launch its payment services here. Expect more options for mobile transfers and merchant payments, potentially lower fees and faster processing. But remember, always verify that any new app has the proper licence and safeguards your data. Stay informed and choose wisely!",
-    "sms": "Usiibiwe: Jifunze kabla ya kutumia huduma mpya za malipo; hakikisha wapo leseni na usalama wa data.",
-    "reels": "Payaza just settled Sh8.5 billion with Nigerian investors, unlocking its entry into Kenya's payments market. With central bank approval, the fintech promises faster, cheaper transfers. More competition means better choices, but always check licences and data security before you sign up."
+    "radio": "Good morning, listeners, and welcome to Kenya on Record. Today, we are addressing a deadly hazard hiding in plain sight across Nairobi County: open sewer manholes.\n\nWalk through almost any neighbourhood—from Pipeline and Kayole to Dagoretti, Kibera, and even sections of the CBD—and you will spot them. Deep, exposed gaps right on public footpaths, overflowing with raw sewage. During heavy rains, these manholes submerge entirely, becoming invisible. To a child walking home from school, an elderly resident, or a commuter at night, they are instant death traps.\n\nHow many injury reports or lost lives must accumulate before City Hall treats this as an emergency? Leaving sewer manholes uncovered for months on end is not a minor oversight; it is gross negligence. Nairobi County collects revenue every day. Securing basic public walkways is the absolute minimum duty owed to residents.\n\nWe are calling on Nairobi County leadership and the Department of Roads and Infrastructure to audit every ward and cover all open manholes immediately. Public safety cannot wait for next year's budget cycle.\n\nKwa ufupi: Serikali ya Kaunti ya Nairobi lazima izibe mashimo yote ya maji taka yaliyo wazi mara moja. Mashimo haya ni hatari kubwa kwa maisha ya wananchi, utotoni na ukubwani, hasa wakati wa mvua. Hatuwezi kupoteza maisha kwa uzembe unaoweza kuepukika. Piga picha shimo lililo wazi mtaani kwako, na umtaka MCA wako kuchukua hatua sasa.",
+    "voice_note": "Hujambo. This is Kenya on Record. Let’s talk about something putting lives at risk every single day in Nairobi: open sewer manholes. Whether you are in Eastlands, Westlands, or the CBD, you have seen them. Deep, gaping concrete holes right on the pedestrian paths. When it rains, they fill up and disappear, turning into invisible death traps for kids and night commuters. Leaving these holes open for months is unacceptable negligence. Nairobi County must cover every single open manhole immediately. Do not just walk past them. Take a photo, note the exact location, and post it online tagging your MCA and Nairobi County. Let’s force them to act before another life is lost. Share this message.",
+    "sms": "Usiibiwe: Open sewer manholes in Nairobi are death traps, not accidents. Report uncovered hazards in your ward to your MCA & demand immediate county action.",
+    "reels": "Walking down a street in Nairobi shouldn't be a gamble with your life. Open sewer manholes are scattered across our wards—unmarked death traps waiting for the next rainstorm or a child walking home. County officials pass them daily, yet nothing moves. Nairobi County must cover every open manhole immediately. Human life is not cheap. Demand action from your MCA today."
   },
   "spend_usd": 0.0
 }
