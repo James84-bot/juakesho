@@ -1,11 +1,16 @@
 {
-  "fetched": "2026-12-02T13:08:02.433278+00:00",
+  "fetched": "2026-12-02T13:42:26.697764+00:00",
   "safe": [
     {
       "geo": "KE",
       "title": "kenya power",
       "traffic": "2000+",
       "news": [
+        {
+          "title": "Kenya Power now turns to batteries to curb rationing",
+          "url": "https://nation.africa/kenya/business/companies/kenya-power-now-turns-to-batteries-to-curb-rationing-11235158",
+          "source": "Daily Nation"
+        },
         {
           "title": "KPLC eyes extra electricity to avert evening blackouts",
           "url": "https://www.businessdailyafrica.com/bd/corporate/industry/kplc-eyes-extra-electricity-to-avert-evening-blackouts-5691048",
@@ -15,33 +20,28 @@
           "title": "Kenya Power Unveils New Plan to Address Evening Blackouts",
           "url": "https://www.kenyans.co.ke/news/129808-kenya-power-seeks-firms-supply-360mw-address-evening-power-shortages",
           "source": "Kenyans.co.ke"
-        },
-        {
-          "title": "Kenya needs extra 860MW evening power capacity by 2028, Kenya Power says",
-          "url": "https://capitalfm.africa/kenya-needs-extra-860mw-evening-power-capacity-by-2028-kenya-power-says/",
-          "source": "Capital FM Africa"
         }
       ]
     },
     {
       "geo": "KE",
-      "title": "jim ratcliffe",
+      "title": "spotify wrapped",
       "traffic": "1000+",
       "news": [
         {
-          "title": "Jason Wilcox is gone - what does it mean for Manchester United?",
-          "url": "https://www.bbc.com/sport/football/articles/c539gp1vjgk0o",
-          "source": "BBC"
+          "title": "Goodbye Top of the Pops, hello Spotify Wrapped: this is how we listen to music now",
+          "url": "https://www.theguardian.com/culture/2026/nov/30/from-top-of-the-pops-to-spotify-wrapped-this-is-how-we-listen-to-music-now",
+          "source": "The Guardian"
         },
         {
-          "title": "Man Utd director of football search: Jordi Cruyff, Paul Mitchell and Michael Emenalo among names considered to replace Jason Wilcox",
-          "url": "https://www.skysports.com/football/news/13619080/man-utd-director-of-football-search-jordi-cruyff-paul-mitchell-and-michael-emenalo-among-names-considered-to-replace-jason-wilcox",
-          "source": "Sky Sports"
+          "title": "Bad Bunny Is Spotify's 2026 Global Top Artist, Extending His Own Record With A Fifth Win",
+          "url": "https://www.forbes.com/sites/oliviashalhoup/2026/12/02/bad-bunny-is-spotifys-2026-global-top-artist-extending-his-own-record-with-a-fifth-win/",
+          "source": "Forbes"
         },
         {
-          "title": "Manchester United director of football Jason Wilcox leaves club - The Athletic",
-          "url": "https://www.nytimes.com/athletic/7622694/2026/12/01/jason-wilcox-manchester-united-leaves/",
-          "source": "The New York Times"
+          "title": "2026 Wrapped Celebrates the People Behind the Music, Stories, and Moments of the Year",
+          "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-for-artists-creators-authors-advertisers/",
+          "source": "Spotify"
         }
       ]
     },
@@ -61,9 +61,9 @@
           "source": "Business Daily"
         },
         {
-          "title": "Supreme Court faces succession test as Justices Ndung'u, Mwilu exit bench",
-          "url": "https://www.standardmedia.co.ke/national/article/2001563373/supreme-court-faces-succession-test-as-justices-ndungu-mwilu-exit-bench",
-          "source": "The Standard"
+          "title": "Kenya pushes for ICC prosecutorial independence at the Hague",
+          "url": "https://citizen.digital/article/kenya-pushes-for-icc-prosecutorial-independence-at-the-hague-n394930",
+          "source": "Citizen Digital"
         }
       ],
       "civic": true
@@ -93,6 +93,50 @@
     },
     {
       "geo": "KE",
+      "title": "electricity",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "Electricity disconnections surge, costing Australia $200m as households struggle with cost of living",
+          "url": "https://www.theguardian.com/environment/2026/dec/03/electricity-disconnections-surge-australia-cost-of-living",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Report shows more households struggling with energy bills",
+          "url": "https://esdnews.com.au/report-shows-more-households-struggling-with-energy-bills/",
+          "source": "Energy Source & Distribution"
+        },
+        {
+          "title": "Editor’s view: PM’s power price promise now clearly in tatters",
+          "url": "https://www.couriermail.com.au/news/opinion/editorial-pms-power-price-promise-now-clearly-in-tatters/news-story/0204a2af22ebbdb48d4daf5e2340274c",
+          "source": "The Courier Mail"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "jim ratcliffe",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "Man Utd director of football search: Jordi Cruyff, Paul Mitchell and Michael Emenalo among names considered to replace Jason Wilcox",
+          "url": "https://www.skysports.com/football/news/13619080/man-utd-director-of-football-search-jordi-cruyff-paul-mitchell-and-michael-emenalo-among-names-considered-to-replace-jason-wilcox",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Jason Wilcox is gone - what does it mean for Manchester United?",
+          "url": "https://www.bbc.com/sport/football/articles/c539gp1vjgk0o",
+          "source": "BBC"
+        },
+        {
+          "title": "Jason Wilcox 'blames Sir Jim Ratcliffe' for Man Utd exit as real reason for director's sacking emerge",
+          "url": "https://www.goal.com/en-ke/news/man-utd-jason-wilcox-blames-sir-jim-ratcliffe/bltc705b04901d7bc78",
+          "source": "Goal.com"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
       "title": "kra",
       "traffic": "200+",
       "news": [
@@ -116,23 +160,23 @@
     },
     {
       "geo": "KE",
-      "title": "spotify wrapped 2026",
-      "traffic": "200+",
+      "title": "aliko dangote",
+      "traffic": "100+",
       "news": [
         {
-          "title": "Goodbye Top of the Pops, hello Spotify Wrapped: this is how we listen to music now",
-          "url": "https://www.theguardian.com/culture/2026/nov/30/from-top-of-the-pops-to-spotify-wrapped-this-is-how-we-listen-to-music-now",
-          "source": "The Guardian"
+          "title": "Dangote shares rise 27pc on NSE debut",
+          "url": "https://www.businessdailyafrica.com/bd/markets/capital-markets/dangote-shares-rise-27pc-on-nse-debut-11235058",
+          "source": "Business Daily"
         },
         {
-          "title": "Spotify Wrapped 2026 Release: When Is It Coming Out? Spotify Says It ‘Drops Soon’",
-          "url": "https://www.imdb.com/news/ni66134851/",
-          "source": "IMDb"
+          "title": "Dangote shares surge 27 per cent on Nairobi trading debut",
+          "url": "https://nation.africa/kenya/business/companies/dangote-shares-surge-27-per-cent-on-nairobi-trading-debut-11235186",
+          "source": "Daily Nation"
         },
         {
-          "title": "Spotify’s Wrapped BTS wants to stamp out AI slop allegations",
-          "url": "https://www.creativebloq.com/news/is-spotifys-wrapped-bts-a-sign-that-brands-are-terrified-of-ai-slop-allegations",
-          "source": "Creative Bloq"
+          "title": "Nigeria's Dangote eyes world's biggest refinery after historic IPO",
+          "url": "https://citizen.digital/article/nigerias-dangote-eyes-worlds-biggest-refinery-after-historic-ipo-n394886",
+          "source": "Citizen Digital"
         }
       ]
     },
@@ -165,7 +209,7 @@
       "news": [
         {
           "title": "CJ Koome urges court to throw out Magistrate Atambo's case over interdiction",
-          "url": "https://www.standardmedia.co.ke/crime-and-justice/article/2001563430/cj-koome-urges-court-to-throw-out-magistrate-atambos-case-over-interdiction?utm_cmp_rs=amp-next-page",
+          "url": "https://www.standardmedia.co.ke/article/2001563430/cj-koome-urges-court-to-throw-out-magistrate-atambo-s-case-over-interdiction?utm_source=KenyaMOJA.com",
           "source": "The Standard"
         },
         {
@@ -180,35 +224,8 @@
         }
       ],
       "civic": true
-    },
-    {
-      "geo": "KE",
-      "title": "society of saint pius x",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "Holy See definitively clarifies situation of Priestly Fraternity of St. Pius X",
-          "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/dicastery-doctrine-faith-priestly-fraternity-st-pius-x-bishops.html",
-          "source": "Vatican News"
-        },
-        {
-          "title": "Vatican rules SSPX Marriages and Confessions invalid",
-          "url": "https://thecatholicherald.com/article/vatican-rules-sspx-marriages-and-confessions-invalid",
-          "source": "The Catholic Herald"
-        },
-        {
-          "title": "Pope confirms excommunication of traditionalist bishops",
-          "url": "https://www.news24.com/world/pope-confirms-excommunication-of-traditionalist-bishops-20261201-0776",
-          "source": "News24"
-        }
-      ]
     }
   ],
-  "dropped": [
-    {
-      "title": "hull city vs nottingham forest",
-      "why": "unsafe: 'Odds'"
-    }
-  ],
+  "dropped": [],
   "errors": {}
 }
