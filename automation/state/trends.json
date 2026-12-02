@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-02T06:19:02.157567+00:00",
+  "fetched": "2026-12-02T07:16:29.143299+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -25,8 +25,30 @@
     },
     {
       "geo": "KE",
+      "title": "warriors vs jazz",
+      "traffic": "500+",
+      "news": [
+        {
+          "title": "Jazz 114-110 Warriors (Dec 1, 2026) Game Recap",
+          "url": "https://www.espn.com/nba/recap?gameId=401910075",
+          "source": "ESPN"
+        },
+        {
+          "title": "Ace Bailey scores 26 with three steals in win",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/ace-bailey-scores-26-with-three-steals-in-win",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "Game Recap: Jazz 114, Warriors 110 (Dec. 1)",
+          "url": "https://www.nba.com/watch/video/game-recap-jazz-114-warriors-110-dec-1?plsrc=nba&collection=2026-27-game-recaps",
+          "source": "NBA.com"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
       "title": "chelsea vs crystal palace",
-      "traffic": "100+",
+      "traffic": "200+",
       "news": [
         {
           "title": "Xabi Alonso confirms Chelsea team news for Crystal Palace | News | Official Site",
@@ -42,6 +64,28 @@
           "title": "Chelsea vs Crystal Palace: Where to Watch, TV Channel, Live Stream and Kick-off Time",
           "url": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-chelsea-v-crystal-palace/blt30f2ae250ef73879",
           "source": "Goal.com"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "76ers vs grizzlies",
+      "traffic": "100+",
+      "news": [
+        {
+          "title": "76ers improve to 13-0 in clutch games after double-digit comeback vs. Grizz",
+          "url": "https://www.espn.com/nba/story/_/id/50660787/76ers-improve-13-0-clutch-latest-double-digit-comeback-vs-grizzlies",
+          "source": "ESPN"
+        },
+        {
+          "title": "Sixers Bell Ringer: Sixers wake up just in time to rally for win over Grizzlies",
+          "url": "https://www.libertyballers.com/76ers-scores-results/103125/sixers-bell-ringer-memphis-grizzlies-joel-embiid-lebron-james-tyrese-maxey-dominick-barlow",
+          "source": "Liberty Ballers"
+        },
+        {
+          "title": "Tyrese Maxey scores 29, goes perfect from the line",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/tyrese-maxey-scores-29-goes-perfect-from-the-line",
+          "source": "NBC Sports"
         }
       ]
     },
@@ -71,15 +115,15 @@
   "dropped": [
     {
       "title": "trail blazers vs timberwolves",
-      "why": "unsafe: 'Odds'"
+      "why": "unsafe: 'bet'"
+    },
+    {
+      "title": "brentford vs arsenal",
+      "why": "unsafe: 'Betting'"
     },
     {
       "title": "aston villa vs everton",
-      "why": "unsafe: 'Bet'"
-    },
-    {
-      "title": "warriors vs jazz",
-      "why": "unsafe: 'Odds'"
+      "why": "unsafe: 'Betting'"
     },
     {
       "title": "warren buffett",
@@ -88,14 +132,6 @@
     {
       "title": "reading fc",
       "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "jose chameleone",
-      "why": "unsafe: 'dies'"
-    },
-    {
-      "title": "nvidia ceo jensen huang",
-      "why": "unsafe: 'scandal'"
     }
   ],
   "errors": {}
