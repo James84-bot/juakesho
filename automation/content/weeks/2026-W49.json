@@ -5031,7 +5031,7 @@
         }
       ],
       "quotes": [],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 6.0/10. Remove textbook framing like 'delivers another historic milestone' and use specific race facts."
@@ -5073,7 +5073,8 @@
       ],
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2327
+      "tg_msg": 2327,
+      "closed_why": "2026-w49-hot-1202a-r3 went out for this slot"
     },
     {
       "id": "2026-w49-hot-1202a-r2",
@@ -5128,7 +5129,7 @@
           "link": "https://nation.africa/kenya/sports/athletics/injured-omanyala-pulls-out-of-diamond-league-final-and-world-ultimate-championships-11125204"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "source_links": [
         {
           "outlet": "Daily Nation",
@@ -5177,7 +5178,8 @@
       ],
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2328
+      "tg_msg": 2328,
+      "closed_why": "2026-w49-hot-1202a-r3 went out for this slot"
     },
     {
       "id": "2026-w49-hot-1202a-r3",
@@ -5640,7 +5642,7 @@
           "link": "https://nairobilawmonthly.com/ruto-flags-off-turkana-crude-as-commercial-production-begins/"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": []
@@ -5692,7 +5694,14 @@
       "auto": true,
       "decided_at": "2026-12-02T18:18:03.032693+03:00",
       "photo_checked": "2026-12-02T19:14:51.298102+03:00",
-      "photo_fit": "2026-12-02T19:14:51.298117+03:00"
+      "photo_fit": "2026-12-02T19:14:51.298117+03:00",
+      "published_at": "2026-12-02T19:33:16.625766+03:00",
+      "ig_id": "18026403605954517",
+      "fb_id": "2584725348670910",
+      "story_id": "18116642879595592",
+      "fb_story_id": "1174528861853527",
+      "yt_id": "51gMAn9zZNw",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
