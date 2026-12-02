@@ -1,24 +1,47 @@
 {
-  "fetched": "2026-12-02T14:13:40.989342+00:00",
+  "fetched": "2026-12-02T15:12:47.377174+00:00",
   "safe": [
+    {
+      "geo": "KE",
+      "title": "spotify wrapped",
+      "traffic": "2000+",
+      "news": [
+        {
+          "title": "Here’s Everything That Makes 2026 Wrapped Your Most Personal Soundtrack Yet",
+          "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
+          "source": "Spotify"
+        },
+        {
+          "title": "Malin Åkerman says The Hunting Wives scrapped Margo’s season 2 arrest",
+          "url": "https://digg.com/entertainment/t0461tpt",
+          "source": "Digg"
+        },
+        {
+          "title": "Spotify Wrapped 2026: Scandinavia’s most-streamed artists and songs",
+          "url": "https://www.voguescandinavia.com/articles/spotify-wrapped-2026-scandinavia",
+          "source": "Vogue Scandinavia"
+        }
+      ],
+      "civic": true
+    },
     {
       "geo": "KE",
       "title": "kenya power",
       "traffic": "2000+",
       "news": [
         {
-          "title": "Kenya Power now turns to batteries to curb rationing",
-          "url": "https://nation.africa/kenya/business/companies/kenya-power-now-turns-to-batteries-to-curb-rationing-11235158",
-          "source": "Daily Nation"
+          "title": "Kenya Power Issues Warning After Transformer Vandalism at Multi-Billion Shilling Facility",
+          "url": "https://www.kenyans.co.ke/news/129800-kenya-power-reports-transformer-vandalism-disrupting-konza-borehole-operations",
+          "source": "Kenyans.co.ke"
         },
         {
-          "title": "KPLC eyes extra electricity to avert evening blackouts",
-          "url": "https://www.businessdailyafrica.com/bd/corporate/industry/kplc-eyes-extra-electricity-to-avert-evening-blackouts-5691048",
-          "source": "Business Daily"
+          "title": "Kenya Power reveals how vandals brought down 100kVA transformer in Machakos",
+          "url": "https://peopledaily.digital/news/kenya-power-reveals-how-vandals-brought-down-100kva-transformer-in-machakos",
+          "source": "People Daily"
         },
         {
-          "title": "Kenya Power Unveils New Plan to Address Evening Blackouts",
-          "url": "https://www.kenyans.co.ke/news/129808-kenya-power-seeks-firms-supply-360mw-address-evening-power-shortages",
+          "title": "Kenya Power Issues Directive to Internet Providers Over Cables on Power Poles",
+          "url": "https://www.kenyans.co.ke/news/129812-kenya-power-orders-internet-providers-remove-unauthorised-fibre-cables-poles",
           "source": "Kenyans.co.ke"
         }
       ]
@@ -48,23 +71,45 @@
     },
     {
       "geo": "KE",
-      "title": "spotify wrapped",
-      "traffic": "1000+",
+      "title": "electricity",
+      "traffic": "500+",
       "news": [
         {
-          "title": "The Top Artists, Songwriters, Producers, Songs, Albums, Podcasts, and Audiobooks of 2026",
-          "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/",
-          "source": "Spotify"
+          "title": "Kyiv electricity operator's website hacked amid widespread power outage",
+          "url": "https://kyivindependent.com/kyiv-electricity-operators-website-hacked-amid-widespread-power-outage/",
+          "source": "The Kyiv Independent"
         },
         {
-          "title": "Goodbye Top of the Pops, hello Spotify Wrapped: this is how we listen to music now",
-          "url": "https://www.theguardian.com/culture/2026/nov/30/from-top-of-the-pops-to-spotify-wrapped-this-is-how-we-listen-to-music-now",
-          "source": "The Guardian"
+          "title": "Hackers breached DTEK website: what is known about the cyberattack",
+          "url": "https://prm.ua/en/hackers-breached-dtek-website-what-is-known-about-the-cyberattack/",
+          "source": "Прямий"
         },
         {
-          "title": "Spotify Wrapped is here: Bad Bunny, Drake and Taylor Swift top chart",
-          "url": "https://www.washingtonpost.com/entertainment/music/2026/12/02/spotify-wrapped-is-here-bad-bunny-drake-taylor-swift-top-chart/",
-          "source": "The Washington Post"
+          "title": "DTEK Kyiv Electric Networks website down after cyberattack",
+          "url": "https://mezha.net/eng/news/mezha-e8e57d813d2f8bbb9fb92ef5_dtek_kyiv_electric/",
+          "source": "Mezha.net"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "jim ratcliffe",
+      "traffic": "500+",
+      "news": [
+        {
+          "title": "Jason Wilcox is gone - what does it mean for Manchester United?",
+          "url": "https://www.bbc.com/sport/football/articles/c539gp1vjgk0o",
+          "source": "BBC"
+        },
+        {
+          "title": "Jason Wilcox: Who will replace director of football at Manchester United?",
+          "url": "https://www.skysports.com/football/video/13619147/jason-wilcox-who-will-replace-director-of-football-at-man-utd",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Four players Man Utd could sign if Pochettino seals Mitchell reunion",
+          "url": "https://www.standard.co.uk/sport/football/man-utd-transfer-news-paul-mitchell-pochettino-b1307337.html",
+          "source": "London Evening Standard"
         }
       ]
     },
@@ -93,45 +138,23 @@
     },
     {
       "geo": "KE",
-      "title": "electricity",
+      "title": "aliko dangote",
       "traffic": "200+",
       "news": [
         {
-          "title": "Kyiv electricity operator's website hacked amid widespread power outage",
-          "url": "https://kyivindependent.com/kyiv-electricity-operators-website-hacked-amid-widespread-power-outage/",
-          "source": "The Kyiv Independent"
+          "title": "Dangote shares rise 27pc on NSE debut",
+          "url": "https://www.businessdailyafrica.com/bd/markets/capital-markets/dangote-shares-rise-27pc-on-nse-debut-11235058",
+          "source": "Business Daily"
         },
         {
-          "title": "Hackers breached DTEK website: what is known about the cyberattack",
-          "url": "https://prm.ua/en/hackers-breached-dtek-website-what-is-known-about-the-cyberattack/",
-          "source": "Прямий"
+          "title": "Dangote shares surge 27 per cent on Nairobi trading debut",
+          "url": "https://nation.africa/kenya/business/companies/dangote-shares-surge-27-per-cent-on-nairobi-trading-debut-11235186",
+          "source": "Daily Nation"
         },
         {
-          "title": "DTEK Kyiv Electric Networks website down after cyberattack",
-          "url": "https://mezha.net/eng/news/mezha-e8e57d813d2f8bbb9fb92ef5_dtek_kyiv_electric/",
-          "source": "Mezha.net"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "jim ratcliffe",
-      "traffic": "200+",
-      "news": [
-        {
-          "title": "Man Utd director of football search: Jordi Cruyff, Paul Mitchell and Michael Emenalo among names considered to replace Jason Wilcox",
-          "url": "https://www.skysports.com/football/news/13619080/man-utd-director-of-football-search-jordi-cruyff-paul-mitchell-and-michael-emenalo-among-names-considered-to-replace-jason-wilcox",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Jason Wilcox is gone - what does it mean for Manchester United?",
-          "url": "https://www.bbc.com/sport/football/articles/c539gp1vjgk0o",
-          "source": "BBC"
-        },
-        {
-          "title": "Manchester United director of football Jason Wilcox leaves club - The Athletic",
-          "url": "https://www.nytimes.com/athletic/7622694/2026/12/01/jason-wilcox-manchester-united-leaves/",
-          "source": "The New York Times"
+          "title": "Nigeria's Dangote eyes world's biggest refinery after historic IPO",
+          "url": "https://citizen.digital/article/nigerias-dangote-eyes-worlds-biggest-refinery-after-historic-ipo-n394886",
+          "source": "Citizen Digital"
         }
       ]
     },
@@ -159,53 +182,14 @@
     },
     {
       "geo": "KE",
-      "title": "kra",
-      "traffic": "200+",
-      "news": [
-        {
-          "title": "CMA cleared to proceed with crypto surveillance system",
-          "url": "https://www.businessdailyafrica.com/bd/economy/cma-cleared-to-proceed-with-crypto-surveillance-system-5691290",
-          "source": "Business Daily"
-        },
-        {
-          "title": "Kenya Revenue Authority Proposes Requirement for Crypto Platforms to Share Customer Identity and Transaction Data",
-          "url": "https://www.weex.com/news/detail/kenya-revenue-authority-proposes-requirement-for-crypto-platforms-to-share-customer-identity-and-transaction-data-vvw6a0y7psoe4v2ln3wyb9ue",
-          "source": "WEEX"
-        },
-        {
-          "title": "Kenyan crypto traders’ transaction records would flow to KRA under draft reporting rules",
-          "url": "https://techpoint.africa/news/kenya-crypto-kra-reporting/",
-          "source": "Techpoint Africa"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "aliko dangote",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "Dangote shares rise 27pc on NSE debut",
-          "url": "https://www.businessdailyafrica.com/bd/markets/capital-markets/dangote-shares-rise-27pc-on-nse-debut-11235058",
-          "source": "Business Daily"
-        },
-        {
-          "title": "Dangote shares surge 27 per cent on Nairobi trading debut",
-          "url": "https://nation.africa/kenya/business/companies/dangote-shares-surge-27-per-cent-on-nairobi-trading-debut-11235186",
-          "source": "Daily Nation"
-        },
-        {
-          "title": "Nigeria's Dangote eyes world's biggest refinery after historic IPO",
-          "url": "https://citizen.digital/article/nigerias-dangote-eyes-worlds-biggest-refinery-after-historic-ipo-n394886",
-          "source": "Citizen Digital"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
       "title": "stella atambo",
       "traffic": "100+",
       "news": [
+        {
+          "title": "Suspended magistrate sues over Sh38m graft probe, seeks reinstatement",
+          "url": "https://nation.africa/kenya/news/suspended-magistrate-sues-over-sh38m-graft-probe-seeks-reinstatement--5689800",
+          "source": "Daily Nation"
+        },
         {
           "title": "CJ Koome urges court to throw out Magistrate Atambo's case over interdiction",
           "url": "https://www.standardmedia.co.ke/article/2001563430/cj-koome-urges-court-to-throw-out-magistrate-atambo-s-case-over-interdiction?utm_source=KenyaMOJA.com",
@@ -215,16 +199,16 @@
           "title": "Magistrate Atambo in court to stop her interdiction, cites unlawful acquisition of financial records",
           "url": "https://citizen.digital/article/magistrate-atambo-in-court-to-stop-her-interdiction-cites-unlawful-acquisition-of-financial-records-n394794",
           "source": "Citizen Digital"
-        },
-        {
-          "title": "Chief Magistrate Stella Atambo challenges JSC interdiction over Sh38mn corruption claims",
-          "url": "https://capitalfm.africa/chief-magistrate-stella-atambo-challenges-jsc-interdiction-over-sh38mn-corruption-claims/",
-          "source": "Capital FM Africa"
         }
       ],
       "civic": true
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "title": "man city vs leeds",
+      "why": "unsafe: 'Odds'"
+    }
+  ],
   "errors": {}
 }
