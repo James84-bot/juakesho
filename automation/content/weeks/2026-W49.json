@@ -4411,13 +4411,473 @@
       "ink": {
         "2": "#FFFFFF"
       }
+    },
+    {
+      "id": "2026-w49-hot-1202m",
+      "template": "sauti",
+      "lane": "everyone",
+      "message": "Kenyans recorded a 27.1 percent gain on their first trading day of the Dangote refinery IPO.",
+      "action": "Check your brokerage account to confirm your shares",
+      "beats": [
+        "Mwiti: “Yesterday, Africa made capital markets history!”",
+        "Kenyans recorded a 27.1% gain on Dangote refinery shares on day one.",
+        "This marks a major win for local investors seeking regional markets.",
+        "Tell us below: did you buy into the Dangote IPO?"
+      ],
+      "photo_query": "Nairobi Securities Exchange trading floor",
+      "source": "People Daily, 2026-12-02",
+      "kicker": "Investors",
+      "line": "Kenyans record *27.1%* gain on Dangote refinery shares on their first trading day.",
+      "fact": "Local investors who bought into the cross-border listing saw a 27.1 percent gain on opening day.",
+      "caption": "A 27.1% gain on day one of the Dangote refinery IPO for Kenyan investors. Regional listings are paying off for those who took the risk. Did you buy in?\n\n#DangoteIPO #KenyaOnRecord",
+      "who": "Nairobi Securities Exchange",
+      "where": "Nairobi",
+      "when": "02 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Local investors secure higher returns from cross-border listings on the NSE.",
+      "bg": "usiku",
+      "publish_at": "2026-12-02T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Dangote refinery IPO: Kenyans record 27.1% gain on first trading day",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcFNIWi1PdF81Y0FCWEV3TXhPX2VVWFBhYmFTMHB1R1dlQjdyUWpMT19qMXdPMUFraUQ5NlQxTkh4WXBzdDNreThQY3FVM1QxbE9ac25taDZXdWZ6cFJxUE5sRjRtYWozT1dHRWltaGZhRF9FSWVFTVBrS3JHUndPVmlLNk1OT2xvd0VvUDFnMkZ0YTVKcFlXVjhpTTdKME5sRDVTMzd3?oc=5",
+          "published": "2026-12-02"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Yesterday, Africa made capital markets history!",
+          "speaker": "Mwiti",
+          "context": "“Yesterday, Africa made capital markets history!” Mwiti said.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/business/dangote-refinery-ipo-kenyans-record-27-1-gain-on-first-trading-day"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 3.8/10. Machine-generated slogans and generic placeholders do not read like a real Kenyan newsroom."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 3,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 2,
+        "action": 2,
+        "fair": 5,
+        "impact": 4,
+        "human": 3,
+        "avg": 3.8,
+        "note": "Machine-generated slogans and generic placeholders do not read like a real Kenyan newsroom."
+      },
+      "drafted_at": "2026-12-02T08:46:49.299573+03:00",
+      "replaced_by": "2026-w49-hot-1202m-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1202m-photo.jpg",
+      "photo_credit": "Photo: Jlewistexas / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Kenya_50_Shilling_banknote,_reverse.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Jlewistexas / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2307,
+      "closed_why": "2026-w49-hot-1202m-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1202m-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Patients",
+      "line": "A strike at *Kenyatta National Hospital* has exposed major gaps in universal healthcare access.",
+      "fact": "KNH staff downed tools over delayed allowances and poor working conditions.",
+      "source": "Daily Nation, 2026-12-02",
+      "photo_query": "Kenyatta National Hospital Nairobi",
+      "message": "A KNH strike highlights severe gaps in our universal healthcare system.",
+      "action": "Visit the Ministry of Health offices to demand action on hospital strikes.",
+      "beats": [
+        "A strike at *Kenyatta National Hospital* has exposed major gaps.",
+        "Medical staff downed tools over delayed allowances and conditions.",
+        "Patients face long delays as public facilities struggle to cope.",
+        "Tell us below: how long did you wait for care this week?"
+      ],
+      "caption": "Healthcare must work for every Kenyan. When KNH stops, the whole system feels it. What is your local clinic like right now? 👇🏾\n\n#KNH #KenyaOnRecord",
+      "who": "Ministry of Health and KNH Management",
+      "where": "Nairobi",
+      "when": "December 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Ordinary Kenyans lose access to critical medical care during facility strikes.",
+      "bg": "usiku",
+      "publish_at": "2026-12-02T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Kenyans recorded a 27.1 percent gain on their first trading day of the Dangote refinery IPO."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "KNH strike exposes gaps in UHC",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOTdfeDBiRGZ6TVg3Yk1SeTlzTS1IOWk0TXgzLUtRb29VYWxjSy1LZGZ2dU1QdzVpQ01Pc3Izb29vYTRxeWY3R2VPcS1NYTRYczBfSUtKajc0MWZ0dW9yMERFckV2T05jT3R4WklROFRQX2RzSlp2QVBPcjRPZ09EVFJsc0d4d282cGFmR3Q3V0JHUQ?oc=5",
+          "published": "2026-12-02"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.5/10. Replace the generic action beat with a lawful demand to a named office and remove the hashtag."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 6,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 5,
+        "action": 3,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.5,
+        "note": "Replace the generic action beat with a lawful demand to a named office and remove the hashtag."
+      },
+      "drafted_at": "2026-12-02T08:48:07.675802+03:00",
+      "replaced_by": "2026-w49-hot-1202m-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1202m-r2-photo.jpg",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "topic",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129029-veteran-journalist-kitavi-mutua-dies-while-icu",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1202m-r2-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1202m-r2-photo-3.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Nation Media Journalist Dies In Hospital"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "State Reveals New Plan to Address Medicine Shortages in Hospitals"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Over 300,000 to Benefit as Govt Announces Upgrade to County Hospital"
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2308,
+      "closed_why": "2026-w49-hot-1202m-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1202m-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Digital Skills",
+      "line": "Digital skills training offers young Kenyans an *alternative* amid jobs crisis.",
+      "fact": "The Standard reports digital training programmes are expanding as youth seek remote income.",
+      "source": "The Standard, 2026-12-02",
+      "photo_query": "young Kenyan student using laptop Nairobi",
+      "event_query": "Digital skills training Nairobi",
+      "message": "Digital training gives youth an alternative as formal jobs remain scarce.",
+      "action": "Find a verified digital skills training hub near you and register today",
+      "who": "ICT Cabinet Secretary",
+      "where": "National",
+      "when": "2 Dec 2026",
+      "beats": [
+        "Digital training *expands* as youth seek remote income.",
+        "Thousands of young people are turning to online work and coding.",
+        "Training hubs are expanding across counties to meet the rising demand.",
+        "Tell us below: have you tried learning a digital skill this year?"
+      ],
+      "caption": "Digital training expands as youth seek remote income. Every young Kenyan deserves a working chance.\n\nTell us below: have you tried learning a digital skill this year?\n\n#DigitalSkills #KenyaOnRecord",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Young Kenyans find alternative income streams as formal jobs remain scarce.",
+      "bg": "usiku",
+      "publish_at": "2026-12-02T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Kenyans recorded a 27.1 percent gain on their first trading day of the Dangote refinery IPO.",
+        "A KNH strike highlights severe gaps in our universal healthcare system."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "The Standard",
+          "title": "Digital skills training offers young Kenyans an alternative amid jobs crisis",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeHJoY2NsQ0x6WHBydG9YNVFCR0FUZHBNN0EwRlNhTm1INUM5TUYzNWFVTW9CNnJIcUcyNkthRWJsTkdENjJiRmN0aklhTFhPRm43WGZmY0F4UE9ua0FVM21wMVZrZkpaUDZ0WjJDSDJyX1JoZGxGOHZLcEJBOWk2dVFxejV0NFd4bHRTeWNPTXNiekdQQWYwMjNLV0dqcnZjem1yelp6bkloeFNya2U0emdnZ2UwRTZpWHVsNFA4WVhkUmhBdUwxTUtUR0ROUmktVVlkOTJzSVFPcktndm13NA?oc=5",
+          "published": "2026-12-02"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "hook: the first line has no figure and no named person, place or body: it is a topic, not a hook",
+          "weak: editor scored 3.8/10. Replace vague generalities with concrete numbers, named training hubs, and a specific policy or budgetary action."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 4,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 2,
+        "action": 2,
+        "fair": 5,
+        "impact": 4,
+        "human": 3,
+        "avg": 3.8,
+        "note": "Replace vague generalities with concrete numbers, named training hubs, and a specific policy or budgetary action."
+      },
+      "drafted_at": "2026-12-02T08:49:57.893930+03:00",
+      "replaced_by": "2026-w49-hot-1202m-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1202m-r3-photo.jpg",
+      "photo_credit": "Photo: The Standard",
+      "photo_kind": "posted",
+      "photo_outlet": "The Standard",
+      "photo_source": "https://www.standardmedia.co.ke/business/enterprise/article/2001563471/digital-skills-training-offers-young-kenyans-an-alternative-amid-jobs-crisis",
+      "shot_info": [
+        {
+          "credit": "Photo: The Standard",
+          "title": "Digital skills training offers young Kenyans an alternative amid jobs crisis"
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2309,
+      "closed_why": "2026-w49-hot-1202m-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1202m-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Drivers",
+      "line": "Police launch night traffic *crackdown* along the Nairobi-Mombasa road.",
+      "fact": "Police launched night patrols and compliance checks along the Nairobi-Mombasa road for the festive season.",
+      "source": "People Daily, 2026-12-02",
+      "photo_query": "road at night Kenya",
+      "message": "Night traffic compliance checks are underway along the Nairobi-Mombasa road.",
+      "action": "Check your lights, insurance and safety belts before driving tonight",
+      "beats": [
+        "Police launched night traffic *crackdown* on the Nairobi-Mombasa road.",
+        "Officers are checking vehicle compliance ahead of the festive season.",
+        "Drivers must ensure lights and safety belts meet standards.",
+        "Are you *travelling* up-country this December?"
+      ],
+      "who": "Traffic Police Department",
+      "where": "Nairobi-Mombasa road",
+      "when": "December 2026",
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Drivers face increased checks and potential delays along major transport routes.",
+      "bg": "usiku",
+      "publish_at": "2026-12-02T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Kenyans recorded a 27.1 percent gain on their first trading day of the Dangote refinery IPO.",
+        "A KNH strike highlights severe gaps in our universal healthcare system.",
+        "Digital training gives youth an alternative as formal jobs remain scarce."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Police launch night traffic crackdown along Nairobi-Mombasa Highway ahead of festive season",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU3U1Z0toazJDalNCa3JQWjdKVDJyOUJ1YXhORWhPTDktSE5ZQUVmM3hYZ3VycVppbmVDSWl6dGV6LXY3OTdObExpdTlqV05SMUhuV045dEgwSTlydkoycW1ndHBYUUIzSV94ZHlpcUIwTmh2VTU0dTFOdFFsVEZuTHVjRmdULU1YaVpmWFBNWXRfLV9xRlNkeGhfeEhUNmc3M2dLalJZZHRkRE11N1pmMThfOGFPa05IaS1rMnQ0YjVaQQ?oc=5",
+          "published": "2026-12-02"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.6/10. Give the story a sharper hook and a fresh angle – e.g., link the crackdown to the expected holiday traffic surge or recent accident stats – to make it feel urgent and new."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "no caption yet"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 4,
+        "voice": 8,
+        "craft": 6,
+        "picture": 4,
+        "hold": 5,
+        "demand": 0,
+        "action": 7,
+        "fair": 8,
+        "impact": 6,
+        "human": 8,
+        "avg": 5.6,
+        "note": "Give the story a sharper hook and a fresh angle – e.g., link the crackdown to the expected holiday traffic surge or recent accident stats – to make it feel urgent and new."
+      },
+      "drafted_at": "2026-12-02T08:59:13.253408+03:00",
+      "replaced_by": "2026-w49-hot-1202m-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1202m-r4-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129222-ena-coach-warns-passengers-delays-traffic-snarl-hits-nakuru-nairobi-highway",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "PSV Operator Issues Notice to Passengers after Motorists Spend Night on Nairobi-Nakuru Highway"
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2310,
+      "closed_why": "2026-w49-hot-1202m-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1202m-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Payments users",
+      "line": "Payaza enters Kenya after repaying *Sh8.5 billion* to Nigerian investors.",
+      "fact": "Payaza repaid Sh8.5 billion to Nigerian investors before entering the Kenyan market.",
+      "message": "Payaza enters Kenya's payments market after repaying Sh8.5 billion to Nigerian investors.",
+      "action": "Check Payaza's fees before you move money with it.",
+      "beats": [
+        "Payaza entered Kenya after repaying Sh8.5 billion.",
+        "Seyi Ebenezer: “Kenya is the heartbeat of East Africa’s digital economy, and we are entering it the right way: fully licensed”",
+        "Which payments app do you use most?"
+      ],
+      "photo_query": "Nairobi mobile money kiosk",
+      "caption": "Payaza has entered the Kenyan market.\nIt repaid Sh8.5 billion to Nigerian investors first.\nWhich payments app do you use most?\n\n#KenyaOnRecord",
+      "source": "TV47 Digital, 2026-12-01",
+      "who": "Payaza",
+      "where": "Kenya",
+      "when": "1 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Kenyans get another payments app to compare fees.",
+      "bg": "usiku",
+      "publish_at": "2026-12-02T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Kenyans recorded a 27.1 percent gain on their first trading day of the Dangote refinery IPO.",
+        "A KNH strike highlights severe gaps in our universal healthcare system.",
+        "Digital training gives youth an alternative as formal jobs remain scarce.",
+        "Night traffic compliance checks are underway along the Nairobi-Mombasa road."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "TV47 Digital",
+          "title": "Payaza enters Kenyan market after repaying ksh 8.5 billion to Nigerian investors",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOFp3Nm1yUTNybVJpTlFlUldZY2xLaTlsX0x0UEhhbkZUZkMxSlVmbUZKQlpLQ2NEMXNqQ01fSW5GVzh2N0REbDRPdS1kc2ZYYlQ0SmUzOU1uUkFvQ201SHQ0ZnlLeDR6TXg4UFlJWHRJQzFVcG44OWlkcVpfTnlERnl3OTFQMjdQVHlHd3dQWFVBMi1fcm4yTU9pV1ZreG5QdkN0TEN3NE1aVWd3YWtLVVNfMA?oc=5",
+          "published": "2026-12-01"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Kenya is the heartbeat of East Africa’s digital economy, and we are entering it the right way: fully licensed",
+          "speaker": "Seyi Ebenezer",
+          "context": "“Kenya is the heartbeat of East Africa’s digital economy, and we are entering it the right way: fully licensed,” said Seyi Ebenezer, Payaza’s group CEO. “Coming so soon after our Bank of Zambia approval, this licence from the Central Bank of Kenya connects East, West and Southern Africa on one regulated platform.”",
+          "outlet": "- Disrupt Africa",
+          "link": "https://disruptafrica.com/2026/11/19/nigerias-payaza-secures-central-bank-of-kenya-licence/"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.2/10. Lead with a sharper hook that shows why Kenyan users should care now – e.g., potential fee savings or a unique feature – and add a concrete call‑to‑action."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 9,
+        "fresh": 7,
+        "voice": 8,
+        "craft": 7,
+        "picture": 4,
+        "hold": 6,
+        "demand": 4,
+        "action": 4,
+        "fair": 9,
+        "impact": 5,
+        "human": 8,
+        "avg": 6.2,
+        "note": "Lead with a sharper hook that shows why Kenyan users should care now – e.g., potential fee savings or a unique feature – and add a concrete call‑to‑action."
+      },
+      "drafted_at": "2026-12-02T09:00:31.009210+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1202m-r5-photo.jpg",
+      "photo_credit": "Photo: Punkkatz / Wikimedia Commons, CC BY 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Kiosk_in_Nairobi,_Chaka_Rd.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Punkkatz / Wikimedia Commons, CC BY 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2311,
+      "auto": true,
+      "decided_at": "2026-12-02T09:15:01.512361+03:00",
+      "auto_why": "best of 5 version(s): editor 6.2/10, every other check passed"
     }
   ],
   "scripts": {
-    "radio": "Habari za jioni, msikilizaji wa Kenya on Record. Mimi ni wako, na leo tunazungumzia mchezo wetu wa kitaifa. Wiki hii, kuna habari nzito kutoka kambini mwa Harambee Stars. Kocha mkuu, Benni McCarthy, amejiuzulu kutoka wadhifa wake. Na hii inajiri wakati tunasalia na miezi saba tu kabla ya michuano mikubwa ya AFCON ya mwaka 2027 hapa nyumbani!\n\nKujiuzulu kwa McCarthy kumewacha wengi vinywa wazi. Tulikuwa tukitarajia utulivu na maandalizi thabiti kuelekea AFCON, lakini badala yake, tunajikuta tukianza kutafuta kocha mpya tena. Hii inaleta wasiwasi mkubwa. Je, ni nani atakayewashika mkono hawa vijana? Je, shirikisho letu linajua uzito wa hili Kombe la Mataifa ya Afrika ambalo linatakiwa kuchezwa kwenye viwanja vyetu wenyewe?\n\nKama wananchi na wapenzi wa soka, hatuwezi kukaa kimya huku tukiona vipaji vya vijana wetu vikitumbukia kwenye sintofahamu ya kiuongozi. Uwajibikaji ni muhimu. Tunataka viongozi wetu wa soka wawe wazi na waeleze Wakenya hasa kilichotokea, na mpango wao wa haraka ni upi.\n\n[Kiswahili Summary]\nKwa kifupi: Kocha wa Harambee Stars Benni McCarthy amejiuzulu miezi saba kabla ya AFCON 2027, jambo linalozua hofu kuhusu maandalizi yetu ya michuano hiyo ya nyumbani na kutaka uwajibikaji kutoka kwa viongozi.",
-    "voice_note": "Wadau, mambo yanaendelea kuwa mazito kwenye soka letu. Benni McCarthy, kocha mkuu wa Harambee Stars, ameamua kuachana na timu wiki hii. Na kumbuka, hii ni miezi saba tu kabla ya AFCON 2027 kuanza hapa kwetu Kenya! Hali hii inatupa picha gani kuhusu maandalizi yetu? Tunahitaji viongozi wanaoonyesha dira, sio kuacha timu gizani wakati muhimu kama huu. Tuendelee kufuatilia na kudai uwajibikaji.",
-    "sms": "Harambee Stars bila kocha miezi 7 kabla ya AFCON 2027? Usiibiwe na siasa za michezo. Dai uwazi na maandalizi thabiti kutoka kwa viongozi wetu. Kenya on Record.",
-    "reels": "Miezi saba tu kabla ya AFCON 2027 kuanza hapa nyumbani, Harambee Stars imepoteza kocha mkuu Benni McCarthy! Wakati Wakenya wakitarajia maandalizi thabiti, tunajikuta kwenye sintofahamu nyingine tena. Je, ni nani mwenye laumu? Kwenye Kenya on Record, tunataka uwajibikaji sasa!"
+    "radio": "Good morning, listeners of Community Radio. I'm your host, Grace, bringing you the latest on Kenya’s payments landscape. Today we focus on Payaza, a fintech firm that has just cleared a major hurdle – it has repaid Sh8.5 billion to Nigerian investors, settling a long‑standing dispute and paving the way for its entry into Kenya’s payments market.\n\nPayaza says the repayment demonstrates its financial strength and commitment to transparency. The company has secured approval from the Central Bank of Kenya and is preparing to launch a suite of services, from mobile money transfers to merchant payments, targeting both urban and rural users.\n\nWhat does this mean for you? More competition could drive lower fees and faster transaction times, but it also calls for vigilance. As new players join, regulators will need to enforce strict data‑security standards, and consumers should check that any new app is licensed by the CBK before sharing personal details.\n\nStay tuned as we continue to monitor Payaza’s rollout and its impact on everyday transactions.\n\n---\nKwa ufupi, Payaza imerejesha Sh8.5 bilioni kwa wawekezaji wa Nigeria, ikijumuisha leseni kutoka Benki Kuu ya Kenya. Inapanga kuanzisha huduma za malipo za simu, ikilenga kupunguza ada na kuongeza kasi. Watumiaji wanahimizwa kuangalia leseni na usalama wa data kabla ya kutumia huduma mpya.",
+    "voice_note": "Hey there! Quick update on Kenya’s payments scene: Payaza has just paid back Sh8.5 billion to its Nigerian investors, clearing a big financial snag. With that settled, the fintech is now cleared by the Central Bank to launch its payment services here. Expect more options for mobile transfers and merchant payments, potentially lower fees and faster processing. But remember, always verify that any new app has the proper licence and safeguards your data. Stay informed and choose wisely!",
+    "sms": "Usiibiwe: Jifunze kabla ya kutumia huduma mpya za malipo; hakikisha wapo leseni na usalama wa data.",
+    "reels": "Payaza just settled Sh8.5 billion with Nigerian investors, unlocking its entry into Kenya's payments market. With central bank approval, the fintech promises faster, cheaper transfers. More competition means better choices, but always check licences and data security before you sign up."
   },
   "spend_usd": 0.0
 }
