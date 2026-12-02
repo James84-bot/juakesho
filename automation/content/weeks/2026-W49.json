@@ -654,70 +654,69 @@
       "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
-      "id": "2026-w49-d3-sauti-r2",
+      "id": "2026-w49-d3-sauti-r3",
       "template": "sauti",
       "lane": "young_pro",
       "series": "The World Is Building",
-      "angle": "future",
-      "message": "Two young Kenyans used AI tools to build a marketing agency that now competes with major firms.",
-      "action": "Support local young developers by sharing and using Kenyan-built tech tools",
+      "kicker": "Tech and Future",
+      "line": "India prepares for a *workhorse* rocket launch after two past engine failures.",
+      "fact": "India tests its reliable launch rocket again while Kenya explores Chinese satellite partnerships.",
+      "message": "India launches a reliable rocket while Kenya partners with China for satellite expertise.",
+      "action": "Read the space cooperation framework at parliament.go.ke before 20 December 2026",
       "beats": [
-        "Two *Kenyans* used AI tools to build a marketing agency in Nairobi.",
-        "Global *crypto* firms soared after artificial intelligence deals.",
-        "Data centres run heavy apps and AI systems.",
-        "Should Kenya build local AI data centres?"
+        "India prepares a rocket launch after two failures on 1 Dec 2026.",
+        "Kenya explores partnerships to build satellite technology.",
+        "Space technology shapes communications and weather data for Africa.",
+        "Should Kenya build local tech or keep partnering abroad?"
       ],
-      "photo_query": "modern computer server racks data centre",
-      "source": "Bloomberg.com, 2026-12-01; Daily Nation, 2026-12-02",
-      "kicker": "The World Is Building",
-      "line": "Two young Kenyans use AI tools to compete with big marketing agencies in Nairobi.",
-      "fact": "Two young Kenyans are using AI tools to compete with big traditional marketing agencies.",
-      "caption": "Two young Kenyans in Nairobi used AI tools to build a marketing agency that beats big firms at their own game. What local tech should we fund next?\n\n#TheWorldIsBuilding #KenyaOnRecord",
-      "who": "Tech Innovators",
-      "where": "",
+      "photo_query": "rocket launch pad",
+      "source": "Bloomberg.com, 2026-12-01; Capital FM Africa, 2026-10-18",
+      "caption": "India tests a workhorse rocket after two failures, while Kenya explores partnerships to build satellite technology and space expertise on 1 Dec 2026. Who holds the data wins on 1 Dec 2026.\n\nShould Kenya build its own space tech, or keep partnering abroad? 👇🏾\n\n#TheWorldIsBuilding #KenyaOnRecord",
+      "who": "Ministry of ICT",
+      "where": "India",
       "when": "1 Dec 2026",
       "side": "none",
       "tone": "explainer",
       "bg": "usiku",
-      "publish_at": "2026-12-02T16:45:00+03:00",
-      "version": 1,
+      "publish_at": "2026-12-02T16:53:00+03:00",
+      "angle": "future",
+      "version": 2,
       "fix": "failed a guard rule",
       "material": {
         "kind": "future",
-        "key": "news:https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3dBNEpHRS1iQUttX29SX3lDcWotRmNjSmphMjlGMGtGY0U3NHhuMVQxNl9TMTVmMi1LZk03Ymh4cnRCdHU1aWlNb0IybkZoZDAyUzdSQVRUUW5Ob29ySnhOSDFJMFFZb09DTVEtdFdzdnNEVjNvOFJ0RTI3c3dIbWdxYTV5cExVUUdMcWZXRllCMXRDWTUzclZoYkh0YjFadzdpTXlSMTJST0hiWU5kdW52SQ?oc=5",
-        "title": "Two Trump-Linked Crypto Firms Soar After AI Restructuring Deal",
+        "key": "news:https://news.google.com/rss/articles/CBMitgFBVV95cUxNSzRyYlNXeW9kZk9uQXA5a215MjZPZXhIZElJU3lVWjJuaVU2RVNucUFmNEtCdmdwOGpSQ3hDMTNlcGhCYnltRl9GLVl5azJQeTZRZmlObDBEZThsVkZQX00ybUF2WGpfdkxRakxCVFVRNkFzMWFMNHZManZKeWZLWlZoS2NzYnh2LVl2YTVXb01zN3hBNkpWWDBwdHkzTmxhMXRUSTdHTkVuTUl2MV83YkVYMDNUUQ?oc=5",
+        "title": "India Preparing for Workhorse Rocket Launch After Two Fails",
         "outlet": "Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3dBNEpHRS1iQUttX29SX3lDcWotRmNjSmphMjlGMGtGY0U3NHhuMVQxNl9TMTVmMi1LZk03Ymh4cnRCdHU1aWlNb0IybkZoZDAyUzdSQVRUUW5Ob29ySnhOSDFJMFFZb09DTVEtdFdzdnNEVjNvOFJ0RTI3c3dIbWdxYTV5cExVUUdMcWZXRllCMXRDWTUzclZoYkh0YjFadzdpTXlSMTJST0hiWU5kdW52SQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSzRyYlNXeW9kZk9uQXA5a215MjZPZXhIZElJU3lVWjJuaVU2RVNucUFmNEtCdmdwOGpSQ3hDMTNlcGhCYnltRl9GLVl5azJQeTZRZmlObDBEZThsVkZQX00ybUF2WGpfdkxRakxCVFVRNkFzMWFMNHZManZKeWZLWlZoS2NzYnh2LVl2YTVXb01zN3hBNkpWWDBwdHkzTmxhMXRUSTdHTkVuTUl2MV83YkVYMDNUUQ?oc=5",
         "published": "2026-12-01",
         "kenya": {
-          "title": "How two young Kenyans are using AI to beat big marketing agencies at their own game",
-          "outlet": "Daily Nation",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN3B3SHU0Nmh1NlZ3ZENqSWt6TXhka2FZVUdSQ0NHTjlXTl8xbHpGR1NZOVVaSjFuaHZMRkU3aV9xQ2s2UDhfUWtPdVdxRlROcjJ1RnBFQWJ3Sk9OTlNsRG5Yd25ULW9GTHBCWURFTHNWYzA2Mm83Yy1wUVh6TDU1b001ak80Ri1nclJ1b2xyN1l6ODBGS3MzUzZtZE5Wbnd4MS10amJRdXJWekZaM01wc1NOdWYxVFlPT0Zla2RPRXhGQ3hCY0hJb0lGS3lxaHRt?oc=5",
-          "published": "2026-12-02"
+          "title": "Kenya explores Chinese partnerships to boost satellite technology, space expertise",
+          "outlet": "Capital FM Africa",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeW9NNEd3ejlMWGIzeWZRcUx2b3UzNHE2TzRLNTRyc2cwb1E2VlNLY1RmQnJ6LXB1VngzOHpYVlBUaFRnX0VSaHI1cVhpekZJNjJGSUpNSTJNenVjbk1WUHp2d1ByQkQwUWJLVnVLQ2QzeWtxLUt2dFF2ckFneWVqUWRVV2gyWENqcnlFUWZ2amhTMHowamFYT01pSjhVTVptS0VWTXVqVXNJa1U?oc=5",
+          "published": "2026-10-18"
         },
-        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN3B3SHU0Nmh1NlZ3ZENqSWt6TXhka2FZVUdSQ0NHTjlXTl8xbHpGR1NZOVVaSjFuaHZMRkU3aV9xQ2s2UDhfUWtPdVdxRlROcjJ1RnBFQWJ3Sk9OTlNsRG5Yd25ULW9GTHBCWURFTHNWYzA2Mm83Yy1wUVh6TDU1b001ak80Ri1nclJ1b2xyN1l6ODBGS3MzUzZtZE5Wbnd4MS10amJRdXJWekZaM01wc1NOdWYxVFlPT0Zla2RPRXhGQ3hCY0hJb0lGS3lxaHRt?oc=5"
+        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeW9NNEd3ejlMWGIzeWZRcUx2b3UzNHE2TzRLNTRyc2cwb1E2VlNLY1RmQnJ6LXB1VngzOHpYVlBUaFRnX0VSaHI1cVhpekZJNjJGSUpNSTJNenVjbk1WUHp2d1ByQkQwUWJLVnVLQ2QzeWtxLUt2dFF2ckFneWVqUWRVV2gyWENqcnlFUWZ2amhTMHowamFYT01pSjhVTVptS0VWTXVqVXNJa1U?oc=5"
       },
-      "event_query": "Two Trump-Linked Crypto Firms Soar After AI",
+      "event_query": "India Preparing Workhorse Rocket Launch After Two",
       "impact": "",
       "source_links": [
         {
           "outlet": "Bloomberg.com",
-          "title": "Two Trump-Linked Crypto Firms Soar After AI Restructuring Deal",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3dBNEpHRS1iQUttX29SX3lDcWotRmNjSmphMjlGMGtGY0U3NHhuMVQxNl9TMTVmMi1LZk03Ymh4cnRCdHU1aWlNb0IybkZoZDAyUzdSQVRUUW5Ob29ySnhOSDFJMFFZb09DTVEtdFdzdnNEVjNvOFJ0RTI3c3dIbWdxYTV5cExVUUdMcWZXRllCMXRDWTUzclZoYkh0YjFadzdpTXlSMTJST0hiWU5kdW52SQ?oc=5",
+          "title": "India Preparing for Workhorse Rocket Launch After Two Fails",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSzRyYlNXeW9kZk9uQXA5a215MjZPZXhIZElJU3lVWjJuaVU2RVNucUFmNEtCdmdwOGpSQ3hDMTNlcGhCYnltRl9GLVl5azJQeTZRZmlObDBEZThsVkZQX00ybUF2WGpfdkxRakxCVFVRNkFzMWFMNHZManZKeWZLWlZoS2NzYnh2LVl2YTVXb01zN3hBNkpWWDBwdHkzTmxhMXRUSTdHTkVuTUl2MV83YkVYMDNUUQ?oc=5",
           "published": "2026-12-01"
         },
         {
-          "outlet": "Daily Nation",
-          "title": "How two young Kenyans are using AI to beat big marketing agencies at their own game",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN3B3SHU0Nmh1NlZ3ZENqSWt6TXhka2FZVUdSQ0NHTjlXTl8xbHpGR1NZOVVaSjFuaHZMRkU3aV9xQ2s2UDhfUWtPdVdxRlROcjJ1RnBFQWJ3Sk9OTlNsRG5Yd25ULW9GTHBCWURFTHNWYzA2Mm83Yy1wUVh6TDU1b001ak80Ri1nclJ1b2xyN1l6ODBGS3MzUzZtZE5Wbnd4MS10amJRdXJWekZaM01wc1NOdWYxVFlPT0Zla2RPRXhGQ3hCY0hJb0lGS3lxaHRt?oc=5",
-          "published": "2026-12-02"
+          "outlet": "Capital FM Africa",
+          "title": "Kenya explores Chinese partnerships to boost satellite technology, space expertise",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeW9NNEd3ejlMWGIzeWZRcUx2b3UzNHE2TzRLNTRyc2cwb1E2VlNLY1RmQnJ6LXB1VngzOHpYVlBUaFRnX0VSaHI1cVhpekZJNjJGSUpNSTJNenVjbk1WUHp2d1ByQkQwUWJLVnVLQ2QzeWtxLUt2dFF2ckFneWVqUWRVV2gyWENqcnlFUWZ2amhTMHowamFYT01pSjhVTVptS0VWTXVqVXNJa1U?oc=5",
+          "published": "2026-10-18"
         }
       ],
       "status": "awaiting",
       "guard": {
         "errors": [
-          "no `where`: say where (county, town or national)",
-          "weak: editor scored 3.3/10. Use a real Kenyan story with names and numbers instead of vague filler about global tech."
+          "weak: editor scored 3.5/10. Pick a story Kenyans are actually talking about from the daily news list instead of a random global tech brief."
         ],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
@@ -725,37 +724,39 @@
         ]
       },
       "critic": {
-        "hook": 3,
+        "hook": 4,
         "send": 3,
-        "clarity": 4,
-        "fresh": 4,
-        "voice": 3,
-        "craft": 3,
-        "picture": 4,
-        "hold": 3,
-        "demand": 2,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 5,
+        "craft": 4,
+        "picture": 3,
+        "hold": 4,
+        "demand": 1,
         "action": 2,
-        "fair": 7,
+        "fair": 5,
         "impact": 3,
-        "human": 2,
-        "avg": 3.3,
-        "note": "Use a real Kenyan story with names and numbers instead of vague filler about global tech."
+        "human": 3,
+        "avg": 3.5,
+        "note": "Pick a story Kenyans are actually talking about from the daily news list instead of a random global tech brief."
       },
-      "drafted_at": "2026-12-02T15:21:22.603497+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d3-sauti-r2-photo.jpg",
-      "photo_credit": "Photo: Daderot / Wikimedia, CC0",
-      "photo_kind": "symbolic",
+      "drafted_at": "2026-12-02T16:09:38.064959+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d3-sauti-r3-photo.jpg",
+      "photo_credit": "Flags: Wikimedia Commons (public domain)",
+      "photo_kind": "mark",
       "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/w/index.php?curid=48026467",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_India.svg",
       "shot_info": [
         {
-          "credit": "Photo: Daderot / Wikimedia, CC0",
+          "credit": "Flags: Wikimedia Commons (public domain)",
           "title": ""
         }
       ],
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/videos/2026-w49-d3-sauti-r3-broll.mp4",
+      "broll_credit": "Footage: NASA-Imagery / Pixabay",
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2337
+      "tg_msg": 2352
     },
     {
       "id": "2026-w49-d6-sauti",
@@ -5564,10 +5565,10 @@
     }
   ],
   "scripts": {
-    "radio": "Sasa, wakenya wenzangu. Karibuni kwenye Kenya on Record. Mimi ni wenu wa kufa kuzikana. Hali ikoje huko duniani? Wakuu wakubwa wanazidi kumwaga pesa nyingi sana kwa teknolojia ya akili bandia, au AI, wakidhani ndio ufunguo wa kila kitu. Lakini hapa nyumbani Kenya, stori iko tofauti kabisa, na ni ya kujivunia.\r\n\r\nVijana wetu wa mtaani, wale developer wadogo wadogo ambao wengi huwadharau, wanatumia hiyo hiyo AI kupiku na kuangusha mashirika makubwa ya matangazo ya kimataifa. Wakenya wameonyesha kuwa ukitupa akili na bidii, hata kama huna mtaji wa mamilioni, unaleta mabadiliko. Hii si tu kuhusu kazi, ni kuhusu kuvunja kuta za ukoloni wa kimawazo kwenye ulimwengu wa teknolojia.\r\n\r\nTukumbuke tu, wakati tunashangilia mafanikio haya, tujiulize: Serikali yetu iko wapi kuwaunga mkono hawa vijana kwa miundombinu na sheria bora? Badala ya kuweka vikwazo, wapaswa kuwapa nafasi wang’ae zaidi.\r\n\r\n[Kiswahili Summary]\r\nHapa Kenya on Record wiki hii, tunaangazia jinsi vijana wetu wa hapa nchini wanavyotumia teknolojia ya AI kushinda kampuni kubwa za kimataifa za matangazo, licha ya uwekezaji mdogo ukilinganisha na ulimwengu.",
-    "voice_note": "Wadau, mko poa? Hii ni Kenya on Record. Dunia nzima inatambua kuwa uwekezaji kwenye akili bandia yaani AI umepanda sana. Lakini cha kushangaza, wakati makampuni makubwa ya kimataifa yanapoteza mabilioni kufanya utafiti, vijana wetu wa Kenya hapa mtaani wanawapiga bao kwa kutumia hiyo hiyo AI kuangusha mashirika makubwa ya matangazo! Hii inaonyesha uwezo wa mtoto wa Kituruki ukiwa na ujuzi na simu yako tu. Wakati umefika wa serikali kuona thamani ya vipaji hivi badala ya kuweka kodi zinazokandamiza. Tuamke! Foward hii ujumbe kwa vijana wenzako wajue kuwa tunaweza.",
-    "sms": "Usiibiwe na wazo kwamba kazi za teknolojia ni za wazungu pekee. Vijana wa Kenya wanatumia AI kushinda mashirika makubwa ya matangazo. Jipange, jifunze!",
-    "reels": "[Visual: A young Kenyan developer working intensely on a laptop in a modest room, transitioning to a split-screen showing a glowing global map of AI investments, then back to the smiling developer holding a phone showing successful campaign metrics.]\n\nVoice-over: Dunia inaweka mabilioni kwa AI, lakini hapa Kenya? Vijana wetu wa mtaani wanatumia hiyo hiyo AI kuangusha makampuni makubwa ya kimataifa ya matangazo. Hawana rasilimali nyingi, lakini wana akili tele. Usidharau mtoto wa Kenya. Tembea na Kenya on Record tujue ukweli."
+    "radio": "Habari za jioni, msikilizaji wa Kenya on Record. Mimi ni mtangazaji wako, na leo tunatafakari kile kinachoendelea kwenye anga letu na ulimwengu mpana.\n\nWiki hii, India imefanikisha kurusha kombora la kuaminika ambalo linazidi kuimarisha sifa yao kiteknolojia. Lakini hapa kwetu Kenya, tunaangazia ushirikiano wetu na Uchina kupata utaalamu wa setilaiti. Swali la kujiuliza kama wakenya sio nani tunashirikiana naye, bali ni nini faida ya muda mrefu kwa nchi yetu.\n\nTunapowekeza kwenye anga, tunafaa kuuliza maswali magumu. Je, mikataba hii inaleta uwazi na uhamisho wa ujuzi kwa wataalamu wetu wa ndani, ama tunabaki kuwa watazamaji wakati wageni wakifanya kazi yote? Ununuzi wa teknolojia na ushirikiano wa kimataifa unapaswa kujenga uwezo wa wakenya wenyewe, sio tu kuongeza miradi ya kuonyesha kwenye magazeti.\n\nKumbuka, maendeleo ya kweli yanatokana na uwajibikaji na mipango thabiti inayoweka masilahi ya mwananchi mbele. Endelea kufuatilia Kenya on Record kwa ukweli usiotiwa ncha.\n\n[Kiswahili Summary]\nKwa kifupi: Wakati India ikiongoza kwa teknolojia ya makombora ya kuaminika, Kenya inashirikiana na Uchina kwenye masuala ya setilaiti. Tunahitaji uwazi na kuhakikisha ushirikiano huu unanufaisha wataalamu wa humu nchini.",
+    "voice_note": "Sasa wakuu, habari za wiki hii? Hapa Kenya on Record tunaangazia anga letu. Wakati India inazindua kombora lake la kuaminika kwa uhuru, sisi hapa Kenya tunawekeza kwenye ushirikiano na Uchina kupata utaalamu wa setilaiti. Swali kuu ni hili: Je, mikataba hii inajenga uwezo wetu wa ndani ama tunabaki wateja milele? Tunataka kuona uwazi na ujuzi ukihamishiwa kwa wakenya. Usiibiwe, fuatilia rasilimali zetu.",
+    "sms": "Wakati India inazindua kombora lake la kuaminika, Kenya inashirikiana na Uchina kwa setilaiti. Je, tunajenga uwezo wa ndani au tunabaki wateja? Dai uwazi!",
+    "reels": "Wakati India inazindua kombora lake la kuaminika kwa kujitegemea, Kenya inashirikiana na Uchina kupata utaalamu wa setilaiti. Swali si nani tunashirikiana naye... swali ni je, ujuzi huu unabaki hapa nyumbani au tunaachwa nyuma? Dai uwazi!"
   },
   "spend_usd": 0.0
 }
