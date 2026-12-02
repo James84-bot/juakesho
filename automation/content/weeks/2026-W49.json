@@ -654,65 +654,70 @@
       "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
-      "id": "2026-w49-d3-sauti",
+      "id": "2026-w49-d3-sauti-r2",
       "template": "sauti",
       "lane": "young_pro",
       "series": "The World Is Building",
-      "kicker": "The World Is Building",
-      "line": "Starlink approved to launch *one million* satellites to create space data centres.",
-      "fact": "Vodafone Group is simultaneously setting up physical data centres right here in Kenya.",
-      "beats": [
-        "Starlink is approved to launch *one million* space satellites.",
-        "These satellites will host orbital data centres above the Earth.",
-        "Vodafone is also establishing new ground data centres in Kenya.",
-        "Will space data centres replace our local ground servers?"
-      ],
-      "message": "Starlink plans space data centres while Vodafone sets up hubs in Kenya.",
-      "action": "Check how global tech shifts affect internet costs in Kenya",
-      "photo_query": "satellite dish and night sky Kenya",
-      "source": "BBC Sky at Night Magazine, 2026-11-26; Business Daily, 2026-11-25",
-      "caption": "The World Is Building: Starlink gets approval for one million satellites while Vodafone sets up data centres in Kenya.\n\nWill space data centres replace our ground servers anytime soon?\n\n#TheWorldIsBuilding #KenyaOnRecord",
-      "bg": "usiku",
-      "publish_at": "2026-12-02T16:45:00+03:00",
       "angle": "future",
+      "message": "Two young Kenyans used AI tools to build a marketing agency that now competes with major firms.",
+      "action": "Support local young developers by sharing and using Kenyan-built tech tools",
+      "beats": [
+        "Two *Kenyans* used AI tools to build a marketing agency in Nairobi.",
+        "Global *crypto* firms soared after artificial intelligence deals.",
+        "Data centres run heavy apps and AI systems.",
+        "Should Kenya build local AI data centres?"
+      ],
+      "photo_query": "modern computer server racks data centre",
+      "source": "Bloomberg.com, 2026-12-01; Daily Nation, 2026-12-02",
+      "kicker": "The World Is Building",
+      "line": "Two young Kenyans use AI tools to compete with big marketing agencies in Nairobi.",
+      "fact": "Two young Kenyans are using AI tools to compete with big traditional marketing agencies.",
+      "caption": "Two young Kenyans in Nairobi used AI tools to build a marketing agency that beats big firms at their own game. What local tech should we fund next?\n\n#TheWorldIsBuilding #KenyaOnRecord",
+      "who": "Tech Innovators",
+      "where": "",
+      "when": "1 Dec 2026",
       "side": "none",
       "tone": "explainer",
-      "impact": "Internet users gain faster connections through satellite networks.",
-      "who": "Starlink",
-      "where": "National",
-      "when": "26 Nov 2026",
+      "bg": "usiku",
+      "publish_at": "2026-12-02T16:45:00+03:00",
+      "version": 1,
+      "fix": "failed a guard rule",
       "material": {
         "kind": "future",
-        "key": "news:https://news.google.com/rss/articles/CBMisAFBVV95cUxOdHh3ZTE1dml3dHpwdkRBQUVKdV9yV0QtdDBPN2VjblpwWUNxZXNkWGdLVGJiOWxXci1ueUREOE9jR1J4YkFMSDNEbXJBd05YZmJVYmNwZGdVcGVxOFVvZmRRNjBBd1EySml3SU5IbU5TbzUwa1ZCdzJscExnMGtMbVZnamtpcjRYcUtZbGhjUkF2bXl2cVVieTJXUllNTGpxZVd3SExzY0tld3Q5N2Z3Sw?oc=5",
-        "title": "Starlink approved for launch of one million satellites into Earth orbit to create data centres in space",
-        "outlet": "BBC Sky at Night Magazine",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdHh3ZTE1dml3dHpwdkRBQUVKdV9yV0QtdDBPN2VjblpwWUNxZXNkWGdLVGJiOWxXci1ueUREOE9jR1J4YkFMSDNEbXJBd05YZmJVYmNwZGdVcGVxOFVvZmRRNjBBd1EySml3SU5IbU5TbzUwa1ZCdzJscExnMGtMbVZnamtpcjRYcUtZbGhjUkF2bXl2cVVieTJXUllNTGpxZVd3SExzY0tld3Q5N2Z3Sw?oc=5",
-        "published": "2026-11-26",
+        "key": "news:https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3dBNEpHRS1iQUttX29SX3lDcWotRmNjSmphMjlGMGtGY0U3NHhuMVQxNl9TMTVmMi1LZk03Ymh4cnRCdHU1aWlNb0IybkZoZDAyUzdSQVRUUW5Ob29ySnhOSDFJMFFZb09DTVEtdFdzdnNEVjNvOFJ0RTI3c3dIbWdxYTV5cExVUUdMcWZXRllCMXRDWTUzclZoYkh0YjFadzdpTXlSMTJST0hiWU5kdW52SQ?oc=5",
+        "title": "Two Trump-Linked Crypto Firms Soar After AI Restructuring Deal",
+        "outlet": "Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3dBNEpHRS1iQUttX29SX3lDcWotRmNjSmphMjlGMGtGY0U3NHhuMVQxNl9TMTVmMi1LZk03Ymh4cnRCdHU1aWlNb0IybkZoZDAyUzdSQVRUUW5Ob29ySnhOSDFJMFFZb09DTVEtdFdzdnNEVjNvOFJ0RTI3c3dIbWdxYTV5cExVUUdMcWZXRllCMXRDWTUzclZoYkh0YjFadzdpTXlSMTJST0hiWU5kdW52SQ?oc=5",
+        "published": "2026-12-01",
         "kenya": {
-          "title": "Vodafone Group to set up data centres in Kenya",
-          "outlet": "Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMkt0R054UnRlcWpvai1LVVd3U29iNU5nVjZ3dDRqUjA3czExZDF2ZEVkSmhUSlFraHA4S0tLZ3hSTk9laUZGeWE5VXNtTFhrdmFpYnM3WFhWTlN5U1RXQzBZdEZxeTZEODlYOGJ1RXZRTzVDWUtGMjF5endVRzBGREFCanh5OEVIWF9rQUhSb3dmSHcwUExnLVVtaEQ0bXdVaTdHTlVFeS1rbEdmeUVMUG5VWQ?oc=5",
-          "published": "2026-11-25"
-        }
+          "title": "How two young Kenyans are using AI to beat big marketing agencies at their own game",
+          "outlet": "Daily Nation",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN3B3SHU0Nmh1NlZ3ZENqSWt6TXhka2FZVUdSQ0NHTjlXTl8xbHpGR1NZOVVaSjFuaHZMRkU3aV9xQ2s2UDhfUWtPdVdxRlROcjJ1RnBFQWJ3Sk9OTlNsRG5Yd25ULW9GTHBCWURFTHNWYzA2Mm83Yy1wUVh6TDU1b001ak80Ri1nclJ1b2xyN1l6ODBGS3MzUzZtZE5Wbnd4MS10amJRdXJWekZaM01wc1NOdWYxVFlPT0Zla2RPRXhGQ3hCY0hJb0lGS3lxaHRt?oc=5",
+          "published": "2026-12-02"
+        },
+        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN3B3SHU0Nmh1NlZ3ZENqSWt6TXhka2FZVUdSQ0NHTjlXTl8xbHpGR1NZOVVaSjFuaHZMRkU3aV9xQ2s2UDhfUWtPdVdxRlROcjJ1RnBFQWJ3Sk9OTlNsRG5Yd25ULW9GTHBCWURFTHNWYzA2Mm83Yy1wUVh6TDU1b001ak80Ri1nclJ1b2xyN1l6ODBGS3MzUzZtZE5Wbnd4MS10amJRdXJWekZaM01wc1NOdWYxVFlPT0Zla2RPRXhGQ3hCY0hJb0lGS3lxaHRt?oc=5"
       },
+      "event_query": "Two Trump-Linked Crypto Firms Soar After AI",
+      "impact": "",
       "source_links": [
         {
-          "outlet": "BBC Sky at Night Magazine",
-          "title": "Starlink approved for launch of one million satellites into Earth orbit to create data centres in space",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdHh3ZTE1dml3dHpwdkRBQUVKdV9yV0QtdDBPN2VjblpwWUNxZXNkWGdLVGJiOWxXci1ueUREOE9jR1J4YkFMSDNEbXJBd05YZmJVYmNwZGdVcGVxOFVvZmRRNjBBd1EySml3SU5IbU5TbzUwa1ZCdzJscExnMGtMbVZnamtpcjRYcUtZbGhjUkF2bXl2cVVieTJXUllNTGpxZVd3SExzY0tld3Q5N2Z3Sw?oc=5",
-          "published": "2026-11-26"
+          "outlet": "Bloomberg.com",
+          "title": "Two Trump-Linked Crypto Firms Soar After AI Restructuring Deal",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3dBNEpHRS1iQUttX29SX3lDcWotRmNjSmphMjlGMGtGY0U3NHhuMVQxNl9TMTVmMi1LZk03Ymh4cnRCdHU1aWlNb0IybkZoZDAyUzdSQVRUUW5Ob29ySnhOSDFJMFFZb09DTVEtdFdzdnNEVjNvOFJ0RTI3c3dIbWdxYTV5cExVUUdMcWZXRllCMXRDWTUzclZoYkh0YjFadzdpTXlSMTJST0hiWU5kdW52SQ?oc=5",
+          "published": "2026-12-01"
         },
         {
-          "outlet": "Business Daily",
-          "title": "Vodafone Group to set up data centres in Kenya",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMkt0R054UnRlcWpvai1LVVd3U29iNU5nVjZ3dDRqUjA3czExZDF2ZEVkSmhUSlFraHA4S0tLZ3hSTk9laUZGeWE5VXNtTFhrdmFpYnM3WFhWTlN5U1RXQzBZdEZxeTZEODlYOGJ1RXZRTzVDWUtGMjF5endVRzBGREFCanh5OEVIWF9rQUhSb3dmSHcwUExnLVVtaEQ0bXdVaTdHTlVFeS1rbEdmeUVMUG5VWQ?oc=5",
-          "published": "2026-11-25"
+          "outlet": "Daily Nation",
+          "title": "How two young Kenyans are using AI to beat big marketing agencies at their own game",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN3B3SHU0Nmh1NlZ3ZENqSWt6TXhka2FZVUdSQ0NHTjlXTl8xbHpGR1NZOVVaSjFuaHZMRkU3aV9xQ2s2UDhfUWtPdVdxRlROcjJ1RnBFQWJ3Sk9OTlNsRG5Yd25ULW9GTHBCWURFTHNWYzA2Mm83Yy1wUVh6TDU1b001ak80Ri1nclJ1b2xyN1l6ODBGS3MzUzZtZE5Wbnd4MS10amJRdXJWekZaM01wc1NOdWYxVFlPT0Zla2RPRXhGQ3hCY0hJb0lGS3lxaHRt?oc=5",
+          "published": "2026-12-02"
         }
       ],
       "status": "awaiting",
       "guard": {
         "errors": [
-          "weak: editor scored 4.8/10. Ground this global tech story in current local internet costs and link it to an active Kenyan debate."
+          "no `where`: say where (county, town or national)",
+          "weak: editor scored 3.3/10. Use a real Kenyan story with names and numbers instead of vague filler about global tech."
         ],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
@@ -720,40 +725,37 @@
         ]
       },
       "critic": {
-        "hook": 5,
-        "send": 5,
-        "clarity": 5,
-        "fresh": 6,
-        "voice": 5,
-        "craft": 5,
-        "picture": 5,
-        "hold": 5,
-        "demand": 3,
-        "action": 3,
+        "hook": 3,
+        "send": 3,
+        "clarity": 4,
+        "fresh": 4,
+        "voice": 3,
+        "craft": 3,
+        "picture": 4,
+        "hold": 3,
+        "demand": 2,
+        "action": 2,
         "fair": 7,
-        "impact": 4,
-        "human": 4,
-        "avg": 4.8,
-        "note": "Ground this global tech story in current local internet costs and link it to an active Kenyan debate."
+        "impact": 3,
+        "human": 2,
+        "avg": 3.3,
+        "note": "Use a real Kenyan story with names and numbers instead of vague filler about global tech."
       },
-      "drafted_at": "2026-11-29T17:20:07.914725+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d3-sauti-photo.jpg",
-      "photo_credit": "Photo: Telecoms Tech News",
-      "photo_kind": "posted",
-      "photo_outlet": "Telecoms Tech News",
-      "photo_source": "https://www.telecomstechnews.com/news/vodafone-ast-activate-satellite-research-earth-space-station/",
+      "drafted_at": "2026-12-02T15:21:22.603497+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d3-sauti-r2-photo.jpg",
+      "photo_credit": "Photo: Daderot / Wikimedia, CC0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/w/index.php?curid=48026467",
       "shot_info": [
         {
-          "credit": "Photo: Telecoms Tech News",
-          "title": "Vodafone and AST activate resilient satellite research ‘Earth-space station’"
+          "credit": "Photo: Daderot / Wikimedia, CC0",
+          "title": ""
         }
       ],
-      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2130,
-      "photo_checked": "2026-11-29T19:22:06.020952+03:00",
-      "photo_fit": "2026-11-29T19:22:06.020966+03:00",
-      "fresh_checked": "2026-12-01T11:17:17.737664+03:00"
+      "tg_msg": 2337
     },
     {
       "id": "2026-w49-d6-sauti",
@@ -5410,13 +5412,144 @@
       "auto": true,
       "decided_at": "2026-12-02T15:14:12.232111+03:00",
       "auto_why": "best of 1 version(s): editor 5.8/10, every other check passed"
+    },
+    {
+      "id": "2026-w49-hot-1202b1517",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Kenyans",
+      "line": "President Ruto mourns the late Jose Chameleone and says his musical legacy will endure.",
+      "fact": "The Ugandan music icon passed away at age 47, drawing tributes across East Africa.",
+      "message": "President Ruto joins East Africa in mourning music icon Jose Chameleone.",
+      "action": "Stream your favourite classic hits by Jose Chameleone today",
+      "beats": [
+        "President Ruto says *Chameleone's* legacy will endure.",
+        "President Ruto joins East Africa in mourning the icon.",
+        "Tributes pour in for his immense impact.",
+        "Which classic track by Chameleone is your favourite?"
+      ],
+      "photo_query": "Nairobi skyline at dusk",
+      "source": "1",
+      "side": "none",
+      "tone": "credit",
+      "impact": "East Africans unite to honour a major cultural figure.",
+      "caption": "President Ruto mourns Jose Chameleone, saying his musical legacy across East Africa will endure. Rest in peace.\n\nWhich classic track is your all-time favourite? 👇🏾\n\n#KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-02T15:37:00+03:00",
+      "hot": true,
+      "who": "President William Ruto",
+      "where": "Nairobi",
+      "when": "2026-12-02",
+      "avoid": [
+        "Kenyans recorded a 27.1 percent gain on their first trading day of the Dangote refinery IPO.",
+        "A KNH strike highlights severe gaps in our universal healthcare system.",
+        "Digital training gives youth an alternative as formal jobs remain scarce.",
+        "Night traffic compliance checks are underway along the Nairobi-Mombasa road."
+      ],
+      "breaking": {
+        "title": "Ruto breaks silence on Chameloene's death, issues touching message",
+        "outlets": [
+          "Capital FM News",
+          "Citizen Digital",
+          "Tuko News"
+        ]
+      },
+      "quotes": [
+        {
+          "text": "Jose Chameleone was not only Uganda's son, he was East Africa's son. From his early beginnings as a DJ at Missouri in Kampala to his formative breakthrough with Ogopa Deejays in Nairobi, his journey embodied the spirit of East African integration long before treaties",
+          "speaker": "Dr Sing’oei",
+          "context": "“Jose Chameleone was not only Uganda's son, he was East Africa's son. From his early beginnings as a DJ at Missouri in Kampala to his formative breakthrough with Ogopa Deejays in Nairobi, his journey embodied the spirit of East African integration long before treaties,” Dr Sing’oei stated",
+          "outlet": "Daily Monitor",
+          "link": "https://www.monitor.co.ug/uganda/news/national/ruto-kenyan-government-mourn-jose-chameleone-as-east-african-son-who-united-region-11235618"
+        },
+        {
+          "text": "For Kenya, his contribution to cultural diplomacy will forever be remembered; he made Nairobi a second home, collaborated with Kenyan artists, and showed what is possible when culture is used as an instrument of unity",
+          "speaker": "Mr Sing’oei",
+          "context": "“For Kenya, his contribution to cultural diplomacy will forever be remembered; he made Nairobi a second home, collaborated with Kenyan artists, and showed what is possible when culture is used as an instrument of unity,” Mr Sing’oei added.",
+          "outlet": "Daily Monitor",
+          "link": "https://www.monitor.co.ug/uganda/news/national/ruto-kenyan-government-mourn-jose-chameleone-as-east-african-son-who-united-region-11235618"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Citizen Digital",
+          "title": "‘A cultural giant’: Nairobi eulogizes Jose Chameleone for uniting East Africa through music",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWEZFRzU1dWJnZnV1enl4VkE5WW9jZlY5Mk5VTi03QmRXR2E5ZjNsZENGcG5xVEZmWnQySzEycjBMTkNQdmtHWEI2M29IX1NRSWJtUUgyaFF5SFBpS2x6bjBBZmNYd184WFJjTmFIRkJlcUw4YmZuaC1wak1sbmQyNzRWcmNMVzJQd3RBVnhCZWpqQnM0dzhlX2J3aUhoMlpxSnNpNGdXdlNpWUxXTFo4TE45N1htQlk4eW1qWDctOU92bHI2YXhF?oc=5",
+          "published": "2026-12-02"
+        },
+        {
+          "outlet": "Tuko News",
+          "title": "Jose Chameleone Death: Kenyan Govt Issues Statement after Uganda's Music Legend's Demise",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQUtBYXU1R29JM05sSVVidUl6aG54bUg4WE1WWFVFc0NIaC04SEMtTFVqbXRQaXh1VWFNYkpQa3J0M3llVm1LV2tNeXJPbW1JTEVJcDl4X0w3M0dNdHZWbVZ0LUFjcjI5YkZWTko3YXJjQUJfc3ItVXZvU2d2YVRYT1VNZi1PMjdncTV3ekdFNEdJV090VTNNRGFiQnEtR3RvNHN2UUczalpSNnlydzRvRXJwcnZQazAtbzJ6cG5aSVE?oc=5",
+          "published": "2026-12-02"
+        },
+        {
+          "outlet": "Capital FM News",
+          "title": "President Ruto mourns Jose Chameleone, says Ugandan music legend’s legacy will endure",
+          "link": "https://capitalfm.africa/president-ruto-mourns-jose-chameleone-says-ugandan-music-legends-legacy-will-endure/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-02"
+        },
+        {
+          "outlet": "Tuko News",
+          "title": "Ruto breaks silence on Chameloene's death, issues touching message",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbnU2TkpEZlhUSWRMeU9ySDgwLVVWUXlxNmFneWh6YjJCNHpIZWgxbjJrbF8wb0FCVE9YeHNJUVVpN2RiR1VYeExxbHpxeE02azd1cEcwWVZDZjIxRkdRNl9MN0ctSzRvelJJcGxDVlAtb2NJQmdyMjBRV2c4NUNsZkVNQkx3QjIya3h1b1RFUk00RU5FbE82eVgwTHh3LU1HUGxzZzYxbEw3bkE?oc=5",
+          "published": "2026-12-02"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.4/10. Remove textbook framing, invented hashtags, and generic action calls to write like an informed Kenyan desk.",
+          "same story as 2026-w49-hot-1202b1503, already written for today: pick a different story"
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 4,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 9,
+        "action": 3,
+        "fair": 6,
+        "impact": 4,
+        "human": 2,
+        "avg": 4.4,
+        "note": "Remove textbook framing, invented hashtags, and generic action calls to write like an informed Kenyan desk."
+      },
+      "drafted_at": "2026-12-02T15:19:27.373137+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1202b1517-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129299-kra-changes-process-releasing-imported-second-hand-cars-after-ruto-directive",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "KRA Issues New Rules on Imported Second-Hand Cars After Ruto Directive"
+        }
+      ],
+      "tv_clip": {
+        "channel": "State House Kenya",
+        "title": "MIONDOKO: President Ruto joins dancers in Lokichar, Turkana County",
+        "url": "https://www.youtube.com/watch?v=dmlYV_wS7hk"
+      },
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2338
     }
   ],
   "scripts": {
-    "radio": "Sasa, wasikilizaji wa Kenya on Record. Mimi ni wako, na leo tunagusa kifo cha mmoja wa nguzo za muziki Afrika Mashariki, Jose Chameleone.\n\nWiki hii, Rais William Ruto ameungana na maelfu ya mashabiki kote kanda hii kuomboleza kifo cha Jose Chameleone. Huyu alikuwa zaidi ya msanii tu; alikuwa sauti ya mitaa yetu kutoka Kampala hadi Nairobi.\n\nLakini wakati tunapoumia kwa kupoteza kipaji hiki adhimu, kuna funzo kubwa kwetu sisi wananchi. Wakati wasanii wetu wako hai, huwa tunawashangilia tu kwenye kumbi za starehe, lakini wakifikisha mwisho wa safari yao au wanapopitia magumu, ndipo tunakimbia mitandaoni kulia. Tunafaa kujiuliza maswali magumu kuhusu jinsi tunavyowathamini wale wanaotumbuiza roho zetu.\n\nJe, mifumo yetu ya kutoa hifadhi kwa wasanii wetu inawatosha? Au tunawacha tu wajitegemee peke yao hadi mauti yawafike?\n\nTupumzishe Chameleone kwa amani. Lakini pia, hebu tuhakikishe tunawalinda na kuwathamini hawa wengine ambao bado wako hai kabla hawajatuacha.\n\n***\n\n*Kwa ufupi (Swahili summary):* Rais Ruto ameungana na Afrika Mashariki kuomboleza kifo cha gwiji wa muziki Jose Chameleone. Kenya on Record tunawakumbusha Wakenya kuwathamini na kuwalinda wasanii wetu wakiwa bado hai, sio tu kuwalilia wakifariki.",
-    "voice_note": "Wadau, salaam kutoka Kenya on Record. Wiki hii tumevunjiwa moyo na kifo cha gwiji wa muziki Jose Chameleone, na hata Rais Ruto ametuma rambirambi zake akiongoza Afrika Mashariki kumuomboleza. Lakini swali langu kwako leo: Je, tunawathamini wasanii wetu wakiwa hai, au tunangoja waage dunia ndipo tuanze kuandika jumbe ndefu za sifa mitandaoni? Chameleone ametuachia historia kubwa, lakini msiba wake utukumbushe kuwasaidia na kuwapa heshima wanayostahili hawa wanamuziki wetu wa hapa nyumbani kabla hawajaenda mbele za haki. Tuamke, wadau.",
-    "sms": "Usiibiwe: Thamani ya msanii huonekana wakiwa hai kupitia kununua kazi zao na kuwasaidia wanapougua, sio kuwalilia wakifa tu. Linda vipaji vyetu!",
-    "reels": "[Visual: Slow-mo montage of Nairobi streets fading into a tribute picture of Jose Chameleone, then a quick cut to President Ruto's condolence statement]\n\n[Voice-over, measured and reflective]:\nAfrika Mashariki imempoteza simba wa muziki. Jose Chameleone hayupo tena, na Rais Ruto ameongoza ukanda huu kuomboleza. \n\nLakini ukweli mchungu ni huu: Tunawapenda wasanii wetu wakiwa kwenye stegi, lakini tunawasahau wakiwa gizani. \n\nKama kweli tunampenda Chameleone, wacha tuanze kuwathamini na kuwalinda wale wote wanaobeba bendera yetu ya sanaa wakiwa bado hai."
+    "radio": "Sasa, wakenya wenzangu. Karibuni kwenye Kenya on Record. Mimi ni wenu wa kufa kuzikana. Hali ikoje huko duniani? Wakuu wakubwa wanazidi kumwaga pesa nyingi sana kwa teknolojia ya akili bandia, au AI, wakidhani ndio ufunguo wa kila kitu. Lakini hapa nyumbani Kenya, stori iko tofauti kabisa, na ni ya kujivunia.\r\n\r\nVijana wetu wa mtaani, wale developer wadogo wadogo ambao wengi huwadharau, wanatumia hiyo hiyo AI kupiku na kuangusha mashirika makubwa ya matangazo ya kimataifa. Wakenya wameonyesha kuwa ukitupa akili na bidii, hata kama huna mtaji wa mamilioni, unaleta mabadiliko. Hii si tu kuhusu kazi, ni kuhusu kuvunja kuta za ukoloni wa kimawazo kwenye ulimwengu wa teknolojia.\r\n\r\nTukumbuke tu, wakati tunashangilia mafanikio haya, tujiulize: Serikali yetu iko wapi kuwaunga mkono hawa vijana kwa miundombinu na sheria bora? Badala ya kuweka vikwazo, wapaswa kuwapa nafasi wang’ae zaidi.\r\n\r\n[Kiswahili Summary]\r\nHapa Kenya on Record wiki hii, tunaangazia jinsi vijana wetu wa hapa nchini wanavyotumia teknolojia ya AI kushinda kampuni kubwa za kimataifa za matangazo, licha ya uwekezaji mdogo ukilinganisha na ulimwengu.",
+    "voice_note": "Wadau, mko poa? Hii ni Kenya on Record. Dunia nzima inatambua kuwa uwekezaji kwenye akili bandia yaani AI umepanda sana. Lakini cha kushangaza, wakati makampuni makubwa ya kimataifa yanapoteza mabilioni kufanya utafiti, vijana wetu wa Kenya hapa mtaani wanawapiga bao kwa kutumia hiyo hiyo AI kuangusha mashirika makubwa ya matangazo! Hii inaonyesha uwezo wa mtoto wa Kituruki ukiwa na ujuzi na simu yako tu. Wakati umefika wa serikali kuona thamani ya vipaji hivi badala ya kuweka kodi zinazokandamiza. Tuamke! Foward hii ujumbe kwa vijana wenzako wajue kuwa tunaweza.",
+    "sms": "Usiibiwe na wazo kwamba kazi za teknolojia ni za wazungu pekee. Vijana wa Kenya wanatumia AI kushinda mashirika makubwa ya matangazo. Jipange, jifunze!",
+    "reels": "[Visual: A young Kenyan developer working intensely on a laptop in a modest room, transitioning to a split-screen showing a glowing global map of AI investments, then back to the smiling developer holding a phone showing successful campaign metrics.]\n\nVoice-over: Dunia inaweka mabilioni kwa AI, lakini hapa Kenya? Vijana wetu wa mtaani wanatumia hiyo hiyo AI kuangusha makampuni makubwa ya kimataifa ya matangazo. Hawana rasilimali nyingi, lakini wana akili tele. Usidharau mtoto wa Kenya. Tembea na Kenya on Record tujue ukweli."
   },
   "spend_usd": 0.0
 }
