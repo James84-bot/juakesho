@@ -713,7 +713,7 @@
           "published": "2026-10-18"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 3.5/10. Pick a story Kenyans are actually talking about from the daily news list instead of a random global tech brief."
@@ -756,7 +756,8 @@
       "broll_credit": "Footage: NASA-Imagery / Pixabay",
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2352
+      "tg_msg": 2352,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w49-d6-sauti",
