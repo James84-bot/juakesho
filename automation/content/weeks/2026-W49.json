@@ -5702,6 +5702,93 @@
       "fb_story_id": "1174528861853527",
       "yt_id": "51gMAn9zZNw",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w49-searching-1202",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Wednesday 2 December",
+      "rows": [
+        {
+          "query": "leverkusen vs rb leipzig",
+          "label": "1K+",
+          "title": "Kleinste Gästekulisse in Leverkusen seit knapp zwei Jahren",
+          "source": "Die falsche 9",
+          "url": "https://www.diefalsche9.de/kleinste-gaestekulisse-in-leverkusen-seit-knapp-zwei-jahren/"
+        },
+        {
+          "query": "aliko dangote",
+          "label": "500+",
+          "title": "Dangote shares rise 27pc on NSE debut",
+          "source": "Business Daily",
+          "url": "https://www.businessdailyafrica.com/bd/markets/capital-markets/dangote-shares-rise-27pc-on-nse-debut-11235058"
+        },
+        {
+          "query": "man city vs leeds",
+          "label": "500+",
+          "title": "Did Man City make a mistake in selling Trafford to Leeds?",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/articles/cm3vgnznd6zqo"
+        },
+        {
+          "query": "1. fck vs freiburg",
+          "label": "200+",
+          "title": "1. FC Kaiserslautern vs. SC Freiburg: Die offiziellen Aufstellungen sind da!",
+          "source": "Tipico",
+          "url": "https://www.tipico.de/wett-tipps/sportwetten-news/1-fc-kaiserslautern-vs-sc-freiburg-die-offiziellen-aufstellungen-sind-da"
+        },
+        {
+          "query": "newcastle vs man united",
+          "label": "200+",
+          "title": "Premier League talking points: Can Man Utd get worse after back-to-back 4-0 defeats under Mauricio Pochettino?",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13618415/premier-league-talking-points-can-man-utd-get-worse-after-back-to-back-4-0-defeats-under-mauricio-pochettino"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "Die falsche 9",
+          "link": "https://www.diefalsche9.de/kleinste-gaestekulisse-in-leverkusen-seit-knapp-zwei-jahren/",
+          "title": "Kleinste Gästekulisse in Leverkusen seit knapp zwei Jahren"
+        },
+        {
+          "outlet": "Business Daily",
+          "link": "https://www.businessdailyafrica.com/bd/markets/capital-markets/dangote-shares-rise-27pc-on-nse-debut-11235058",
+          "title": "Dangote shares rise 27pc on NSE debut"
+        },
+        {
+          "outlet": "BBC",
+          "link": "https://www.bbc.com/sport/football/articles/cm3vgnznd6zqo",
+          "title": "Did Man City make a mistake in selling Trafford to Leeds?"
+        },
+        {
+          "outlet": "Tipico",
+          "link": "https://www.tipico.de/wett-tipps/sportwetten-news/1-fc-kaiserslautern-vs-sc-freiburg-die-offiziellen-aufstellungen-sind-da",
+          "title": "1. FC Kaiserslautern vs. SC Freiburg: Die offiziellen Aufstellungen sind da!"
+        },
+        {
+          "outlet": "Sky Sports",
+          "link": "https://www.skysports.com/football/news/13618415/premier-league-talking-points-can-man-utd-get-worse-after-back-to-back-4-0-defeats-under-mauricio-pochettino",
+          "title": "Premier League talking points: Can Man Utd get worse after back-to-back 4-0 defeats under Mauricio Pochettino?"
+        }
+      ],
+      "publish_at": "2026-12-02T20:31:38.391565+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-02T20:11:38+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 2365,
+      "auto": true,
+      "decided_at": "2026-12-02T20:11:42.562177+03:00"
     }
   ],
   "scripts": {
