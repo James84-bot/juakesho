@@ -6864,6 +6864,93 @@
       "fb_story_id": "2958184711235582",
       "yt_id": "J4p7-uwhV3k",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w49-searching-1203",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Thursday 3 December",
+      "rows": [
+        {
+          "query": "bank",
+          "label": "1K+",
+          "title": "Pesalink woos M-Pesa for direct mobile-to-bank transfers",
+          "source": "Business Daily",
+          "url": "https://www.businessdailyafrica.com/bd/corporate/companies/pesalink-woos-m-pesa-for-direct-mobile-to-bank-transfers-11236822"
+        },
+        {
+          "query": "lamine yamal",
+          "label": "200+",
+          "title": "Lamine Yamal ruled out until January as Barcelona confirm mild right hamstring injury",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en-ke/news/lamine-yamal-barcelona-hamstring-injury-january-return/blt0d25634a0e478c1e"
+        },
+        {
+          "query": "cristiano ronaldo",
+          "label": "200+",
+          "title": "Carlos Tevez reveals private Cristiano Ronaldo talks over dream Lionel Messi link-up at La Bombonera",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/carlos-tevez-cristiano-ronaldo-lionel-messi-la-bombonera/bltb28889e8653c2fba"
+        },
+        {
+          "query": "william saliba",
+          "label": "200+",
+          "title": "Ezri Konsa: Arsenal defender discusses competition with the returning William Saliba and importance of Mikel A",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13618826/ezri-konsa-arsenal-defender-discusses-competition-with-the-returning-william-saliba-and-importance-of-mikel-arteta"
+        },
+        {
+          "query": "nico paz",
+          "label": "100+",
+          "title": "La cláusula por la que el Real Madrid tendrá la última palabra con Nico Paz",
+          "source": "Diario AS",
+          "url": "https://as.com/futbol/primera/la-clausula-por-la-que-el-real-madrid-tendra-la-ultima-palabra-con-nico-paz-f202611-n/"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "Business Daily",
+          "link": "https://www.businessdailyafrica.com/bd/corporate/companies/pesalink-woos-m-pesa-for-direct-mobile-to-bank-transfers-11236822",
+          "title": "Pesalink woos M-Pesa for direct mobile-to-bank transfers"
+        },
+        {
+          "outlet": "Goal.com",
+          "link": "https://www.goal.com/en-ke/news/lamine-yamal-barcelona-hamstring-injury-january-return/blt0d25634a0e478c1e",
+          "title": "Lamine Yamal ruled out until January as Barcelona confirm mild right hamstring injury"
+        },
+        {
+          "outlet": "Goal.com",
+          "link": "https://www.goal.com/en/news/carlos-tevez-cristiano-ronaldo-lionel-messi-la-bombonera/bltb28889e8653c2fba",
+          "title": "Carlos Tevez reveals private Cristiano Ronaldo talks over dream Lionel Messi link-up at La Bombonera"
+        },
+        {
+          "outlet": "Sky Sports",
+          "link": "https://www.skysports.com/football/news/13618826/ezri-konsa-arsenal-defender-discusses-competition-with-the-returning-william-saliba-and-importance-of-mikel-arteta",
+          "title": "Ezri Konsa: Arsenal defender discusses competition with the returning William Saliba and importance of Mikel A"
+        },
+        {
+          "outlet": "Diario AS",
+          "link": "https://as.com/futbol/primera/la-clausula-por-la-que-el-real-madrid-tendra-la-ultima-palabra-con-nico-paz-f202611-n/",
+          "title": "La cláusula por la que el Real Madrid tendrá la última palabra con Nico Paz"
+        }
+      ],
+      "publish_at": "2026-12-03T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-03T20:03:24+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 2437,
+      "auto": true,
+      "decided_at": "2026-12-03T20:03:45.387760+03:00"
     }
   ],
   "scripts": {
