@@ -6706,7 +6706,7 @@
       ],
       "version": 3,
       "fix": "failed a guard rule",
-      "status": "approved",
+      "status": "published",
       "source_links": [
         {
           "outlet": "Sky Sports",
@@ -6754,7 +6754,14 @@
       "auto": true,
       "decided_at": "2026-12-03T14:53:32.608764+03:00",
       "photo_checked": "2026-12-03T15:22:53.708427+03:00",
-      "photo_fit": "2026-12-03T15:22:53.708440+03:00"
+      "photo_fit": "2026-12-03T15:22:53.708440+03:00",
+      "published_at": "2026-12-03T15:34:02.272697+03:00",
+      "ig_id": "18117546737175439",
+      "fb_id": "2420216585474806",
+      "story_id": "17994765444064271",
+      "fb_story_id": "1839233873962829",
+      "yt_id": "3JbaTHYvAv8",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
