@@ -201,97 +201,97 @@
       "drafted_at": "2026-12-03T11:36:22.015033+03:00"
     },
     {
-      "id": "2026-w49-d4-money",
+      "id": "2026-w49-d4-money-r2",
       "template": "money",
       "lane": "hustle",
-      "series": "The Real Price",
-      "hook": "Patients pay high retail prices",
-      "number": "Sh0",
-      "unit": "local medicine savings",
-      "what": "Patients face high costs despite local manufacturing initiatives.",
-      "why": "High production expenses keep essential medicines expensive for families.",
-      "check": "Read the Ministry of Health procurement reports and industry reviews.",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Tenants risk losing monthly rent payments to fraudsters spoofing M-Pesa PayBills.",
+      "who": "Safaricom CEO Peter Ndegwa",
+      "where": "National",
+      "when": "3 Dec 2026",
+      "message": "Safaricom warns Kenyans to verify rent PayBill details to avoid losing money to fraudsters.",
+      "action": "Confirm your landlord's official PayBill account name before paying rent.",
+      "photo_query": "apartment building Nairobi",
+      "source": "Tuko News, 2026-12-03",
+      "hook": "Verify rent PayBill names",
+      "number": "2026",
+      "unit": "rent payment scam security warning",
+      "what": "Safaricom warned Kenyans about fraudsters using fake PayBills to steal rent payments.",
+      "why": "Checking the name on your screen before typing your PIN keeps your rent money safe.",
+      "check": "Confirm official landlord details with your caretaker before making payments.",
       "beats": [
-        "Locally made medicines are still not making treatment *cheaper*.",
-        "Patients struggle with high retail prices in pharmacies.",
-        "Why are local drugs costing families so much money?"
+        "Safaricom warned tenants against fake *M-Pesa PayBill* details.",
+        "Fraudsters spoof landlord *account names* to divert monthly rent.",
+        "Confirm the screen *account name* before entering your PIN.",
+        "Have you ever spotted a fake *rent PayBill* request?"
       ],
-      "message": "Locally made medicines fail to lower treatment costs for Kenyan patients.",
-      "action": "Compare generic and brand prices at your local chemist",
-      "photo_query": "pharmacy medicine shelves Kenya",
-      "source": "People Daily, 2026-11-29",
-      "caption": "The Real Price: why locally made medicines are not making treatment cheaper for Kenyan patients.\n\nWhat did you pay for prescription drugs this week?\n\n#KenyaOnRecord #TheRealPrice",
+      "caption": "Safaricom has cautioned Kenyans to stay alert against new rent payment scams using fake PayBill numbers. Always confirm the receiver's name on your phone screen before entering your PIN, Tuko News reports, Tuko News reports.\n\nHave you ever received a suspicious rent payment request?\n\n#Usiibiwe #KenyaOnRecord",
       "bg": "shuka",
       "publish_at": "2026-12-03T18:00:00+03:00",
+      "series": "The Real Price",
       "angle": "real_price",
-      "side": "government",
-      "tone": "criticism",
-      "impact": "Families spend more cash on essential drugs at local pharmacies.",
-      "who": "Ministry of Health",
-      "where": "National",
-      "when": "29 Nov 2026",
+      "version": 1,
+      "fix": "failed a guard rule",
       "material": {
         "kind": "price",
-        "key": "news:https://news.google.com/rss/articles/CBMiugFBVV95cUxNWTZoUDBrdm1KeTZ6X0trajEwSnFnbVBBa2lQNm40dG9idzI3TDFoNXl3YlNzRWRiN0ExMkkyU3JPUm03MDkzcFpDSm92dk95ZjBUcUpPZFFwT0VZc2JQZlVGeE5TSTRnRGROMFlVZ0FMeTZROExxaUNpZ002WkgzTXloWHJ0N1dEeExHUVhEUFh1MDNjYnBiQWpWbUFULXdUUVdTV1pzdl9iWFFDSlBNUi11Xy1LV2Y2QVE?oc=5",
-        "title": "Why locally made medicines are not making treatment cheaper for Kenyan patients",
-        "outlet": "People Daily",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWTZoUDBrdm1KeTZ6X0trajEwSnFnbVBBa2lQNm40dG9idzI3TDFoNXl3YlNzRWRiN0ExMkkyU3JPUm03MDkzcFpDSm92dk95ZjBUcUpPZFFwT0VZc2JQZlVGeE5TSTRnRGROMFlVZ0FMeTZROExxaUNpZ002WkgzTXloWHJ0N1dEeExHUVhEUFh1MDNjYnBiQWpWbUFULXdUUVdTV1pzdl9iWFFDSlBNUi11Xy1LV2Y2QVE?oc=5",
-        "published": "2026-11-29"
+        "key": "news:https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSFlLeVAwb3ZTdWZDZ05ILUFaQkVWTmtLRHR1NUFXd1lVS0k2RWo1czE5WWpwMk9vbGpOV0FVTmlOSzNhR0hTT1ZMSGFqS24wYm5Na0p2VzZqRk1PYXA4RFJwbE9HZmRiWFR3LWhhS2lfeWdwVE9Pcm1haW9kd0NNSGRVRmlSTGxzeTNKVDNDelNxY2JGZTdpcG0wOS1xUmQxeFBlT3NGZXdrY1VjVkVkbzQzdE12b1Q0NldpUnl5cGdGNHFDLW9TVkxuRkpwYUkyUTRXTHNZczlUdw?oc=5",
+        "title": "\"Stay alert\": Safaricom cautions Kenyans about new rent payment scam",
+        "outlet": "Tuko News",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSFlLeVAwb3ZTdWZDZ05ILUFaQkVWTmtLRHR1NUFXd1lVS0k2RWo1czE5WWpwMk9vbGpOV0FVTmlOSzNhR0hTT1ZMSGFqS24wYm5Na0p2VzZqRk1PYXA4RFJwbE9HZmRiWFR3LWhhS2lfeWdwVE9Pcm1haW9kd0NNSGRVRmlSTGxzeTNKVDNDelNxY2JGZTdpcG0wOS1xUmQxeFBlT3NGZXdrY1VjVkVkbzQzdE12b1Q0NldpUnl5cGdGNHFDLW9TVkxuRkpwYUkyUTRXTHNZczlUdw?oc=5",
+        "published": "2026-12-03"
       },
       "source_links": [
         {
-          "outlet": "People Daily",
-          "title": "Why locally made medicines are not making treatment cheaper for Kenyan patients",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWTZoUDBrdm1KeTZ6X0trajEwSnFnbVBBa2lQNm40dG9idzI3TDFoNXl3YlNzRWRiN0ExMkkyU3JPUm03MDkzcFpDSm92dk95ZjBUcUpPZFFwT0VZc2JQZlVGeE5TSTRnRGROMFlVZ0FMeTZROExxaUNpZ002WkgzTXloWHJ0N1dEeExHUVhEUFh1MDNjYnBiQWpWbUFULXdUUVdTV1pzdl9iWFFDSlBNUi11Xy1LV2Y2QVE?oc=5",
-          "published": "2026-11-29"
+          "outlet": "Tuko News",
+          "title": "\"Stay alert\": Safaricom cautions Kenyans about new rent payment scam",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSFlLeVAwb3ZTdWZDZ05ILUFaQkVWTmtLRHR1NUFXd1lVS0k2RWo1czE5WWpwMk9vbGpOV0FVTmlOSzNhR0hTT1ZMSGFqS24wYm5Na0p2VzZqRk1PYXA4RFJwbE9HZmRiWFR3LWhhS2lfeWdwVE9Pcm1haW9kd0NNSGRVRmlSTGxzeTNKVDNDelNxY2JGZTdpcG0wOS1xUmQxeFBlT3NGZXdrY1VjVkVkbzQzdE12b1Q0NldpUnl5cGdGNHFDLW9TVkxuRkpwYUkyUTRXTHNZczlUdw?oc=5",
+          "published": "2026-12-03"
         }
       ],
       "status": "awaiting",
       "guard": {
         "errors": [
-          "hook: the first line has no figure and no named person, place or body: it is a topic, not a hook",
-          "'0' is not in this post's material (Why locally made medicines are not making treatment cheaper for Kenyan patients): use only the numbers it gives"
+          "weak: editor scored 4.6/10. This evergreen scam warning has low demand this week and lacks the specific data points required for a strong hustle post."
         ],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
-          "caption has no send/share/save call: sends and saves drive reach"
+          "caption has no send/share/save call: sends and saves drive reach",
+          "possible named person(s) beside an allegation: Nairobi Verify, Peter Ndegwa National, Tuko News. Civic posts target systems, not people."
         ]
       },
       "critic": {
-        "hook": 7,
-        "send": 7,
-        "clarity": 8,
-        "fresh": 7,
-        "voice": 8,
-        "craft": 7,
-        "picture": 7,
-        "hold": 7,
-        "demand": 8,
-        "action": 7,
-        "fair": 8,
-        "impact": 8,
-        "human": 8,
-        "avg": 7.5,
-        "note": "Add specific retail price figures to sharpen the impact."
+        "hook": 5,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 5,
+        "craft": 5,
+        "picture": 4,
+        "hold": 5,
+        "demand": 3,
+        "action": 5,
+        "fair": 6,
+        "impact": 6,
+        "human": 4,
+        "avg": 4.6,
+        "note": "This evergreen scam warning has low demand this week and lacks the specific data points required for a strong hustle post."
       },
-      "drafted_at": "2026-11-29T17:20:07.914723+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d4-money-photo.jpg",
-      "photo_credit": "File photo: Kenyans.co.ke",
-      "photo_kind": "topic",
-      "photo_outlet": "Kenyans.co.ke",
-      "photo_source": "https://www.kenyans.co.ke/news/127801-kemsa-moves-reduce-medical-supplies-shortages-and-waste-public-hospitals",
+      "drafted_at": "2026-12-03T16:50:05.790900+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d4-money-r2-photo.jpg",
+      "photo_credit": "Photo: Aart Rietveld / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_Rietveld_Collection_-_East_Africa_1975_-_05_-_010_-_Kenyatta_International_Convention_Centre._Modern_round_tower_apartment_and_conical_building_-_Nairobi,_Kenya.jpg",
       "shot_info": [
         {
-          "credit": "File photo: Kenyans.co.ke",
-          "title": "State Reveals New Plan to Address Medicine Shortages in Hospitals"
+          "credit": "Photo: Aart Rietveld / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
         }
       ],
-      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2128,
-      "photo_checked": "2026-11-29T17:32:15.460797+03:00",
-      "photo_fit": "2026-11-29T17:32:15.460807+03:00",
-      "fresh_checked": "2026-12-02T12:54:01.018451+03:00"
+      "tg_msg": 2423
     },
     {
       "id": "2026-w49-d5-straight-r2",
@@ -6765,10 +6765,10 @@
     }
   ],
   "scripts": {
-    "radio": "Sasa, wasikilizaji wetu wa Kenya on Record. Ni wiki nyingine nzuri ya soka, na kama kawaida, tuko hapa kuangazia yale yaliyojiri uwanjani na maana yake kwa mashabiki wetu wakakamavu hapa nyumbani.\n\nTunaanza na pale Uingereza, ambapo mashabiki wa Arsenal wikendi hii walionyesha sura mbili tofauti za timu yao. Arsenal ilijipata ikitoka sare ya 1-1 na Brentford baada ya kuruhusu bao la dakika za mwisho. Lilikuwa pigo kidogo kwa wale waliotarajia ushindi safi, lakini upande mzuri ni kwamba sare hiyo bado inawatosha kuweka kikosi hicho kileleni mwa jedwali la Ligi Kuu ya Uingereza. Mapambano bado yanaendelea, na ligi bado ni ndefu sana.\n\nLakini tukirudi nyumbani, mambo ni tofauti. Je, tunatumia vipi pesa zetu za burudani? Wakati tukiendelea kufuatilia mechi hizi na kuweka dau zetu kwenye michezo ya kubahatisha, kumbuka kuweka akiba na kulinda mifuko yako dhidi ya matumizi yasiyo ya lazima. Usikubali kushawishiwa na matokeo ya dakika za mwisho kujuta kesho.\n\nTutaonana wiki ijayo tuendelee kupiga gumzo kuhusu maendeleo na uwajibikaji.\n\n[Kiswahili summary]: Wiki hii katika Kenya on Record, tunatazama matokeo ya Arsenal ambayo ilitoka sare ya 1-1 na Brentford lakini bado ikasalia kileleni mwa Ligi Kuu ya Uingereza. Tunawakumbusha Wakenya kuwa makini na matumizi yao ya fedha wanapofurahia burudani za soka.",
-    "voice_note": "Wadau, habari zenu. Hapa ni Kenya on Record tukiangazia wiki ya 49. Kwenye soka, Arsenal ilibanwa na kutoka sare ya 1-1 na Brentford baada ya kuruhusu bao la dakika za mwisho. Licha ya hayo, bado wako kileleni mwa Ligi Kuu ya Uingereza. Lakini habari kuu ni hii: unapofurahia mechi na kuchangamka na marafiki, linda mfuko wako. Usiweke pesa zote kwenye mechi za dakika za mwisho halafu ukose pesa za matumizi ya nyumbani kesho. Kuwa mwangalifu na pesa zako wiki hii.",
-    "sms": "Kenya on Record: Arsenal wamebaki kileleni mwa EPL licha ya sare ya 1-1 na Brentford. Furahia soka lakini linda mfuko wako; usiweke dau la pesa usizoweza kupoteza.",
-    "reels": "[Visual: Quick montage of an Arsenal fan watching a game, looking stressed as a last-minute goal goes in, then smiling as the league table shows them still at the top]\n\n[Voice-over, calm and engaging Kenyan English]: \n\nEPL fans, can we talk? Arsenal thought they had it in the bag against Brentford, but a late goal made it 1-1.\n\nThe good news? They're still at the top of the table.\n\nThe real lesson here? Never count your chickens before they hatch—whether it's on the pitch or with your money this weekend. Stay smart, stay sober."
+    "radio": "Welcome back to Kenya on Record. I am your host, and today we need to talk about protecting your hard-earned money as rent day approaches.\n\nSafaricom has officially issued a warning to all M-PESA users regarding a rising scam targeting tenants across the country. Fraudsters are getting clever. They are putting up fake payment notices in apartment blocks, sending misleading text messages, and altering PayBill account numbers to trick tenants into transferring rent directly to scammers.\n\nBy the time you realize your landlord hasn't received the funds, the money is gone, leaving you in a messy legal and financial situation for rent you honestly tried to pay.\n\nHere is how to protect yourself: First, never pay rent using a new PayBill number sent via SMS or posted on a noticeboard without calling your caretaker or landlord directly to confirm. Second, always pause at the M-PESA confirmation screen. Verify that the registered name matches the official company or property name you normally pay to. If the name looks odd or belongs to an unknown individual, stop the transaction immediately.\n\nNa kwa ufupi kwa Kiswahili: Safaricom inatutahadharisha dhidi ya matapeli wanaotumia namba bandia za PayBill kuibia wapangaji kodi ya nyumba. Kabla hujatuma pesa kwenye M-PESA, hakikisha jina linalotokea kwenye skrini ni la mwenye nyumba au wakala wako halisi. Usilipe kodi kwa namba mpya bila kuthibitisha kwa simu kwanza.\n\nStay sharp and keep following Kenya on Record for your weekly accountability update.",
+    "voice_note": "Habari zenu. Quick heads-up as we get into rent season. Safaricom has just issued an alert about fraudsters targeting rent payments via M-PESA. Here is how they operate: scammers are printing fake notices in estates or sending SMSes with modified PayBill details, pretending to be property managers. People are sending money straight to thieves thinking they're clearing rent. Before you enter your M-PESA PIN, stop and check the name that pops up on your screen. Does it match your landlord's official registered business name? If you're using a new PayBill, call your caretaker directly on a known number to verify first. Don't just trust a flyer or an unverified text message. Please share this with your estate WhatsApp groups so no one loses their hard-earned money this month.",
+    "sms": "USIIBIWE: Safaricom warns of fake rent PayBills. Before paying rent on M-PESA, verify the business name & account number with your landlord. Stay alert!",
+    "reels": "End of the month is here, and so are rent fraudsters. Safaricom has issued a warning asking Kenyans to double-check rent PayBill details before typing their M-PESA PIN. Scammers are now distributing fake PayBill numbers pretending to be real landlords or agents. Always verify the registered name on your screen and confirm directly with your caretaker. Don't lose your hard-earned money. Follow Kenya on Record."
   },
   "spend_usd": 0.0
 }
