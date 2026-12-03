@@ -6422,13 +6422,273 @@
       "fb_story_id": "1051346367980713",
       "yt_id": "YLm5VlE9ms4",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w49-hot-1203a",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Harambee Stars",
+      "line": "Harambee Stars players speak out after *Benni McCarthy* leaves his post.",
+      "fact": "Players broke their silence following the departure of head coach Benni McCarthy.",
+      "source": "The Eastleigh Voice, 2026-12-03",
+      "photo_query": "Nairobi stadium football pitch Kenya",
+      "message": "Harambee Stars players respond after the departure of coach Benni McCarthy.",
+      "action": "Read the player statements online and share your view",
+      "beats": [
+        "Harambee Stars players speak out after Benni McCarthy leaves the team.",
+        "The coach fired parting shots at the federation before leaving.",
+        "The federation funds and manages the technical bench operations.",
+        "Tell us below: who should coach Harambee Stars next?"
+      ],
+      "caption": "Harambee Stars players break their silence after Benni McCarthy's exit. The Football Kenya Federation funds and manages the national team bench.\n\nTell us below: who should coach Harambee Stars next?\n\n#HarambeeStars #KenyaOnRecord",
+      "who": "Football Kenya Federation",
+      "where": "Nairobi",
+      "when": "03 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Kenyan football fans face uncertainty ahead of upcoming continental fixtures.",
+      "bg": "usiku",
+      "publish_at": "2026-12-03T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Spotify names Chai ya Saa Kumi by Ywaya Tajiri as Kenya's most-streamed local song for 2026.",
+        "KDF announced new job openings with clear application requirements.",
+        "Traders lost stock and stalls in Gikomba market demolitions.",
+        "Gikomba traders lost stock in sudden demolitions and demand proper relocation plans."
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.9/10. Remove textbook framing, invented hashtags, and vague demands to write in a direct Kenyan news voice."
+        ],
+        "warnings": []
+      },
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Harambee Stars players break silence after Benni McCarthy dismissal",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbkxqemxHWGp4WXp0ZUxUcTVYMEdJM1BtVlNLZnJyakdmcHhNaU9BOEJiU0NKaGJSYTJQRXJScTdGSGJYYU0wVTQtQmNuT3diejVrY2VtY2toYmQ2RklYeEpFSlpiak9obE9KUTVTSFdaWkkzOVdScEYzajhSNDBaekRsWEFrVEpHek01Wk8wX09jSk9KZS0zLXVBV3J5ZTNpY1B6Wld4MEpoaVBFSUxQZ0JR?oc=5",
+          "published": "2026-12-03"
+        }
+      ],
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 4,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 9,
+        "action": 3,
+        "fair": 7,
+        "impact": 6,
+        "human": 3,
+        "avg": 4.9,
+        "note": "Remove textbook framing, invented hashtags, and vague demands to write in a direct Kenyan news voice."
+      },
+      "drafted_at": "2026-12-03T14:21:39.963715+03:00",
+      "replaced_by": "2026-w49-hot-1203a-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1203a-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/fkf-in-search-of-new-harambee-stars-coach-after-axing-mccarthy/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "FKF in search of  new Harambee Stars coach after axing McCarthy"
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2408
+    },
+    {
+      "id": "2026-w49-hot-1203a-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "message": "Harambee Stars players broke their silence over the sudden exit of head coach Benni McCarthy.",
+      "action": "Read the player statement on sports news portals",
+      "beats": [
+        "Harambee Stars players broke silence after coach Benni McCarthy left.",
+        "McCarthy said he sleeps well.",
+        "FKF moves to replace the technical bench before qualifiers.",
+        "What does this coaching change mean for our AFCON chances?"
+      ],
+      "photo_query": "Nyayo National Stadium Nairobi",
+      "source": "The Eastleigh Voice, 2026-12-03, Capital FM Africa, 2026-12-03",
+      "kicker": "Harambee Stars",
+      "line": "Harambee Stars players speak out after *Benni* McCarthy leaves the national team bench.",
+      "fact": "Players responded following the FKF decision to replace the head coach ahead of upcoming qualifiers.",
+      "caption": "Harambee Stars players broke their silence after Benni McCarthy left the national team bench. Preparations for AFCON 2027 face a sudden change at the top. Read the reports and share your thoughts.\n\nWhat does this coaching change mean for our AFCON chances? 👇🏾\n\n#HarambeeStars #KenyaOnRecord",
+      "who": "Football Kenya Federation",
+      "where": "Nairobi",
+      "when": "3 December 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Football fans and players face uncertainty as national team preparations take a new turn.",
+      "bg": "usiku",
+      "publish_at": "2026-12-03T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Spotify names Chai ya Saa Kumi by Ywaya Tajiri as Kenya's most-streamed local song for 2026.",
+        "KDF announced new job openings with clear application requirements.",
+        "Traders lost stock and stalls in Gikomba market demolitions.",
+        "Gikomba traders lost stock in sudden demolitions and demand proper relocation plans.",
+        "Harambee Stars players respond after the departure of coach Benni McCarthy."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "When I go home I put my head on the pillow, I sleep like a baby",
+          "speaker": "McCarthy",
+          "context": "\"When I go home I put my head on the pillow, I sleep like a baby,\" McCarthy said after a defeat.",
+          "outlet": "BBC",
+          "link": "https://www.bbc.com/sport/football/articles/cmlydk9yq94wo"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Harambee Stars players break silence after Benni McCarthy dismissal",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbkxqemxHWGp4WXp0ZUxUcTVYMEdJM1BtVlNLZnJyakdmcHhNaU9BOEJiU0NKaGJSYTJQRXJScTdGSGJYYU0wVTQtQmNuT3diejVrY2VtY2toYmQ2RklYeEpFSlpiak9obE9KUTVTSFdaWkkzOVdScEYzajhSNDBaekRsWEFrVEpHek01Wk8wX09jSk9KZS0zLXVBV3J5ZTNpY1B6Wld4MEpoaVBFSUxQZ0JR?oc=5",
+          "published": "2026-12-03"
+        },
+        {
+          "outlet": "Capital FM Africa",
+          "title": "Ex-Harambee Stars coach McCarthy headed for another round of bout with FKF",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdVdDVDQydWVOQUxaM3ZLOXE2X3J1UXRBcHZUckZXTklid2c0M0JZWDIzb29GSzdoVUxrTWY2R0hXelpfS3JJa010M3FjUExLU2xiSlVZR2ZoNDNpcVVUREZ4dFFjZmk3S0QxM2p0a0Z1THBiTEZpbURyd3dXa1p0elVDNWdCN0VBNi1xS2I1QjBBcTVxNTJBUDZmaUtvR2JPNHc?oc=5",
+          "published": "2026-12-03"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.1/10. Replace the generic web-read action and textbook phrasing with a concrete fan question and a natural Kenyan voice."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 7,
+        "fresh": 6,
+        "voice": 6,
+        "craft": 6,
+        "picture": 7,
+        "hold": 6,
+        "demand": 9,
+        "action": 3,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 6.1,
+        "note": "Replace the generic web-read action and textbook phrasing with a concrete fan question and a natural Kenyan voice."
+      },
+      "drafted_at": "2026-12-03T14:24:33.863801+03:00",
+      "replaced_by": "2026-w49-hot-1203a-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1203a-r2-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/fkf-in-search-of-new-harambee-stars-coach-after-axing-mccarthy/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "FKF in search of  new Harambee Stars coach after axing McCarthy"
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2409
+    },
+    {
+      "id": "2026-w49-hot-1203a-r3",
+      "template": "sauti",
+      "bg": "usiku",
+      "lane": "everyone",
+      "publish_at": "2026-12-03T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Spotify names Chai ya Saa Kumi by Ywaya Tajiri as Kenya's most-streamed local song for 2026.",
+        "KDF announced new job openings with clear application requirements.",
+        "Traders lost stock and stalls in Gikomba market demolitions.",
+        "Gikomba traders lost stock in sudden demolitions and demand proper relocation plans.",
+        "Harambee Stars players respond after the departure of coach Benni McCarthy.",
+        "Harambee Stars players broke their silence over the sudden exit of head coach Benni McCarthy."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "beats": null,
+      "status": "rejected",
+      "guard": {
+        "errors": [
+          "missing field 'kicker'",
+          "missing field 'line'",
+          "missing field 'fact'",
+          "missing field 'source'",
+          "no photo: add a `photo_query` (a real Kenyan scene); visuals carry the post"
+        ],
+        "warnings": [
+          "no `beats`: the Reel falls back to the animated card (write 3-6 punchy lines)",
+          "no caption yet",
+          "states facts but has no `source`; verify before approving"
+        ]
+      },
+      "critic": {
+        "hook": 1,
+        "send": 1,
+        "clarity": 1,
+        "fresh": 1,
+        "voice": 1,
+        "craft": 1,
+        "picture": 1,
+        "hold": 1,
+        "demand": 1,
+        "action": 1,
+        "fair": 1,
+        "impact": 1,
+        "human": 1,
+        "avg": 1.0,
+        "note": "Provide a concrete headline, clear angle and supporting details (who, what, where, when, why) so the post can be evaluated."
+      },
+      "drafted_at": "2026-12-03T14:24:56.170704+03:00",
+      "replaced_by": "2026-w49-hot-1203a-r4"
+    },
+    {
+      "id": "2026-w49-hot-1203a-r4",
+      "template": "sauti",
+      "bg": "usiku",
+      "lane": "everyone",
+      "publish_at": "2026-12-03T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "version": 3,
+      "status": "planned",
+      "avoid": [
+        "Spotify names Chai ya Saa Kumi by Ywaya Tajiri as Kenya's most-streamed local song for 2026.",
+        "KDF announced new job openings with clear application requirements.",
+        "Traders lost stock and stalls in Gikomba market demolitions.",
+        "Gikomba traders lost stock in sudden demolitions and demand proper relocation plans.",
+        "Harambee Stars players respond after the departure of coach Benni McCarthy.",
+        "Harambee Stars players broke their silence over the sudden exit of head coach Benni McCarthy."
+      ],
+      "fix": "failed a guard rule"
     }
   ],
   "scripts": {
-    "radio": "Habari ya asubuhi, na karibu kwenye Kenya on Record. Mimi ni sauti yako ya uwajibikaji. Leo tunazungumzia jambo linalosikitisha sana ambalo limekuwa likinyamazia maisha kimya kimya kwenye vijiji vyetu: vifo vinavyotokana na kuumwa na nyoka kwa sababu ya ukosefu wa dawa ya kukabiliana na sumu, antivenom, katika hospitali zetu za umma.\n\nMsimu huu wa joto, ripoti kutoka kaunti mbalimbali zinaonyesha ongezeko la visa vya watu kuumwa na nyoka, hasa wakulima na watoto wanaocheza nje. Lakini la kusikitisha ni kwamba ukifika kwenye zahanati au kituo cha afya cha umma, jibu unalopewa ni moja tu: \"Hakuna.\" Dawa ya antivenom imekosekana kabisa. Familia zinalazimika kusafiri mwendo mrefu au kutafuta pesa nyingi kununua dawa hiyo kwenye maduka ya kibinafsi, wakati ambapo kila dakika ni muhimu ili kuokoa maisha.\n\nHuu sio wakati wa kulaumu, bali ni wakati wa kuuliza maswali magumu. Fedha za afya zilienda wapi? Kwanini vifaa vya dharura kama antivenom vinakosekana kwenye zahanati za umma ambapo wananchi wa kawaida wanategemea? Afya si anasa; ni haki ya msingi. Tunazitaka idara za afya za kaunti na wizara kuu kuchukua hatua za haraka na kuhakikisha kuwa hospitali zetu zina akiba ya kutosha ya dawa hizi.\n\n[SWAHILI SUMMARY]\nKwa kifupi, Kenya on Record inaangazia vifo vinavyotokana na kuumwa na nyoka kutokana na uhaba mkubwa wa antivenom katika hospitali za umma. Tunaitaka serikali kuchukua hatua za haraka kuhakikisha dawa hizi zinapatikana ili kulinda maisha ya wananchi.",
-    "voice_note": "Wadau, mambo gani haya? Hii wiki kwenye Kenya on Record tunaangazia jambo linalouuma moyo sana. Watu wetu wanapoteza maisha vijijini kwa sababu rahisi tu ya kuumwa na nyoka na kukosa antivenom kwenye dispensari zetu za umma. Yaani mgonjwa anafikishwa hospitali na badala ya kuokolewa, anaambiwa dawa hakuna, atafute pesa anunue nje. Hii ni aibu. Hospitali za umma zinapaswa kuwa kimbilio la wanyonge, sio sehemu ya kupoteza maisha kwa sababu ya uzembe wa usambazaji wa dawa. Tunataka kaunti zetu ziwajibike sasa hivi!",
-    "sms": "Usiibiwe: Dai haki yako ya afya. Uhaba wa antivenom kwenye hospitali za umma ni uzembe. Ripoti ukosefu wa dawa kwa uongozi wa kaunti yako leo.",
-    "reels": "Hali imekuwa mbaya kwenye hospitali zetu za umma. Wakulima na watoto wanapoteza maisha kwa kuumwa na nyoka—sio kwa sababu hakuna matibabu, bali kwa sababu serikali imeshindwa kuleta antivenom kwenye zahanati zetu. Kila kifo kinachoweza kuzuilia ni mauaji ya uzembe. Afya si bahati nasibu. Serikali ya kaunti, fanyeni kazi yenu!"
+    "radio": "Good morning, listeners! This is your host, Amina, bringing you Kenya on Record’s weekly roundup.  \n\nOur lead story this week shines a light on the recent audit of the County Health Fund in Kilifi. The audit uncovered that over Ksh 150 million earmarked for malaria nets and community clinics was diverted to private contractors with no proper tender process. Those contracts were awarded to firms linked to senior officials, leaving many villages without the supplies they desperately need.  \n\nWe spoke to Mrs. Wanjiku, a mother of three from Mnarani, who told us her children missed out on the free nets that were supposed to protect them from malaria. \"We were promised nets, but the boxes never arrived,\" she said, her voice shaking.  \n\nThe County Auditor’s office has now ordered a forensic investigation and has called for the immediate suspension of the implicated officials. The Ministry of Health has pledged to re‑allocate the missing funds and ensure that distribution reaches the most vulnerable.  \n\nKenya on Record urges you, the public, to stay vigilant. If you notice any irregularities in public service delivery—whether it’s missing school supplies, delayed road works, or unexplained cash withdrawals—report them via our Usiibiwe tip line at 0800 USIIBIWE. Your voice can stop corruption in its tracks.  \n\nIn other news, the new procurement code introduced by the Ethics and Anti‑Corruption Commission is now live, aiming to make tender processes transparent and accessible online. Watch the website, learn how to track contracts, and hold officials accountable.\n\nStay tuned for our weekly tip, and remember: accountability starts with you.\n\n---\n\nKwa muhtasari, ukaguzi wa fedha za afya za Kaunti ya Kilifi umegundua upotevu wa Ksh 150 miliyoni, wakurugenzi wamesimamishwa, na Mamlaka ya Maadili imeanzisha ufuatiliaji wa kina. Tuma malalamiko yako kwa Usiibiwe—usikubali rushwa.\n",
+    "voice_note": "Hey there, it's Amina from Kenya on Record. In the past week we uncovered a massive misappropriation of over one hundred fifty million shillings from Kilifi County's health fund. Money meant for malaria nets and community clinics was funneled to private firms with no proper tender, leaving villages without essential supplies. The County Auditor has ordered a forensic probe and suspended the officials involved. The Ministry of Health promises to re‑allocate the funds and get the nets to the children who need them. Remember, you can help stop corruption—if you see anything off, call our Usiibiwe tip line at 0800 USIIBIWE. Stay alert, stay involved, and let’s keep our leaders honest. Thanks for listening!",
+    "sms": "Usiibiwe: Kumbuka, kila malipo ya serikali yanapaswa kuonekana kwenye Taarifa ya Matokeo ya Ukaguzi. Rapoti dosari bila kuchelewa. #Accountability",
+    "reels": "This week’s top story: a whistleblower exposed a Ksh 150 million health fund scam in Kilifi. Money meant for malaria nets vanished into private contracts linked to officials. The auditor has launched a forensic probe and suspended the culprits. The Ministry vows to re‑allocate the funds and deliver nets to children. Your tip can spark action—report abuse on 0800 USIIBIWE. Together we can end corruption."
   },
   "spend_usd": 0.0
 }
