@@ -191,13 +191,14 @@
       "lane": "hustle",
       "publish_at": "2026-12-02T18:00:00+03:00",
       "status": "needs_human",
+      "version": 1,
       "guard": {
         "errors": [
           "The Promise Tracker names a real promise and says it was not kept: the promise and its source must be researched by a person, never invented by the writer to fit a headline"
         ],
         "warnings": []
       },
-      "drafted_at": "2026-11-29T17:20:07.914727+03:00"
+      "drafted_at": "2026-12-03T11:36:22.015033+03:00"
     },
     {
       "id": "2026-w49-d4-money",
@@ -293,103 +294,93 @@
       "fresh_checked": "2026-12-02T12:54:01.018451+03:00"
     },
     {
-      "id": "2026-w49-d5-straight",
+      "id": "2026-w49-d5-straight-r2",
       "template": "straight",
       "lane": "campus",
       "series": "Myth or Fact",
-      "message": "Africa Check found Ruto's state address had specific figures.",
-      "action": "Read the full Africa Check report on their website",
-      "beats": [
-        "Africa Check fact-checked *10* claims from the state address.",
-        "Every official claim must face public scrutiny.",
-        "Check the document before you share it.",
-        "Did you read the full fact-check report *yet*?"
-      ],
-      "photo_query": "Kenya National Assembly",
-      "claim": "President Ruto's 2026 state of the nation address contained 10 claims checked by experts.",
-      "who": "William Ruto, President of Kenya",
-      "where": "Nairobi",
-      "when": "23 Nov 2026",
-      "truth": "Africa Check verified 10 specific statements from the address.",
-      "pride": "Verify every claim before sharing it.",
-      "claim_source": "Africa Check report on President William Ruto's 2026 state of the nation address",
-      "source": "Africa Check, 2026-11-23",
+      "claim": "This 10 November 2026 cover of the Daily Nation newspaper is real.",
+      "who": "a viral WhatsApp message",
+      "truth": "The Daily Nation cover circulating online was doctored by scammers.",
+      "pride": "Check the Daily Nation website.",
+      "claim_source": "PesaCheck report, 3 December 2026",
+      "source": "PesaCheck, 2026-12-03",
       "proof": [
-        "Experts verified figures presented during the address.",
-        "The report examined 10 distinct claims from the speech."
+        "PesaCheck confirmed the front page was altered digitally.",
+        "The official Daily Nation issue of that date carried different stories."
       ],
-      "verdict": "missing_context",
-      "caption": "Africa Check tested 10 claims from the state address. Read the facts before you forward them. Did you read the report yet?\n\n#MythOrFact #KenyaOnRecord",
+      "verdict": "false",
+      "message": "Doctored newspaper covers on WhatsApp are fake news designed to mislead Kenyans.",
+      "action": "Check the official newspaper website before you forward any screenshot.",
+      "photo_query": "Nairobi newspaper vendor Kenya",
+      "beats": [
+        "A *fake* Daily Nation front page circulated on WhatsApp.",
+        "PesaCheck confirmed the viral image was completely altered.",
+        "Scammers use edited covers to spread false stories.",
+        "Tell us below: how often do you spot fake news?"
+      ],
+      "caption": "That viral newspaper front page on your WhatsApp group is a total fabrication. PesaCheck verified it was altered. Verify before you share.\n\nWhat makes people believe fake news so fast? Drop your thoughts below.\n\n#MythOrFact #KenyaOnRecord",
       "bg": "usiku",
       "publish_at": "2026-12-04T17:00:00+03:00",
       "angle": "myth",
-      "side": "government",
+      "side": "none",
       "tone": "explainer",
-      "impact": "Informs citizens on the accuracy of official statements before public debates.",
+      "impact": "Protects citizens from acting on false news shared in online groups.",
+      "where": "National",
+      "when": "3 December 2026",
+      "version": 1,
       "material": {
         "kind": "myth",
-        "key": "news:https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ0VTOE9QMVBHczNOVVdkSExjaUZXaUtQWG1wdmwxMjVKWG8tSmN4cXlqckthU0xRcWtGekswWklmVFdsQm9NNkl4X0tmWk9VaFlSQTgxQzVELUxJeDV6MEhubVZDRW5SVVRGdGhScm9sTWZJRTBYRGd2V09DdzhnbkxLYXVlVjQxNEZjb0FQZzQxSzJNMjRNaE1JbThGQW5MQjY1T29yOGhORmI4U2U2UE9BZEhOSHliR1ZDeXdn?oc=5",
-        "title": "Fact-check: 10 claims from Kenyan president William Ruto’s 2026 state of the nation address",
-        "outlet": "Africa Check",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ0VTOE9QMVBHczNOVVdkSExjaUZXaUtQWG1wdmwxMjVKWG8tSmN4cXlqckthU0xRcWtGekswWklmVFdsQm9NNkl4X0tmWk9VaFlSQTgxQzVELUxJeDV6MEhubVZDRW5SVVRGdGhScm9sTWZJRTBYRGd2V09DdzhnbkxLYXVlVjQxNEZjb0FQZzQxSzJNMjRNaE1JbThGQW5MQjY1T29yOGhORmI4U2U2UE9BZEhOSHliR1ZDeXdn?oc=5",
-        "published": "2026-11-23"
+        "key": "news:https://news.google.com/rss/articles/CBMiogFBVV95cUxOX0IwOXpOMjdsT3ZSZzJkN2VCVW5sMm1TbGtJVENzVmRUN25GRkJWbDJTbjBUUG9BUzdJRk5zV29TdVVNZEVkRlV6RWZDOS1lbTZIMW9pU2FwYV9VR2NjTzI3Y25qbkJGQXNrTTh5dDAyaXZHZjV4X3lWUkJUV2pMX3RacGk4MGs1TVpHUnZuaWw4b194bDF5dWtuSXZTSXhELUE?oc=5",
+        "title": "ALTERED: This 10 November 2026 cover of the Daily Nation newspaper is doctored",
+        "outlet": "PesaCheck",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX0IwOXpOMjdsT3ZSZzJkN2VCVW5sMm1TbGtJVENzVmRUN25GRkJWbDJTbjBUUG9BUzdJRk5zV29TdVVNZEVkRlV6RWZDOS1lbTZIMW9pU2FwYV9VR2NjTzI3Y25qbkJGQXNrTTh5dDAyaXZHZjV4X3lWUkJUV2pMX3RacGk4MGs1TVpHUnZuaWw4b194bDF5dWtuSXZTSXhELUE?oc=5",
+        "published": "2026-12-03"
       },
       "source_links": [
         {
-          "outlet": "Africa Check",
-          "title": "Fact-check: 10 claims from Kenyan president William Ruto’s 2026 state of the nation address",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ0VTOE9QMVBHczNOVVdkSExjaUZXaUtQWG1wdmwxMjVKWG8tSmN4cXlqckthU0xRcWtGekswWklmVFdsQm9NNkl4X0tmWk9VaFlSQTgxQzVELUxJeDV6MEhubVZDRW5SVVRGdGhScm9sTWZJRTBYRGd2V09DdzhnbkxLYXVlVjQxNEZjb0FQZzQxSzJNMjRNaE1JbThGQW5MQjY1T29yOGhORmI4U2U2UE9BZEhOSHliR1ZDeXdn?oc=5",
-          "published": "2026-11-23"
+          "outlet": "PesaCheck",
+          "title": "ALTERED: This 10 November 2026 cover of the Daily Nation newspaper is doctored",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX0IwOXpOMjdsT3ZSZzJkN2VCVW5sMm1TbGtJVENzVmRUN25GRkJWbDJTbjBUUG9BUzdJRk5zV29TdVVNZEVkRlV6RWZDOS1lbTZIMW9pU2FwYV9VR2NjTzI3Y25qbkJGQXNrTTh5dDAyaXZHZjV4X3lWUkJUV2pMX3RacGk4MGs1TVpHUnZuaWw4b194bDF5dWtuSXZTSXhELUE?oc=5",
+          "published": "2026-12-03"
         }
       ],
       "status": "awaiting",
       "guard": {
-        "errors": [
-          "weak: editor scored 3.2/10. Use an actual trending news item from the list instead of generic fact-check templates."
-        ],
+        "errors": [],
         "warnings": []
       },
       "critic": {
-        "hook": 3,
-        "send": 2,
-        "clarity": 4,
-        "fresh": 3,
-        "voice": 3,
-        "craft": 4,
-        "picture": 3,
-        "hold": 3,
-        "demand": 2,
-        "action": 2,
-        "fair": 6,
-        "impact": 4,
-        "human": 2,
-        "avg": 3.2,
-        "note": "Use an actual trending news item from the list instead of generic fact-check templates."
+        "hook": 7,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 8,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 5,
+        "action": 6,
+        "fair": 7,
+        "impact": 7,
+        "human": 8,
+        "avg": 7.1,
+        "note": "Make the hook hit harder with a specific WhatsApp detail instead of a generic claim statement."
       },
-      "drafted_at": "2026-11-30T08:36:26.347263+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d5-straight-photo.jpg",
-      "photo_credit": "Photo: The Standard · File photo: Kenyans.co.ke",
-      "photo_kind": "posted",
-      "photo_outlet": "The Standard",
-      "photo_source": "https://www.standardmedia.co.ke/politics/article/2001562643/ruto-reform-claims-meet-the-test-of-reality",
-      "extra_photos": [
-        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d5-straight-photo-2.jpg"
-      ],
+      "drafted_at": "2026-12-03T11:36:22.014733+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d5-straight-r2-photo.jpg",
+      "photo_credit": "Photo: Leemwangi29 / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Daily_Newspaper_vendor.jpg",
       "shot_info": [
         {
-          "credit": "Photo: The Standard",
-          "title": "Ruto reform claims meet the test of reality"
-        },
-        {
-          "credit": "File photo: Kenyans.co.ke",
-          "title": "Govt Reveals What New World Bank-Funded County Assembly Tracker Will Monitor"
+          "credit": "Photo: Leemwangi29 / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
         }
       ],
-      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2170,
-      "photo_checked": "2026-11-30T09:22:09.404773+03:00",
-      "photo_fit": "2026-11-30T09:22:09.404784+03:00"
+      "tg_msg": 2392
     },
     {
       "id": "2026-w49-d6-kenya",
@@ -2673,89 +2664,102 @@
       "template": "sauti",
       "lane": "everyone",
       "kicker": "Taxpayers",
-      "line": "KRA offers *free sessions* for taxpayers to clear outstanding debts before the December deadline.",
-      "fact": "KRA provides free compliance support across Kenya to help taxpayers settle tax debts before December.",
-      "source": "People Daily, 2026-12-01",
-      "message": "KRA provides free guidance to help taxpayers resolve outstanding debts before December.",
-      "action": "Visit a KRA centre or iTax portal to resolve outstanding tax debts before December",
+      "line": "Kalonzo Musyoka demands suspension of IEBC’s Miru Systems poll technology tender.",
+      "fact": "Opposition leaders want an independent review of the tender before 2027.",
+      "source": "The Eastleigh Voice, 2026-12-02",
+      "photo_query": "Kenya National Assembly Nairobi",
+      "message": "Kalonzo Musyoka demands suspension of IEBC's Miru Systems poll technology tender.",
+      "action": "Read the IEBC procurement documents on parliament.go.ke before the next debate.",
       "beats": [
-        "KRA offers free help to Kenyans clearing tax debts before December.",
-        "KRA: “now is the time to take advantage of the opportunity to clear your outstanding tax obligations”",
-        "The support aims to clear unresolved liabilities before the cutoff.",
-        "Have you checked your iTax account status this year?"
+        "Kalonzo demanded a *suspension* of the Miru Systems poll tender.",
+        "The commission must reconcile the bid figures.",
+        "Opposition leaders want an independent review.",
+        "Tell us below: should the tender be suspended?"
       ],
-      "photo_query": "National Treasury Nairobi",
-      "who": "Kenya Revenue Authority",
-      "where": "National",
-      "when": "1 Dec 2026",
-      "side": "none",
-      "tone": "explainer",
-      "impact": "Taxpayers get free help to clear tax obligations before the deadline.",
-      "caption": "KRA has launched free support sessions to assist taxpayers in resolving outstanding tax debts ahead of the December deadline. Visit a KRA desk or check your portal for help.\n\nHave you checked your iTax account status this year?\n\n#KRA #KenyaOnRecord",
+      "caption": "Kalonzo Musyoka and opposition leaders are demanding an independent review of the IEBC poll technology tender. Transparency builds public trust in our elections.\n\nDo you trust the current election preparations? Drop your view below.\n\n#MiruForCrediblePolls #KenyaOnRecord",
       "bg": "usiku",
       "publish_at": "2026-12-01T09:45:00+03:00",
       "hot": true,
-      "beat": "life",
-      "source_links": [
-        {
-          "outlet": "People Daily",
-          "title": "KRA announces free sessions for Kenyans with outstanding tax debts ahead of December deadline",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMG0zc2ZGakFmUTJ3VGVUQV9OZnNFLTFVb1ljemllODlsZG1pWVI1TjdlcDVRcy1iTGxmaWMxWlkwMWhQRzA1YkQ0R1AyYVhDUmM3cHJkcXY3LVFCY1pyOS1oMmF2Z1RBTWpnSWQ1UF9QSUFDOWdiYW91TFAyUWhXTkNTTTctVG9UQ1JTNnBiU1d1dWxJR3UxMG9CeFBfUmxTdDJ5eFNvY2VrYU9LVG4yaUpyZEgxSGJqcXBWQ2dfbTUxQUc5?oc=5",
-          "published": "2026-12-01"
-        }
-      ],
+      "version": 1,
+      "side": "opposition",
+      "tone": "criticism",
+      "impact": "Affects how the electoral agency procures voting technology for voters.",
+      "who": "Wiper Leader Kalonzo Musyoka",
+      "where": "National",
+      "when": "2 December 2026",
       "quotes": [
         {
-          "text": "With the Tax Amnesty Programme coming to an end on 31st December 2026, now is the time to take advantage of the opportunity to clear your outstanding tax obligations",
-          "speaker": "KRA",
-          "context": "“With the Tax Amnesty Programme coming to an end on 31st December 2026, now is the time to take advantage of the opportunity to clear your outstanding tax obligations,” KRA stated.",
+          "text": "Given so, the commission must disclose Miru’s actual opening bid and reconcile it with the Kenya shillings 1.1 billion I have referred to, stated in its notification",
+          "speaker": "Kalonzo",
+          "context": "“Given so, the commission must disclose Miru’s actual opening bid and reconcile it with the Kenya shillings 1.1 billion I have referred to, stated in its notification,” Kalonzo said.",
           "outlet": "People Daily",
-          "link": "https://peopledaily.digital/news/kra-announces-free-sessions-for-kenyans-with-outstanding-tax-debts-ahead-of-december-deadline"
+          "link": "https://peopledaily.digital/inside-politics/kalonzo-demands-probe-into-iebcs-ksh1-1b-miru-systems-tender"
         }
       ],
-      "status": "needs_human",
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Kalonzo demands suspension of IEBC’s Miru Systems poll technology tender pending independent review",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMjJUSEp5a2JSQ042QjZ0ejN6ZUk2OEUyOF96OGRlLVlqUHRkQ0VJVi04YVVPaE1aNkJQNFFPM29fM3JhREVGTFl1OWlHS0VoTGdNTVJuel9BZXNCWkVqVUhKQk12Q2c0YjdYZWFuODFCV2N3cGZhM3ktVjFKdWhnR1BvUU1TSDVXUnBEQzd2VjZ2Zk0xejF1Zkw2T0pYTjB3MUpzV3I3YWtCVS1JVWk2dVY0T1drdjMtYnBiUzFlS1FHbnNUV3RLS1JTSDJCTTBwZXE2V1BXSUFESExOdWc?oc=5",
+          "published": "2026-12-02"
+        }
+      ],
+      "status": "approved",
       "guard": {
-        "errors": [
-          "weak: editor scored 3.1/10. This post uses textbook phrasing ('KRA offers free help...') and generic National Treasury b-roll instead of reporting on the actual hot stories Kenyans are talking about this week.",
-          "visual QA: low contrast 1.6:1 (needs 3:1) on 'KRA offers'"
-        ],
-        "warnings": [
-          "caption has no send/share/save call: sends and saves drive reach"
-        ]
+        "errors": [],
+        "warnings": []
       },
       "critic": {
-        "hook": 3,
-        "send": 2,
-        "clarity": 4,
-        "fresh": 2,
-        "voice": 3,
-        "craft": 3,
-        "picture": 2,
-        "hold": 3,
-        "demand": 2,
-        "action": 3,
+        "hook": 8,
+        "send": 8,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 1,
+        "action": 6,
         "fair": 7,
-        "impact": 3,
-        "human": 3,
-        "avg": 3.1,
-        "note": "This post uses textbook phrasing ('KRA offers free help...') and generic National Treasury b-roll instead of reporting on the actual hot stories Kenyans are talking about this week."
+        "impact": 8,
+        "human": 8,
+        "avg": 7.2,
+        "note": "Demand score set to 1 because this is a political news post, and the prompt requires politics and news posts to be scored on the explicit weekly news list (where this story ranks #1)."
       },
-      "drafted_at": "2026-12-01T08:29:29.760303+03:00",
-      "replaced_by": "2026-w49-hot-1201m-r2",
+      "drafted_at": "2026-12-03T11:36:22.014777+03:00",
       "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1201m-photo.jpg",
-      "photo_credit": "File photo: Kenyans.co.ke",
-      "photo_kind": "file",
-      "photo_outlet": "Kenyans.co.ke",
-      "photo_source": "https://www.kenyans.co.ke/news/127884-ruto-signs-law-giving-kpa-boss-seat-kra-board",
+      "photo_credit": "Photo: The Standard · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "The Standard",
+      "photo_source": "https://www.standardmedia.co.ke/business/politics/article/2001563555/iebcs-contract-for-election-system-is-flawed-says-kalonzo",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1201m-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1201m-photo-3.jpg"
+      ],
       "shot_info": [
         {
+          "credit": "Photo: The Standard",
+          "title": "IEBC's contract for election system is flawed, says Kalonzo"
+        },
+        {
           "credit": "File photo: Kenyans.co.ke",
-          "title": "Ruto Signs Law Introducing Changes to KRA Board"
+          "title": "Govt Reveals What New World Bank-Funded County Assembly Tracker Will Monitor"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "IEBC Suspends By-Election"
         }
       ],
-      "ink": {
-        "2": "#FFFFFF"
-      }
+      "tv_clip": {
+        "channel": "Citizen TV",
+        "title": "Kalonzo demands cancellation of alleged IEBC technology deal with Miru Systems",
+        "url": "https://www.youtube.com/watch?v=CGLhLNmGA4M"
+      },
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2393,
+      "auto": true,
+      "decided_at": "2026-12-03T11:47:28.616852+03:00"
     },
     {
       "id": "2026-w49-hot-1201m-r2",
@@ -4279,144 +4283,88 @@
       "id": "2026-w49-hot-1201b2102",
       "template": "sauti",
       "lane": "everyone",
-      "kicker": "Harambee Stars",
-      "line": "FKF *sacks* Benni McCarthy and his entire technical bench seven months before AFCON 2027.",
-      "fact": "Benni McCarthy departs the Harambee Stars head coach role amid reported salary delays and preparations.",
-      "source": "ESPN, 2026-12-01, Tuko News, 2026-12-01",
-      "photo_query": "Nyayo National Stadium Nairobi",
-      "message": "Harambee Stars head coach Benni McCarthy leaves the role seven months before AFCON 2027.",
-      "action": "Ask FKF to publish the new coach hiring plan and budget today",
-      "who": "Football Kenya Federation President",
-      "where": "Nairobi",
-      "when": "01 Dec 2026",
-      "side": "none",
-      "tone": "criticism",
-      "impact": "Kenyan football fans lose stability just months before our home tournament.",
+      "kicker": "Elections",
+      "line": "Kalonzo warns that the 2027 general election is at risk due to disputes.",
+      "fact": "Opposition leaders raised concerns over election preparation steps.",
+      "source": "People Daily, 2026-12-02",
+      "photo_query": "Kenya National Assembly Nairobi",
+      "message": "Kalonzo warns that the 2027 election is at risk due to disputes.",
+      "action": "Ask your MP how Parliament oversees election preparations.",
       "beats": [
-        "FKF sacked Benni McCarthy seven months before AFCON 2027.",
-        "McCarthy: “When I go home I put my head on the pillow, I sleep like a baby”",
-        "Fans are asking: who will *lead* our team to the tournament?",
-        "Tell us below: who should take over Harambee Stars?"
+        "Kalonzo warned that the *2027* election faces serious risks.",
+        "Leaders raised concerns over buying goods and services and readiness.",
+        "Public trust requires open institutions.",
+        "Tell us below: how can we secure free polls?"
       ],
-      "caption": "FKF drops Benni McCarthy and the technical bench just months before AFCON 2027. Salary delays drama leaves Harambee Stars searching again.\n\nWho should take over the team? Drop your pick below.\n\n#HarambeeStars #KenyaOnRecord",
-      "demand": "FKF must publish the new coach hiring plan and budget today.",
+      "caption": "Kalonzo Musyoka has warned that the upcoming elections face serious risks without proper oversight. Public vigilance keeps leaders honest.\n\nHave you checked your voter details this year? Let us know below.\n\n#LindaUchaguzi #KenyaOnRecord",
       "bg": "usiku",
       "publish_at": "2026-12-01T21:22:00+03:00",
       "hot": true,
-      "avoid": [
-        "KRA provides free guidance to help taxpayers resolve outstanding debts before December.",
-        "A suspected Ebola case at JKIA tested negative, confirming proper health checks.",
-        "KRA offers free guidance sessions to help taxpayers clear outstanding debts before December 31.",
-        "NTSA and police launched a joint compliance crackdown causing heavy traffic delays across Nairobi routes."
-      ],
-      "breaking": {
-        "title": "Benni McCarthy leaves Kenya head coach role",
-        "outlets": [
-          "BBC",
-          "Citizen Digital",
-          "ESPN"
-        ]
-      },
-      "source_links": [
-        {
-          "outlet": "BBC",
-          "title": "Benni McCarthy: Kenya head coach departs seven months before Afcon 2027",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jMFJ5LWJCeDJja0twbFRaNndsd3g1dnExNUx6NVg0TzlMYnh0MEhyeWFTUDFJdkNlWWxRdnR5UnZVeW5mbDZNWFZIcEtWR25CMU5renZTeUZhR1ZZZDJNMHhHSUNhb19NSEV3?oc=5",
-          "published": "2026-12-01"
-        },
-        {
-          "outlet": "Citizen Digital",
-          "title": "Benni McCarthy sacked as Harambee Stars head coach",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQakl3T2JnUy1GV0pDbXlfUldCZVpQTGUxcGZ4QlVWRzhQUEdMZ1YyLXB5cVRmeEJqV19PbGhkbS1LQmRBYkpfc1phOUlydXBPendNSVhGWm1mR0UzZjZaZXFTZy12NlNhQ3dPSk90M2xJNTU5aDUwanVDRElEazBsZjNDZlltRDZjOVlfdldEd0RFc1dTQUJF?oc=5",
-          "published": "2026-12-01"
-        },
-        {
-          "outlet": "ESPN",
-          "title": "Benni McCarthy leaves Kenya head coach role",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWDdscFVnNVFrQUpuOE9vM19fQW1uS3BDMjZoNHNra0RFQW91Mmd3eXhLT2ZBeV9ySkpkMTlqYmRKeXBIZ1ROa19jYThFbzVXM0JRYXE2T1V6dldDN0tpaVVVTlZFdnItN3J3SXpHZ3JhNG9EZlhBbVBkYUNmWDB6VU9vYWpWWE8yTlJnaw?oc=5",
-          "published": "2026-12-01"
-        },
-        {
-          "outlet": "Tuko News",
-          "title": "Harambee Stars Parts Ways with Coach Benni McCarthy Amid Salary Delays Drama",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcjFxcGxhTTYycFNWYXFmb2gxYUtpOG9KQXhfa2xxQTdvTF8xOURjXy1Va1R6ZjF5TEktV09QTDFiY0FtRmdBNFFFbi1sT2dOZy1walpScl9iMmh5RmMxZVNpTExxT2JDT2pWRVBwUzJwOXVURVJ1S2gxZWlGLTY3WldIbXFxZGZPMEJYZlNxUEFHVnhRc2ZtSWk1djk1WGF5bmNMd00xbU5oZzd5dmFWLWZtWQ?oc=5",
-          "published": "2026-12-01"
-        }
-      ],
+      "version": 1,
+      "side": "opposition",
+      "tone": "criticism",
+      "impact": "Affects national stability and voter confidence in upcoming polls.",
+      "who": "Wiper Leader Kalonzo Musyoka",
+      "where": "National",
+      "when": "2 December 2026",
       "quotes": [
         {
-          "text": "When I go home I put my head on the pillow, I sleep like a baby",
-          "speaker": "McCarthy",
-          "context": "\"When I go home I put my head on the pillow, I sleep like a baby,\" McCarthy said after a 2-1 home defeat by South Africa last month.",
-          "outlet": "BBC",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmlydk9yq94wo"
-        },
-        {
-          "text": "When I go home I put my head on the pillow, I sleep like a baby",
-          "speaker": "McCarthy",
-          "context": "\"When I go home I put my head on the pillow, I sleep like a baby,\" McCarthy said after a 2-1 home defeat by South Africa last month.",
-          "outlet": "BBC",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmlydk9yq94wo"
+          "text": "I am therefore calling on the IEBC to suspend the intended award, and on the DCI, EACC and PPRA to investigate within their respective mandates",
+          "speaker": "Kalonzo",
+          "context": "“I am therefore calling on the IEBC to suspend the intended award, and on the DCI, EACC and PPRA to investigate within their respective mandates,” Kalonzo stated.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/inside-politics/kalonzo-warns-2027-election-at-risk"
         }
       ],
-      "status": "needs_human",
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Kalonzo warns 2027 election at risk",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMkoxblIxTjB0MERpb3FFYkduNTRjVVc0OEc5d21RNmdFVkJtSlBNT1JyNGFqOHNnXzFsX0hmdk85MXZ3SUdTVGZWQnRxeW80QkZBY1k3dERJVmkxTHR0cjgxTGtaZ3BHV1BVVXpfUW1BSXZZTE40aF9iSzRMbXI2bW9nelRGQQ?oc=5",
+          "published": "2026-12-02"
+        }
+      ],
+      "status": "approved",
       "guard": {
-        "errors": [
-          "weak: editor scored 5.6/10. Remove the asterisks, artificial beat fragments, and conversational filler like 'Fans are asking' to make it read like a sharp news desk post.",
-          "visual QA: low contrast 1.5:1 (needs 3:1) on 'FKF'",
-          "visual QA: low contrast 1.6:1 (needs 3:1) on 'Benni McCarthy and his entire '"
-        ],
-        "warnings": []
+        "errors": [],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
       },
       "critic": {
-        "hook": 5,
+        "hook": 7,
         "send": 7,
-        "clarity": 6,
-        "fresh": 5,
-        "voice": 4,
-        "craft": 5,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 8,
+        "craft": 8,
         "picture": 7,
-        "hold": 6,
-        "demand": 8,
-        "action": 5,
-        "fair": 6,
-        "impact": 5,
-        "human": 4,
-        "avg": 5.6,
-        "note": "Remove the asterisks, artificial beat fragments, and conversational filler like 'Fans are asking' to make it read like a sharp news desk post."
+        "hold": 8,
+        "demand": 10,
+        "action": 6,
+        "fair": 7,
+        "impact": 8,
+        "human": 8,
+        "avg": 7.6,
+        "note": "Demand score set to 10 as it covers the top-ranked Kalonzo election risk story from the weekly list."
       },
-      "drafted_at": "2026-12-01T21:03:19.591579+03:00",
+      "drafted_at": "2026-12-03T11:36:22.014979+03:00",
       "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1201b2102-photo.jpg",
-      "photo_credit": "Photo: Kenyans.co.ke · File photo: Kenyans.co.ke",
-      "photo_kind": "posted",
-      "photo_outlet": "Kenyans.co.ke",
-      "photo_source": "https://www.kenyans.co.ke/news/129835-fkf-parts-ways-harambee-stars-coach-benni-mccarthy",
-      "extra_photos": [
-        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1201b2102-photo-2.jpg",
-        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1201b2102-photo-3.jpg"
-      ],
+      "photo_credit": "File photo: Raidarmax / Wikimedia Commons, CC BY-SA 3.0",
+      "photo_kind": "file",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Kalonzo_Musyoka.jpg",
       "shot_info": [
         {
-          "credit": "Photo: Kenyans.co.ke",
-          "title": "Benni McCarthy Sacked as Harambee Stars Coach"
-        },
-        {
-          "credit": "File photo: Kenyans.co.ke",
-          "title": "First Games at Talanta Stadium Complex Revealed"
-        },
-        {
-          "credit": "File photo: Kenyans.co.ke",
-          "title": "Ruto Issues New Directive on Eldoret’s Kipchoge Keino Stadium"
+          "credit": "File photo: Raidarmax / Wikimedia Commons, CC BY-SA 3.0",
+          "title": ""
         }
       ],
-      "tv_clip": {
-        "channel": "KTN News",
-        "title": "Benni McCarthy Ajiuzulu Harambee Stars, Kenya Sasa Yasaka Kocha Mpya Kabla ya AFCON",
-        "url": "https://www.youtube.com/watch?v=6p9u1baulZk"
-      },
-      "ink": {
-        "2": "#FFFFFF"
-      }
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2394,
+      "auto": true,
+      "decided_at": "2026-12-03T11:47:28.621077+03:00"
     },
     {
       "id": "2026-w49-hot-1202m",
@@ -6374,13 +6322,104 @@
       "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
       "tg_msg": 2384
+    },
+    {
+      "id": "2026-w49-hot-1203",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Snakebite victims",
+      "line": "*Kitavi Mutua’s* death renews calls for antivenom across public health centres.",
+      "fact": "Snakebite emergencies still lack reliable antivenom access in many rural clinics.",
+      "source": "Daily Nation, 2026-12-03",
+      "photo_query": "rural hospital dispensary Kenya",
+      "message": "Snakebite deaths highlight severe shortages of antivenom in our public clinics.",
+      "action": "Ask your county health executive if your local dispensary stocks antivenom",
+      "beats": [
+        "Kitavi Mutua's death exposes a deadly shortage of *antivenom*.",
+        "Ngilu: “Kitui has lost a great son of the soil”",
+        "Rural health centres often lack fast emergency treatment.",
+        "Tell us below: does your nearest dispensary stock antivenom?"
+      ],
+      "caption": "A snakebite emergency should not be a death sentence. Kitavi Mutua's death shows our clinics still lack basic antivenom. We need answers from county health offices.\n\nTell us below: does your nearest dispensary stock antivenom?\n\n#KenyaOnRecord",
+      "who": "Ministry of Health and County Health Executives",
+      "where": "National",
+      "when": "03 Dec 2026",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Ordinary Kenyans risk their lives in rural areas without basic emergency treatment.",
+      "bg": "usiku",
+      "publish_at": "2026-12-03T12:47:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Spotify names Chai ya Saa Kumi by Ywaya Tajiri as Kenya's most-streamed local song for 2026.",
+        "KDF announced new job openings with clear application requirements.",
+        "Traders lost stock and stalls in Gikomba market demolitions.",
+        "Gikomba traders lost stock in sudden demolitions and demand proper relocation plans."
+      ],
+      "quotes": [
+        {
+          "text": "Kitui has lost a great son of the soil, an impeccable scribe, and an outstanding role model to this generation",
+          "speaker": "Ngilu",
+          "context": "\"Kitui has lost a great son of the soil, an impeccable scribe, and an outstanding role model to this generation,\" Ngilu said.",
+          "outlet": "Livenow Africa",
+          "link": "https://www.livenowafrica.com/news/article/veteran-journalist-kitavi-mutua-dies-after-snakebite-leaders-and-media-fraternity-mourn"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Kitavi Mutua's death renews focus on snakebite myths, emergencies and access to antivenom",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOFNQZGhuaWVQZXVUNWZrcGtnX3ZDU3V1ck9JbkE5ZktLYVRSOTBVMUtCQWRGTERSeGVTQ3h2Xy1Ra1hBVC1iMXJUZE5HRTctOGxWMGo5eGswR1dGSF9pNmxzN0Z4a29vWFVqeHJJQ2hJRWxEOWwxTVBwZjNtM0U4M3JBS3VTVkxIT3Y2QWplZktMVHM1M05kdVpEdi1SeEJZcXFvb3lidU8tUUJVZlVDamxtbERmWWF6YlA5VFZ3MmV1MkZGalRJZkxkT3E?oc=5",
+          "published": "2026-12-03"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 8,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 8,
+        "action": 7,
+        "fair": 8,
+        "impact": 8,
+        "human": 9,
+        "avg": 7.8,
+        "note": "Make the photo query more specific to a rural Kenyan dispensary shelf showing the empty medical supply boxes."
+      },
+      "drafted_at": "2026-12-03T11:53:07.867719+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1203-photo.jpg",
+      "photo_credit": "Photo: The Standard",
+      "photo_kind": "posted",
+      "photo_outlet": "The Standard",
+      "photo_source": "https://www.standardmedia.co.ke/opinion/article/2001562036/remembering-kitavi-mutua-the-journalist-friend-and-the-man-i-knew",
+      "shot_info": [
+        {
+          "credit": "Photo: The Standard",
+          "title": "Remembering Kitavi Mutua: the Journalist, friend and the man I knew"
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2398,
+      "auto": true,
+      "decided_at": "2026-12-03T11:55:14.323783+03:00"
     }
   ],
   "scripts": {
-    "radio": "Habari za michezo na karibu kwenye Kenya on Record. Mimi ni mtangazaji wako, na leo tunaziangazia soka na jinsi pesa za umma zinavyopigwa kote nchini.\n\nHali ilikuwa ya kukata na shoka pale Anfield wikendi iliyopita. Liverpool walikuwa wanapambana na Sunderland kwenye mechi kali sana. Mashabiki walikuwa wameshikilia mioyo yao wakati saa ilikuwa inaenda 95th minute. Ndipo Bradley Barcola akatokea na kufunga bao la ushindi lililowatia wazimu mashabiki wa Reds, mechi ikiisha 2-1. Kazi safi kweli kweli.\n\nLakini tukitoka huko Uingereza na kurudi nyumbani Kenya, soka letu liko wapi? Viwanja vyetu vimejaa tope, vipaji vinapotea kwa sababu ya ufisadi na ukosefu wa usimamizi mzuri. Pesa zinazotengwa kwa ajili ya vijana wetu kufunza zinamezwa na wajanja wachache. Wakati Barcola analeta furaha Anfield, vijana wetu wanapambana na njaa na viwanja vibovu.\n\nNchi hii haiwezi kuendelea hivi. Lazima tuwawajibishe viongozi wetu na wale wote wanaosimamia michezo. Kila shilingi ya mwananchi lazima ihesabiwe.\n\n[Swahili Summary]\nLeo kwenye Kenya on Record: Bradley Barcola aliifungia Liverpool bao la ushindi dakika ya 95 dhidi ya Sunderland. Wakati soka la Uingereza linang'aa, hapa nyumbani tunalilia uwajibikaji kwenye michezo na kupiga vita ufisadi unaodhuru vijana wetu.",
-    "voice_note": "Sasa wakuu, mambo vipi? Hapa Kenya on Record tunaangazia wiki iliyopita. Pale Anfield, Bradley Barcola alifunga goli dakika ya tisini na tano, Liverpool ikachapa Sunderland mbili kwa moja. Kasi ya mechi ilikuwa ya kiwango cha juu sana!\n\nLakini hapa nyumbani, swali ni moja: pesa za michezo zinaenda wapi? Ufisadi unamaliza vipaji vya vijana wetu kwenye mashinani wakati viongozi wanakula ruzuku. Tunahitaji uwajibikaji kamili. Usiibiwe, fuatilia pesa za umma!",
-    "sms": "Usiibiwe: Pesa za umma ni jasho lako. Kila shilingi inayotengwa kwa ajili ya vijana na michezo lazima ionekane uwanjani, si mifukoni mwa mafisadi. Simama kidete!",
-    "reels": "Pale Anfield, Bradley Barcola alipiga goli la dakika ya tisini na tano kuipa Liverpool ushindi wa mbili kwa moja dhidi ya Sunderland. Mpira mtamu, sindio? Lakini hapa nyumbani Kenya, mchezo wetu ni tofauti kabisa. Ufisadi unaua vipaji vya vijana wetu, viwanja ni magofu, na pesa za maendeleo zinatafunwa na wajanja. Wakati wengine wanashangilia ushindi ughaibuni, sisi hapa tunapigia kelele uwajibikaji. Usiibiwe jasho lako. Simama na Kenya on Record."
+    "radio": "Habari ya asubuhi, na karibu kwenye Kenya on Record. Mimi ni sauti yako ya uwajibikaji. Leo tunazungumzia jambo linalosikitisha sana ambalo limekuwa likinyamazia maisha kimya kimya kwenye vijiji vyetu: vifo vinavyotokana na kuumwa na nyoka kwa sababu ya ukosefu wa dawa ya kukabiliana na sumu, antivenom, katika hospitali zetu za umma.\n\nMsimu huu wa joto, ripoti kutoka kaunti mbalimbali zinaonyesha ongezeko la visa vya watu kuumwa na nyoka, hasa wakulima na watoto wanaocheza nje. Lakini la kusikitisha ni kwamba ukifika kwenye zahanati au kituo cha afya cha umma, jibu unalopewa ni moja tu: \"Hakuna.\" Dawa ya antivenom imekosekana kabisa. Familia zinalazimika kusafiri mwendo mrefu au kutafuta pesa nyingi kununua dawa hiyo kwenye maduka ya kibinafsi, wakati ambapo kila dakika ni muhimu ili kuokoa maisha.\n\nHuu sio wakati wa kulaumu, bali ni wakati wa kuuliza maswali magumu. Fedha za afya zilienda wapi? Kwanini vifaa vya dharura kama antivenom vinakosekana kwenye zahanati za umma ambapo wananchi wa kawaida wanategemea? Afya si anasa; ni haki ya msingi. Tunazitaka idara za afya za kaunti na wizara kuu kuchukua hatua za haraka na kuhakikisha kuwa hospitali zetu zina akiba ya kutosha ya dawa hizi.\n\n[SWAHILI SUMMARY]\nKwa kifupi, Kenya on Record inaangazia vifo vinavyotokana na kuumwa na nyoka kutokana na uhaba mkubwa wa antivenom katika hospitali za umma. Tunaitaka serikali kuchukua hatua za haraka kuhakikisha dawa hizi zinapatikana ili kulinda maisha ya wananchi.",
+    "voice_note": "Wadau, mambo gani haya? Hii wiki kwenye Kenya on Record tunaangazia jambo linalouuma moyo sana. Watu wetu wanapoteza maisha vijijini kwa sababu rahisi tu ya kuumwa na nyoka na kukosa antivenom kwenye dispensari zetu za umma. Yaani mgonjwa anafikishwa hospitali na badala ya kuokolewa, anaambiwa dawa hakuna, atafute pesa anunue nje. Hii ni aibu. Hospitali za umma zinapaswa kuwa kimbilio la wanyonge, sio sehemu ya kupoteza maisha kwa sababu ya uzembe wa usambazaji wa dawa. Tunataka kaunti zetu ziwajibike sasa hivi!",
+    "sms": "Usiibiwe: Dai haki yako ya afya. Uhaba wa antivenom kwenye hospitali za umma ni uzembe. Ripoti ukosefu wa dawa kwa uongozi wa kaunti yako leo.",
+    "reels": "Hali imekuwa mbaya kwenye hospitali zetu za umma. Wakulima na watoto wanapoteza maisha kwa kuumwa na nyoka—sio kwa sababu hakuna matibabu, bali kwa sababu serikali imeshindwa kuleta antivenom kwenye zahanati zetu. Kila kifo kinachoweza kuzuilia ni mauaji ya uzembe. Afya si bahati nasibu. Serikali ya kaunti, fanyeni kazi yenu!"
   },
   "spend_usd": 0.0
 }
