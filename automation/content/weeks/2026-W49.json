@@ -201,97 +201,97 @@
       "drafted_at": "2026-12-03T11:36:22.015033+03:00"
     },
     {
-      "id": "2026-w49-d4-money-r2",
+      "id": "2026-w49-d4-money-r3",
       "template": "money",
       "lane": "hustle",
-      "side": "none",
-      "tone": "explainer",
-      "impact": "Tenants risk losing monthly rent payments to fraudsters spoofing M-Pesa PayBills.",
-      "who": "Safaricom CEO Peter Ndegwa",
-      "where": "National",
-      "when": "3 Dec 2026",
-      "message": "Safaricom warns Kenyans to verify rent PayBill details to avoid losing money to fraudsters.",
-      "action": "Confirm your landlord's official PayBill account name before paying rent.",
-      "photo_query": "apartment building Nairobi",
-      "source": "Tuko News, 2026-12-03",
-      "hook": "Verify rent PayBill names",
-      "number": "2026",
-      "unit": "rent payment scam security warning",
-      "what": "Safaricom warned Kenyans about fraudsters using fake PayBills to steal rent payments.",
-      "why": "Checking the name on your screen before typing your PIN keeps your rent money safe.",
-      "check": "Confirm official landlord details with your caretaker before making payments.",
-      "beats": [
-        "Safaricom warned tenants against fake *M-Pesa PayBill* details.",
-        "Fraudsters spoof landlord *account names* to divert monthly rent.",
-        "Confirm the screen *account name* before entering your PIN.",
-        "Have you ever spotted a fake *rent PayBill* request?"
-      ],
-      "caption": "Safaricom has cautioned Kenyans to stay alert against new rent payment scams using fake PayBill numbers. Always confirm the receiver's name on your phone screen before entering your PIN, Tuko News reports, Tuko News reports.\n\nHave you ever received a suspicious rent payment request?\n\n#Usiibiwe #KenyaOnRecord",
-      "bg": "shuka",
-      "publish_at": "2026-12-03T18:00:00+03:00",
       "series": "The Real Price",
       "angle": "real_price",
-      "version": 1,
-      "fix": "failed a guard rule",
       "material": {
         "kind": "price",
-        "key": "news:https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSFlLeVAwb3ZTdWZDZ05ILUFaQkVWTmtLRHR1NUFXd1lVS0k2RWo1czE5WWpwMk9vbGpOV0FVTmlOSzNhR0hTT1ZMSGFqS24wYm5Na0p2VzZqRk1PYXA4RFJwbE9HZmRiWFR3LWhhS2lfeWdwVE9Pcm1haW9kd0NNSGRVRmlSTGxzeTNKVDNDelNxY2JGZTdpcG0wOS1xUmQxeFBlT3NGZXdrY1VjVkVkbzQzdE12b1Q0NldpUnl5cGdGNHFDLW9TVkxuRkpwYUkyUTRXTHNZczlUdw?oc=5",
-        "title": "\"Stay alert\": Safaricom cautions Kenyans about new rent payment scam",
-        "outlet": "Tuko News",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSFlLeVAwb3ZTdWZDZ05ILUFaQkVWTmtLRHR1NUFXd1lVS0k2RWo1czE5WWpwMk9vbGpOV0FVTmlOSzNhR0hTT1ZMSGFqS24wYm5Na0p2VzZqRk1PYXA4RFJwbE9HZmRiWFR3LWhhS2lfeWdwVE9Pcm1haW9kd0NNSGRVRmlSTGxzeTNKVDNDelNxY2JGZTdpcG0wOS1xUmQxeFBlT3NGZXdrY1VjVkVkbzQzdE12b1Q0NldpUnl5cGdGNHFDLW9TVkxuRkpwYUkyUTRXTHNZczlUdw?oc=5",
+        "key": "news:https://news.google.com/rss/articles/CBMipwFBVV95cUxOQks1WnlJUjV6emhackl4enFFREdnODQ3M3NEcmlxUmNiNThrN2s4YndENF9HekFBYURSYzl6Y0tDMDR2cmFYQ1JZMW9va2xneWRucEx6WnpwcXlmYnZ5clNrb3pWUEFuUmdUT2p6SWM4Zy1LcG1GbWlKbzNkRE00NEw3Zm14WEZDREVBVWNOYWVWdm5LYm5wbXZtZnJtWHFxWGNLWjRwcw?oc=5",
+        "title": "Kenya milk prices jump 22.9% as shortages push up household spending",
+        "outlet": "People Daily",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQks1WnlJUjV6emhackl4enFFREdnODQ3M3NEcmlxUmNiNThrN2s4YndENF9HekFBYURSYzl6Y0tDMDR2cmFYQ1JZMW9va2xneWRucEx6WnpwcXlmYnZ5clNrb3pWUEFuUmdUT2p6SWM4Zy1LcG1GbWlKbzNkRE00NEw3Zm14WEZDREVBVWNOYWVWdm5LYm5wbXZtZnJtWHFxWGNLWjRwcw?oc=5",
         "published": "2026-12-03"
       },
+      "fix": "failed a guard rule",
+      "series_brief": "Follow the Money: one public-money number (`number` short like Sh304bn), `unit`, `what` it is, `why` it matters to a young person, `check` how to verify it themselves. Source required. Optional: the responsible office holder's licensed `person_photo` + `person_role` when the post is about their decision.",
+      "hook": "Milk prices up *22.9%*",
+      "number": "22.9%",
+      "unit": "price jump on milk",
+      "what": "Kenya milk prices jumped by 22.9% as supply shortages hit household budgets.",
+      "why": "Higher milk prices push up weekly spending for every Kenyan family.",
+      "check": "Check the price tag at your local supermarket or grocery shop.",
+      "beats": [
+        "Milk prices jumped *22.9%* due to shortages.",
+        "Household spending rises as basic food costs grow.",
+        "Families pay more for every packet of milk.",
+        "Have you noticed higher milk prices in your *shop*?"
+      ],
+      "message": "Kenya milk prices jumped 22.9% due to shortages, pushing up household spending.",
+      "action": "Check your local grocery prices and budget for the increase.",
+      "photo_query": "Kenyan supermarket milk shelf",
+      "caption": "Milk prices are up by 22.9% following supply shortages that push up household spending. Check your local grocery shop to confirm the new price. Have you noticed higher milk prices in your shop?\n\n#CostOfLiving #KenyaOnRecord",
+      "source": "People Daily, 2026-12-03",
+      "who": "Ministry of Agriculture and Livestock Development",
+      "where": "National",
+      "when": "3 December 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Higher milk prices increase weekly household spending across the country.",
+      "bg": "shuka",
+      "publish_at": "2026-12-03T19:01:00+03:00",
       "source_links": [
         {
-          "outlet": "Tuko News",
-          "title": "\"Stay alert\": Safaricom cautions Kenyans about new rent payment scam",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSFlLeVAwb3ZTdWZDZ05ILUFaQkVWTmtLRHR1NUFXd1lVS0k2RWo1czE5WWpwMk9vbGpOV0FVTmlOSzNhR0hTT1ZMSGFqS24wYm5Na0p2VzZqRk1PYXA4RFJwbE9HZmRiWFR3LWhhS2lfeWdwVE9Pcm1haW9kd0NNSGRVRmlSTGxzeTNKVDNDelNxY2JGZTdpcG0wOS1xUmQxeFBlT3NGZXdrY1VjVkVkbzQzdE12b1Q0NldpUnl5cGdGNHFDLW9TVkxuRkpwYUkyUTRXTHNZczlUdw?oc=5",
+          "outlet": "People Daily",
+          "title": "Kenya milk prices jump 22.9% as shortages push up household spending",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQks1WnlJUjV6emhackl4enFFREdnODQ3M3NEcmlxUmNiNThrN2s4YndENF9HekFBYURSYzl6Y0tDMDR2cmFYQ1JZMW9va2xneWRucEx6WnpwcXlmYnZ5clNrb3pWUEFuUmdUT2p6SWM4Zy1LcG1GbWlKbzNkRE00NEw3Zm14WEZDREVBVWNOYWVWdm5LYm5wbXZtZnJtWHFxWGNLWjRwcw?oc=5",
           "published": "2026-12-03"
         }
       ],
+      "version": 2,
       "status": "awaiting",
       "guard": {
         "errors": [
-          "weak: editor scored 4.6/10. This evergreen scam warning has low demand this week and lacks the specific data points required for a strong hustle post."
+          "weak: editor scored 4.2/10. Remove textbook framing like 'Have you noticed...' and ground the post in specific current market numbers and actual policy decisions."
         ],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
-          "caption has no send/share/save call: sends and saves drive reach",
-          "possible named person(s) beside an allegation: Nairobi Verify, Peter Ndegwa National, Tuko News. Civic posts target systems, not people."
+          "caption has no send/share/save call: sends and saves drive reach"
         ]
       },
       "critic": {
         "hook": 5,
         "send": 4,
         "clarity": 5,
-        "fresh": 3,
-        "voice": 5,
-        "craft": 5,
-        "picture": 4,
-        "hold": 5,
+        "fresh": 4,
+        "voice": 3,
+        "craft": 4,
+        "picture": 6,
+        "hold": 4,
         "demand": 3,
-        "action": 5,
-        "fair": 6,
-        "impact": 6,
-        "human": 4,
-        "avg": 4.6,
-        "note": "This evergreen scam warning has low demand this week and lacks the specific data points required for a strong hustle post."
+        "action": 3,
+        "fair": 7,
+        "impact": 4,
+        "human": 3,
+        "avg": 4.2,
+        "note": "Remove textbook framing like 'Have you noticed...' and ground the post in specific current market numbers and actual policy decisions."
       },
-      "drafted_at": "2026-12-03T16:50:05.790900+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d4-money-r2-photo.jpg",
-      "photo_credit": "Photo: Aart Rietveld / Wikimedia Commons, CC BY-SA 4.0",
-      "photo_kind": "symbolic",
-      "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:ASC_Leiden_-_Rietveld_Collection_-_East_Africa_1975_-_05_-_010_-_Kenyatta_International_Convention_Centre._Modern_round_tower_apartment_and_conical_building_-_Nairobi,_Kenya.jpg",
+      "drafted_at": "2026-12-03T18:19:00.408507+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d4-money-r3-photo.jpg",
+      "photo_credit": "Photo: DairyReporter.com",
+      "photo_kind": "posted",
+      "photo_outlet": "DairyReporter.com",
+      "photo_source": "https://www.dairyreporter.com/Article/2026/11/17/dairynz-owner-operator-farm-profits-jump-70-on-strong-milk-payouts-and-increased-production/",
       "shot_info": [
         {
-          "credit": "Photo: Aart Rietveld / Wikimedia Commons, CC BY-SA 4.0",
-          "title": ""
+          "credit": "Photo: DairyReporter.com",
+          "title": "DairyNZ: Farm profits jump 70% on strong milk payouts and increased production"
         }
       ],
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2423
+      "tg_msg": 2426
     },
     {
       "id": "2026-w49-d5-straight-r2",
@@ -6762,13 +6762,106 @@
       "fb_story_id": "1839233873962829",
       "yt_id": "3JbaTHYvAv8",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w49-hot-1203e",
+      "template": "sauti",
+      "lane": "everyone",
+      "demand": "6",
+      "kicker": "Senators",
+      "line": "The Senate suspended a *Sh2.45 billion* government plan for buying goods and services.",
+      "fact": "The Senate halted the plan over spending accountability concerns.",
+      "message": "The Senate stopped Sh2.45 billion in government spending over accountability concerns.",
+      "action": "Tell us below: would you trust your county with this money?",
+      "photo_query": "Senate of Kenya chamber Nairobi",
+      "source": "Kenyans.co.ke, 2026-12-03",
+      "who": "The Senate",
+      "where": "National",
+      "when": "3 December 2026",
+      "side": "both",
+      "tone": "criticism",
+      "impact": "Plans for buying goods and services worth billions are halted as oversight bodies demand accountability.",
+      "caption": "The Senate suspended a Sh2.45 billion government plan for buying goods and services over accountability. We pay for these plans. Tell us below: would you trust your county with this money?\n\n#KenyaOnRecord",
+      "beats": [
+        "The Senate halted *Sh2.45 billion* in spending.",
+        "Senators raised concerns over public funds.",
+        "Would you trust your county with this money?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-03T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Spotify names Chai ya Saa Kumi by Ywaya Tajiri as Kenya's most-streamed local song for 2026.",
+        "KDF announced new job openings with clear application requirements.",
+        "Traders lost stock and stalls in Gikomba market demolitions.",
+        "Gikomba traders lost stock in sudden demolitions and demand proper relocation plans."
+      ],
+      "quotes": [
+        {
+          "text": "We suspended national procurement of CAIP equipment over county objections. The Trade CS must explain the arrangement and whether county assemblies were consulted",
+          "speaker": "Thang’wa",
+          "context": "County Aggregation and Industrial Park (CAIP) at Riwa, Rachuonyo Constituency, Homa Bay County, under construction, November 17, 2025.",
+          "outlet": "Kenyans.co.ke",
+          "link": "https://www.kenyans.co.ke/news/129986-senate-halts-national-procurement-caip-equipment-after-county-objections"
+        }
+      ],
+      "status": "approved",
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Senate Suspends Ksh2.45 Billion Govt Procurement Plan",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNjNkc1hENEJfUElfNENSek1LN3ZYejZzQURycXd2YkdXU2RzWXRRd0pveGNCSjdKWjBaU3hCZ2lzdFNDYjdUZTdOT3YtVkstd09oejF0dExUNDh6ekhkVHJRSU8zcnlzcGQwcS1Va21TUnhCeHRXTHNHczBEQ3djTG1MR2E4WTJTZEw1NTRuX2I5dUJfU3pKYWlEd3FDdXBxSTNEaFZSbTFGSjJpbThN?oc=5",
+          "published": "2026-12-03"
+        }
+      ],
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 7,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 8,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 6,
+        "action": 6,
+        "fair": 7,
+        "impact": 7,
+        "human": 7,
+        "avg": 7.1,
+        "note": "Make the action question ask for a specific opinion on public procurement rather than a generic county trust question."
+      },
+      "drafted_at": "2026-12-03T18:16:54.618055+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1203e-photo.jpg",
+      "photo_credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:KES0050r.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2427,
+      "auto": true,
+      "decided_at": "2026-12-03T18:22:46.355546+03:00"
     }
   ],
   "scripts": {
-    "radio": "Welcome back to Kenya on Record. I am your host, and today we need to talk about protecting your hard-earned money as rent day approaches.\n\nSafaricom has officially issued a warning to all M-PESA users regarding a rising scam targeting tenants across the country. Fraudsters are getting clever. They are putting up fake payment notices in apartment blocks, sending misleading text messages, and altering PayBill account numbers to trick tenants into transferring rent directly to scammers.\n\nBy the time you realize your landlord hasn't received the funds, the money is gone, leaving you in a messy legal and financial situation for rent you honestly tried to pay.\n\nHere is how to protect yourself: First, never pay rent using a new PayBill number sent via SMS or posted on a noticeboard without calling your caretaker or landlord directly to confirm. Second, always pause at the M-PESA confirmation screen. Verify that the registered name matches the official company or property name you normally pay to. If the name looks odd or belongs to an unknown individual, stop the transaction immediately.\n\nNa kwa ufupi kwa Kiswahili: Safaricom inatutahadharisha dhidi ya matapeli wanaotumia namba bandia za PayBill kuibia wapangaji kodi ya nyumba. Kabla hujatuma pesa kwenye M-PESA, hakikisha jina linalotokea kwenye skrini ni la mwenye nyumba au wakala wako halisi. Usilipe kodi kwa namba mpya bila kuthibitisha kwa simu kwanza.\n\nStay sharp and keep following Kenya on Record for your weekly accountability update.",
-    "voice_note": "Habari zenu. Quick heads-up as we get into rent season. Safaricom has just issued an alert about fraudsters targeting rent payments via M-PESA. Here is how they operate: scammers are printing fake notices in estates or sending SMSes with modified PayBill details, pretending to be property managers. People are sending money straight to thieves thinking they're clearing rent. Before you enter your M-PESA PIN, stop and check the name that pops up on your screen. Does it match your landlord's official registered business name? If you're using a new PayBill, call your caretaker directly on a known number to verify first. Don't just trust a flyer or an unverified text message. Please share this with your estate WhatsApp groups so no one loses their hard-earned money this month.",
-    "sms": "USIIBIWE: Safaricom warns of fake rent PayBills. Before paying rent on M-PESA, verify the business name & account number with your landlord. Stay alert!",
-    "reels": "End of the month is here, and so are rent fraudsters. Safaricom has issued a warning asking Kenyans to double-check rent PayBill details before typing their M-PESA PIN. Scammers are now distributing fake PayBill numbers pretending to be real landlords or agents. Always verify the registered name on your screen and confirm directly with your caretaker. Don't lose your hard-earned money. Follow Kenya on Record."
+    "radio": "Sasa, wasikilizaji wetu wa Kenya on Record. Karibu kwenye kipindi chetu cha leo tukichambua mfuko wa Mkenya wa kawaida.\n\nWiki hii, mambo yamechemka dukani. Bei ya maziwa imepanda kwa asilimia ishirini na tisa nukta tisa—karibu robo nzima—kutokana na uhaba wa bidhaa hii muhimu. Kwa familia nyingi hapa nchini, maziwa sio anasa; ni chakula cha watoto, ni chai ya asubuhi, na ni msingi wa lishe ya kila siku.\n\nSasa swali ni hili: Hali hii inatufundisha nini kuhusu kupanga bajeti yetu ya nyumbani? Wakati bidhaa zinapanda bei hivi ghafla bila taarifa, tunalazimika kufanya maamuzi magumu. Je, unapunguza matumizi wapi ili kufidia hili pengo? Ni wakati wa kukaa chini na familia, kuangalia vipaumbele, na kuona ni wapi tunaweza kubana matumizi ili maisha yaendelee bila kukopa ovyo.\n\nKumbuka, uwajibikaji unaanza na wewe mwenyewe na jinsi unavyosimamia kile kidogo ulich nacho.\n\n***\n\n*Hali ya uchumi imebadilika wiki hii. Bei ya maziwa imepanda kwa asilimia 22.9 kutokana na uhaba, jambo linaloongeza mzigo kwa kaya nyingi za Wakenya. Ni muhimu kupitia upya bajeti yako ya nyumbani na kupunguza matumizi yasiyo ya lazima ili kukabiliana na hali hii ngumu.*",
+    "voice_note": "Wadau, habari za wiki hii kutoka Kenya on Record. Mambo yamebadilika dukani. Bei ya maziwa imeruka juu kwa asilimia ishirini na tisa nukta tisa! Hii inamaanisha bajeti ya nyumbani imebanwa zaidi. Wakati bei zinapanda hivi, ni muhimu tuangalie matumizi yetu kwa makini. Je, unafanyaje bajeti yako kubadilika na hali hii? Tumeandika dokezo hapa chini la kukusaidia kulinda mfuko wako. Panga vizuri, usikubali kushangazwa na hali ya soko.",
+    "sms": "Kenya on Record: Bei ya maziwa imepanda 22.9% wiki hii kutokana na uhaba. Punguza matumizi yasiyo ya lazima na upange upya bajeti ya nyumbani kulinda mfuko wako.",
+    "reels": "[Visual: Frustrated shopper at a Kenyan supermarket looking at milk prices, shaking their head]\n\nHost Voice-Over (Steady, serious, relatable):\n\n\"Kama ulienda duka wiki hii ukashangaa bei ya maziwa, haukuwa peke yako. Imepanda kwa asilimia ishirini na tisa nukta tisa. Hiyo ni zaidi ya robo bei ya ziada! Wakati gharama ya maisha inapanda hivi, mfuko wa Mkenya wa kawaida ndio unaoumia zaidi. Usiache hali hii ikushangaze—pitia bajeti yako leo, toa yasiyo ya lazima, na ulinde pesa zako. Kenya on Record: Fahamu haki yako, simamia pesa yako.\""
   },
   "spend_usd": 0.0
 }
