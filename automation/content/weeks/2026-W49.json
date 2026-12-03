@@ -6247,13 +6247,133 @@
       "reel": true,
       "tg_msg": 2380,
       "closed_why": "2026-w49-hot-1203m-r4 went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1203b0915",
+      "template": "sauti",
+      "lane": "everyone",
+      "message": "Bradley Barcola scored a 95th-minute winner as Liverpool beat Sunderland 2-1 at Anfield.",
+      "action": "Check the Premier League table today.",
+      "beats": [
+        "Bradley Barcola scored a *95th-minute* winner at Anfield.",
+        "Sunderland boss Le Bris called the late defeat harsh.",
+        "Who is winning the Premier League title this season?"
+      ],
+      "photo_query": "Anfield stadium Liverpool",
+      "kicker": "Football",
+      "line": "Bradley Barcola's *95th-minute* winner gave Liverpool a two-one victory against Sunderland.",
+      "fact": "Bradley Barcola scored his first Premier League goal in stoppage time at Anfield.",
+      "source": "Sky Sports, 2026-12-03",
+      "caption": "Bradley Barcola's late winner seals a dramatic victory for Liverpool against Sunderland. Who is winning the Premier League title this season?\n\n#EPL #KenyaOnRecord",
+      "who": "Premier League",
+      "where": "Liverpool",
+      "when": "03 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Football fans watch the title race tighten in the Premier League.",
+      "bg": "usiku",
+      "publish_at": "2026-12-03T09:35:00+03:00",
+      "hot": true,
+      "avoid": [
+        "Spotify names Chai ya Saa Kumi by Ywaya Tajiri as Kenya's most-streamed local song for 2026.",
+        "KDF announced new job openings with clear application requirements.",
+        "Traders lost stock and stalls in Gikomba market demolitions.",
+        "Gikomba traders lost stock in sudden demolitions and demand proper relocation plans."
+      ],
+      "breaking": {
+        "title": "Liverpool 2-1 Sunderland: Bradley Barcola's first Premier League goal is a dramatic 95th-minute winner at Anfield",
+        "outlets": [
+          "ESPN",
+          "Sky Sports",
+          "The Guardian"
+        ],
+        "world_sport": true
+      },
+      "quotes": [
+        {
+          "text": "Watch an angle, out of play",
+          "speaker": "Le Bris",
+          "context": "Dominik Szoboszlai appeared to run the ball out of play before Luke O’Nien’s challenge swept it inside to Muñoz. But the angles available to the video assistant referee did not conclusively prove that to be the case and, following a lengthy review, the goal was allowed to stand. “Watch an angle, out of play,” Le Bris s",
+          "outlet": "The Guardian",
+          "link": "https://www.theguardian.com/football/2026/dec/02/liverpool-sunderland-premier-league-match-report"
+        },
+        {
+          "text": "To concede at the end like that was harsh and painful",
+          "speaker": "Le Bris",
+          "context": "“To concede at the end like that was harsh and painful,” Le Bris said. “We don’t have the depth off the bench that they do but the lads gave everything.”",
+          "outlet": "The Guardian",
+          "link": "https://www.theguardian.com/football/2026/dec/02/liverpool-sunderland-premier-league-match-report"
+        }
+      ],
+      "status": "awaiting",
+      "source_links": [
+        {
+          "outlet": "ESPN",
+          "title": "VAR review: Why did Liverpool's goal vs. Sunderland stand?",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb2VzZEZ1SXFLS1ZVY0pvdHZjMGxpLXNPcG5nZDc5WGFjbXMxN0hfcncyb3JVUUhlYTdjWVp5OWZEUHpSUmdtbmN1RHNSZ051cVkzbEtoOUV2MDg5S0FFZE94RDYzY2N5MF91NjQtcENhVFpNVllTdFlON1p0dFFUVkJrdl9fMDRFWVBnWXlrcThrbFIxeENDazJJdFZvcXhNS3IxVXJHV190ekZzUDF3ZERLZFBHbEFjLWRDbw?oc=5",
+          "published": "2026-12-03"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Bradley Barcola’s first league goal lifts Liverpool to late win over Sunderland",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd2tHZTR4VDY5TWpKc0IxUU95Z2hhYThFdkxjaGdOYl84RFg4aHotZkFzamN4aVZCeEFaWFpWOFZ2c3EtNGZrdU5XMGJJcHpVZ1FPeVBoU2FOSE1HZXp0eW51S01RSWZKdnMtYkpuY3FGTkw0dmQzWFBPT254bEE0YUd1Y0tzUi0xX2xoamRDOVhvS1RwTVU0THVqYnpxZw?oc=5",
+          "published": "2026-12-03"
+        },
+        {
+          "outlet": "Sky Sports",
+          "title": "Liverpool 2-1 Sunderland: Bradley Barcola's first Premier League goal is a dramatic 95th-minute winner at Anfield",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZ2tJbTItd0xYcEVtTGRTZlZnN3VaTXYzNDQ5SUJwX013WHB4TDFRaWdhSThRczdQMTJSdmpvTlRpYkRGTDc1d1lVTHltRU5uUERqWFIzdUdaZlBzUVpvOEhxVmxoNEZnSWcyd29oUU8xWlpwV2NZMXRfX3U5dHEyclU4VGE1SzdZZVVnbGhsTlpTZFF0dlNfTWpsdTFGNC1xbk9SYlpEbDJSTXpGc3A3MjNiNnFJYjFyNXRoWGx2MHRqc1RfMkVySHRheWtmc0pUTnNGRmlXMjl6T21OaUprTFZfQUdIa1BkS292Zy1lZmJPUQ?oc=5",
+          "published": "2026-12-03"
+        }
+      ],
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.8/10. Match this post to a story from the WHAT KENYA IS ON list."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 3,
+        "action": 5,
+        "fair": 5,
+        "impact": 5,
+        "human": 5,
+        "avg": 4.8,
+        "note": "Match this post to a story from the WHAT KENYA IS ON list."
+      },
+      "drafted_at": "2026-12-03T09:17:35.383812+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1203b0915-photo.jpg",
+      "photo_credit": "Photo: Morgane Dambacher / Wikimedia Commons, CC BY 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Frank_Iero_at_Anfield_Stadium_in_Liverpool_England.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Morgane Dambacher / Wikimedia Commons, CC BY 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2384
     }
   ],
   "scripts": {
-    "radio": "Sasa, wasikilizaji wa Kenya on Record. Karibu kwa kipindi cha leo tukiangazia mambo yanayovuma mjini na vijijini. Leo tunazungumzia upande wa burudani na jinsi wasanii wetu wanavyofanya maajabu.\n\nWiki hii, msanii Ywaya Tajiri ametikisa nchi nzima baada ya wimbo wake kushika nambari moja kwenye mtiririko wa Spotify hapa Kenya. Hii sio tu ushindi kwake, lakini ni dhibitisho kwamba muziki wa nyumbani unazidi kushika kasi na kupata heshima kubwa.\n\nLakini wakati tunasherehekea mafanikio haya, swali kubwa linabaki kwa wale wanaosimamia tasnia hii: Je, wasanii wetu wanavuna matunda halisi ya jasho lao? Streaming ni nzuri, lakini uwazi katika malipo na mikataba bado ni kitendawili. Tunataka kuona pesa zikiingia mifukoni mwa waundaji, si kwa wapatanishi pekee.\n\nTunaendelea kufuatilia hili. Hii ni Kenya on Record, mahali ukweli unasimama imara.\n\n[Swahili Summary]\nMuhtasari: Msanii Ywaya Tajiri ametawala Spotify Kenya wiki hii kupitia wimbo wake ulioshika namba moja. Hata hivyo, Kenya on Record inaangazia umuhimu wa wasanii kulipwa haki zao ipasavyo kutokana na kazi zao.",
-    "voice_note": "Wadau, habari za wiki hii? Hapa Kenya on Record, tunaangazia muziki wetu. Wiki hii, Ywaya Tajiri amefanya makubwa baada ya wimbo wake kuongoza kwa kusikilizwa zaidi kwenye Spotify hapa Kenya. Hii inaonyesha nguvu ya mashabiki wetu kuunga mkono kazi za nyumbani. Lakini swali letu leo ni hili: Je, mafanikio haya ya kidijitali yanatafsiriwa kuwa pesa halisi kwa mfuko wa msanii, au ni sifa za hewani tu? Angalia mikataba yako, usikubali kuibiwa jasho lako. Endelea kusimama na ukweli.",
-    "sms": "Kenya on Record: Ywaya Tajiri kuongoza Spotify Kenya ni fahari kubwa! Hakikisha msanii analipwa haki yake ya kidijitali. Usiibiwe jasho lako. Simama na ukweli.",
-    "reels": "[Visual: Vibrant montage of Nairobi streets mixed with a phone screen showing Spotify charts topping with Ywaya Tajiri's song]\n\n[Audio - upbeat, serious tone]:\nWimbo wa Ywaya Tajiri umeshika nambari moja kwenye Spotify hapa Kenya wiki hii. Ushindi mkubwa kwa muziki wetu! \n\n[Beat drops, serious undertone]:\nLakini wacha tuulizane ukweli… nambari moja kwenye chati inaleta pesa ngapi mfukoni mwa msanii? \n\n[Call to action]:\nUsisherehekee mtiririko tu; dai haki yako. Fuatilia pesa zako. Hii ni Kenya on Record!"
+    "radio": "Habari za michezo na karibu kwenye Kenya on Record. Mimi ni mtangazaji wako, na leo tunaziangazia soka na jinsi pesa za umma zinavyopigwa kote nchini.\n\nHali ilikuwa ya kukata na shoka pale Anfield wikendi iliyopita. Liverpool walikuwa wanapambana na Sunderland kwenye mechi kali sana. Mashabiki walikuwa wameshikilia mioyo yao wakati saa ilikuwa inaenda 95th minute. Ndipo Bradley Barcola akatokea na kufunga bao la ushindi lililowatia wazimu mashabiki wa Reds, mechi ikiisha 2-1. Kazi safi kweli kweli.\n\nLakini tukitoka huko Uingereza na kurudi nyumbani Kenya, soka letu liko wapi? Viwanja vyetu vimejaa tope, vipaji vinapotea kwa sababu ya ufisadi na ukosefu wa usimamizi mzuri. Pesa zinazotengwa kwa ajili ya vijana wetu kufunza zinamezwa na wajanja wachache. Wakati Barcola analeta furaha Anfield, vijana wetu wanapambana na njaa na viwanja vibovu.\n\nNchi hii haiwezi kuendelea hivi. Lazima tuwawajibishe viongozi wetu na wale wote wanaosimamia michezo. Kila shilingi ya mwananchi lazima ihesabiwe.\n\n[Swahili Summary]\nLeo kwenye Kenya on Record: Bradley Barcola aliifungia Liverpool bao la ushindi dakika ya 95 dhidi ya Sunderland. Wakati soka la Uingereza linang'aa, hapa nyumbani tunalilia uwajibikaji kwenye michezo na kupiga vita ufisadi unaodhuru vijana wetu.",
+    "voice_note": "Sasa wakuu, mambo vipi? Hapa Kenya on Record tunaangazia wiki iliyopita. Pale Anfield, Bradley Barcola alifunga goli dakika ya tisini na tano, Liverpool ikachapa Sunderland mbili kwa moja. Kasi ya mechi ilikuwa ya kiwango cha juu sana!\n\nLakini hapa nyumbani, swali ni moja: pesa za michezo zinaenda wapi? Ufisadi unamaliza vipaji vya vijana wetu kwenye mashinani wakati viongozi wanakula ruzuku. Tunahitaji uwajibikaji kamili. Usiibiwe, fuatilia pesa za umma!",
+    "sms": "Usiibiwe: Pesa za umma ni jasho lako. Kila shilingi inayotengwa kwa ajili ya vijana na michezo lazima ionekane uwanjani, si mifukoni mwa mafisadi. Simama kidete!",
+    "reels": "Pale Anfield, Bradley Barcola alipiga goli la dakika ya tisini na tano kuipa Liverpool ushindi wa mbili kwa moja dhidi ya Sunderland. Mpira mtamu, sindio? Lakini hapa nyumbani Kenya, mchezo wetu ni tofauti kabisa. Ufisadi unaua vipaji vya vijana wetu, viwanja ni magofu, na pesa za maendeleo zinatafunwa na wajanja. Wakati wengine wanashangilia ushindi ughaibuni, sisi hapa tunapigia kelele uwajibikaji. Usiibiwe jasho lako. Simama na Kenya on Record."
   },
   "spend_usd": 0.0
 }
