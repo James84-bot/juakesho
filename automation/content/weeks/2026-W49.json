@@ -5795,13 +5795,302 @@
       "ig_id": "17881673862565939",
       "fb_id": null,
       "fb_story_id": "1648343186148568"
+    },
+    {
+      "id": "2026-w49-hot-1203m",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Music",
+      "line": "Spotify Wrapped 2026 names *Chai ya Saa Kumi* by Ywaya Tajiri as Kenya's most-streamed local song.",
+      "fact": "Ywaya Tajiri's hit track topped Kenyan streaming charts for 2026 according to Spotify data.",
+      "message": "Spotify names Chai ya Saa Kumi by Ywaya Tajiri as Kenya's most-streamed local song for 2026.",
+      "action": "Stream Kenyan music today and tag your favourite local artist",
+      "beats": [
+        "Spotify Named *Chai ya Saa Kumi* Kenya's top local stream.",
+        "Ywaya Tajiri's hit song dominated local playlists all year.",
+        "Kenyan music is finding a massive audience online.",
+        "Tell us below: which local song was on your replay list?"
+      ],
+      "photo_query": "Nairobi city skyline sunset",
+      "source": "Techweez, 2026-12-02",
+      "caption": "Spotify Wrapped 2026 is out. Ywaya Tajiri takes the top spot for local streaming with 'Chai ya Saa Kumi'. Stream Kenyan music and support our artists.\n\nTell us below: which local song was on your replay list?\n\n#SpotifyWrapped #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-03T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "quotes": [],
+      "side": "none",
+      "tone": "credit",
+      "impact": "Local artists gain wider digital reach and revenue opportunities as streaming grows.",
+      "who": "Spotify Kenya",
+      "where": "National",
+      "when": "02 Dec 2026",
+      "source_links": [
+        {
+          "outlet": "Techweez",
+          "title": "Spotify Wrapped 2026: Ywaya Tajiri’s ‘Chai ya Saa Kumi’ is Kenya’s Most-streamed Local Song in 2026",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONzFmcnVMaEVscXBNY3UtU21KTVBCNFRjXzA3YmlxSnhaU1FtWEtVV3lrblFJUHVKNkRxX1pkaVJtX2tGV1ZpS0lPdTVrVExKMHZ2THZFY1ZQVHRaWHpyYS1md2tTRy1NT0Z1a1lSU3lyREZ3NDNkLVZ4djhTNXRjLUp3?oc=5",
+          "published": "2026-12-02"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.9/10. Match the post to the breaking news list or a major cultural moment with a clear date and named venue."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 6,
+        "clarity": 5,
+        "fresh": 6,
+        "voice": 5,
+        "craft": 5,
+        "picture": 4,
+        "hold": 5,
+        "demand": 3,
+        "action": 3,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 4.9,
+        "note": "Match the post to the breaking news list or a major cultural moment with a clear date and named venue."
+      },
+      "drafted_at": "2026-12-03T08:32:50.784058+03:00",
+      "replaced_by": "2026-w49-hot-1203m-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1203m-photo.jpg",
+      "photo_credit": "Photo: Antony Trivet / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:IMAGES-1551_03.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Antony Trivet / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2374
+    },
+    {
+      "id": "2026-w49-hot-1203m-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Kenyans",
+      "line": "KDF has announced *more* jobs for Kenyans with listed requirements.",
+      "fact": "KDF has officially announced fresh recruitment opportunities for eligible citizens across the country.",
+      "source": "Kenyans.co.ke, 2026-12-03",
+      "photo_query": "military recruitment Kenya",
+      "message": "KDF announced new job openings with clear application requirements.",
+      "action": "Check the daily press for official KDF requirements and dates",
+      "beats": [
+        "KDF announced *new* job openings across Kenya on 3 December.",
+        "Applicants must meet all listed medical and academic requirements.",
+        "Applications are submitted through official recruitment channels.",
+        "Will you be trying your luck this season?"
+      ],
+      "caption": "KDF opens recruitment. Check the official requirements before applying. Share this with a job seeker, Kenyans.co.ke reports.\n\n#KDF #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-03T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Spotify names Chai ya Saa Kumi by Ywaya Tajiri as Kenya's most-streamed local song for 2026."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "Medical Laboratory Officers: Must hold a Bachelor of Science degree in Medical Laboratory Science from a recognised university",
+          "speaker": "KDF",
+          "context": "\"Medical Laboratory Officers: Must hold a Bachelor of Science degree in Medical Laboratory Science from a recognised university,\" KDF announced, urging Kenyans to apply.",
+          "outlet": "Kenyans.co.ke",
+          "link": "https://www.kenyans.co.ke/news/129971-kdf-opens-additional-vacancies-medical-and-therapy-professionals"
+        },
+        {
+          "text": "The in-person recruitment exercise will run from December 14 to 28, with candidates expected to present themselves at centres listed in the recruitment itinerary.",
+          "speaker": "KDF",
+          "context": "\"The in-person recruitment exercise will run from December 14 to 28, with candidates expected to present themselves at centres listed in the recruitment itinerary,\" KDF said.",
+          "outlet": "The Star, Kenya",
+          "link": "https://www.the-star.co.ke/news/2026-11-12-kdf-announces-nationwide-dec-recruitment-drive"
+        }
+      ],
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Job seekers get a chance to apply for official military vacancies across the country.",
+      "who": "Kenya Defence Forces",
+      "where": "National",
+      "when": "3 Dec 2026",
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "KDF Announces More Jobs for Kenyans, Lists Requirements",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQUc5MVQ3S1VWU0NLQ21uNXZHcF9WaXQyOS1teTRZSEdzVFlGZ1JpVGs2VEloa1B0T1I5YW9tQ2QzQUU0WEp2Z0hSSXBnS0k3MnJwWW1ZVGdHWllDbFNCOWtUWmZJbEVESHo2ZEU0YkVMTmVIbkp0aVFodEo5dHRqNXR2NGJhQURxYjBvSXk2T2Rqdk94ZkZCSk1FYnltU0g5aXJiWA?oc=5",
+          "published": "2026-12-03"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.5/10. Replace vague filler like 'more jobs' with exact vacancy numbers, salary scales, and application deadlines."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 4,
+        "voice": 4,
+        "craft": 4,
+        "picture": 5,
+        "hold": 5,
+        "demand": 3,
+        "action": 3,
+        "fair": 7,
+        "impact": 5,
+        "human": 3,
+        "avg": 4.5,
+        "note": "Replace vague filler like 'more jobs' with exact vacancy numbers, salary scales, and application deadlines."
+      },
+      "drafted_at": "2026-12-03T08:34:47.185245+03:00",
+      "replaced_by": "2026-w49-hot-1203m-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1203m-r2-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129971-kdf-opens-additional-vacancies-medical-and-therapy-professionals",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1203m-r2-photo-2.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "KDF Announces More Jobs for Kenyans, Lists Requirements"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "KDF Chief Issues Warning to Soldiers Over Shylocking"
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2375
+    },
+    {
+      "id": "2026-w49-hot-1203m-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Traders",
+      "line": "Police fired teargas at traders protesting demolitions at *Gikomba* market.",
+      "fact": "Gikomba market traders demonstrated after sudden demolitions destroyed their stalls and goods.",
+      "source": "Kenyans.co.ke, 2026-12-03",
+      "photo_query": "Gikomba market Nairobi",
+      "message": "Traders lost stock and stalls in Gikomba market demolitions.",
+      "action": "Demand clear relocation plans from Nairobi County before any market demolitions",
+      "beats": [
+        "Police fired teargas at *Gikomba* market traders during demolitions.",
+        "Kamukunji MP Yusuf Hassan criticised the police action against traders.",
+        "County officials gave no alternative trading spaces.",
+        "Where do these traders go next?"
+      ],
+      "caption": "Traders lost their stalls and goods at Gikomba after sudden demolitions. We pay our permits. One question: where do traders go next?\n\nWhere do these traders go next?\n\n#Gikomba #KenyaOnRecord",
+      "who": "Nairobi County Governor Johnson Sakaja",
+      "where": "Nairobi",
+      "when": "03 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Small-scale traders lose their livelihoods overnight without warning.",
+      "bg": "usiku",
+      "publish_at": "2026-12-03T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Spotify names Chai ya Saa Kumi by Ywaya Tajiri as Kenya's most-streamed local song for 2026.",
+        "KDF announced new job openings with clear application requirements."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Chaos as Police Fire Teargas at Traders Protesting Demolitions at Gikomba Market",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUDh2eXBpQ2lzVWZIaXM2bWg5Z3ZpY2czam1CVFItOWF5QlphMEpuOEdxLVBwQjZMU3BZVWxSTk9BT1RKYV9GcTBaUmx1Q3JOc3pJaFZPb1FlUDhsbEU5YWItb2w4TlEtMzZfdDVCQ3dmU0d3Y0dnbTRBeDRzQnU5X2xJZGV1eGl0N2NwVlJTX2ZicWkyR21vYjFYaU10M2MtSWl1cElNMXdVUy1MZzVj?oc=5",
+          "published": "2026-12-03"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.8/10. Pick an active story from the top 5 trending list and write it with sharp, current details."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 3,
+        "action": 5,
+        "fair": 5,
+        "impact": 5,
+        "human": 4,
+        "avg": 4.8,
+        "note": "Pick an active story from the top 5 trending list and write it with sharp, current details."
+      },
+      "drafted_at": "2026-12-03T08:36:38.905390+03:00",
+      "replaced_by": "2026-w49-hot-1203m-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1203m-r3-photo.jpg",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "file",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/128756-sakaja-makes-cabinet-reshuffle-replaces-mosiria",
+      "shot_info": [
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Sakaja Fires Mosiria in Latest Cabinet Reshuffle"
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2376
+    },
+    {
+      "id": "2026-w49-hot-1203m-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "bg": "usiku",
+      "publish_at": "2026-12-03T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "version": 3,
+      "status": "planned",
+      "avoid": [
+        "Spotify names Chai ya Saa Kumi by Ywaya Tajiri as Kenya's most-streamed local song for 2026.",
+        "KDF announced new job openings with clear application requirements.",
+        "Traders lost stock and stalls in Gikomba market demolitions."
+      ],
+      "fix": "failed a guard rule"
     }
   ],
   "scripts": {
-    "radio": "Habari za jioni, msikilizaji wa Kenya on Record. Mimi ni wako, na leo tunatazama habari kubwa kutoka kaunti ya Turkana. Rasmi, uzalishaji wa mafuta ya kibiashara umeanza, na tunazungumzia mapipa elfu ishirini (20,000) kwa siku.\n\nHii ni hatua kubwa sana kwa nchi yetu. Kwa miaka mingi, tumekuwa tukisikia tu kuhusu ahadi za ‘black gold’, lakini leo hii ni ukweli. Swali kuu ambalo kila Mkenya anapaswa kujiuliza mezani leo ni hili: Je, pesa hizi zitaenda wapi? Tunataka kuona uwazi. Sheria ya ugavi wa mapato inasema jamii ya Turkana, serikali ya kaunti, na serikali ya kitaifa zote zina fungu lao.\n\nLakini kama wakaazi na kama watazamaji wa uwajibikaji, jukumu letu ni kuhakikisha kuwa hili sio chanzo kipya cha ufisadi. Tunataka kuona barabara zikijengwa, hospitali zikiwa na dawa, na vijana wetu wakipata ajira za maana, si tu kazi za jasho. Mali hii ni ya Wakenya wote, hasa wale wa Turkana waliovumilia ukame na ugumu kwa miongo mingi. Fuatilia pesa hizi. Usikubali kuachwa nje ya mzunguko wa maendeleo.\n\n[Kiswahili Summary]\nLeo kwenye Kenya on Record, tunasherehekea kuanza kwa uzalishaji wa mafuta Turkana kwa mapipa 20,000 kwa siku. Tunatoa wito kwa wananchi kufuatilia matumizi ya mapato haya ili kuleta maendeleo ya kweli badala ya ufisadi.",
-    "voice_note": "Wadau, habari za wiki hii. Habari kubwa mjini ni kwamba Turkana sasa inazalisha mafuta rasmi—mapipa 20,000 kila siku! Sasa, hii ni pesa nyingi sana inayotarajiwa kuingia kwenye mfuko wa taifa na kaunti. Lakini kazi yetu kama wananchi ni kulinda rasilimali hii. Isije ikawa ni hadithi za 'looting' kama kawaida. Fuatilia tenda, uliza maswali kwenye mikutano ya kaunti, na uhakikishe jamii ya Turkana na Kenya nzima inafaidika kikamilifu. Twende kazi, tushtue serikali!",
-    "sms": "Turkana imeanza kuchimba mafuta mapipa 20,000 kwa siku! Fuatilia mapato haya yaonekane kwa barabara, shule na ajira, sio mifukoni. #Usiibiwe #KenyaOnRecord",
-    "reels": "Turkana imefungua ukurasa mpya! Uzalishaji wa mafuta umeanza rasmi kwa mapipa elfu ishirini kila siku. Lakini swali ni moja tu: Je, mamilioni haya yataleta maendeleo kwa mwananchi wa kawaida, au yataishia kwa matumbo ya wajanja? Rasilimali hii ni yetu sote. Simama kidete, uliza maswali, na uhakikishe hakuna anayemeza jasho lako. Fuatilia Kenya on Record kwa ukweli wote."
+    "radio": "Habari zenu wakenya, and welcome to Kenya on Record. I'm your host, and today we must talk about the pain in Gikomba. Hii wiki, hundreds of traders arrived at Gikomba market only to find their stalls and lifetime investments reduced to rubble. Sio mara ya kwanzakusikia hii habari. Traders lost goods worth millions, and once again, families are left wondering where their next meal will come from. Sasa swali ni, why does this keep happening? Where is the plan for these small business owners? Nairobi County needs to do better. Demolitions without proper communication, compensation, or designated relocation sites are just cruelty to hardworking Kenyans trying to make an honest shilling. Serikali lazima iwajibike. We cannot continue destroying livelihoods without accountability.\n\n*Kwa ufupi:* Katika wiki hii, wafanyabiashara wa Gikomba walipoteza mali yao baada ya vibanda kubomolewa bila taarifa ya kutosha. Serikali ya kaunti inafaa kuwajibika na kutafuta suluhu ya kudumu badala ya kuumiza wanyonge kila mara.",
+    "voice_note": "Wadau, mnasikia hii ya Gikomba? Watu wetu wamepoteza kila kitu wiki hii. Stalls zimebomolewa, stock ya mamilioni ya pesa imepotea ndani ya seconds tu. Na ni story ile ile kila mwaka—hakuna notice ya maana, hakuna alternative, ni tu majonzi kwa ground. Serikali ya kaunti inafaa kuelewa kwamba hawa watu wanalipa ushuru na wanatafuta riziki halali. Hii tabia ya kuvunja biashara za wanyonge bila mpango maalum lazima ikome. Tuongee ukweli, who is really protecting the trader in Nairobi? Share hii ujumbe ili viongozi wasikie sauti zetu.",
+    "sms": "Gikomba traders lost millions in sudden demolitions. County gov must stop arbitrary evictions and protect small businesses. Usiibiwe na ukimya wa viongozi!",
+    "reels": "Imagine waking up to find your entire life's work reduced to rubble. Hii ndiyo hali ya kuhuzunisha waliyokumbana nayo wafanyabiashara wa Gikomba wiki hii. Stalls zimebomolewa, stock ya mamilioni imepotea, na hakuna mwelekeo. When will the county government stop treating hardworking Kenyans like enemies of development? Sio sawa kuacha familia bila riziki bila hata mpango wa kuwahamisha. Share this video, let’s demand accountability for Gikomba traders. Haki yao lazima ilindwe!"
   },
   "spend_usd": 0.0
 }
