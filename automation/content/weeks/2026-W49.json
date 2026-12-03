@@ -6490,7 +6490,7 @@
         "note": "Remove textbook framing, invented hashtags, and vague demands to write in a direct Kenyan news voice."
       },
       "drafted_at": "2026-12-03T14:21:39.963715+03:00",
-      "replaced_by": "2026-w49-hot-1203a-r2",
+      "replaced_by": "2026-w49-hot-1203a-r5",
       "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1203a-photo.jpg",
       "photo_credit": "Photo: KBC",
       "photo_kind": "posted",
@@ -6504,10 +6504,12 @@
       ],
       "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2408
+      "tg_msg": 2408,
+      "photo_checked": "2026-12-03T15:22:36.703424+03:00",
+      "photo_fit": "2026-12-03T15:22:36.703444+03:00"
     },
     {
-      "id": "2026-w49-hot-1203a-r2",
+      "id": "2026-w49-hot-1203a-r5",
       "template": "sauti",
       "lane": "everyone",
       "message": "Harambee Stars players broke their silence over the sudden exit of head coach Benni McCarthy.",
@@ -6594,20 +6596,24 @@
       },
       "drafted_at": "2026-12-03T14:24:33.863801+03:00",
       "replaced_by": "2026-w49-hot-1203a-r3",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1203a-r2-photo.jpg",
-      "photo_credit": "Photo: KBC",
+      "photo_source": "https://www.mozzartsport.co.ke/football/news/exclusive-fkf-moves-to-sack-benni-mccarthy-ahead-of-2027-afcon/71016",
+      "reel": true,
+      "rephoto_reason": "a picture that does not fit (The person pictured is not Benni McCarthy.)",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1203a-r5-photo.jpg",
+      "photo_credit": "Photo: Mozzart Sport Kenya",
       "photo_kind": "posted",
-      "photo_outlet": "KBC",
-      "photo_source": "https://www.kbc.co.ke/fkf-in-search-of-new-harambee-stars-coach-after-axing-mccarthy/",
+      "photo_outlet": "Mozzart Sport Kenya",
       "shot_info": [
         {
-          "credit": "Photo: KBC",
-          "title": "FKF in search of  new Harambee Stars coach after axing McCarthy"
+          "credit": "Photo: Mozzart Sport Kenya",
+          "title": "EXCLUSIVE: FKF moves to sack Benni McCarthy Ahead of 2027 AFCON"
         }
       ],
-      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "reel": true,
-      "tg_msg": 2409
+      "ink": {
+        "2": "#FFFFFF"
+      },
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "tg_msg": 2416
     },
     {
       "id": "2026-w49-hot-1203a-r3",
@@ -6746,7 +6752,9 @@
       "reel": true,
       "tg_msg": 2412,
       "auto": true,
-      "decided_at": "2026-12-03T14:53:32.608764+03:00"
+      "decided_at": "2026-12-03T14:53:32.608764+03:00",
+      "photo_checked": "2026-12-03T15:22:53.708427+03:00",
+      "photo_fit": "2026-12-03T15:22:53.708440+03:00"
     }
   ],
   "scripts": {
