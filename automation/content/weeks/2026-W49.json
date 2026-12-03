@@ -6457,7 +6457,7 @@
         "Traders lost stock and stalls in Gikomba market demolitions.",
         "Gikomba traders lost stock in sudden demolitions and demand proper relocation plans."
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 4.9/10. Remove textbook framing, invented hashtags, and vague demands to write in a direct Kenyan news voice."
@@ -6506,7 +6506,8 @@
       "reel": true,
       "tg_msg": 2408,
       "photo_checked": "2026-12-03T15:22:36.703424+03:00",
-      "photo_fit": "2026-12-03T15:22:36.703444+03:00"
+      "photo_fit": "2026-12-03T15:22:36.703444+03:00",
+      "closed_why": "2026-w49-hot-1203a-r4 went out for this slot"
     },
     {
       "id": "2026-w49-hot-1203a-r5",
@@ -6568,7 +6569,7 @@
           "published": "2026-12-03"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 6.1/10. Replace the generic web-read action and textbook phrasing with a concrete fan question and a natural Kenyan voice."
@@ -6613,7 +6614,8 @@
         "2": "#FFFFFF"
       },
       "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "tg_msg": 2416
+      "tg_msg": 2416,
+      "closed_why": "2026-w49-hot-1203a-r4 went out for this slot"
     },
     {
       "id": "2026-w49-hot-1203a-r3",
@@ -6806,7 +6808,7 @@
           "link": "https://www.kenyans.co.ke/news/129986-senate-halts-national-procurement-caip-equipment-after-county-objections"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "source_links": [
         {
           "outlet": "Kenyans.co.ke",
@@ -6854,7 +6856,14 @@
       "reel": true,
       "tg_msg": 2427,
       "auto": true,
-      "decided_at": "2026-12-03T18:22:46.355546+03:00"
+      "decided_at": "2026-12-03T18:22:46.355546+03:00",
+      "published_at": "2026-12-03T19:38:13.041849+03:00",
+      "ig_id": "17904586176387883",
+      "fb_id": "985683057633666",
+      "story_id": "18083197715565192",
+      "fb_story_id": "2958184711235582",
+      "yt_id": "J4p7-uwhV3k",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
