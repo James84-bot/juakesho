@@ -250,7 +250,7 @@
         }
       ],
       "version": 2,
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 4.2/10. Remove textbook framing like 'Have you noticed...' and ground the post in specific current market numbers and actual policy decisions."
@@ -291,7 +291,8 @@
       ],
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2426
+      "tg_msg": 2426,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w49-d5-straight-r2",
