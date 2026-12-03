@@ -2704,7 +2704,7 @@
           "published": "2026-12-02"
         }
       ],
-      "status": "approved",
+      "status": "missed",
       "guard": {
         "errors": [],
         "warnings": []
@@ -4324,7 +4324,7 @@
           "published": "2026-12-02"
         }
       ],
-      "status": "approved",
+      "status": "missed",
       "guard": {
         "errors": [],
         "warnings": [
@@ -6412,7 +6412,9 @@
       "reel": true,
       "tg_msg": 2398,
       "auto": true,
-      "decided_at": "2026-12-03T11:55:14.323783+03:00"
+      "decided_at": "2026-12-03T11:55:14.323783+03:00",
+      "photo_checked": "2026-12-03T12:01:27.646565+03:00",
+      "photo_fit": "2026-12-03T12:01:27.646576+03:00"
     }
   ],
   "scripts": {
