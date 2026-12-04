@@ -190,15 +190,15 @@
       "bg": "usiku",
       "lane": "hustle",
       "publish_at": "2026-12-02T18:00:00+03:00",
+      "version": 2,
       "status": "needs_human",
-      "version": 1,
       "guard": {
         "errors": [
           "The Promise Tracker names a real promise and says it was not kept: the promise and its source must be researched by a person, never invented by the writer to fit a headline"
         ],
         "warnings": []
       },
-      "drafted_at": "2026-12-03T11:36:22.015033+03:00"
+      "drafted_at": "2026-12-04T05:33:11.104543+03:00"
     },
     {
       "id": "2026-w49-d4-money-r3",
@@ -384,92 +384,89 @@
       "tg_msg": 2392
     },
     {
-      "id": "2026-w49-d6-kenya",
+      "id": "2026-w49-d6-kenya-r2",
       "template": "kenya",
       "lane": "hustle",
       "series": "Built in Kenya",
-      "message": "Consolidated Bank announced new jobs for Kenyans with an application deadline of December 14.",
-      "action": "Check the job requirements on the bank's portal before December 14",
+      "place": "Loiyangalani, Marsabit",
+      "line": "Lake Turkana Wind Power generates *310 megawatts* of clean energy.",
+      "fact": "Its 365 turbines in Loiyangalani, Marsabit County, can produce 310 megawatts.",
+      "source": "https://www.cnbc.com/2019/07/22/the-biggest-wind-farm-in-africa-is-officially-up-and-running.html",
+      "photo_query": "Lake Turkana Wind Power turbines Loiyangalani Marsabit Kenya",
+      "message": "Lake Turkana Wind Power uses 365 turbines in Marsabit to generate 310 megawatts of clean energy.",
+      "action": "Share this to celebrate clean energy built right here in Kenya.",
       "beats": [
-        "Consolidated Bank opened *new* jobs for Kenyans this week.",
-        "Applications close on December 14.",
-        "Have you prepared your CV for the *deadline*?"
+        "Lake Turkana Wind Power generates *310 megawatts* of clean energy.",
+        "It uses 365 wind turbines in Loiyangalani, Marsabit County.",
+        "This project feeds electricity straight into our national grid.",
+        "Tag them: who would you take to see Marsabit?"
       ],
-      "photo_query": "Madaraka Express SGR train Mombasa Nairobi Kenya",
-      "place": "Mombasa to Nairobi",
-      "line": "Consolidated Bank announced new jobs for Kenyans, setting a December 14 application deadline.",
-      "fact": "The standard gauge railway runs 472 kilometres from Mombasa to Nairobi; the Madaraka Express began on 31 May 2017.",
-      "source": "https://www.citizen.digital/news/uhuru-launches-madaraka-express-sgr-amid-death-warning-to-vandals-167127",
-      "caption": "Consolidated Bank announced new jobs for Kenyans, setting a December 14 application deadline. Check the job requirements on the bank's portal before December 14.\n\n#BuiltInKenya #KenyaOnRecord",
+      "caption": "Built in Kenya: Lake Turkana Wind Power in Loiyangalani, Marsabit County. Its 365 wind turbines produce 310 megawatts of clean energy for the national grid.\n\nTag who you would take on a road trip to Marsabit.\n\n#BuiltInKenya #KenyaOnRecord",
       "bg": "usiku",
       "publish_at": "2026-12-05T11:15:00+03:00",
-      "side": "government",
+      "side": "none",
       "tone": "credit",
+      "version": 1,
       "material": {
         "kind": "bank",
-        "key": "bank:sgr",
-        "id": "sgr",
+        "key": "bank:turkana-wind",
+        "id": "turkana-wind",
         "series": "Built in Kenya",
-        "place": "Mombasa to Nairobi",
-        "name": "Madaraka Express (SGR)",
-        "fact": "The standard gauge railway runs 472 kilometres from Mombasa to Nairobi; the Madaraka Express began on 31 May 2017.",
-        "source": "https://www.citizen.digital/news/uhuru-launches-madaraka-express-sgr-amid-death-warning-to-vandals-167127",
-        "outlet": "Citizen Digital",
-        "photo_query": "Madaraka Express SGR train Mombasa Nairobi Kenya"
+        "place": "Loiyangalani, Marsabit",
+        "name": "Lake Turkana Wind Power",
+        "fact": "Its 365 turbines in Loiyangalani, Marsabit County, can produce 310 megawatts.",
+        "source": "https://www.cnbc.com/2019/07/22/the-biggest-wind-farm-in-africa-is-officially-up-and-running.html",
+        "outlet": "CNBC",
+        "photo_query": "Lake Turkana Wind Power turbines Loiyangalani Marsabit Kenya"
       },
       "source_links": [
         {
-          "outlet": "Citizen Digital",
-          "title": "Madaraka Express (SGR): The standard gauge railway runs 472 kilometres from Mombasa to Nairobi; the Madaraka Express began on 31 May 2017.",
-          "link": "https://www.citizen.digital/news/uhuru-launches-madaraka-express-sgr-amid-death-warning-to-vandals-167127",
+          "outlet": "CNBC",
+          "title": "Lake Turkana Wind Power: Its 365 turbines in Loiyangalani, Marsabit County, can produce 310 megawatts.",
+          "link": "https://www.cnbc.com/2019/07/22/the-biggest-wind-farm-in-africa-is-officially-up-and-running.html",
           "published": ""
         }
       ],
       "status": "awaiting",
       "guard": {
-        "errors": [
-          "source names 'https://www.citizen.digital/news/uhuru-launches-madaraka-exp' but no collected report or record backs it: cite its headline id (n3) or its exact web address, or leave it out",
-          "'14' is not in this post's material (The standard gauge railway runs 472 kilometres from Mombasa to Nairobi; the Madaraka Expre): use only the numbers it gives",
-          "the linked report is not about this story (Madaraka Express (SGR): The standard gauge railway runs 472 kilometres from Momb): use the headline id of the report this post is really based on",
-          "weak: editor scored 2.8/10. Match the photo query and facts to the actual story instead of mixing SGR facts with bank jobs."
-        ],
-        "warnings": [
-          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
-          "caption has no send/share/save call: sends and saves drive reach"
-        ]
+        "errors": [],
+        "warnings": []
       },
       "critic": {
-        "hook": 3,
-        "send": 3,
-        "clarity": 3,
-        "fresh": 2,
-        "voice": 3,
-        "craft": 3,
-        "picture": 2,
-        "hold": 3,
-        "demand": 2,
-        "action": 2,
-        "fair": 6,
-        "impact": 3,
-        "human": 2,
-        "avg": 2.8,
-        "note": "Match the photo query and facts to the actual story instead of mixing SGR facts with bank jobs."
+        "hook": 7,
+        "send": 8,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 8,
+        "craft": 8,
+        "picture": 8,
+        "hold": 8,
+        "demand": 8,
+        "action": 7,
+        "fair": 8,
+        "impact": 7,
+        "human": 8,
+        "avg": 7.7,
+        "note": "Strong evergreen showcase post with solid local detail, though evergreen items are judged on general daily appeal rather than breaking news demand."
       },
-      "drafted_at": "2026-11-30T08:36:26.347281+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d6-kenya-photo.jpg",
-      "photo_credit": "Photo: Erasmus Kamugisha / Wikimedia Commons, CC BY-SA 4.0",
+      "drafted_at": "2026-12-04T05:33:11.104483+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d6-kenya-r2-photo.jpg",
+      "photo_credit": "Photo: george garang / Wikimedia Commons, CC BY-SA 2.0",
       "photo_kind": "place",
       "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:New_SGR_train_Nairobi.jpg",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Lake_turkana_wind_power_project.jpg",
       "shot_info": [
         {
-          "credit": "Photo: Erasmus Kamugisha / Wikimedia Commons, CC BY-SA 4.0",
+          "credit": "Photo: george garang / Wikimedia Commons, CC BY-SA 2.0",
           "title": ""
         }
       ],
-      "track_credit": "Music: \"Aerosol of my Love\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "video_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/videos/2026-w49-d6-kenya-r2-video.mp4",
+      "video_credit": "Footage: Matthias_Groeneveld / Pixabay",
+      "video_source": "https://pixabay.com/videos/id-282086/",
+      "track_credit": "Music: \"Adventures in Adventureland\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2171
+      "tg_msg": 2446
     },
     {
       "id": "2026-w49-d7-glasspoll",
@@ -5466,7 +5463,7 @@
           "published": "2026-12-02"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 4.4/10. Remove textbook framing, invented hashtags, and generic action calls to write like an informed Kenyan desk.",
@@ -5514,7 +5511,8 @@
         }
       ],
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "tg_msg": 2349
+      "tg_msg": 2349,
+      "closed_why": "37 h past its slot: the story is old"
     },
     {
       "id": "2026-w49-hot-1202e",
@@ -6959,10 +6957,10 @@
     }
   ],
   "scripts": {
-    "radio": "Sasa, wasikilizaji wetu wa Kenya on Record. Karibu kwenye kipindi chetu cha leo tukichambua mfuko wa Mkenya wa kawaida.\n\nWiki hii, mambo yamechemka dukani. Bei ya maziwa imepanda kwa asilimia ishirini na tisa nukta tisa—karibu robo nzima—kutokana na uhaba wa bidhaa hii muhimu. Kwa familia nyingi hapa nchini, maziwa sio anasa; ni chakula cha watoto, ni chai ya asubuhi, na ni msingi wa lishe ya kila siku.\n\nSasa swali ni hili: Hali hii inatufundisha nini kuhusu kupanga bajeti yetu ya nyumbani? Wakati bidhaa zinapanda bei hivi ghafla bila taarifa, tunalazimika kufanya maamuzi magumu. Je, unapunguza matumizi wapi ili kufidia hili pengo? Ni wakati wa kukaa chini na familia, kuangalia vipaumbele, na kuona ni wapi tunaweza kubana matumizi ili maisha yaendelee bila kukopa ovyo.\n\nKumbuka, uwajibikaji unaanza na wewe mwenyewe na jinsi unavyosimamia kile kidogo ulich nacho.\n\n***\n\n*Hali ya uchumi imebadilika wiki hii. Bei ya maziwa imepanda kwa asilimia 22.9 kutokana na uhaba, jambo linaloongeza mzigo kwa kaya nyingi za Wakenya. Ni muhimu kupitia upya bajeti yako ya nyumbani na kupunguza matumizi yasiyo ya lazima ili kukabiliana na hali hii ngumu.*",
-    "voice_note": "Wadau, habari za wiki hii kutoka Kenya on Record. Mambo yamebadilika dukani. Bei ya maziwa imeruka juu kwa asilimia ishirini na tisa nukta tisa! Hii inamaanisha bajeti ya nyumbani imebanwa zaidi. Wakati bei zinapanda hivi, ni muhimu tuangalie matumizi yetu kwa makini. Je, unafanyaje bajeti yako kubadilika na hali hii? Tumeandika dokezo hapa chini la kukusaidia kulinda mfuko wako. Panga vizuri, usikubali kushangazwa na hali ya soko.",
-    "sms": "Kenya on Record: Bei ya maziwa imepanda 22.9% wiki hii kutokana na uhaba. Punguza matumizi yasiyo ya lazima na upange upya bajeti ya nyumbani kulinda mfuko wako.",
-    "reels": "[Visual: Frustrated shopper at a Kenyan supermarket looking at milk prices, shaking their head]\n\nHost Voice-Over (Steady, serious, relatable):\n\n\"Kama ulienda duka wiki hii ukashangaa bei ya maziwa, haukuwa peke yako. Imepanda kwa asilimia ishirini na tisa nukta tisa. Hiyo ni zaidi ya robo bei ya ziada! Wakati gharama ya maisha inapanda hivi, mfuko wa Mkenya wa kawaida ndio unaoumia zaidi. Usiache hali hii ikushangaze—pitia bajeti yako leo, toa yasiyo ya lazima, na ulinde pesa zako. Kenya on Record: Fahamu haki yako, simamia pesa yako.\""
+    "radio": "Good day, listeners. Welcome to Kenya on Record, your trusted voice for facts and public accountability. Today, we turn our eyes to Marsabit County, where the strong winds of Loiyangalani are doing heavy lifting for our national grid.\n\nThe Lake Turkana Wind Power project stands as Africa’s largest wind farm, featuring three hundred and sixty-five massive wind turbines. Working together, these turbines generate three hundred and ten megawatts of clean, renewable energy for Kenya. That accounts for roughly fifteen percent of our country's total installed power capacity, helping diversify our energy mix away from expensive thermal power.\n\nIt is a remarkable technical achievement. But real accountability means asking the next logical question: how does this cheap, green generation translate to your monthly electricity bill? As Kenya expands its clean energy footprint, citizens must remain vigilant about power purchasing agreements, fair billing, and ensuring host communities in Marsabit directly benefit from the resources on their land.\n\nKwa ufupi: Mradi wa upepo wa Lake Turkana kule Marsabit unatumia mashine mia tatu sitini na tano kuzalisha megawati mia tatu na kumi za umeme safi. Hii ni karibu asilimia kumi na tano ya umeme wote wa Kenya. Ni wajibu wetu kuhoji jinsi umeme huu unavyosaidia kupunguza gharama ya stima kwa mwananchi wa kawaida.",
+    "voice_note": "Habari yako! Hapa ni Kenya on Record na kurecord ya wiki. Did you know that up in Marsabit, we have three hundred and sixty-five wind turbines spinning at Lake Turkana Wind Power? That single project generates three hundred and ten megawatts of clean energy for Kenya. That is about fifteen percent of our national power grid powered by wind from Northern Kenya. It’s impressive infrastructure, but here is the key point: as our country pushes for green energy, we must ensure those cost savings reflect on our monthly power bills, and that host communities see real local development. Clean energy must mean fair costs for mwananchi. Share this with your group!",
+    "sms": "Usiibiwe: Marsabit's 365 wind turbines generate 310MW of clean energy. Know your rights—demand transparent power billing and fair national energy tariffs.",
+    "reels": "Did you know Marsabit hosts Africa’s largest wind farm? Three hundred and sixty-five turbines at Lake Turkana Wind Power generate three hundred and ten megawatts of clean energy for Kenya. That’s fifteen percent of our national grid, powered purely by wind. Clean energy is great, but keeping electricity tariffs fair and transparent remains our duty as citizens. Kenya on Record: keeping the facts straight."
   },
   "spend_usd": 0.0
 }
