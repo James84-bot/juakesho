@@ -295,94 +295,101 @@
       "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
-      "id": "2026-w49-d5-straight-r2",
+      "id": "2026-w49-d5-straight-r3",
       "template": "straight",
       "lane": "campus",
       "series": "Myth or Fact",
-      "claim": "This 10 November 2026 cover of the Daily Nation newspaper is real.",
-      "who": "a viral WhatsApp message",
-      "truth": "The Daily Nation cover circulating online was doctored by scammers.",
-      "pride": "Check the Daily Nation website.",
-      "claim_source": "PesaCheck report, 3 December 2026",
-      "source": "PesaCheck, 2026-12-03",
-      "proof": [
-        "PesaCheck confirmed the front page was altered digitally.",
-        "The official Daily Nation issue of that date carried different stories."
-      ],
+      "claim": "The Star newspaper published an article accusing former deputy president Rigathi Gachagua of bringing chaos.",
+      "who": "Viral social media posts, December 2026",
+      "truth": "The Star never published any article accusing Gachagua of chaos.",
+      "pride": "Check official news sites before sharing graphics.",
+      "claim_source": "Fabricated newspaper screenshots shared across social media and messaging apps in December 2026",
+      "source": "Africa Check, 2026-12-04",
       "verdict": "false",
-      "message": "Doctored newspaper covers on WhatsApp are fake news designed to mislead Kenyans.",
-      "action": "Check the official newspaper website before you forward any screenshot.",
-      "photo_query": "Nairobi newspaper vendor Kenya",
-      "beats": [
-        "A *fake* Daily Nation front page circulated on WhatsApp.",
-        "PesaCheck confirmed the viral image was completely altered.",
-        "Scammers use edited covers to spread false stories.",
-        "Tell us below: how often do you spot fake news?"
+      "proof": [
+        "Africa Check confirmed the viral digital graphic is completely fabricated.",
+        "The Star disowned the viral clipping and confirmed no such report exists."
       ],
-      "caption": "That viral newspaper front page on your WhatsApp group is a total fabrication. PesaCheck verified it was altered. Verify before you share.\n\nWhat makes people believe fake news so fast? Drop your thoughts below.\n\n#MythOrFact #KenyaOnRecord",
-      "bg": "usiku",
-      "publish_at": "2026-12-04T17:00:00+03:00",
-      "angle": "myth",
+      "message": "A viral graphic claiming The Star accused Rigathi Gachagua of chaos is entirely fake.",
+      "action": "Check media websites directly before forwarding viral screenshots of headlines.",
+      "photo_query": "newspaper stand Nairobi Kenya",
+      "where": "National",
+      "when": "4 Dec 2026",
       "side": "none",
       "tone": "explainer",
-      "impact": "Protects citizens from acting on false news shared in online groups.",
-      "where": "National",
-      "when": "3 December 2026",
-      "version": 1,
+      "impact": "Fake front pages trick readers into believing false political reports.",
+      "beats": [
+        "A viral headline attributed to The Star is *completely fake*.",
+        "Africa Check confirmed the paper *never ran* that article.",
+        "The Star disowned the image and urged readers to verify news.",
+        "Have you seen fake newspaper covers shared in your campus groups?"
+      ],
+      "caption": "A viral graphic claiming The Star accused former deputy president Rigathi Gachagua of 'bringing chaos' is completely fabricated. Africa Check confirmed the newspaper never published that story. Always verify the source before forwarding screenshots.\n\nHave you seen fake newspaper covers in your group chats?\n\n#MythOrFact #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-04T17:28:00+03:00",
+      "angle": "myth",
+      "version": 2,
+      "fix": "the editor's score is missing or under the bar",
       "material": {
         "kind": "myth",
-        "key": "news:https://news.google.com/rss/articles/CBMiogFBVV95cUxOX0IwOXpOMjdsT3ZSZzJkN2VCVW5sMm1TbGtJVENzVmRUN25GRkJWbDJTbjBUUG9BUzdJRk5zV29TdVVNZEVkRlV6RWZDOS1lbTZIMW9pU2FwYV9VR2NjTzI3Y25qbkJGQXNrTTh5dDAyaXZHZjV4X3lWUkJUV2pMX3RacGk4MGs1TVpHUnZuaWw4b194bDF5dWtuSXZTSXhELUE?oc=5",
-        "title": "ALTERED: This 10 November 2026 cover of the Daily Nation newspaper is doctored",
-        "outlet": "PesaCheck",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX0IwOXpOMjdsT3ZSZzJkN2VCVW5sMm1TbGtJVENzVmRUN25GRkJWbDJTbjBUUG9BUzdJRk5zV29TdVVNZEVkRlV6RWZDOS1lbTZIMW9pU2FwYV9VR2NjTzI3Y25qbkJGQXNrTTh5dDAyaXZHZjV4X3lWUkJUV2pMX3RacGk4MGs1TVpHUnZuaWw4b194bDF5dWtuSXZTSXhELUE?oc=5",
-        "published": "2026-12-03"
+        "key": "news:https://news.google.com/rss/articles/CBMivgFBVV95cUxOYWtQQnlRV0p1V2ZCeks2Y2l5el9lRFQ0MVhuWFZ6ZzQzcnlOc3JaOHVJcHo1anRubDY2NzFMMVNSMUp4YUJGSERIR3RHLTI3VFBXLW1idDBGejFEYlBrNzZraXNWcWFMYjdxMWdGcXV1OXNRakFVWDh4R3ByNWk1VG9NbWVkQTJNazYtd3E4MjVIMmdXX2EtZHF3U2k4UklCaW9BQU5LU2Z5aUhxZmtPV0dKeUZ1M0lXX2xvaFJB?oc=5",
+        "title": "Kenya’s Star newspaper didn’t accuse former deputy president Gachagua of ‘bringing chaos’ – viral article fabricated",
+        "outlet": "Africa Check",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYWtQQnlRV0p1V2ZCeks2Y2l5el9lRFQ0MVhuWFZ6ZzQzcnlOc3JaOHVJcHo1anRubDY2NzFMMVNSMUp4YUJGSERIR3RHLTI3VFBXLW1idDBGejFEYlBrNzZraXNWcWFMYjdxMWdGcXV1OXNRakFVWDh4R3ByNWk1VG9NbWVkQTJNazYtd3E4MjVIMmdXX2EtZHF3U2k4UklCaW9BQU5LU2Z5aUhxZmtPV0dKeUZ1M0lXX2xvaFJB?oc=5",
+        "published": "2026-12-04"
       },
       "source_links": [
         {
-          "outlet": "PesaCheck",
-          "title": "ALTERED: This 10 November 2026 cover of the Daily Nation newspaper is doctored",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX0IwOXpOMjdsT3ZSZzJkN2VCVW5sMm1TbGtJVENzVmRUN25GRkJWbDJTbjBUUG9BUzdJRk5zV29TdVVNZEVkRlV6RWZDOS1lbTZIMW9pU2FwYV9VR2NjTzI3Y25qbkJGQXNrTTh5dDAyaXZHZjV4X3lWUkJUV2pMX3RacGk4MGs1TVpHUnZuaWw4b194bDF5dWtuSXZTSXhELUE?oc=5",
-          "published": "2026-12-03"
+          "outlet": "Africa Check",
+          "title": "Kenya’s Star newspaper didn’t accuse former deputy president Gachagua of ‘bringing chaos’ – viral article fabricated",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYWtQQnlRV0p1V2ZCeks2Y2l5el9lRFQ0MVhuWFZ6ZzQzcnlOc3JaOHVJcHo1anRubDY2NzFMMVNSMUp4YUJGSERIR3RHLTI3VFBXLW1idDBGejFEYlBrNzZraXNWcWFMYjdxMWdGcXV1OXNRakFVWDh4R3ByNWk1VG9NbWVkQTJNazYtd3E4MjVIMmdXX2EtZHF3U2k4UklCaW9BQU5LU2Z5aUhxZmtPV0dKeUZ1M0lXX2xvaFJB?oc=5",
+          "published": "2026-12-04"
         }
       ],
       "status": "awaiting",
       "guard": {
         "errors": [],
-        "warnings": []
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
       },
       "critic": {
-        "hook": 7,
-        "send": 6,
+        "hook": 8,
+        "send": 7,
         "clarity": 8,
-        "fresh": 7,
+        "fresh": 8,
         "voice": 8,
         "craft": 8,
         "picture": 7,
         "hold": 8,
-        "demand": 5,
-        "action": 6,
-        "fair": 7,
+        "demand": 8,
+        "action": 8,
+        "fair": 8,
         "impact": 7,
-        "human": 8,
-        "avg": 7.1,
-        "note": "Make the hook hit harder with a specific WhatsApp detail instead of a generic claim statement."
+        "human": 9,
+        "avg": 7.8,
+        "note": "Make the final action beat a specific question about group chats rather than general forwarding."
       },
-      "drafted_at": "2026-12-03T11:36:22.014733+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d5-straight-r2-photo.jpg",
-      "photo_credit": "Photo: Leemwangi29 / Wikimedia Commons, CC BY-SA 4.0",
+      "drafted_at": "2026-12-04T16:54:45.094912+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d5-straight-r3-photo.jpg",
+      "photo_credit": "Photo: Jorge Láscar from Bogotá, Colombia / Wikimedia Commons, CC BY-SA 2.0",
       "photo_kind": "symbolic",
       "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:Daily_Newspaper_vendor.jpg",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Parliament_Buildings,_Nairobi,_Kenya_-entrance-15April2010.jpg",
       "shot_info": [
         {
-          "credit": "Photo: Leemwangi29 / Wikimedia Commons, CC BY-SA 4.0",
+          "credit": "Photo: Jorge Láscar from Bogotá, Colombia / Wikimedia Commons, CC BY-SA 2.0",
           "title": ""
         }
       ],
-      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "tv_clip": {
+        "channel": "KTN News",
+        "title": "“Alituahidi Pesa Mfukoni, Nyinyi Mko na Pesa? Hii Usawa ni Gani? Hatutaki Ukabila” –Rigathi Gachagua",
+        "url": "https://www.youtube.com/watch?v=ITSk2R3WoI0"
+      },
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2392,
-      "fresh_checked": "2026-12-04T09:22:47.499868+03:00"
+      "tg_msg": 2478
     },
     {
       "id": "2026-w49-d6-kenya-r2",
@@ -7274,10 +7281,10 @@
     }
   ],
   "scripts": {
-    "radio": "Habari zenu. This is Kenya on Record. Today, we turn our attention to the digital workspace where thousands of young Kenyans earn an honest living. This week, we documented the sudden collapse of MindHYVE, an online task platform that shut its doors overnight, leaving dozens of local data annotators, transcriptionists, and AI trainers without weeks of earned pay.\n\nFor months, these contractors delivered quality work, hitting strict targets. Yet when the servers went dark, there was no HR contact, no dispute mechanism, and no payout. This is not just a company failing; it is a recurring story of digital labor vulnerability. Offshore platforms operate in a regulatory grey area, often treating Kenyan talent as disposable task-clickers without contracts recognized under our Employment Act.\n\nWhen an online platform collapses with your money, seeking recourse feels impossible. But silence will not fix this. We need our labor regulators to establish clear frameworks for remote and cross-border work. In the meantime, gig workers must protect themselves: diversify your platforms, withdraw your earnings as soon as they hit your account, and maintain independent records of every task completed.\n\nKwa ufupi: Kufungwa kwa ghafla kwa mtandao wa MindHYVE bila kuwalipa vijana wanaofanya kazi za kidijitali nchini kumeacha wengi kwenye ugumu wa kifedha. Hili ni thibitisho kuwa sekta ya kazi za mtandaoni bado haina ulinzi thabiti wa kisheria. Wafanyakazi wa mtandaoni wanashauriwa kutoa malipo yao mara moja, kuweka kumbukumbu za kazi zao, na kutotegemea jukwaa moja pekee.",
-    "voice_note": "Hey everyone, quick update from Kenya on Record that you should share with any freelancer in your circles. This week, we’ve been tracking the fallout from MindHYVE—a platform where many Kenyans were doing AI training and annotation tasks. Out of nowhere, the platform went offline, deleting dashboards and locking out workers with unpaid balances. Some are owed tens of thousands of shillings. Here is the hard reality: offshore gig platforms offer zero safety nets. If you work online, do not treat platform wallets like savings accounts. Withdraw your earnings as frequently as possible, even if fees sting a bit. Keep offline screenshots of your contracts, approved hours, and invoice balances. And never rely solely on one client or app. Let’s protect our sweat.",
-    "sms": "Usiibiwe: When freelancing online, withdraw your earnings frequently. Don't store pay in platform wallets; platforms can vanish overnight without recourse.",
-    "reels": "You log in on a Monday morning to check your earnings, and the platform is simply gone. That is the reality facing dozens of Kenyan gig workers after MindHYVE abruptly vanished this week without paying wages. When offshore tech platforms treat local talent like disposable labor, who holds them accountable? If you work online, withdraw your funds immediately, document your hours offline, and never rely entirely on a single platform."
+    "radio": "Welcome to Kenya on Record. I am your host, bringing you clarity on the stories shaping our public conversation this week.\n\nOver the past few days, a digital graphic styled to resemble a breaking-news alert from The Star circulated heavily across WhatsApp groups and social media platforms. The graphic alleged that former Deputy President Rigathi Gachagua had been implicated in orchestrating recent public disorder.\n\nWe looked into the claim. The Star issued an official clarification confirming that the graphic is entirely fake and did not originate from their newsroom. A review of their digital archives and official social channels shows no record of such a headline or report ever being published. The typography and layout also show clear discrepancies when compared with the publication’s genuine digital templates.\n\nThis pattern is increasingly common in Kenyan political discourse. Partisan actors frequently clone the branding of established media outlets to lend false credibility to unverified claims, especially during moments of heightened political tension. As citizens, our responsibility is to look past the branding and confirm whether the originating media house has actually published the report on their official platforms.\n\nKwa ufupi: Picha inayosambaa mtandaoni ikidai gazeti la The Star lilihusisha Rigathi Gachagua na machafuko ya hivi karibuni ni ya kughushi. Uongozi wa The Star umethibitisha kuwa hawakuchapisha taarifa hiyo. Daima thibitisha ukweli wa habari kwenye kurasa rasmi za wanahabari kabla ya kuisambaza.",
+    "voice_note": "Habari zenu, this is Kenya on Record with a quick verification check for the week.\n\nYou may have come across a digital card circulating on WhatsApp and X, designed with The Star newspaper’s branding, claiming that Rigathi Gachagua was accused of instigating chaos.\n\nTake note: that graphic is completely fabricated. The Star has publicly disowned the post, clarifying that no such story was reported or published on any of their official channels. The font, styling, and tone do not match their authentic alerts.\n\nIn our political landscape, cloning trusted media templates is a routine tactic used to mislead the public. When an alarming screenshot lands in your chat without a direct link to a verified news site, pause before forwarding. Let us verify before we share. Stay informed.",
+    "sms": "Usiibiwe: Fake news cards mimic major media houses to mislead. Always check an outlet's verified page before forwarding sensational screenshots.",
+    "reels": "Did The Star report that Rigathi Gachagua was behind recent chaos? The short answer: No.\n\nA viral digital card carrying the newspaper's branding spread quickly across social media this week, but The Star has officially flagged it as completely fake.\n\nFabricating media templates is a standard disinformation tactic designed to manipulate public sentiment. Before you repost a shocking screenshot, check the outlet's verified pages first. This is Kenya on Record."
   },
   "spend_usd": 0.0
 }
