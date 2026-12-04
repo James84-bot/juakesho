@@ -346,7 +346,7 @@
           "published": "2026-12-04"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [],
         "warnings": [
@@ -389,7 +389,8 @@
       },
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2478
+      "tg_msg": 2478,
+      "closed_why": "every version failed a check (the editor's score is missing or under the bar)"
     },
     {
       "id": "2026-w49-d6-kenya-r2",
@@ -6269,7 +6270,7 @@
           "link": "https://www.theguardian.com/football/2026/dec/02/liverpool-sunderland-premier-league-match-report"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "source_links": [
         {
           "outlet": "ESPN",
@@ -6330,7 +6331,8 @@
       ],
       "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2384
+      "tg_msg": 2384,
+      "closed_why": "36 h past its slot: the story is old"
     },
     {
       "id": "2026-w49-hot-1203",
