@@ -190,7 +190,7 @@
       "bg": "usiku",
       "lane": "hustle",
       "publish_at": "2026-12-02T18:00:00+03:00",
-      "version": 2,
+      "version": 3,
       "status": "needs_human",
       "guard": {
         "errors": [
@@ -198,7 +198,7 @@
         ],
         "warnings": []
       },
-      "drafted_at": "2026-12-04T05:33:11.104543+03:00"
+      "drafted_at": "2026-12-04T09:27:09.718449+03:00"
     },
     {
       "id": "2026-w49-d4-money-r3",
@@ -381,7 +381,8 @@
       ],
       "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2392
+      "tg_msg": 2392,
+      "fresh_checked": "2026-12-04T09:22:47.499868+03:00"
     },
     {
       "id": "2026-w49-d6-kenya-r2",
@@ -749,105 +750,105 @@
       "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
-      "id": "2026-w49-d6-sauti",
+      "id": "2026-w49-d6-sauti-r2",
       "template": "sauti",
       "lane": "young_pro",
-      "series": "The World Is Building",
-      "message": "ICT PS Tanui says Kenya has no dedicated AI budget.",
-      "action": "The Ministry of ICT must publish a funded strategy for local AI infrastructure by January",
-      "beats": [
-        "ICT PS Tanui says Kenya has *no* dedicated AI budget.",
-        "Global tech investments are driving up data infrastructure costs.",
-        "We need local data centres to compete globally.",
-        "ICT Ministry must publish a funded strategy for local AI infrastructure."
-      ],
-      "photo_query": "Nairobi skyline",
       "kicker": "The World Is Building",
-      "line": "ICT PS Tanui says Kenya has *no* dedicated AI budget.",
-      "fact": "ICT PS Tanui warns that Kenya lacks a dedicated AI budget.",
-      "source": "Semafor, 2026-11-27; Capital FM Africa, 2026-11-29",
-      "caption": "ICT PS Tanui says Kenya has no dedicated AI budget while global tech costs rise. The Ministry of ICT must publish a funded strategy for local AI infrastructure by January.\n\n#Tech #KenyaOnRecord",
+      "line": "AirTrunk plans a *$20 billion* data centre buildout across Japan.",
+      "fact": "AirTrunk is investing $20bn in Japan while Vodafone plans Kenya data centres.",
+      "message": "Global firms invest billions in data centres as Kenya builds digital infrastructure.",
+      "action": "Learn how cloud infrastructure works and track digital investments in Kenya",
+      "photo_query": "data centre server room",
+      "source": "Bloomberg.com, 2026-12-04; Business Daily, 2026-11-25",
+      "beats": [
+        "AirTrunk plans a *$20 billion* data centre buildout in Japan.",
+        "Data centres run apps and AI.",
+        "Vodafone Group is setting up new *data centres* in Kenya.",
+        "Which tech infrastructure should Kenya build next?"
+      ],
+      "caption": "AirTrunk is putting $20 billion into Japan data centres, while Vodafone Group prepares to build data centres in Kenya. Data centres power the apps, cloud systems, and AI tools we use. As global tech investments grow, local infrastructure will decide who leads the digital economy.\n\nWhat tech infrastructure should Kenya prioritise next? Tell us below.\n\n#TheWorldIsBuilding #TechKenya #KenyaOnRecord",
       "bg": "usiku",
       "publish_at": "2026-12-05T14:00:00+03:00",
+      "series": "The World Is Building",
       "angle": "future",
-      "who": "ICT PS Tanui",
-      "where": "South Africa",
-      "when": "27 Nov 2026",
-      "side": "government",
-      "tone": "criticism",
+      "side": "none",
+      "tone": "explainer",
+      "who": "AirTrunk and Vodafone Group",
       "impact": "",
+      "version": 1,
       "material": {
         "kind": "future",
-        "key": "news:https://news.google.com/rss/articles/CBMivwFBVV95cUxQal9uMDRBY3ZFcXJaZVBnQzFCOWUyMDltdXZoQ0YzWWJNZ2N6Z3F5YXdsY25fV2RGeVBzdWFMQWlpc2J1ZFhOaXVBZVpzNnhoTUtESEduaTV6b1RaQ1pQMHJZZHFnNmZ3ZkZuRndwVENucEU4cGRLb3hPRkhOYzJ0bjRMV2VVdzJxZEd1V2NSMUQwa1k0RTN3VGxweHdqVTNlSXpZR2hjOUZMc0dPbnJ2MWEwT09zdHFrWmhlVkFsUQ?oc=5",
-        "title": "AI debt boom could push up funding costs for South Africa",
-        "outlet": "Semafor",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQal9uMDRBY3ZFcXJaZVBnQzFCOWUyMDltdXZoQ0YzWWJNZ2N6Z3F5YXdsY25fV2RGeVBzdWFMQWlpc2J1ZFhOaXVBZVpzNnhoTUtESEduaTV6b1RaQ1pQMHJZZHFnNmZ3ZkZuRndwVENucEU4cGRLb3hPRkhOYzJ0bjRMV2VVdzJxZEd1V2NSMUQwa1k0RTN3VGxweHdqVTNlSXpZR2hjOUZMc0dPbnJ2MWEwT09zdHFrWmhlVkFsUQ?oc=5",
-        "published": "2026-11-27",
+        "key": "news:https://news.google.com/rss/articles/CBMiswFBVV95cUxQeWxCQ3NKdm5iQ0ZwbG1wXzdwTHgycUJYNG1KcWZ6WHVVdjlJRTJxUHUyYW1UMVRSM3FBUDYtcTlSbEVudWluVG1zMjg4bUhuV0dTaU5fR1BDYzVES0FjZFNFY1dRNHZDUWJnblJZYnI5d0V3WkpERllJRlpjWXJncldBdW5pd0Nzby00MGR2d0JOa0MxSEMwQXhwOS1QR2wwTHRsWS1uT0hHSjdpYTlySGg5MA?oc=5",
+        "title": "AirTrunk Plans About $20 Billion for Japan Data Center Buildout",
+        "outlet": "Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeWxCQ3NKdm5iQ0ZwbG1wXzdwTHgycUJYNG1KcWZ6WHVVdjlJRTJxUHUyYW1UMVRSM3FBUDYtcTlSbEVudWluVG1zMjg4bUhuV0dTaU5fR1BDYzVES0FjZFNFY1dRNHZDUWJnblJZYnI5d0V3WkpERllJRlpjWXJncldBdW5pd0Nzby00MGR2d0JOa0MxSEMwQXhwOS1QR2wwTHRsWS1uT0hHSjdpYTlySGg5MA?oc=5",
+        "published": "2026-12-04",
         "kenya": {
-          "title": "Kenya has no dedicated AI budget, ICT PS Tanui warns",
-          "outlet": "Capital FM Africa",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMk5wOHY4SEthTTVLZnAta09jN19pZl9CRjhiLURwVnlSbnZjVF9BVlA5dTQ0SVdFellOVm44NmdmcFZQdmxRN014QW9DNk4wMVowQmJyNTRHZ010UUhaNjZLU2QxenNpdFpSUmdNZkYycldIYWZ0SEp6TlRvdEhZWG9Vcw?oc=5",
-          "published": "2026-11-29"
+          "title": "Vodafone Group to set up data centres in Kenya",
+          "outlet": "Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV2l2ZXptdHg4eUNkLTJEUVVrMG9DNmhUT01sb2FHNTZfb0ZhYmhfQmlvYVNoYTMzTmQxOG5mTjlLVHN4Y2I0MEM5cE5oZ0g5MGwtOHlBbVdIbE5kcHY3WUtOUGkxaHpENlZnU2FjS1puTW9CN0R3NFhJNllXdHlfWmk1VkE3RFNLanpFRFFRa1lZRkdkd0QwQWYzeFFic3VLelc1Si1fYmRXRmJ4d2ZUcXM1NlU?oc=5",
+          "published": "2026-11-25"
         },
-        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMigwFBVV95cUxPMk5wOHY4SEthTTVLZnAta09jN19pZl9CRjhiLURwVnlSbnZjVF9BVlA5dTQ0SVdFellOVm44NmdmcFZQdmxRN014QW9DNk4wMVowQmJyNTRHZ010UUhaNjZLU2QxenNpdFpSUmdNZkYycldIYWZ0SEp6TlRvdEhZWG9Vcw?oc=5"
+        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMitAFBVV95cUxQV2l2ZXptdHg4eUNkLTJEUVVrMG9DNmhUT01sb2FHNTZfb0ZhYmhfQmlvYVNoYTMzTmQxOG5mTjlLVHN4Y2I0MEM5cE5oZ0g5MGwtOHlBbVdIbE5kcHY3WUtOUGkxaHpENlZnU2FjS1puTW9CN0R3NFhJNllXdHlfWmk1VkE3RFNLanpFRFFRa1lZRkdkd0QwQWYzeFFic3VLelc1Si1fYmRXRmJ4d2ZUcXM1NlU?oc=5"
       },
-      "event_query": "AI debt boom could push funding costs South Africa",
-      "status": "awaiting",
+      "event_query": "AirTrunk About 20 Billion Japan Data Center",
+      "where": "Japan",
+      "when": "4 Dec 2026",
       "source_links": [
         {
-          "outlet": "Semafor",
-          "title": "AI debt boom could push up funding costs for South Africa",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQal9uMDRBY3ZFcXJaZVBnQzFCOWUyMDltdXZoQ0YzWWJNZ2N6Z3F5YXdsY25fV2RGeVBzdWFMQWlpc2J1ZFhOaXVBZVpzNnhoTUtESEduaTV6b1RaQ1pQMHJZZHFnNmZ3ZkZuRndwVENucEU4cGRLb3hPRkhOYzJ0bjRMV2VVdzJxZEd1V2NSMUQwa1k0RTN3VGxweHdqVTNlSXpZR2hjOUZMc0dPbnJ2MWEwT09zdHFrWmhlVkFsUQ?oc=5",
-          "published": "2026-11-27"
+          "outlet": "Bloomberg.com",
+          "title": "AirTrunk Plans About $20 Billion for Japan Data Center Buildout",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeWxCQ3NKdm5iQ0ZwbG1wXzdwTHgycUJYNG1KcWZ6WHVVdjlJRTJxUHUyYW1UMVRSM3FBUDYtcTlSbEVudWluVG1zMjg4bUhuV0dTaU5fR1BDYzVES0FjZFNFY1dRNHZDUWJnblJZYnI5d0V3WkpERllJRlpjWXJncldBdW5pd0Nzby00MGR2d0JOa0MxSEMwQXhwOS1QR2wwTHRsWS1uT0hHSjdpYTlySGg5MA?oc=5",
+          "published": "2026-12-04"
         },
         {
-          "outlet": "Capital FM Africa",
-          "title": "Kenya has no dedicated AI budget, ICT PS Tanui warns",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMk5wOHY4SEthTTVLZnAta09jN19pZl9CRjhiLURwVnlSbnZjVF9BVlA5dTQ0SVdFellOVm44NmdmcFZQdmxRN014QW9DNk4wMVowQmJyNTRHZ010UUhaNjZLU2QxenNpdFpSUmdNZkYycldIYWZ0SEp6TlRvdEhZWG9Vcw?oc=5",
-          "published": "2026-11-29"
+          "outlet": "Business Daily",
+          "title": "Vodafone Group to set up data centres in Kenya",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV2l2ZXptdHg4eUNkLTJEUVVrMG9DNmhUT01sb2FHNTZfb0ZhYmhfQmlvYVNoYTMzTmQxOG5mTjlLVHN4Y2I0MEM5cE5oZ0g5MGwtOHlBbVdIbE5kcHY3WUtOUGkxaHpENlZnU2FjS1puTW9CN0R3NFhJNllXdHlfWmk1VkE3RFNLanpFRFFRa1lZRkdkd0QwQWYzeFFic3VLelc1Si1fYmRXRmJ4d2ZUcXM1NlU?oc=5",
+          "published": "2026-11-25"
         }
       ],
+      "status": "awaiting",
       "guard": {
         "errors": [
-          "weak: editor scored 4.8/10. Match post demand to the top Kenyan news trends of the week."
+          "weak: editor scored 4.4/10. Switch to a story from this week's news list, such as the IEBC tender or the Lodwar power grid connection, to meet active Kenyan demand."
         ],
         "warnings": [
-          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
-          "caption has no send/share/save call: sends and saves drive reach"
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
         ]
       },
       "critic": {
         "hook": 5,
-        "send": 5,
+        "send": 4,
         "clarity": 5,
-        "fresh": 5,
+        "fresh": 4,
         "voice": 5,
         "craft": 5,
-        "picture": 5,
+        "picture": 6,
         "hold": 5,
         "demand": 3,
-        "action": 5,
-        "fair": 5,
-        "impact": 5,
-        "human": 5,
-        "avg": 4.8,
-        "note": "Match post demand to the top Kenyan news trends of the week."
+        "action": 2,
+        "fair": 6,
+        "impact": 4,
+        "human": 3,
+        "avg": 4.4,
+        "note": "Switch to a story from this week's news list, such as the IEBC tender or the Lodwar power grid connection, to meet active Kenyan demand."
       },
-      "drafted_at": "2026-11-30T08:36:26.347287+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d6-sauti-photo.jpg",
-      "photo_credit": "Flags: Wikimedia Commons (public domain)",
-      "photo_kind": "mark",
-      "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg",
+      "drafted_at": "2026-12-04T09:27:09.718408+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d6-sauti-r2-photo.jpg",
+      "photo_credit": "Photo: W.Media / Osaka Skyline",
+      "photo_kind": "posted",
+      "photo_outlet": "W.Media",
+      "photo_source": "https://w.media/airtrunk-plans-us-20-billion-investment-in-japan-data-center-expansion/",
       "shot_info": [
         {
-          "credit": "Flags: Wikimedia Commons (public domain)",
-          "title": ""
+          "credit": "Photo: W.Media / Osaka Skyline",
+          "title": "AirTrunk plans US$ 20 billion investment in Japan data center expansion"
         }
       ],
-      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2173
+      "tg_msg": 2455
     },
     {
       "id": "2026-w49-hot-1130m",
@@ -7048,14 +7049,16 @@
       "reel": true,
       "tg_msg": 2450,
       "auto": true,
-      "decided_at": "2026-12-04T08:40:01.973790+03:00"
+      "decided_at": "2026-12-04T08:40:01.973790+03:00",
+      "photo_checked": "2026-12-04T09:23:21.871712+03:00",
+      "photo_fit": "2026-12-04T09:23:21.871726+03:00"
     }
   ],
   "scripts": {
-    "radio": "Habari zenu wananchi, welcome back to Kenya on Record. The latest fiscal data is out, and the numbers demand our full attention. Kenya’s national budget deficit has now hit Sh473 billion. That is the massive shortfall created because government spending continues to outpace actual tax collections.\n\nLet’s put this into perspective. Salaried workers, small traders, and every household buying basic goods are feeling the squeeze of aggressive revenue collection. Yet despite this pressure on ordinary citizens, expenditure remains completely undisciplined. When the state spends Sh473 billion more than it takes in, Treasury only has two options to bridge the gap: borrow more money or introduce new taxes next financial year. Both options fall squarely on the back of mwananchi.\n\nMeanwhile, public dispensaries report drug shortages, and school capitation delays persist. Accountability is not just about calling out graft; it is about demanding fiscal discipline. Why should Kenyans fund luxury allowances, endless government delegations, and bloated administrative overheads while essential services suffer? Parliament must do its job and scrutinize these expenditure lines before approving fresh borrowings.\n\nKwa ufupi: Pengo la bajeti ya Kenya limefikia shilingi bilioni 473 kwa sababu serikali inatumia pesa nyingi kuliko kodi inayokusanya. Matumizi haya yasiyo na nidhamu yatasababisha madeni zaidi na kodi nzito kwa mwananchi. Ni wakati wa kuwawajibisha wabunge wetu ili wakomeshe matumizi ya ovyo ya fedha za umma.",
-    "voice_note": "Hey good people, here is a critical update from Kenya on Record that you should pay attention to. The Treasury’s latest report shows our budget deficit has hit 473 billion shillings. That means the government is spending nearly half a trillion shillings more than it collects in revenue. Think about that. You are already paying high taxes on fuel, food, and your monthly income. The problem isn't that Kenyans aren't paying taxes—the problem is runaway government spending on non-essentials. If this gap isn't closed through genuine austerity at the top, Treasury will resort to what it always does: taking expensive loans and piling more taxes on you tomorrow. Ask your MP today why Parliament keeps approving oversized budgets while local clinics lack basic medicine. Forward this to your networks—let's keep our leaders accountable.",
-    "sms": "Usiibiwe: Kenya's budget deficit hit Sh473B. When spending beats tax collection, Treasury borrows more or hikes taxes. Demand spending cuts, not more debt.",
-    "reels": "Kenya’s budget deficit has hit 473 billion shillings. That’s the dangerous gap between what the state collects in taxes and what it actually spends. You feel the squeeze daily on fuel, food, and your payslip. Yet government spending continues unchecked. A deficit this large means only two things: more national debt and higher taxes tomorrow. The solution isn't overtaxing mwananchi. The solution is cutting waste at the top."
+    "radio": "Habari za wiki hii kutoka Kenya on Record. Mimi ni mtangazaji wako, na leo tunatazama kile kinachoendelea kwenye sekta ya teknolojia.\n\nLabda umesikia habari kwamba kampuni kubwa za kimataifa zinaweka mabilioni ya pesa hapa nchini kujenga vituo vya kuhifadhi data, maarufu kama *data centres*. Hii inamaanisha nini hasa kwa mwananchi wa kawaida?\n\nKwanza kabisa, Kenya inazidi kujiposition kama kitovu cha kidijitali katika ukanda huu wa Afrika Mashariki. Serikali pamoja na wadau wa kibinafsi wanajenga miundombinu inayovutia wawekezaji wakubwa. Hii inaleta matumaini ya kuongezeka kwa ajira kwa vijana wetu wa IT, kuboreshwa kwa mtandao wa intaneti, na kuvutia biashara zaidi za kidijitali.\n\nLakini wakati huo huo, kama taifa linalojali uwajibikaji, lazima tuulize maswali mazuri. Je, mikataba hii inawanufaisha Wakenya kwa njia gani? Je, uwazi uko wapi kuhusu matumizi ya rasilimali kama vile umeme na ardhi zinazohitajika na vituo hivi vikubwa? Teknolojia ni nzuri, lakini lazima iendane na manufaa ya moja kwa moja kwa wananchi. Tutaendelea kufuatilia hili kwa karibu.\n\n***\n\n*Ufupi kwa Kiswahili:* Kampuni za kimataifa zinawekeza mabilioni nchini kujenga vituo vya data, jambo linalofanya Kenya kuwa kinara wa dijitali. Hata hivyo, ni muhimu wananchi kuhakikisha uwekezaji huu unaleta ajira na manufaa ya kweli kwa taifa.",
+    "voice_note": "Mambo vipi mwananchi? Hii ni Kenya on Record. Wiki hii tunazungumzia pesa nyingi zinazomwagwa na kampuni za kimataifa hapa nchini kujenga vituo vya data au *data centres*. Hii ni hatua kubwa inayofanya Kenya iwe kinara wa dijitali Afrika Mashariki. Lakini swali la kujiuliza ni hili: Je, wewe kama mwananchi wa kawaida utafaidika vipi? Je, ajira zitapatikana kwa vijana wetu, au ni faida ya wachache tu? Kaa chonjo, tutazidi kukujuza.",
+    "sms": "Kenya on Record: Wawekezaji wakubwa wanajenga vituo vya data nchini. Pata ukweli kuhusu miradi hii na uhakikishe inaleta manufaa kwa jamii. Usiibiwe!",
+    "reels": "Makampuni makubwa ya kimataifa yanazidi kumwaga mabilioni hapa Kenya kujenga vituo vya data! Kenya inazidi kuwa kinara wa dijitali Afrika Mashariki. Lakini swali ni moja tu: Je, hii teknolojia mpya inaleta ajira na maendeleo kwa mwananchi wa kawaida, au ni ya wachache tu? Kaa karibu na Kenya on Record tukuletee undani wa mambo. Fuatilia ukweli, usipitwe!"
   },
   "spend_usd": 0.0
 }
