@@ -1,10 +1,10 @@
 {
-  "fetched": "2026-12-04T11:13:00.519143+00:00",
+  "fetched": "2026-12-04T11:42:56.350217+00:00",
   "safe": [
     {
       "geo": "KE",
       "title": "arrest",
-      "traffic": "500+",
+      "traffic": "1000+",
       "news": [
         {
           "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
@@ -40,9 +40,9 @@
           "source": "NBC News"
         },
         {
-          "title": "Record El Nino Fuels Extremes As Global Heat Rises",
-          "url": "https://www.barrons.com/news/record-el-nino-fuels-extremes-as-global-heat-rises-20baf963",
-          "source": "Barron's"
+          "title": "El Nino reaches record strength, will continue to bring impacts well into 2027: Report",
+          "url": "https://abcnews.com/US/el-nino-reaches-record-strength-continue-bring-impacts/story?id=138617268",
+          "source": "ABC News - Breaking News, Latest News and Videos"
         }
       ]
     },
@@ -65,6 +65,29 @@
           "title": "African Nobel Peace Prize winner could remain in power until 2039 as Ethiopia ends 31 years of parliamentary government",
           "url": "https://africa.businessinsider.com/local/markets/african-nobel-peace-prize-winner-could-remain-in-power-until-2039-as-ethiopia-ends-31/d5s2nvg",
           "source": "Business Insider Africa"
+        }
+      ],
+      "civic": true
+    },
+    {
+      "geo": "KE",
+      "title": "fine",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "Tribunal stops NTSA from suspending 300,000 driving licences over unpaid fines",
+          "url": "https://nation.africa/kenya/news/tribunal-stops-ntsa-from-suspending-300-000-driving-licences-over-unpaid-fines-11236502",
+          "source": "Daily Nation"
+        },
+        {
+          "title": "NTSA Faces Pressure to Refund Instant Fines After Tribunal Ruling",
+          "url": "https://www.kenyans.co.ke/news/130001-motorists-demand-refund-all-money-collected-through-ntsa-instant-fines",
+          "source": "Kenyans.co.ke"
+        },
+        {
+          "title": "Explained: How NTSA’s Smart Enforcement App Will Work and What It Means for Kenyan Motorists",
+          "url": "https://thekenyatimes.com/latest-kenya-times-news/explained-how-ntsas-smart-enforcement-app-will-work-and-what-it-means-for-kenyan-motorists/",
+          "source": "The Kenya Times"
         }
       ],
       "civic": true
@@ -103,7 +126,7 @@
         },
         {
           "title": "Court overturns Enos Njeru's KTDA tenure",
-          "url": "https://www.standardmedia.co.ke/business/business/article/2001563550/court-overturns-enos-njerus-ktda-tenure?utm_cmp_rs=amp-next-page",
+          "url": "https://www.standardmedia.co.ke/business/article/2001563550/court-overturns-enos-njerus-ktda-tenure",
           "source": "www.standardmedia.co.ke"
         },
         {
@@ -138,25 +161,26 @@
     },
     {
       "geo": "KE",
-      "title": "premier league football",
+      "title": "school",
       "traffic": "100+",
       "news": [
         {
-          "title": "Fabregas inducted into the Premier League Hall of Fame",
-          "url": "https://www.arsenal.com/news/fabregas-inducted-into-the-premier-league-hall-of-fame-aYVZw0d3WF6S",
-          "source": "Arsenal.com"
+          "title": "Let non-teaching staff enjoy school holidays too",
+          "url": "https://educationnews.co.ke/news/let-non-teaching-staff-enjoy-school-holidays-too",
+          "source": "Education News"
         },
         {
-          "title": "Cesc Fabregas inducted into Premier League Hall of Fame | News | Official Site",
-          "url": "https://www.chelseafc.com/en/news/article/cesc-fabregas-inducted-into-premier-league-hall-of-fame",
-          "source": "Chelsea Football Club"
+          "title": "HHS, USDA Advance President Trump's MAHA Agenda with Proposed School Lunch Reforms and Draft Definition of Ultra-Processed Foods",
+          "url": "https://www.hhs.gov/press-room/hhs-usda-advance-maha-school-lunch-reforms.html",
+          "source": "HHS.gov"
         },
         {
-          "title": "Sol Campbell joins the Premier League Hall of Fame",
-          "url": "https://www.premierleague.com/en/news/4777712/sol-campbell-joins-the-premier-league-hall-of-fame",
-          "source": "Premier League"
+          "title": "Kraft Heinz CEO warns ultra-processed food crackdown could sweep up '70% or so of the grocery store'",
+          "url": "https://fortune.com/2026/12/03/kraft-heinz-ceo-ultra-processed-foods-rfk-jr/",
+          "source": "Fortune"
         }
-      ]
+      ],
+      "civic": true
     }
   ],
   "dropped": [
@@ -167,10 +191,6 @@
     {
       "title": "dr jose chameleone",
       "why": "unsafe: 'funeral'"
-    },
-    {
-      "title": "valencia fc",
-      "why": "unsafe: 'Bet'"
     }
   ],
   "errors": {}
