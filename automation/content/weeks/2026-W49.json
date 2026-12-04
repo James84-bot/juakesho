@@ -7109,7 +7109,7 @@
           "link": "https://www.kenyans.co.ke/news/130003-sha-rolls-out-new-system-track-unpaid-health-contributions-january"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": [
@@ -7169,7 +7169,14 @@
       "reel": true,
       "tg_msg": 2462,
       "auto": true,
-      "decided_at": "2026-12-04T11:42:31.678977+03:00"
+      "decided_at": "2026-12-04T11:42:31.678977+03:00",
+      "published_at": "2026-12-04T12:46:58.124395+03:00",
+      "ig_id": "18123147062091455",
+      "fb_id": "1377417777693644",
+      "story_id": "17929957977200816",
+      "fb_story_id": "1459718199666697",
+      "yt_id": "_89mkA8zZog",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
