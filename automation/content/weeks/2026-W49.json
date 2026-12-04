@@ -7792,6 +7792,93 @@
       "reel": true,
       "tg_msg": 2485,
       "closed_why": "2026-w49-hot-1204e-r4 went out for this slot"
+    },
+    {
+      "id": "2026-w49-searching-1204",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Friday 4 December",
+      "rows": [
+        {
+          "query": "zira vs sabah",
+          "label": "500+",
+          "title": "Zira and Sabah set for Azerbaijan Premier League clash",
+          "source": "AzerNews",
+          "url": "https://www.azernews.az/sports/268638.html"
+        },
+        {
+          "query": "dstv",
+          "label": "200+",
+          "title": "DStv is getting replaced in South Africa",
+          "source": "MyBroadband",
+          "url": "https://mybroadband.co.za/news/broadcasting/681929-dstv-is-getting-replaced-in-south-africa.html"
+        },
+        {
+          "query": "al-ahli vs al-faisaly",
+          "label": "200+",
+          "title": "Al Ahli vs Al Faisaly: Saudi Pro League stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cq2e8mgmvnnet"
+        },
+        {
+          "query": "administration police",
+          "label": "200+",
+          "title": "IG Kanja gazettes water, mining and judiciary police units in fresh reforms",
+          "source": "Daily Nation",
+          "url": "https://nation.africa/kenya/news/ig-kanja-gazettes-water-mining-and-judiciary-police-units-in-fresh-reforms-11239788"
+        },
+        {
+          "query": "joão pedro",
+          "label": "100+",
+          "title": "Joao Pedro Injury Update: Gameweek 14 Status Revealed",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/fantasy/articles/joao-pedro-injury-gameweek-14-142507306.html"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "AzerNews",
+          "link": "https://www.azernews.az/sports/268638.html",
+          "title": "Zira and Sabah set for Azerbaijan Premier League clash"
+        },
+        {
+          "outlet": "MyBroadband",
+          "link": "https://mybroadband.co.za/news/broadcasting/681929-dstv-is-getting-replaced-in-south-africa.html",
+          "title": "DStv is getting replaced in South Africa"
+        },
+        {
+          "outlet": "BBC",
+          "link": "https://www.bbc.com/sport/football/live/cq2e8mgmvnnet",
+          "title": "Al Ahli vs Al Faisaly: Saudi Pro League stats & head-to-head"
+        },
+        {
+          "outlet": "Daily Nation",
+          "link": "https://nation.africa/kenya/news/ig-kanja-gazettes-water-mining-and-judiciary-police-units-in-fresh-reforms-11239788",
+          "title": "IG Kanja gazettes water, mining and judiciary police units in fresh reforms"
+        },
+        {
+          "outlet": "Yahoo Sports",
+          "link": "https://sports.yahoo.com/fantasy/articles/joao-pedro-injury-gameweek-14-142507306.html",
+          "title": "Joao Pedro Injury Update: Gameweek 14 Status Revealed"
+        }
+      ],
+      "publish_at": "2026-12-04T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-04T20:02:58+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 2492,
+      "auto": true,
+      "decided_at": "2026-12-04T20:03:02.274635+03:00"
     }
   ],
   "scripts": {
