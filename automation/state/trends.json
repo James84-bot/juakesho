@@ -1,6 +1,29 @@
 {
-  "fetched": "2026-12-04T13:42:48.577040+00:00",
+  "fetched": "2026-12-04T13:59:39.179093+00:00",
   "safe": [
+    {
+      "geo": "KE",
+      "title": "arrest",
+      "traffic": "5000+",
+      "news": [
+        {
+          "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+          "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Ol Pejeta CEO arrested by Kenyan authorities following seizure of undeclared wildlife parts",
+          "url": "https://news.mongabay.com/2026/12/ol-pejeta-ceo-arrested-by-kenyan-authorities-following-seizure-of-undeclared-wildlife-parts/",
+          "source": "news - Mongabay"
+        },
+        {
+          "title": "Ol Pejeta reassures trade after CEO’s arrest",
+          "url": "https://tourismupdate.com/article/ol-pejeta-reassures-trade-after-ceo-s-arrest",
+          "source": "Tourism Update"
+        }
+      ],
+      "civic": true
+    },
     {
       "geo": "KE",
       "title": "forex factory",
@@ -151,9 +174,9 @@
           "source": "The Economic Times"
         },
         {
-          "title": "Lil Wayne's Team Reportedly Dismisses Video Showing Him Collapsing as Fake",
-          "url": "https://www.complex.com/music/a/backwoodsaltar/lil-wayne-ai-video-restaurant-collapse-fake",
-          "source": "Complex"
+          "title": "Did Lil Wayne really collapse in a Miami restaurant?",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/did-lil-wayne-really-collapse-122921669.html",
+          "source": "Yahoo"
         }
       ]
     }
@@ -166,10 +189,6 @@
     {
       "title": "alaves vs espanyol",
       "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "arrest",
-      "why": "unsafe: 'dead'"
     }
   ],
   "errors": {}
