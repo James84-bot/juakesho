@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-04T06:24:55.254592+00:00",
+  "fetched": "2026-12-04T07:02:20.050142+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -7,14 +7,14 @@
       "traffic": "20000+",
       "news": [
         {
-          "title": "Tottenham 1-1 Fulham: Lucas Bergvall levels after Rodrigo Muniz finish but Spurs miss rested James Maddison",
-          "url": "https://www.skysports.com/football/news/13618396/tottenham-1-1-fulham-lucas-bergvall-levels-after-rodrigo-muniz-finish-but-spurs-miss-rested-james-maddison",
-          "source": "Sky Sports"
-        },
-        {
           "title": "Tottenham Hotspur: The James Maddison problem as tinkerman De Zerbi struggles for fix",
           "url": "https://www.bbc.com/sport/football/articles/c623jrn9k9gjo",
           "source": "BBC"
+        },
+        {
+          "title": "Tottenham 1-1 Fulham: Lucas Bergvall levels after Rodrigo Muniz finish but Spurs miss rested James Maddison",
+          "url": "https://www.skysports.com/football/news/13618396/tottenham-1-1-fulham-lucas-bergvall-levels-after-rodrigo-muniz-finish-but-spurs-miss-rested-james-maddison",
+          "source": "Sky Sports"
         },
         {
           "title": "Confirmed line-ups: Spurs vs Fulham",
@@ -44,6 +44,29 @@
           "source": "شبكة تواصل الإخبارية"
         }
       ]
+    },
+    {
+      "geo": "KE",
+      "title": "abiy ahmed ali",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+          "url": "https://www.bbc.com/news/articles/cwkgrj32pmm1o",
+          "source": "BBC"
+        },
+        {
+          "title": "News: Constitutional amendment overturns Ethiopia’s landmark 1975 land reform",
+          "url": "https://addisstandard.com/constitutional-amendment-overturns-ethiopias-landmark-1975-land-reform/",
+          "source": "Addis Standard"
+        },
+        {
+          "title": "Ethiopia Shifts to Presidential System from Premier-Led Rule",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/ethiopia-shifts-to-presidential-system-from-premier-led-rule",
+          "source": "Bloomberg.com"
+        }
+      ],
+      "civic": true
     },
     {
       "geo": "KE",
@@ -91,29 +114,6 @@
     },
     {
       "geo": "KE",
-      "title": "abiy ahmed ali",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "Ethiopie yashigikiye imigambi igamije gutuma umushikiranganji wa mbere Abiy Ahmed aba umukuru w’igihugu",
-          "url": "https://www.bbc.com/gahuza/live/cxq6evv3l2jlt",
-          "source": "BBC"
-        },
-        {
-          "title": "Ethiopia paves way for PM Abiy to become powerful president",
-          "url": "https://citizen.digital/article/ethiopia-paves-way-for-pm-abiy-to-become-powerful-president-n395039",
-          "source": "Citizen Digital"
-        },
-        {
-          "title": "News: Constitutional amendment overturns Ethiopia’s landmark 1975 land reform",
-          "url": "https://addisstandard.com/constitutional-amendment-overturns-ethiopias-landmark-1975-land-reform/",
-          "source": "Addis Standard"
-        }
-      ],
-      "civic": true
-    },
-    {
-      "geo": "KE",
       "title": "premier league football",
       "traffic": "100+",
       "news": [
@@ -124,13 +124,35 @@
         },
         {
           "title": "Premier League Weekend",
-          "url": "https://www.tvguide.co.uk/schedule/51ae6718-c84e-5404-8e36-c45be5385415/premier-league-weekend",
+          "url": "https://www.tvguide.co.uk/schedule/8fdcbee2-eb81-5125-8a00-2042cdfad733/premier-league-weekend",
           "source": "TVGuide.co.uk"
         },
         {
           "title": "Premier League: 10 things to look out for this weekend",
           "url": "https://www.inkl.com/news/premier-league-10-things-to-look-out-for-this-weekend-8kjzjoqo",
           "source": "inkl"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "malaga fc",
+      "traffic": "100+",
+      "news": [
+        {
+          "title": "Jael Martin gets up for the beautiful slam dunk",
+          "url": "https://www.espn.com/video/clip/_/id/50681846/jael-martin-gets-beautiful-slam-dunk",
+          "source": "ESPN"
+        },
+        {
+          "title": "Stars 129-115 Lakers (Dec 3, 2026) Final Score",
+          "url": "https://www.espn.com/nba-g-league/game/_/gameId/401914640",
+          "source": "ESPN"
+        },
+        {
+          "title": "Trail Blazers 118-109 Jazz (4 Dec, 2026) Final Score",
+          "url": "https://africa.espn.com/nba/game/_/gameId/401910089",
+          "source": "ESPN"
         }
       ]
     },
@@ -184,10 +206,6 @@
     {
       "title": "valencia fc",
       "why": "unsafe: 'Bet'"
-    },
-    {
-      "title": "malaga fc",
-      "why": "unsafe: 'Odds'"
     }
   ],
   "errors": {}
