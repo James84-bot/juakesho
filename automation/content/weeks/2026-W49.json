@@ -7177,13 +7177,100 @@
       "fb_story_id": "1459718199666697",
       "yt_id": "_89mkA8zZog",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w49-hot-1204a",
+      "template": "sauti",
+      "lane": "everyone",
+      "demand": 6,
+      "kicker": "Online workers",
+      "line": "Kenyan tech contractors face *unpaid earnings* after platform MindHYVE abruptly shut down.",
+      "fact": "Contractors across Kenya are owed money after digital platform MindHYVE ceased operations.",
+      "source": "Capital FM News, 2026-12-04",
+      "photo_query": "laptop on desk Nairobi",
+      "who": "MindHYVE management",
+      "where": "Nairobi",
+      "when": "4 Dec 2026",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Kenyan digital freelancers lose expected income after putting in hours of work.",
+      "message": "Kenyan online contractors face lost income after tech platform MindHYVE shut down without paying.",
+      "action": "Document all completed tasks and submit formal payment claims to the labour office",
+      "caption": "Kenyan digital contractors face unpaid fees after platform MindHYVE abruptly shut down operations. Freelancers who did the work deserve their earnings. The Ministry of Labour must intervene to protect local online workers. Have you ever worked for an online platform that closed without paying?\n\n#KenyaOnRecord",
+      "beats": [
+        "MindHYVE shut down leaving Kenyan tech *contractors unpaid*.",
+        "Local freelancers are owed *pending fees* for completed digital work.",
+        "The Ministry of Labour must track MindHYVE to secure *workers' pay*.",
+        "Have you ever lost *freelance pay* after a platform suddenly closed?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-04T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Kenya's budget deficit hit Sh473 billion as spending outpaces tax collections.",
+        "SHA is deploying an automated tool in January to track unremitted employee health contributions."
+      ],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Kenyan contractors face unpaid fees after MindHYVE shutdown",
+          "link": "https://capitalfm.africa/kenyan-contractors-face-unpaid-fees-after-mindhyve-shutdown/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-04"
+        }
+      ],
+      "quotes": [],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 8,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 3,
+        "action": 8,
+        "fair": 7,
+        "impact": 8,
+        "human": 8,
+        "avg": 7.5,
+        "note": "Fix the beat assignment to match the news lane instead of labeling tech contractors as sport."
+      },
+      "drafted_at": "2026-12-04T14:28:24.598303+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1204a-photo.jpg",
+      "photo_credit": "Photo: Masssly / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Abakar_receiving_WMDE_donated_laptop.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Masssly / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/videos/2026-w49-hot-1204a-broll.mp4",
+      "broll_credit": "Footage: Coverr-Free-Footage / Pixabay",
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2470,
+      "auto": true,
+      "decided_at": "2026-12-04T14:31:47.492029+03:00"
     }
   ],
   "scripts": {
-    "radio": "Good evening listener, welcome to Kenya on Record. As we head into the new year, there is a major shift coming to your household budget and healthcare access. Starting January, the Social Health Authority—SHA—is rolling out new contribution guidelines for all members across the country.\n\nUnder this updated framework, your monthly contribution will strictly follow the new formulas laid out for both formal and informal sector earners. But here is the reality: during any major system transition in our public sector, communication gaps usually leave the ordinary citizen stranded. We have already seen cases where Kenyans face delays at hospital reception desks because of unverified records or unupdated contribution brackets.\n\nYour health cover is not a favor; it is a right funded by your hard-earned money. Do not wait until an emergency strikes to find out where you stand. Take time this week to log in, confirm your household registration, and verify your exact monthly obligation under the January guidelines.\n\nKwa ufupi: Kuanzia mwezi wa Januari, SHA inaleta miongozo mipya ya michango kwa kila Mkenya. Hakikisha umeangalia na kusahihisha maelezo yako ya usajili mapema kuzuia matatizo hospitalini. Afya ni haki yako, na ni wajibu wetu sote kukaa macho.",
-    "voice_note": "Habari yenu. A quick head-up from Kenya on Record. Starting this January, SHA is implementing new contribution guidelines for all members. Whether you are in formal employment, self-employed, or running a small business, how your contributions are calculated is changing. The main issue with these updates is that citizens often end up locked out of services at the hospital due to mismatched records or missed steps. Let us not get caught off guard. Dial the SHA USSD code or check their portal today to confirm your registration details and know your exact bracket before January 1st. Share this note in your family group so everyone stays covered. Knowledge is protection.",
-    "sms": "Usiibiwe: SHA rolls out new contribution rates this January. Confirm your payment bracket early so your health coverage isn't cut off.",
-    "reels": "Starting this January, the Social Health Authority is rolling out new contribution guidelines for every member nationwide. Whether you are employed or in the informal sector, your monthly rate is changing. Don't wait for a medical emergency at the hospital counter to realize your account has issues. Verify your registration details today, know your bracket, and hold the system accountable. This is Kenya on Record."
+    "radio": "Habari zenu. This is Kenya on Record. Today, we turn our attention to the digital workspace where thousands of young Kenyans earn an honest living. This week, we documented the sudden collapse of MindHYVE, an online task platform that shut its doors overnight, leaving dozens of local data annotators, transcriptionists, and AI trainers without weeks of earned pay.\n\nFor months, these contractors delivered quality work, hitting strict targets. Yet when the servers went dark, there was no HR contact, no dispute mechanism, and no payout. This is not just a company failing; it is a recurring story of digital labor vulnerability. Offshore platforms operate in a regulatory grey area, often treating Kenyan talent as disposable task-clickers without contracts recognized under our Employment Act.\n\nWhen an online platform collapses with your money, seeking recourse feels impossible. But silence will not fix this. We need our labor regulators to establish clear frameworks for remote and cross-border work. In the meantime, gig workers must protect themselves: diversify your platforms, withdraw your earnings as soon as they hit your account, and maintain independent records of every task completed.\n\nKwa ufupi: Kufungwa kwa ghafla kwa mtandao wa MindHYVE bila kuwalipa vijana wanaofanya kazi za kidijitali nchini kumeacha wengi kwenye ugumu wa kifedha. Hili ni thibitisho kuwa sekta ya kazi za mtandaoni bado haina ulinzi thabiti wa kisheria. Wafanyakazi wa mtandaoni wanashauriwa kutoa malipo yao mara moja, kuweka kumbukumbu za kazi zao, na kutotegemea jukwaa moja pekee.",
+    "voice_note": "Hey everyone, quick update from Kenya on Record that you should share with any freelancer in your circles. This week, we’ve been tracking the fallout from MindHYVE—a platform where many Kenyans were doing AI training and annotation tasks. Out of nowhere, the platform went offline, deleting dashboards and locking out workers with unpaid balances. Some are owed tens of thousands of shillings. Here is the hard reality: offshore gig platforms offer zero safety nets. If you work online, do not treat platform wallets like savings accounts. Withdraw your earnings as frequently as possible, even if fees sting a bit. Keep offline screenshots of your contracts, approved hours, and invoice balances. And never rely solely on one client or app. Let’s protect our sweat.",
+    "sms": "Usiibiwe: When freelancing online, withdraw your earnings frequently. Don't store pay in platform wallets; platforms can vanish overnight without recourse.",
+    "reels": "You log in on a Monday morning to check your earnings, and the platform is simply gone. That is the reality facing dozens of Kenyan gig workers after MindHYVE abruptly vanished this week without paying wages. When offshore tech platforms treat local talent like disposable labor, who holds them accountable? If you work online, withdraw your funds immediately, document your hours offline, and never rely entirely on a single platform."
   },
   "spend_usd": 0.0
 }
