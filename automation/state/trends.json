@@ -1,25 +1,25 @@
 {
-  "fetched": "2026-12-04T16:12:24.300524+00:00",
+  "fetched": "2026-12-04T16:26:37.299245+00:00",
   "safe": [
     {
       "geo": "KE",
-      "title": "interest rate",
+      "title": "chelsea news",
       "traffic": "500+",
       "news": [
         {
-          "title": "Federal Reserve: Strong growth could fuel more rate hikes - Nordea",
-          "url": "https://www.tmgm.com/en-in/analysis/market-news/article/federal-reserve-strong-growth-could-fuel-more-rate-hikes-nordea-202612041323",
-          "source": "www.tmgm.com"
+          "title": "Xabi Alonso confirms Chelsea team news for Liverpool | News | Official Site",
+          "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-liverpool-26-27",
+          "source": "Chelsea Football Club"
         },
         {
-          "title": "NFP in focus as markets price in more aggressive Fed action",
-          "url": "https://www.fxstreet.com/analysis/nfp-in-focus-as-markets-price-in-more-aggressive-fed-action-202612040858",
-          "source": "FXStreet"
+          "title": "Chelsea vs Liverpool: Premier League – teams, prediction, lineups, start",
+          "url": "https://www.aljazeera.com/sports/2026/12/4/chelsea-vs-liverpool-premier-league-teams-prediction-lineups-start",
+          "source": "Al Jazeera"
         },
         {
-          "title": "Kalshi Puts a 25bp Fed Hike at 97% After Weak Jobs Data",
-          "url": "https://fourweekmba.com/ai-kalshi-puts-a-25bp-fed-hike-at-97-after-weak-jobs-data/",
-          "source": "FourWeekMBA"
+          "title": "'I'm sure they will get it back!' - Xabi Alonso backs Cole Palmer and Morgan Rogers while hailing Estevao's special talent ahead of Liverpool clash",
+          "url": "https://www.goal.com/en-ke/news/-xabi-alonso-cole-palmer-morgan-rogers-estevao-special-talent-liverpool-clash-/blt89689b49c7484fce",
+          "source": "Goal.com"
         }
       ]
     },
@@ -69,6 +69,29 @@
     },
     {
       "geo": "KE",
+      "title": "administration police",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "NPS reorganises 5 specialised police units to eliminate overlapping roles",
+          "url": "https://citizen.digital/article/nps-reorganises-5-specialised-police-units-to-eliminate-overlapping-roles-n395062",
+          "source": "Citizen Digital"
+        },
+        {
+          "title": "IG Kanja gazettes nine units under Administration Police",
+          "url": "https://www.standardmedia.co.ke/article/2001563645/ig-kanja-gazettes-nine-units-under-administration-police",
+          "source": "The Standard"
+        },
+        {
+          "title": "Govt Announces Major Changes Affecting Key Police Units",
+          "url": "https://www.kenyans.co.ke/news/130009-govt-overhauls-command-structure-administration-police-units",
+          "source": "Kenyans.co.ke"
+        }
+      ],
+      "civic": true
+    },
+    {
+      "geo": "KE",
       "title": "ol pejeta conservancy",
       "traffic": "200+",
       "news": [
@@ -114,29 +137,6 @@
     },
     {
       "geo": "KE",
-      "title": "administration police",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "NPS reorganises 5 specialised police units to eliminate overlapping roles",
-          "url": "https://citizen.digital/article/nps-reorganises-5-specialised-police-units-to-eliminate-overlapping-roles-n395062",
-          "source": "Citizen Digital"
-        },
-        {
-          "title": "IG Kanja gazettes nine units under Administration Police",
-          "url": "https://www.standardmedia.co.ke/article/2001563645/ig-kanja-gazettes-nine-units-under-administration-police",
-          "source": "The Standard"
-        },
-        {
-          "title": "Govt Announces Major Changes Affecting Key Police Units",
-          "url": "https://www.kenyans.co.ke/news/130009-govt-overhauls-command-structure-administration-police-units",
-          "source": "Kenyans.co.ke"
-        }
-      ],
-      "civic": true
-    },
-    {
-      "geo": "KE",
       "title": "pension",
       "traffic": "100+",
       "news": [
@@ -156,31 +156,13 @@
           "source": "The Eastleigh Voice"
         }
       ]
-    },
-    {
-      "geo": "KE",
-      "title": "chelsea news",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "FPL 2026/27: Chelsea Gameweek 14 | News | Official Site",
-          "url": "https://www.chelseafc.com/en/news/article/fpl-2026-27-chelsea-gameweek-14",
-          "source": "Chelsea Football Club"
-        },
-        {
-          "title": "FPL 2026/27: Chelsea Gameweek 13 | News | Official Site",
-          "url": "https://www.chelseafc.com/en/news/article/fpl-2026-27-chelsea-gameweek-13",
-          "source": "Chelsea Football Club"
-        },
-        {
-          "title": "Injury update: Milos Kerkez available for Chelsea clash",
-          "url": "https://www.liverpoolfc.com/news/injury-update-milos-kerkez-available-for-chelsea-clash",
-          "source": "Liverpool FC"
-        }
-      ]
     }
   ],
   "dropped": [
+    {
+      "title": "galatasaray vs rizespor",
+      "why": "unsafe: 'Betting'"
+    },
     {
       "title": "toulouse vs psg prediction",
       "why": "unsafe: 'Betting'"
