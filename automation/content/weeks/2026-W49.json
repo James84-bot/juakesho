@@ -7278,13 +7278,523 @@
       "fb_story_id": "2237854663824795",
       "yt_id": "M5ZOXWSFJtY",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w49-hot-1204e",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "A political coalition threatens court action over IEBC's *election technology* deal.",
+      "fact": "South Korean firm Miru Systems was awarded the contract to supply election technology after eight court cases.",
+      "source": "Techweez, 2026-12-04",
+      "demand": 7,
+      "message": "IEBC must make the buying of 2027 election technology fully transparent to safeguard public confidence.",
+      "action": "Follow court filings and election technology updates on iebc.or.ke.",
+      "photo_query": "ballot box Kenya",
+      "event_query": "IEBC Nairobi",
+      "who": "IEBC",
+      "where": "Nairobi",
+      "when": "04 Dec 2026",
+      "side": "both",
+      "tone": "criticism",
+      "impact": "A contested election system threatens public confidence and transparency in the 2027 general election.",
+      "caption": "A political coalition threatens court action over IEBC awarding an election tech contract to South Korean firm Miru Systems. We cannot afford another battle over buying voting equipment heading into 2027. IEBC must publish the full tender evaluation report and technical audit immediately. Do you trust electronic transmission of presidential results in Kenya?\n\n#RejectMiruSystems #KenyaOnRecord",
+      "beats": [
+        "Leaders threaten court over IEBC's new *technology deal*.",
+        "South Korean firm Miru Systems won the *voting equipment* tender.",
+        "IEBC faced *eight cases* before issuing the award letter.",
+        "Do you *trust* electronic transmission of election results in Kenya?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-04T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Kenya's budget deficit hit Sh473 billion as spending outpaces tax collections.",
+        "SHA is deploying an automated tool in January to track unremitted employee health contributions.",
+        "Kenyan online contractors face lost income after tech platform MindHYVE shut down without paying."
+      ],
+      "quotes": [
+        {
+          "text": "KIEMS kits and voting papers are considered strategic. We started the process of procuring them in July. We have gone through several processes. We have had eight cases on the procurement, but we are at the stage of giving an award letter",
+          "speaker": "Ethekon",
+          "context": "“KIEMS kits and voting papers are considered strategic. We started the process of procuring them in July. We have gone through several processes. We have had eight cases on the procurement, but we are at the stage of giving an award letter,\" Ethekon stated.",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/iebc-confirms-award-of-election-technology-tender-to-miru-systems-after-8-court-cases-n395034"
+        },
+        {
+          "text": "I wouldn't want to talk about that, but we also undertake that commissioners are not involved in those issues. We must allow the law to be followed. Those with complaints can always appeal, and when everything is finished, we will publish how the process was",
+          "speaker": "Ethekon",
+          "context": "“I wouldn't want to talk about that, but we also undertake that commissioners are not involved in those issues. We must allow the law to be followed. Those with complaints can always appeal, and when everything is finished, we will publish how the process was,” Ethekon said.",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/iebc-confirms-award-of-election-technology-tender-to-miru-systems-after-8-court-cases-n395034"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Techweez",
+          "title": "Fact-Check and Technology Check: Kenya’s IEBC 2027 Election Technology Dispute",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLTE3UEpmdmFMZG5QN3Z6OFkyQ1Jyai1tblA4VWVTd0ZwTURpUHduRWpEQ1NmN2FfR1o5Q1I2U0R4cXNZUm43azQ3OXp3V1dnMkx6Yk1XSk04d29ZWlhZMC12b3RVVHdRenItem11RmRlMlFJSS1fMG9PQnZ3dl9kOXh5dDcxSjI0T2tyZmY1X1VZbTM4Mk5nMlhNRkZFOHpSRl9nNWloTTR0eE9XckE?oc=5",
+          "published": "2026-12-04"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.4/10. Remove the web address and hashtags, name the coalition instead of hiding behind 'leaders', and demand a public tender publication directly from IEBC."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 4,
+        "voice": 3,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 7,
+        "action": 3,
+        "fair": 5,
+        "impact": 6,
+        "human": 3,
+        "avg": 4.4,
+        "note": "Remove the web address and hashtags, name the coalition instead of hiding behind 'leaders', and demand a public tender publication directly from IEBC."
+      },
+      "drafted_at": "2026-12-04T18:30:22.541397+03:00",
+      "replaced_by": "2026-w49-hot-1204e-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1204e-photo.jpg",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "file",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/128959-former-eacc-boss-nacada-ceo-among-9-shortlisted-iebc-ceo-job",
+      "shot_info": [
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Former EACC Boss, NACADA Chief Among 9 Shortlisted for IEBC CEO Job"
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2481,
+      "closed_why": "2026-w49-hot-1204e-r4 went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1204e-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "High Court orders former KeRRA accountant to forfeit *seven properties* and pay Sh11.85 million.",
+      "fact": "The High Court ruled the assets were acquired using unexplained wealth beyond his known legal income.",
+      "source": "The Eastleigh Voice, 2026-12-04",
+      "photo_query": "High Court of Kenya Nairobi",
+      "message": "High Court orders former KeRRA accountant to forfeit seven properties and Sh11.85 million.",
+      "action": "Track court asset recovery cases on the EACC official portal",
+      "who": "High Court of Kenya",
+      "where": "Nairobi",
+      "when": "4 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Recovered public funds return to public revenue.",
+      "caption": "The High Court ordered a former KeRRA accountant to forfeit seven properties and refund Sh11.85 million after EACC proved the wealth was unexplained. We pay taxes while public funds are siphoned into private property, The Eastleigh Voice reports.\n\nDo asset forfeitures stop corruption? Drop your thoughts below.\n\n#FollowTheMoney #KenyaOnRecord",
+      "beats": [
+        "Court orders KeRRA accountant to forfeit *seven properties* to state.",
+        "He must also refund *Sh11.85 million* in unexplained wealth.",
+        "EACC proved his assets exceeded his known legal salary.",
+        "Do asset forfeitures stop *corruption*?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-04T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Kenya's budget deficit hit Sh473 billion as spending outpaces tax collections.",
+        "SHA is deploying an automated tool in January to track unremitted employee health contributions.",
+        "Kenyan online contractors face lost income after tech platform MindHYVE shut down without paying.",
+        "IEBC must make the buying of 2027 election technology fully transparent to safeguard public confidence."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "KeRRA accountant loses seven properties, ordered to pay Government Sh11.85 million",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTXl3blJtdkNQU0VUZkRLUTVxc25jWEd6eHVEVlRPYzJYSmtLcS1tNmp3Q0tTYVFBbFdNOVJYSHFyaGVJS1hXV2Jkc2V1d2xiUFRQRjd3LUc0bDMtUW1QZElnMHZleXVLLXJrTFVVZzRqSFdXQ0xOODl2UzdTSlAzMFhnNHl3cXZYZmpZbnlIbWFCTWpibU9TQ09vUW50ZnVWa2dtSjg4TU1HeEk1T0JsRkViQlE5V3BoenNvZ2JPd1lWNk1vWVE?oc=5",
+          "published": "2026-12-04"
+        }
+      ],
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.2/10. Use a story from the current top news list and fix the action beat to ask an opinion instead of directing to a web portal."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 6,
+        "hold": 6,
+        "demand": 2,
+        "action": 3,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.2,
+        "note": "Use a story from the current top news list and fix the action beat to ask an opinion instead of directing to a web portal."
+      },
+      "drafted_at": "2026-12-04T18:32:43.363944+03:00",
+      "replaced_by": "2026-w49-hot-1204e-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1204e-r2-photo.jpg",
+      "photo_credit": "Photo: Jorge Láscar / Wikimedia Commons, CC BY-SA 2.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Nairobi_city_hall.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Jorge Láscar / Wikimedia Commons, CC BY-SA 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2482,
+      "closed_why": "2026-w49-hot-1204e-r4 went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1204e-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Mount Kenya voters",
+      "line": "DP Kithure Kindiki tied Mount Kenya's *2032* presidency hopes to President Ruto's re-election in 2027.",
+      "fact": "DP Kindiki told a rally that Mount Kenya must back Ruto in 2027 to secure support for 2032.",
+      "source": "The Standard, 2026-12-04",
+      "message": "DP Kithure Kindiki says Mount Kenya's 2032 presidential ambitions depend on supporting President Ruto in 2027.",
+      "action": "Check candidate delivery records before choosing leaders for 2027",
+      "photo_query": "Mount Kenya region farmland",
+      "who": "DP Kithure Kindiki",
+      "where": "Mount Kenya",
+      "when": "4 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Voters weigh future political bargains against completed development projects in their communities.",
+      "caption": "DP Kithure Kindiki linked Mount Kenya's 2032 presidency hopes to backing President Ruto in 2027. Voters are weighing past delivery against future political promises ahead of the election.\n\nWill development records decide your vote in 2027?\n\n#MtKenya #KenyaOnRecord",
+      "beats": [
+        "Prof Kindiki told voters not to gamble with their votes.",
+        "DP Kindiki tied Mt Kenya's *2032* presidency bid to 2027 votes.",
+        "Voters want completed projects over future political promises.",
+        "Will development records decide your vote in *2027*?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-04T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Kenya's budget deficit hit Sh473 billion as spending outpaces tax collections.",
+        "SHA is deploying an automated tool in January to track unremitted employee health contributions.",
+        "Kenyan online contractors face lost income after tech platform MindHYVE shut down without paying.",
+        "IEBC must make the buying of 2027 election technology fully transparent to safeguard public confidence.",
+        "High Court orders former KeRRA accountant to forfeit seven properties and Sh11.85 million."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "Mount Kenya region people must not gamble with 2027 choices. Our votes must count, and the surest way to ensure consistency in development is through re-electing President William Ruto",
+          "speaker": "Prof Kindiki",
+          "context": "“Mount Kenya region people must not gamble with 2027 choices. Our votes must count, and the surest way to ensure consistency in development is through re-electing President William Ruto,” Prof Kindiki told the gathering.",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/dont-gamble-with-2027-vote-kindiki-urges-mt-kenya-voters-to-re-elect-ruto-n395070"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "The Standard",
+          "title": "Kindiki links Ruto's re-election to Mt Kenya's 2032 presidential ambitions",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaXVxaG5HanZNampqVUVEamVObF9yUWtSWEN4NlAwX3ZFTVdxUkYza3ZGdTlvN2xaLTk2LW5keUF0dWxpMTZET0V2cEVHWTRTeEVYU0pITkt0cVNrbHMxOFRnYm14a2FvRE80UFB2eTZ5cFFTVGtpV0NNM282bjdDVy15TEpDTFViVlRJQnYxd0VFamFlTS1Fa2c4cEROSFBTYV95WkNhcnF2bjdwRlJza2VqU0xUdDNoSDlOZjVPdUZ3anM?oc=5",
+          "published": "2026-12-04"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.8/10. Use a story from the top 5 of the weekly demand list instead of a lower-ranked item."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 6,
+        "fresh": 6,
+        "voice": 6,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 3,
+        "action": 6,
+        "fair": 6,
+        "impact": 6,
+        "human": 6,
+        "avg": 5.8,
+        "note": "Use a story from the top 5 of the weekly demand list instead of a lower-ranked item."
+      },
+      "drafted_at": "2026-12-04T18:36:05.781993+03:00",
+      "replaced_by": "2026-w49-hot-1204e-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1204e-r3-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/kindiki-challenges-ruto-rivals-to-produce-alternative-agenda/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "Kindiki challenges Ruto rivals to produce alternative agenda"
+        }
+      ],
+      "tv_clip": {
+        "channel": "NTV Kenya",
+        "title": "President Ruto is set to begin his tour of Mount Kenya region starting tomorrow",
+        "url": "https://www.youtube.com/watch?v=sMTHeUVwBnw"
+      },
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2483,
+      "closed_why": "2026-w49-hot-1204e-r4 went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1204e-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Holidaymakers",
+      "line": "Police caution Kenyans after 11 holidaymakers *lose thousands* in getaway bookings scam.",
+      "fact": "Detectives report victims lost money to fake travel agents advertising holiday packages online.",
+      "message": "Scammers take holiday deposits online and disappear before trips happen.",
+      "action": "Verify travel agencies with the Tourism Regulatory Authority before paying any deposit",
+      "beats": [
+        "Eleven Kenyans *lost thousands* to fake holiday getaway bookings.",
+        "Scammers took deposits and vanished before any trips happened.",
+        "Always check licences before paying online for holiday packages.",
+        "Have you been scammed by a fake travel page?"
+      ],
+      "photo_query": "Nairobi police station Kenya",
+      "source": "Daily Nation, 2026-12-04",
+      "who": "Directorate of Criminal Investigations",
+      "where": "National",
+      "when": "04 Dec 2026",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Families lose hard-earned savings meant for holiday travel.",
+      "caption": "Eleven holidaymakers lost thousands of shillings in a getaway bookings scam, and police are warning the public. Check every travel agent before you send money.\n\nTell us below: have you ever been scammed by a fake online travel page?\n\n#Usiibiwe #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-04T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Kenya's budget deficit hit Sh473 billion as spending outpaces tax collections.",
+        "SHA is deploying an automated tool in January to track unremitted employee health contributions.",
+        "Kenyan online contractors face lost income after tech platform MindHYVE shut down without paying.",
+        "IEBC must make the buying of 2027 election technology fully transparent to safeguard public confidence.",
+        "High Court orders former KeRRA accountant to forfeit seven properties and Sh11.85 million.",
+        "DP Kithure Kindiki says Mount Kenya's 2032 presidential ambitions depend on supporting President Ruto in 2027."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "This is especially true if the same property is advertised somewhere else under different contact details or at a different price. It isn’t foolproof, but it gives travellers another way to check whether the images have been lifted.",
+          "speaker": "Potgieter",
+          "context": "Potgieter says a reverse image search can help travellers tell if an accommodation deal isn’t what it seems. “This is especially true if the same property is advertised somewhere else under different contact details or at a different price. It isn’t foolproof, but it gives travellers another way to check whether the im",
+          "outlet": "Bizcommunity",
+          "link": "https://www.bizcommunity.com/article/holiday-rental-scams-how-to-avoid-losing-your-december-getaway-962164a"
+        },
+        {
+          "text": "It’s been hard to get the word out",
+          "speaker": "Emily Gaudette",
+          "context": "“It’s been hard to get the word out,” said Emily Gaudette, manager of the New Westminster Farmers Market, which is holding its annual holiday market outside city hall on Dec. 12 and 13.",
+          "outlet": "Vancouver Sun",
+          "link": "https://vancouversun.com/news/scam-targets-b-c-holiday-markets"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Getaway bookings scam: Police caution Kenyans after 11 holidaymakers lose thousands",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSjBrMnlKakJqbFJFX2Myc25xb3NIYUNOYjVubzMzSGdEVUp1OVZvRl9tS0NQNmdOeFNYRzRiMWZZa2dLbTRUREhBNy1pR0o3clJPSTF3VHZVaEF2RWQyazFZQUt0N0VrQ2hVOUgtc0d2WEgtaDNuWV90OTZ2aXkyOC1JS3BWamZZNlIxSllpMFpLMGtEemVkWDYtVlM0eGpjcHR0TWJaUXYxbkItS2F3RkxTenBjeElSYjJLYkFQanI3U2ZkTDEyUm1LR2p1N0g3WUE?oc=5",
+          "published": "2026-12-04"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.3/10. Replace the generic police‑station image with a concrete visual of a victim’s fake booking page or a receipt to make the picture convey the scam instantly."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 7,
+        "craft": 7,
+        "picture": 4,
+        "hold": 7,
+        "demand": 4,
+        "action": 6,
+        "fair": 9,
+        "impact": 6,
+        "human": 8,
+        "avg": 6.3,
+        "note": "Replace the generic police‑station image with a concrete visual of a victim’s fake booking page or a receipt to make the picture convey the scam instantly."
+      },
+      "drafted_at": "2026-12-04T18:40:15.446745+03:00",
+      "replaced_by": "2026-w49-hot-1204e-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1204e-r4-photo.jpg",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "topic",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127832-dci-expands-same-day-police-clearance-certificates-diplomats",
+      "shot_info": [
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Kenyans, Foreign Nationals Set to Get Police Clearance Faster Under New DCI System"
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2484,
+      "auto": true,
+      "decided_at": "2026-12-04T19:08:09.454104+03:00",
+      "auto_why": "best of 5 version(s): editor 6.3/10, every other check passed"
+    },
+    {
+      "id": "2026-w49-hot-1204e-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Mount Kenya voters",
+      "line": "Gachagua says his party *controls* Mount Kenya and urges Ukambani to back Kalonzo.",
+      "fact": "Gachagua said his party dominates Mount Kenya and urged Ukambani to support Kalonzo.",
+      "source": "People Daily, 2026-12-04",
+      "photo_query": "Mount Kenya",
+      "message": "Gachagua says his party controls Mount Kenya and urges Ukambani to back Kalonzo.",
+      "action": "Ask your MP what they have delivered in your county.",
+      "beats": [
+        "Gachagua says his party controls Mount Kenya.",
+        "Gachagua told opponents of his leadership to go home.",
+        "He urged Ukambani to rally behind Kalonzo.",
+        "Which leader delivered most in your county?"
+      ],
+      "caption": "Gachagua says his party controls Mount Kenya.\nHe wants Ukambani to back Kalonzo.\nWhich leader has delivered most in your county?\n\n#KenyaOnRecord",
+      "demand": "6",
+      "who": "Rigathi Gachagua",
+      "where": "Mount Kenya",
+      "when": "4 Dec 2026",
+      "side": "opposition",
+      "tone": "explainer",
+      "impact": "Voters judge 2027 choices by county delivery.",
+      "bg": "usiku",
+      "publish_at": "2026-12-04T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Kenya's budget deficit hit Sh473 billion as spending outpaces tax collections.",
+        "SHA is deploying an automated tool in January to track unremitted employee health contributions.",
+        "Kenyan online contractors face lost income after tech platform MindHYVE shut down without paying.",
+        "IEBC must make the buying of 2027 election technology fully transparent to safeguard public confidence.",
+        "High Court orders former KeRRA accountant to forfeit seven properties and Sh11.85 million.",
+        "DP Kithure Kindiki says Mount Kenya's 2032 presidential ambitions depend on supporting President Ruto in 2027.",
+        "Scammers take holiday deposits online and disappear before trips happen."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "Pale kwangu Mlimani hakuna anayesema ng’we. Anybody there who is opposed to my leadership ataenda nyumbani one way. Pale chama ni moja, DCP!",
+          "speaker": "Gachagua",
+          "context": "“Pale kwangu Mlimani hakuna anayesema ng’we. Anybody there who is opposed to my leadership ataenda nyumbani one way. Pale chama ni moja, DCP!” Gachagua said.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/inside-politics/i-have-command-in-mount-kenya-gachagua-declares-dcp-dominance-urges-ukambani-to-rally-behind-kalonzo"
+        },
+        {
+          "text": "My cousins, how do we help Kalonzo to be somebody in this country? We must strengthen him at home",
+          "speaker": "Gachagua",
+          "context": "“My cousins, how do we help Kalonzo to be somebody in this country? We must strengthen him at home,” Gachagua said.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/inside-politics/i-have-command-in-mount-kenya-gachagua-declares-dcp-dominance-urges-ukambani-to-rally-behind-kalonzo"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "I have command in Mount Kenya: Gachagua declares DCP dominance, urges Ukambani to rally behind Kalonzo",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRy1ScVU5UjdVQ093SkxIRFNjMDdJX25vRUc3bVRQdkRJelQ5MlZqNzMtZG1aLUx5OVdCNGVZajlfaWluVkRDRk1uWWJoUFFkOHhfR3UxSDlYTWg1bHAtSjFKY1pUbjk0eFNWU0NsMGc0SmpMS0pjdGJrWmN0b2V6U1RMTjlWaEE3OWhhazVXUG9VYU1hQUZMRVdMUFhPVUZPc2I3Y0k0c1BFdHZwWjV5bmVlcmV4ODB4clZ3NFZSdE5HT1VuYkRCSE5UcUlPbzRsdV9vcmRsc2pabFNT?oc=5",
+          "published": "2026-12-04"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.7/10. Give the story a fresh Kenyan angle – e.g., cite how many seats Gachagua’s party actually holds in the Mount Kenya area or the concrete impact on local services – to raise hook, fresh, impact and demand scores."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 4,
+        "send": 3,
+        "clarity": 8,
+        "fresh": 3,
+        "voice": 7,
+        "craft": 6,
+        "picture": 4,
+        "hold": 4,
+        "demand": 3,
+        "action": 5,
+        "fair": 6,
+        "impact": 4,
+        "human": 4,
+        "avg": 4.7,
+        "note": "Give the story a fresh Kenyan angle – e.g., cite how many seats Gachagua’s party actually holds in the Mount Kenya area or the concrete impact on local services – to raise hook, fresh, impact and demand scores."
+      },
+      "drafted_at": "2026-12-04T18:55:03.570678+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1204e-r5-photo.jpg",
+      "photo_credit": "File photo: Dati Bendo /  European Union, 2023 / EC - Audiovis / Wikimedia Commons, CC BY 4.0",
+      "photo_kind": "file",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Ursula_von_der_Leyen,_Alice_Wahome_%26_Rigathi_Gachagua_-_2023.jpg",
+      "shot_info": [
+        {
+          "credit": "File photo: Dati Bendo /  European Union, 2023 / EC - Audiovis / Wikimedia Commons, CC BY 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2485,
+      "closed_why": "2026-w49-hot-1204e-r4 went out for this slot"
     }
   ],
   "scripts": {
-    "radio": "Welcome to Kenya on Record. I am your host, bringing you clarity on the stories shaping our public conversation this week.\n\nOver the past few days, a digital graphic styled to resemble a breaking-news alert from The Star circulated heavily across WhatsApp groups and social media platforms. The graphic alleged that former Deputy President Rigathi Gachagua had been implicated in orchestrating recent public disorder.\n\nWe looked into the claim. The Star issued an official clarification confirming that the graphic is entirely fake and did not originate from their newsroom. A review of their digital archives and official social channels shows no record of such a headline or report ever being published. The typography and layout also show clear discrepancies when compared with the publication’s genuine digital templates.\n\nThis pattern is increasingly common in Kenyan political discourse. Partisan actors frequently clone the branding of established media outlets to lend false credibility to unverified claims, especially during moments of heightened political tension. As citizens, our responsibility is to look past the branding and confirm whether the originating media house has actually published the report on their official platforms.\n\nKwa ufupi: Picha inayosambaa mtandaoni ikidai gazeti la The Star lilihusisha Rigathi Gachagua na machafuko ya hivi karibuni ni ya kughushi. Uongozi wa The Star umethibitisha kuwa hawakuchapisha taarifa hiyo. Daima thibitisha ukweli wa habari kwenye kurasa rasmi za wanahabari kabla ya kuisambaza.",
-    "voice_note": "Habari zenu, this is Kenya on Record with a quick verification check for the week.\n\nYou may have come across a digital card circulating on WhatsApp and X, designed with The Star newspaper’s branding, claiming that Rigathi Gachagua was accused of instigating chaos.\n\nTake note: that graphic is completely fabricated. The Star has publicly disowned the post, clarifying that no such story was reported or published on any of their official channels. The font, styling, and tone do not match their authentic alerts.\n\nIn our political landscape, cloning trusted media templates is a routine tactic used to mislead the public. When an alarming screenshot lands in your chat without a direct link to a verified news site, pause before forwarding. Let us verify before we share. Stay informed.",
-    "sms": "Usiibiwe: Fake news cards mimic major media houses to mislead. Always check an outlet's verified page before forwarding sensational screenshots.",
-    "reels": "Did The Star report that Rigathi Gachagua was behind recent chaos? The short answer: No.\n\nA viral digital card carrying the newspaper's branding spread quickly across social media this week, but The Star has officially flagged it as completely fake.\n\nFabricating media templates is a standard disinformation tactic designed to manipulate public sentiment. Before you repost a shocking screenshot, check the outlet's verified pages first. This is Kenya on Record."
+    "radio": "Good morning, Kenya on Record listeners. I'm your host, Amina, bringing you the latest from the political front. Today we focus on Deputy President Rigathi Gachagua’s recent remarks. Gachagua told the nation that his United Democratic Alliance, the UDA, now controls the Mount Kenya region – a stronghold that stretches from Nyeri down to Kirinyaga and beyond. He used the platform to urge the people of Ukambani – our Kamba heartland – to throw their support behind Kalonzo Musyoka, the seasoned former Vice‑President and leader of the ANC, as we head towards the upcoming elections. \n\nWhy does this matter? The Mount Kenya area has traditionally been a battleground for the big parties, and Gachagua’s claim signals a shift in the balance of power. By courting Ukambani, the UDA hopes to broaden its appeal beyond its core base, while Kalonzo’s coalition sees an opportunity to pull together a multi‑ethnic front. \n\nWhat should you, the voter, keep an eye on? First, the substance behind the slogans – are there concrete policies that address the needs of farmers, youth and small business owners in these regions? Second, the promises of development versus the track record of delivery. And finally, the tone of the discourse – are leaders building bridges or deepening divides? \n\nWe’ll be following this story closely, checking how the promises translate into action on the ground. Stay tuned, and keep engaging with your representatives. \n\nKwa kifupi, Gachagua anadai kwamba UDA inamiliki milimani ya Mount Kenya na anaomba WaUkambani wamsaidie Kalonzo katika uchaguzi. Jiulize kama ahadi hizi zina msingi wa kiongozi halisi wa huduma. (Kiswahili summary)",
+    "voice_note": "Hey everyone, this is Amina from Kenya on Record. Quick update: Deputy President Rigathi Gachagua just said his UDA party now controls the Mount Kenya region and he’s urging the people of Ukambani to back Kalonzo Musyoka in the upcoming elections. This move could reshape the political map, pulling together different ethnic blocs. Keep an ear out for how this plays out on the ground, especially in terms of policy promises for farmers and youth. Remember, it’s not just about who backs whom, but what they plan to deliver. Stay informed and keep the conversation going. Over and out.",
+    "sms": "Usiibiwe: Kila mgombe, angalia rekodi ya vitendo, si ahadi tu. Jua kama anawajibika kwa maendeleo ya eneo lako.",
+    "reels": "This week on Kenya on Record, Deputy President Gachagua claims UDA now rules Mount Kenya and calls on Ukambani to back Kalonzo. A bold political play that could reshape Kenya’s election map. Stay tuned for the impact on your community."
   },
   "spend_usd": 0.0
 }
