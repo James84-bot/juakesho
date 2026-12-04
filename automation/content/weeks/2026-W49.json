@@ -7220,7 +7220,7 @@
         }
       ],
       "quotes": [],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": [
@@ -7263,7 +7263,14 @@
       "reel": true,
       "tg_msg": 2470,
       "auto": true,
-      "decided_at": "2026-12-04T14:31:47.492029+03:00"
+      "decided_at": "2026-12-04T14:31:47.492029+03:00",
+      "published_at": "2026-12-04T15:34:25.303134+03:00",
+      "ig_id": "18149652532584788",
+      "fb_id": "1845950646608379",
+      "story_id": "17971621313973652",
+      "fb_story_id": "2237854663824795",
+      "yt_id": "M5ZOXWSFJtY",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
