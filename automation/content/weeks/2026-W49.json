@@ -8490,13 +8490,121 @@
       "reel": true,
       "tg_msg": 2534,
       "closed_why": "2026-w49-hot-1205a went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1205b1744",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Football fans",
+      "line": "Manchester United supporters *blocked the team bus* from leaving their training ground.",
+      "fact": "Masked protesters blocked Carrington gates, putting the match against Coventry in doubt.",
+      "source": "Al Jazeera, Reuters, The Guardian",
+      "message": "Manchester United supporters blocked the squad bus at Carrington ahead of their match.",
+      "action": "Follow verified sports reports for confirmed match updates",
+      "photo_query": "football stadium Kenya",
+      "beats": [
+        "Manchester United fans *blocked the team bus* at Carrington.",
+        "Protesters stopped players from travelling to the *Coventry match*.",
+        "Security stepped in as fans *blocked gates* at the training ground.",
+        "Do you support fans protesting against their own team?"
+      ],
+      "caption": "Manchester United supporters blocked the team bus from leaving the Carrington training ground ahead of their match against Coventry. Protesters gathered at the exits to halt the squad.\n\nDo you support fans protesting against their own team?\n\n#ManchesterUnited #PremierLeague #KenyaOnRecord",
+      "who": "Manchester United",
+      "where": "International",
+      "when": "5 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Football fans follow disruptions to upcoming weekend fixtures.",
+      "bg": "usiku",
+      "publish_at": "2026-12-05T18:04:00+03:00",
+      "hot": true,
+      "avoid": [
+        "SHA coverage limits leave cancer patients without needed medication unless they pay cash out of pocket.",
+        "Five suspects face charges over a Sh234 million overseas student aid fraud targeting Kenyan families.",
+        "The MV Raila-001 luxury speedboat has launched to boost tourism and travel on Lake Victoria.",
+        "President Ruto appointed Musalia Mudavadi to oversee the Executive Office of the President."
+      ],
+      "breaking": {
+        "title": "Manchester United supporters stop team bus leaving training ground",
+        "outlets": [
+          "Al Jazeera",
+          "Reuters",
+          "The Guardian"
+        ],
+        "world_sport": true
+      },
+      "source_links": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Masked Manchester United protesters stop team bus, doubt over Coventry game",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY3Q1TWpycHMtTHZIZWQ4YU9Sa0RNNmtSUkVzTGxtVDRteW9jSzM1NWl2dXl1Nkc2VjZfbEY3OHRNRXZ2TkY0c1BydDBGQjdvY1lUU3hLc2F0bGwtR3RBRnloTlYwNUJ5X2RzQmp0T2NQRkg2Z3ZRb1FjZGh3emp0dXJhcXZxU3E3QWNtV1BTY29QYy1OLUhjTUxpTmZXeUtqaUJvdklNRXNRd0FQSFZCQ1laZVlod9IBuwFBVV95cUxQYkxwUzV0b29XYVZmLUU0UkZJbFlSa01ITTZDelFhVVlDSlVBdWNLSzNKTzlUaVVoaWNRN0w0b2EyT29XVDdwYU8tYmRIN1pwSXVsanlsUUJueFY5X2dobGowVEhWT2FGZG1ud0VnenFmczhQRkFLc1VXVVFEdUc0VjhLZlR5d1l6emNVZElwQkJwelBGMFh6V045a0NHYXNtY2NJZzRZTUlvRW9jZTl5aFZrTE5QRi1GcWxj?oc=5",
+          "published": "2026-12-05"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Manchester United players blocked from leaving training ground before game",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMXkwWHlXTTFDY2tUcEthTVlhbEZSMUJxcjFySG5iSG9SVGI4ZlN0bk54QS1CTjlmYWVwOVdSSWdOMm1TRkR0dF9BTXMwRUw5elhkdkVfSnBIY3JXWHRMOHk1MWc4WHBzbEYzVXNxVWJjOHIwSWVWejVPUHY5MERra2Fsc0FZLU1YMnM0ZEVBeTZLaGRpR2tVOFRmRVNub05oTVphTzl3YU1PSFptSjJMWG9FSHFnR18wZHdpVXcwTEhoVDYtSS1PZnJ6aFdtTUFMUkNsbUtYVQ?oc=5",
+          "published": "2026-12-05"
+        },
+        {
+          "outlet": "Reuters",
+          "title": "Manchester United supporters stop team bus leaving training ground",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbTB4ZXdrU1daeDdUaVlTYjBsN18wUFVEWlEyY0cxSnJUQ3VqUTFwdzJHaDhUQ00ybldQRDJPQ3l1UW44Z2pYcUtKRHptdHFUc1I5bmlnX3JON0VVQVFyS0JOaHQ3S04tdjVSNDVSZW1XZERWSjh6SXVwU1lUNG1tQUNnVGpobDNwQ0lERnVnMmx4WkVwYmhoaFk1Q2hFNWVLWFF3S29BX3lidEx2Tmo2UmdYelRFVmVz?oc=5",
+          "published": "2026-12-05"
+        }
+      ],
+      "quotes": [],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 3.1/10. Pick a trending local story from the top 5 list with a concrete number and named official instead of international football."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 4,
+        "send": 3,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 3,
+        "craft": 3,
+        "picture": 2,
+        "hold": 4,
+        "demand": 2,
+        "action": 2,
+        "fair": 5,
+        "impact": 2,
+        "human": 2,
+        "avg": 3.1,
+        "note": "Pick a trending local story from the top 5 list with a concrete number and named official instead of international football."
+      },
+      "drafted_at": "2026-12-05T17:47:27.963865+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1205b1744-photo.jpg",
+      "photo_credit": "Photo: Dave.Sport",
+      "photo_kind": "posted",
+      "photo_outlet": "Dave.Sport",
+      "photo_source": "https://dave.sport/news/man-utd-protest-carrington/",
+      "shot_info": [
+        {
+          "credit": "Photo: Dave.Sport",
+          "title": "Man Utd Protest: Fans Block Team Bus at Carrington"
+        }
+      ],
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/videos/2026-w49-hot-1205b1744-broll.mp4",
+      "broll_credit": "Footage: Boal / Pixabay",
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2542
     }
   ],
   "scripts": {
-    "radio": "Good morning, dear listeners! This is your community voice on Kenya on Record, bringing you the latest on our nation’s sports infrastructure. Earlier this week, the State House team made a surprise visit to Maua Stadium in the heart of the North Rift. The President’s entourage toured the newly renovated facilities, meeting local athletes, coaches, and the enthusiastic crowds who gather here every weekend for football and athletics.\n\nWhy does this matter? Maua Stadium is more than concrete and seats; it’s a hub for youth development, a venue for community cohesion, and a catalyst for local economies. The State House tour highlighted ongoing upgrades – better lighting, fresh turf, and improved seating – all aimed at meeting international standards. Yet, the real story is the people’s voice. Residents shared their hopes: more regular maintenance, affordable ticket prices, and opportunities for local talent to shine on bigger stages.\n\nWe asked the officials about future plans. They promised a transparent budgeting process and invited community input on upcoming projects. It’s a reminder that when government and citizens collaborate, sport can become a powerful tool for empowerment.\n\nSo, keep the conversation alive. Attend council meetings, voice your ideas, and support local teams. Together, we can ensure that every corner of Kenya enjoys world‑class sports facilities.\n\n---\n\n**Muhtasari wa Kiswahili:** Serikali ilitembelea uwanja wa Michezo wa Maua, ikionesha maboresho ya taa, nyasi na viti. Wananchi walisimamia mahitaji yao – matengenezo ya mara kwa mara, bei nafuu, na fursa kwa viwanja vya vijana. Mamlaka wameahidi uwazi katika bajeti na kuhusisha jamii katika mipango ya baadaye. Tuchangie mawazo yetu, tukilinda maendeleo ya miundombinu ya michezo nchini.\n",
-    "voice_note": "Hey there! This is Kenya on Record with a quick update on sports infrastructure. The State House just toured Maua Stadium, checking out fresh turf, new lights, and upgraded seating. The visit sparked lively chats with local fans and athletes about what they need – regular maintenance, affordable tickets, and more opportunities for young talent. Officials promised transparent budgeting and invited community input for future upgrades. Remember, your voice matters. Attend town meetings, share ideas, and support your local teams. Together we can build world‑class facilities for every Kenyan. Stay tuned for more on Kenya on Record!",
-    "sms": "Usiibiwe: Kila wakati unapotembelea uwanja wa michezo, uliza kuhusu bajeti wazi na matengenezo ya mara kwa mara – hakikisha sauti yako inaonekana!",
-    "reels": "This week, Kenya on Record shines a spotlight on the State House tour of Maua Stadium. New lights, fresh turf, upgraded seats – all aimed at giving our athletes top‑class facilities. But the real story is the community’s call for transparent budgeting, regular upkeep, and affordable access. Join the conversation, attend local meetings, and push for inclusive sports development. Together, we can turn every stadium into a hub of hope and opportunity."
+    "radio": "Good evening and welcome to Kenya on Record, your space for truth and accountability. I am your host.\n\nThis week, our attention turns to Carrington, where frustrated Manchester United supporters physically blocked the squad bus ahead of their fixture. For months, fans have raised concerns over poor results, weak leadership, and declining standards. By taking to the gates, supporters sent a clear message: loyalty is not a blank cheque for underperformance.\n\nThere is a fundamental lesson here for all of us in Kenya. Whether in professional sports, corporate management, or public governance, those who support the system have every right to demand performance. Loyalty should never be mistaken for silent compliance. When leaders or institutions fail to deliver on their basic mandates, peaceful and firm demand for answers is the only way to safeguard standards.\n\nKwa kifupi: Mashabiki wa Manchester United wamezuia basi la timu huko Carrington wakitaka uwajibikaji kufuatia matokeo mabaya. Hii ni funzo kwamba katika michezo au uongozi wa umma, wanaounga mkono mfumo wana haki ya kudai matokeo na uwajibikaji bila woga. Stand tall and demand standards everywhere.",
+    "voice_note": "Hujambo, this is your Kenya on Record weekly voice note.\n\nOver at Carrington, Manchester United fans took direct action by blocking the team bus ahead of their match, demanding accountability after a string of poor performances. \n\nYou might wonder why this matters to us. It matters because it highlights a universal truth: stakeholders hold the ultimate power. When leadership ignores persistent failure, people eventually show up at the gate. Whether it is a football club or local public service, true loyalty means holding those in charge to high standards. Never settle for mediocrity just because you're a long-time supporter. Share this with your group and let's keep demanding better.",
+    "sms": "Usiibiwe Tip: Loyalty without accountability leads to poor results. Demand performance from your leaders just like fans demand from their teams.",
+    "reels": "When performance drops, accountability must follow. Manchester United fans took matters into their own hands at Carrington, blocking the squad bus to demand answers. It’s a strong reminder that whether in sports or public service, supporters are stakeholders, not silent spectators. When standards fall, silence must end. This is Kenya on Record."
   },
   "spend_usd": 0.0
 }
