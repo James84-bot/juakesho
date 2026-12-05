@@ -1,29 +1,6 @@
 {
-  "fetched": "2026-12-05T11:13:38.028751+00:00",
+  "fetched": "2026-12-05T12:08:56.329756+00:00",
   "safe": [
-    {
-      "geo": "KE",
-      "title": "fraud",
-      "traffic": "1000+",
-      "news": [
-        {
-          "title": "How five Kenyans were arrested in Sh234m US student aid fraud probe",
-          "url": "https://nation.africa/kenya/news/how-five-kenyans-were-arrested-in-sh234m-us-student-aid-fraud-probe-11240064",
-          "source": "Daily Nation"
-        },
-        {
-          "title": "Five Kenyans Arrested Over Ksh234M U.S. Aid Fraud Scheme",
-          "url": "https://www.kenyans.co.ke/news/130024-dci-us-authorities-arrest-five-kenyans-over-alleged-ksh234-million-student-aid-fraud",
-          "source": "Kenyans.co.ke"
-        },
-        {
-          "title": "Kenya fraud suspects",
-          "url": "https://www.the-star.co.ke/topic/Kenya%20fraud%20suspects",
-          "source": "www.the-star.co.ke"
-        }
-      ],
-      "civic": true
-    },
     {
       "geo": "KE",
       "title": "ministry of defence",
@@ -43,6 +20,28 @@
           "title": "BEYOND THE UNIFORM INTAKE 27 CELEBRATES 34 YEARS OF UNBROKEN BROTHERHOOD",
           "url": "https://www.mod.go.ke/news-releases/beyond-the-uniform-intake-27-celebrates-34-years-of-unbroken-brotherhood/",
           "source": "Ministry of Defence – Kenya"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "kenya medical training college",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "Ruto announces 20,000 annual paid internships for KMTC graduates",
+          "url": "https://citizen.digital/article/ruto-announces-20000-annual-paid-internships-for-kmtc-graduates-n395066",
+          "source": "Citizen Digital"
+        },
+        {
+          "title": "KMTC announces traffic, parking arrangements for 26,381 graduands at Kasarani Stadium",
+          "url": "https://peopledaily.digital/news/kmtc-announces-traffic-parking-arrangements-for-26381-graduands-at-kasarani-stadium",
+          "source": "People Daily"
+        },
+        {
+          "title": "Ruto Presides Over KMTC Graduation of 26,381 Health Professionals",
+          "url": "https://www.dawan.africa/news/ruto-presides-over-kmtc-graduation-of-26381-health-professionals",
+          "source": "Dawan Africa"
         }
       ]
     },
@@ -70,69 +69,51 @@
     },
     {
       "geo": "KE",
-      "title": "kenya medical training college",
+      "title": "billie holiday",
       "traffic": "100+",
       "news": [
         {
-          "title": "Ruto announces 20,000 annual paid internships for KMTC graduates",
-          "url": "https://citizen.digital/article/ruto-announces-20000-annual-paid-internships-for-kmtc-graduates-n395066",
-          "source": "Citizen Digital"
+          "title": "Donald Trump posthumously pardons jazz great Billie Holiday",
+          "url": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+          "source": "The Guardian"
         },
         {
-          "title": "KMTC announces traffic, parking arrangements for 26,381 graduands at Kasarani Stadium",
-          "url": "https://peopledaily.digital/news/kmtc-announces-traffic-parking-arrangements-for-26381-graduands-at-kasarani-stadium",
-          "source": "People Daily"
+          "title": "Trump posthumously pardons jazz legend Billie Holiday",
+          "url": "https://www.bbc.com/news/articles/cje39g12rprwo",
+          "source": "BBC"
         },
         {
-          "title": "Ruto Presides Over KMTC Graduation of 26,381 Health Professionals",
-          "url": "https://www.dawan.africa/news/ruto-presides-over-kmtc-graduation-of-26381-health-professionals",
-          "source": "Dawan Africa"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "efootball",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "INFO DETAIL",
-          "url": "https://www.konami.com/efootball/en-us/topic/promotion/campaign/960/",
-          "source": "KONAMI GROUP CORPORATION"
-        },
-        {
-          "title": "Konami Launches eFootball 6.2.0 With Community Feature",
-          "url": "https://wisevoter.com/world/2026/12/03/konami-efootball-6-2-0-update-community-feature",
-          "source": "Wisevoter"
-        },
-        {
-          "title": "Konami Debuts eFootball Community Feature: Create, Join and Get Rewards",
-          "url": "https://www.sportsdunia.com/esports/efootball-community-how-to-create-join-and-rewards",
-          "source": "Sportsdunia"
+          "title": "Trump grants posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
+          "url": "https://kdhnews.com/living/ae/trump-grants-posthumous-pardon-to-celebrated-singer-billie-holiday-for-a-federal-drug-conviction/article_e39df093-d443-5cf2-8447-bd2cfcc6d183.html",
+          "source": "The Killeen Daily Herald"
         }
       ]
     }
   ],
   "dropped": [
     {
-      "title": "leeds vs ipswich prediction",
-      "why": "unsafe: 'Bet'"
+      "title": "aston villa vs crystal palace",
+      "why": "unsafe: 'Betting'"
     },
     {
-      "title": "jose chameleone east african music career",
-      "why": "unsafe: 'killed'"
+      "title": "freiburg vs hoffenheim",
+      "why": "unsafe: 'Betting'"
     },
     {
       "title": "ado den haag vs excelsior",
       "why": "unsafe: 'Odds'"
     },
     {
+      "title": "leeds vs ipswich",
+      "why": "unsafe: 'Bet'"
+    },
+    {
       "title": "stoke city vs qpr prediction",
       "why": "unsafe: 'Betting'"
     },
     {
-      "title": "strait of hormuz",
-      "why": "unsafe: 'shot'"
+      "title": "getafe vs valencia prediction",
+      "why": "unsafe: 'Betting'"
     }
   ],
   "errors": {}
