@@ -749,108 +749,108 @@
       "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
-      "id": "2026-w49-d6-sauti-r2",
+      "id": "2026-w49-d6-sauti-r3",
       "template": "sauti",
       "lane": "young_pro",
+      "series": "The World Is Building",
       "kicker": "The World Is Building",
-      "line": "AirTrunk plans a *$20 billion* data centre buildout across Japan.",
-      "fact": "AirTrunk is investing $20bn in Japan while Vodafone plans Kenya data centres.",
-      "message": "Global firms invest billions in data centres as Kenya builds digital infrastructure.",
-      "action": "Learn how cloud infrastructure works and track digital investments in Kenya",
-      "photo_query": "data centre server room",
-      "source": "Bloomberg.com, 2026-12-04; Business Daily, 2026-11-25",
+      "side": "government",
+      "tone": "explainer",
+      "who": "Office of the Data Protection Commissioner",
+      "where": "",
+      "when": "5 Dec 2026",
+      "line": "The US promotes a *TSMC plant* as Kenya warns AI firms taking data.",
+      "fact": "Kenya put on notice firms using citizens' data to train AI models.",
+      "message": "As the world builds chip plants, Kenya is moving to protect citizen data used to train AI models.",
+      "action": "Check privacy settings on apps that access your personal data",
+      "photo_query": "semiconductor cleanroom",
+      "event_query": "Trump Tout TSMC Plant Even Nvidia Scandal Clouds",
+      "source": "Bloomberg.com, 2026-12-05; The EastAfrican, 2026-12-02",
+      "impact": "",
+      "caption": "The US expands microchip manufacturing with a TSMC plant, while Kenya moves to regulate tech companies mining local data to train artificial intelligence.\n\nHow should regulators protect your personal data from AI firms?\n\n#TheWorldIsBuilding #KenyaOnRecord",
       "beats": [
-        "AirTrunk plans a *$20 billion* data centre buildout in Japan.",
-        "Data centres run apps and AI.",
-        "Vodafone Group is setting up new *data centres* in Kenya.",
-        "Which tech infrastructure should Kenya build next?"
+        "The US promotes a *TSMC plant* to make computer chips.",
+        "Computer chips are the electronic brains running AI models.",
+        "Kenya put on notice firms using citizens' data for AI.",
+        "How should regulators protect your personal data from AI firms?"
       ],
-      "caption": "AirTrunk is putting $20 billion into Japan data centres, while Vodafone Group prepares to build data centres in Kenya. Data centres power the apps, cloud systems, and AI tools we use. As global tech investments grow, local infrastructure will decide who leads the digital economy.\n\nWhat tech infrastructure should Kenya prioritise next? Tell us below.\n\n#TheWorldIsBuilding #TechKenya #KenyaOnRecord",
       "bg": "usiku",
       "publish_at": "2026-12-05T14:00:00+03:00",
-      "series": "The World Is Building",
       "angle": "future",
-      "side": "none",
-      "tone": "explainer",
-      "who": "AirTrunk and Vodafone Group",
-      "impact": "",
-      "version": 1,
+      "version": 2,
       "material": {
         "kind": "future",
-        "key": "news:https://news.google.com/rss/articles/CBMiswFBVV95cUxQeWxCQ3NKdm5iQ0ZwbG1wXzdwTHgycUJYNG1KcWZ6WHVVdjlJRTJxUHUyYW1UMVRSM3FBUDYtcTlSbEVudWluVG1zMjg4bUhuV0dTaU5fR1BDYzVES0FjZFNFY1dRNHZDUWJnblJZYnI5d0V3WkpERllJRlpjWXJncldBdW5pd0Nzby00MGR2d0JOa0MxSEMwQXhwOS1QR2wwTHRsWS1uT0hHSjdpYTlySGg5MA?oc=5",
-        "title": "AirTrunk Plans About $20 Billion for Japan Data Center Buildout",
+        "key": "news:https://news.google.com/rss/articles/CBMisgFBVV95cUxOVnR4ZHE2eU9GOEI0UlU5TWt3QUhfbkpDd3Zyc19VYlF3aXhuWVk4Wjd3T01HRU9uT29XZkhoQk9jT0NjUXVWdHp4UXRMWnUxU2dqZ19pQ3FSeVd5VUtEWk5XN2NJUE5lNGpVZXVTd1AydWdqajNEU3M3OHIyU0I3RERwU2RiZlpOa0FQMUJ1NFRRdjNCQ1hsMUVnMHozTnlqamFHNVlRM0tNR0U2ckhwS3N3?oc=5",
+        "title": "Trump to Tout TSMC Plant Even as Nvidia Scandal Clouds AI Bet",
         "outlet": "Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeWxCQ3NKdm5iQ0ZwbG1wXzdwTHgycUJYNG1KcWZ6WHVVdjlJRTJxUHUyYW1UMVRSM3FBUDYtcTlSbEVudWluVG1zMjg4bUhuV0dTaU5fR1BDYzVES0FjZFNFY1dRNHZDUWJnblJZYnI5d0V3WkpERllJRlpjWXJncldBdW5pd0Nzby00MGR2d0JOa0MxSEMwQXhwOS1QR2wwTHRsWS1uT0hHSjdpYTlySGg5MA?oc=5",
-        "published": "2026-12-04",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVnR4ZHE2eU9GOEI0UlU5TWt3QUhfbkpDd3Zyc19VYlF3aXhuWVk4Wjd3T01HRU9uT29XZkhoQk9jT0NjUXVWdHp4UXRMWnUxU2dqZ19pQ3FSeVd5VUtEWk5XN2NJUE5lNGpVZXVTd1AydWdqajNEU3M3OHIyU0I3RERwU2RiZlpOa0FQMUJ1NFRRdjNCQ1hsMUVnMHozTnlqamFHNVlRM0tNR0U2ckhwS3N3?oc=5",
+        "published": "2026-12-05",
         "kenya": {
-          "title": "Vodafone Group to set up data centres in Kenya",
-          "outlet": "Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV2l2ZXptdHg4eUNkLTJEUVVrMG9DNmhUT01sb2FHNTZfb0ZhYmhfQmlvYVNoYTMzTmQxOG5mTjlLVHN4Y2I0MEM5cE5oZ0g5MGwtOHlBbVdIbE5kcHY3WUtOUGkxaHpENlZnU2FjS1puTW9CN0R3NFhJNllXdHlfWmk1VkE3RFNLanpFRFFRa1lZRkdkd0QwQWYzeFFic3VLelc1Si1fYmRXRmJ4d2ZUcXM1NlU?oc=5",
-          "published": "2026-11-25"
+          "title": "Kenya puts on notice firms using citizens' data to train AI models",
+          "outlet": "The EastAfrican",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT3M0SVFQRHRiRG9SNl80TnoweFNtanhydHhyVHd0WXhkUWVONjdhUG9zUHU3d3BvZEk0RElNeVdiZXMyVEZpWE1uQmRHYmRPTVVRc3hXa0xPOGZfRDdwaFJ1SlF2YThacjRYdG1NT21ENUQzU1RxUGFZWnJ1N1lRVEdGOG8tNWFoM2dydE8zak5jbG5jdC1DS1pMVQ?oc=5",
+          "published": "2026-12-02"
         },
-        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMitAFBVV95cUxQV2l2ZXptdHg4eUNkLTJEUVVrMG9DNmhUT01sb2FHNTZfb0ZhYmhfQmlvYVNoYTMzTmQxOG5mTjlLVHN4Y2I0MEM5cE5oZ0g5MGwtOHlBbVdIbE5kcHY3WUtOUGkxaHpENlZnU2FjS1puTW9CN0R3NFhJNllXdHlfWmk1VkE3RFNLanpFRFFRa1lZRkdkd0QwQWYzeFFic3VLelc1Si1fYmRXRmJ4d2ZUcXM1NlU?oc=5"
+        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMimwFBVV95cUxOT3M0SVFQRHRiRG9SNl80TnoweFNtanhydHhyVHd0WXhkUWVONjdhUG9zUHU3d3BvZEk0RElNeVdiZXMyVEZpWE1uQmRHYmRPTVVRc3hXa0xPOGZfRDdwaFJ1SlF2YThacjRYdG1NT21ENUQzU1RxUGFZWnJ1N1lRVEdGOG8tNWFoM2dydE8zak5jbG5jdC1DS1pMVQ?oc=5"
       },
-      "event_query": "AirTrunk About 20 Billion Japan Data Center",
-      "where": "Japan",
-      "when": "4 Dec 2026",
+      "fix": "failed a guard rule",
       "source_links": [
         {
           "outlet": "Bloomberg.com",
-          "title": "AirTrunk Plans About $20 Billion for Japan Data Center Buildout",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeWxCQ3NKdm5iQ0ZwbG1wXzdwTHgycUJYNG1KcWZ6WHVVdjlJRTJxUHUyYW1UMVRSM3FBUDYtcTlSbEVudWluVG1zMjg4bUhuV0dTaU5fR1BDYzVES0FjZFNFY1dRNHZDUWJnblJZYnI5d0V3WkpERllJRlpjWXJncldBdW5pd0Nzby00MGR2d0JOa0MxSEMwQXhwOS1QR2wwTHRsWS1uT0hHSjdpYTlySGg5MA?oc=5",
-          "published": "2026-12-04"
+          "title": "Trump to Tout TSMC Plant Even as Nvidia Scandal Clouds AI Bet",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVnR4ZHE2eU9GOEI0UlU5TWt3QUhfbkpDd3Zyc19VYlF3aXhuWVk4Wjd3T01HRU9uT29XZkhoQk9jT0NjUXVWdHp4UXRMWnUxU2dqZ19pQ3FSeVd5VUtEWk5XN2NJUE5lNGpVZXVTd1AydWdqajNEU3M3OHIyU0I3RERwU2RiZlpOa0FQMUJ1NFRRdjNCQ1hsMUVnMHozTnlqamFHNVlRM0tNR0U2ckhwS3N3?oc=5",
+          "published": "2026-12-05"
         },
         {
-          "outlet": "Business Daily",
-          "title": "Vodafone Group to set up data centres in Kenya",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV2l2ZXptdHg4eUNkLTJEUVVrMG9DNmhUT01sb2FHNTZfb0ZhYmhfQmlvYVNoYTMzTmQxOG5mTjlLVHN4Y2I0MEM5cE5oZ0g5MGwtOHlBbVdIbE5kcHY3WUtOUGkxaHpENlZnU2FjS1puTW9CN0R3NFhJNllXdHlfWmk1VkE3RFNLanpFRFFRa1lZRkdkd0QwQWYzeFFic3VLelc1Si1fYmRXRmJ4d2ZUcXM1NlU?oc=5",
-          "published": "2026-11-25"
+          "outlet": "The EastAfrican",
+          "title": "Kenya puts on notice firms using citizens' data to train AI models",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT3M0SVFQRHRiRG9SNl80TnoweFNtanhydHhyVHd0WXhkUWVONjdhUG9zUHU3d3BvZEk0RElNeVdiZXMyVEZpWE1uQmRHYmRPTVVRc3hXa0xPOGZfRDdwaFJ1SlF2YThacjRYdG1NT21ENUQzU1RxUGFZWnJ1N1lRVEdGOG8tNWFoM2dydE8zak5jbG5jdC1DS1pMVQ?oc=5",
+          "published": "2026-12-02"
         }
       ],
       "status": "awaiting",
       "guard": {
         "errors": [
-          "weak: editor scored 4.4/10. Switch to a story from this week's news list, such as the IEBC tender or the Lodwar power grid connection, to meet active Kenyan demand."
+          "no `where`: say where (county, town or national)",
+          "weak: editor scored 4.8/10. Match this post to a story from this week's top Kenyan news items instead of using an evergreen topic."
         ],
         "warnings": [
-          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
         ]
       },
       "critic": {
         "hook": 5,
-        "send": 4,
+        "send": 5,
         "clarity": 5,
-        "fresh": 4,
+        "fresh": 5,
         "voice": 5,
         "craft": 5,
-        "picture": 6,
+        "picture": 5,
         "hold": 5,
         "demand": 3,
-        "action": 2,
-        "fair": 6,
-        "impact": 4,
-        "human": 3,
-        "avg": 4.4,
-        "note": "Switch to a story from this week's news list, such as the IEBC tender or the Lodwar power grid connection, to meet active Kenyan demand."
+        "action": 5,
+        "fair": 5,
+        "impact": 5,
+        "human": 4,
+        "avg": 4.8,
+        "note": "Match this post to a story from this week's top Kenyan news items instead of using an evergreen topic."
       },
-      "drafted_at": "2026-12-04T09:27:09.718408+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d6-sauti-r2-photo.jpg",
-      "photo_credit": "Photo: W.Media / Osaka Skyline",
-      "photo_kind": "posted",
-      "photo_outlet": "W.Media",
-      "photo_source": "https://w.media/airtrunk-plans-us-20-billion-investment-in-japan-data-center-expansion/",
+      "drafted_at": "2026-12-05T12:48:41.059225+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d6-sauti-r3-photo.jpg",
+      "photo_credit": "Logo: TSMC / Wikimedia Commons, Public domain",
+      "photo_kind": "mark",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:TSMC_wordmark.svg",
       "shot_info": [
         {
-          "credit": "Photo: W.Media / Osaka Skyline",
-          "title": "AirTrunk plans US$ 20 billion investment in Japan data center expansion"
+          "credit": "Logo: TSMC / Wikimedia Commons, Public domain",
+          "title": ""
         }
       ],
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2455,
-      "photo_checked": "2026-12-04T09:47:34.352061+03:00",
-      "photo_fit": "2026-12-04T09:47:34.352071+03:00",
-      "fresh_checked": "2026-12-05T05:31:20.090136+03:00"
+      "tg_msg": 2523
     },
     {
       "id": "2026-w49-hot-1130m",
@@ -8052,10 +8052,10 @@
     }
   ],
   "scripts": {
-    "radio": "Good evening and welcome to Kenya on Record. I am your host, bringing you accountability updates that hit close to home.\n\nThis week, five suspects were arraigned in court in connection with a staggering 234-million-shilling overseas student aid syndicate. Hundreds of Kenyan families, stretching from Nairobi across our counties, sold land, emptied savings accounts, and took expensive loans, believing they were securing foreign scholarship placements and travel documents for their children. Instead, the promised visas never materialized, and the so-called educational consultancies vanished with their money.\n\nEducation fraud is not merely financial theft; it is an attack on a family's sacrifice and a young person's future. As these suspects face the law, we expect the justice system to pursue accountability to the end and explore restitution for victims. Moving forward, let us remember: legitimate academic scholarships rarely demand heavy facilitation fees channeled through private individuals or unverified accounts. Always verify any overseas academic agency with the Ministry of Education and the destination country's embassy.\n\nKwa ufupi kwa lugha ya Kiswahili: Washukiwa watano wamefikishwa mahakamani kwa tuhuma za wizi wa shilingi milioni 234 kupitia udanganyifu wa ufadhili wa masomo ng’ambo. Wazazi wengi walipoteza mali zao kwa ahadi hewa za visa na ufadhili wa masomo. Tunawasihi wananchi kuwa macho kabisa: usitoe pesa zozote za 'facilitation' bila kuthibitisha uhalali wa chuo husika kupitia ubalozi au Wizara ya Elimu. Tuwe waangalifu kulinda jasho letu.",
-    "voice_note": "Habari zenu. This is Kenya on Record with an urgent update for our family networks. This week, five suspects appeared in court over a massive scholarship syndicate that swindled Kenyan parents out of 234 million shillings. The syndicate promised guaranteed overseas university grants, collected heavy sums claiming they were processing fees, and left families stranded with nothing. Look, taking a child abroad to study is every parent's dream, and these con artists deliberately weaponize that hope. Please, if any agency or broker demands upfront cash to guarantee an overseas visa or scholarship without a verifiable admission process through the embassy, do not pay. Share this note with your family and church groups. Let us protect our parents from losing their retirement savings and land to criminals. Tuko macho.",
-    "sms": "Usiibiwe: Never pay upfront facilitation fees for overseas education aid without verifying directly with the foreign embassy or ministry.",
-    "reels": "Two hundred and thirty-four million shillings. That is the fortune taken from Kenyan parents who were promised overseas scholarships for their children. Five suspects are finally facing charges in court this week. This syndicate preyed on a parent’s greatest sacrifice: education. Before paying any facilitation fee for study abroad, demand written accreditation and verify directly with the embassy. We are watching this trial to the very end."
+    "radio": "Good evening, listeners. This is Kenya on Record. Across the globe, nations are pouring billions into building microchip factories for the artificial intelligence boom. But here at home, the battle looks very different. Our focus is finally turning to the raw material that powers these systems: your personal data.\n\nFrom facial scans and customer service chats to mobile transactions and social media posts, Kenyan digital footprints are routinely scraped to train algorithms owned by multinational tech giants. For years, our digital space has functioned like an open quarry. Foreign corporations extract our language, faces, and behavior to build profitable tools, while citizens remain uncompensated and exposed.\n\nKenya is now moving to introduce safeguards specifically targeting citizen data used to train AI models. This is a crucial step, but rules on paper mean nothing without teeth. The Office of the Data Protection Commissioner must move beyond reactive statements and conduct forensic audits on tech firms operating within our borders. Data privacy is not an elite concern; it is national sovereignty. If we surrender our personal information without strict terms, we will end up paying rent on our own knowledge tomorrow.\n\nKwa ufupi: Wakati mataifa makubwa yakitengeneza vifaa vya AI, Kenya imeanza kuweka mikakati ya kulinda data za wananchi zinazovunwa kufunza mitambo hii. Ni lazima mamlaka zihakikishe mashirika ya kigeni yanaheshimu faragha ya Wakenya badala ya kutumia taarifa zetu bure bila idhini.",
+    "voice_note": "Habari zenu. Quick update from Kenya on Record this week. While the rest of the world is spending billions building chip factories, Kenya is finally facing the real issue: our personal data being harvested to train artificial intelligence. Think about it. Every photo, voice note, and online search is being scraped by foreign tech giants to build multi-billion-dollar models, without your consent and without paying a single cent to the country. The government is now moving to regulate data used for AI training. It is about time. But policy without enforcement is useless. The Data Protection Commissioner must actively audit these platforms and penalize those breaking the law. Your personal data is your property, not free raw material for Silicon Valley. Check your phone settings today, revoke unnecessary app permissions, and let’s hold these platforms accountable. Tuko macho.",
+    "sms": "Usiibiwe: Free apps often sell your photos and chats to train AI models. Check app permissions, revoke unnecessary access, and protect your digital footprint.",
+    "reels": "The world is racing to build AI hardware, but the real extraction is happening right on your phone. Tech giants are quietly scraping Kenyan data—our voices, images, and daily habits—to train profitable AI models for free. Kenya is finally moving to regulate AI training data, but paper policies won't protect you without strict enforcement. Digital sovereignty starts with holding tech giants accountable. Your life is not free training data."
   },
   "spend_usd": 0.0
 }
