@@ -809,7 +809,7 @@
           "published": "2026-12-02"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "no `where`: say where (county, town or national)",
@@ -851,7 +851,8 @@
       ],
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2523
+      "tg_msg": 2523,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w49-hot-1130m",
@@ -8782,7 +8783,9 @@
       },
       "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2546
+      "tg_msg": 2546,
+      "photo_checked": "2026-12-05T19:22:43.160061+03:00",
+      "photo_fit": "2026-12-05T19:22:43.160076+03:00"
     },
     {
       "id": "2026-w49-hot-1205e-r3",
