@@ -8653,7 +8653,7 @@
           "published": "2026-12-05"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 4.2/10. Remove textbook phrases, static hashtags, and web links in the action beat, and write in sharp, natural Kenyan English."
@@ -8695,7 +8695,8 @@
       ],
       "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2545
+      "tg_msg": 2545,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w49-hot-1205e-r2",
@@ -8736,7 +8737,7 @@
       ],
       "version": 1,
       "fix": "failed a guard rule",
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 5.3/10. Replace textbook phrasing and generic photo queries with specific details like Miru Systems and the actual procurement documents."
@@ -8785,7 +8786,8 @@
       "reel": true,
       "tg_msg": 2546,
       "photo_checked": "2026-12-05T19:22:43.160061+03:00",
-      "photo_fit": "2026-12-05T19:22:43.160076+03:00"
+      "photo_fit": "2026-12-05T19:22:43.160076+03:00",
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w49-hot-1205e-r3",
@@ -8834,7 +8836,7 @@
           "published": "2026-12-05"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "the linked report is not about this story (Chelse news: Analysis - A first for Alonso as Chelsea impress): use the headline id of the report this post is really based on",
@@ -8879,7 +8881,8 @@
       },
       "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2547
+      "tg_msg": 2547,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w49-hot-1205e-r4",
@@ -8944,7 +8947,7 @@
           "link": "https://www.the-star.co.ke/news/2026-11-21-iebc-hits-out-at-opposition-after-talks-walkout"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 4.4/10. Remove textbook framing like '#KenyaOnRecord' and vague complaints about leaders, and lead instead with the specific names, dates, and numbers of the alliance talks."
@@ -8985,7 +8988,8 @@
       ],
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2550
+      "tg_msg": 2550,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w49-hot-1205e-r5",
@@ -9051,7 +9055,7 @@
           "published": "2026-12-04"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "'Kasongo' is a mocking nickname: only as a quote of what Kenyans say (e.g. Kenyans call him \"Kasongo\"), never in our own voice",
@@ -9096,7 +9100,8 @@
       ],
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2551
+      "tg_msg": 2551,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w49-searching-1205",
