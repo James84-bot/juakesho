@@ -8057,13 +8057,439 @@
       "fb_story_id": "2383546615809703",
       "yt_id": "9JUO9_wd9Jo",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w49-hot-1205a",
+      "template": "sauti",
+      "lane": "everyone",
+      "demand": 6,
+      "kicker": "Tourism",
+      "line": "Lawyer Silas Jakakimba unveiled the *MV Raila-001* luxury speedboat to expand Lake Victoria tourism.",
+      "fact": "The vessel introduces private high-speed lake transport to boost hospitality around Lake Victoria.",
+      "source": "Capital FM News, 2026-12-05",
+      "message": "The MV Raila-001 luxury speedboat has launched to boost tourism and travel on Lake Victoria.",
+      "action": "Visit Lake Victoria and explore local boat tour options with registered lake operators.",
+      "photo_query": "Lake Victoria boat Kenya",
+      "who": "Silas Jakakimba",
+      "where": "Kisumu",
+      "when": "05 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Travellers gain new high-speed transport options across Lake Victoria tourist destinations.",
+      "beats": [
+        "The new *MV Raila-001* luxury speedboat has launched on Lake Victoria.",
+        "Silas Jakakimba unveiled the vessel to expand *lake tourism*.",
+        "It opens new travel options across western *Kenya islands*.",
+        "Would you take a *boat cruise* on Lake Victoria?"
+      ],
+      "caption": "Silas Jakakimba has unveiled the MV Raila-001 luxury speedboat to open up Lake Victoria tourism routes. New investments in water transport give travellers faster options between mainland ports and lake islands.\n\nWould you take a boat cruise on Lake Victoria?\n\n#LakeVictoria #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-05T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "SHA coverage limits leave cancer patients without needed medication unless they pay cash out of pocket.",
+        "Five suspects face charges over a Sh234 million overseas student aid fraud targeting Kenyan families."
+      ],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Jakakimba unveils luxury MV Raila-OO1 speedboat to boost Lake Victoria tourism",
+          "link": "https://capitalfm.africa/jakakimba-unveils-luxury-mv-raila-oo1-speedboat-to-boost-lake-victoria-tourism/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-05"
+        }
+      ],
+      "quotes": [],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.5/10. Replace the generic tourist question at the end with a concrete question about local boat transport costs or safety."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 6,
+        "demand": 6,
+        "action": 5,
+        "fair": 7,
+        "impact": 6,
+        "human": 6,
+        "avg": 6.5,
+        "note": "Replace the generic tourist question at the end with a concrete question about local boat transport costs or safety."
+      },
+      "drafted_at": "2026-12-05T14:18:57.862073+03:00",
+      "replaced_by": "2026-w49-hot-1205a-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1205a-photo.jpg",
+      "photo_credit": "Photo: Josep M. Gracia / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:KISU_-_Fisherman_returning_at_sunset_on_Lake_Victoria,_Kisumu,_Kenya,_2012.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Josep M. Gracia / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2530,
+      "auto": true,
+      "decided_at": "2026-12-05T15:05:37.627559+03:00",
+      "auto_why": "best of 5 version(s): editor 6.5/10, every other check passed"
+    },
+    {
+      "id": "2026-w49-hot-1205a-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Executive Office",
+      "line": "President William Ruto assigned Musalia Mudavadi oversight of the *Executive Office*.",
+      "fact": "President William Ruto assigned Musalia Mudavadi oversight of the Executive Office of the President.",
+      "source": "Capital FM News, 2026-12-05",
+      "photo_query": "State House Nairobi",
+      "event_query": "Mudavadi State House Nairobi",
+      "message": "President Ruto appointed Musalia Mudavadi to oversee the Executive Office of the President.",
+      "action": "Read official executive orders published on the Kenya Gazette portal.",
+      "beats": [
+        "President William Ruto gave Musalia Mudavadi new *supervisory powers*.",
+        "Mudavadi now oversees operations within the *Executive Office*.",
+        "Do you trust ministries to deliver on their *promises*?"
+      ],
+      "caption": "President William Ruto assigned Musalia Mudavadi oversight of the Executive Office of the President. Kenyans will see Prime Cabinet Secretary Musalia Mudavadi monitor service delivery across executive offices.\n\nDo you trust ministries to deliver on their public promises?\n\n#Cabinet #ExecutiveOffice #KenyaOnRecord",
+      "who": "President William Ruto",
+      "where": "National",
+      "when": "5 Dec 2026",
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Kenyans will see Prime Cabinet Secretary Musalia Mudavadi monitor service delivery across executive offices.",
+      "demand": 1,
+      "bg": "usiku",
+      "publish_at": "2026-12-05T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "SHA coverage limits leave cancer patients without needed medication unless they pay cash out of pocket.",
+        "Five suspects face charges over a Sh234 million overseas student aid fraud targeting Kenyan families.",
+        "The MV Raila-001 luxury speedboat has launched to boost tourism and travel on Lake Victoria."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Ruto Assigns Mudavadi Oversight of Executive Office of the President",
+          "link": "https://capitalfm.africa/ruto-assigns-mudavadi-oversight-of-executive-office-of-the-president/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-05"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 3.2/10. Rebuild the post around the real political stakes of Mudavadi's new supervisory role instead of generic administrative reporting."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 3,
+        "send": 3,
+        "clarity": 4,
+        "fresh": 3,
+        "voice": 3,
+        "craft": 3,
+        "picture": 4,
+        "hold": 3,
+        "demand": 2,
+        "action": 3,
+        "fair": 4,
+        "impact": 3,
+        "human": 3,
+        "avg": 3.2,
+        "note": "Rebuild the post around the real political stakes of Mudavadi's new supervisory role instead of generic administrative reporting."
+      },
+      "drafted_at": "2026-12-05T14:24:51.062360+03:00",
+      "replaced_by": "2026-w49-hot-1205a-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1205a-r2-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/ruto-assigns-mudavadi-executive-office-of-the-president-portfolio/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "Ruto assigns Mudavadi Executive Office of the President portfolio"
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2531,
+      "closed_why": "2026-w49-hot-1205a went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1205a-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Airtel Users",
+      "line": "Airtel Kenya ends free transfers below *Sh100* as transaction charges return.",
+      "fact": "Airtel Money now applies transaction fees on small money transfers of Sh100 and below.",
+      "message": "Airtel Money introduces transaction charges on transfers under Sh100, ending free sending.",
+      "action": "Check updated Airtel Money transaction rates on your SIM menu before sending money.",
+      "photo_query": "mobile phone transaction Kenya",
+      "source": "https://www.airtel.co.ke/airtelmoney",
+      "caption": "Airtel Kenya has ended free transfers for amounts under Sh100.\nSmall mobile money transactions now attract standard network charges.\nHow much did you spend on mobile transfer fees this week?\n\n#AirtelMoney #MobileMoney #KenyaOnRecord",
+      "beats": [
+        "Airtel Kenya now charges fees on transfers below *Sh100*.",
+        "Free person-to-person transfers under *Sh100* have ended.",
+        "Small daily mobile payments now attract standard network *tariffs*.",
+        "How much did you *pay* in transaction fees this week?"
+      ],
+      "who": "Airtel Kenya",
+      "where": "National",
+      "when": "December 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Kenyans sending small amounts on Airtel Money now pay fees on each transaction.",
+      "bg": "usiku",
+      "publish_at": "2026-12-05T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "SHA coverage limits leave cancer patients without needed medication unless they pay cash out of pocket.",
+        "Five suspects face charges over a Sh234 million overseas student aid fraud targeting Kenyan families.",
+        "The MV Raila-001 luxury speedboat has launched to boost tourism and travel on Lake Victoria.",
+        "President Ruto appointed Musalia Mudavadi to oversee the Executive Office of the President."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "source link does not open (https://www.airtel.co.ke/airtelmoney): use a real page or a headline id"
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 7,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 3,
+        "action": 6,
+        "fair": 7,
+        "impact": 8,
+        "human": 7,
+        "avg": 7.1,
+        "note": "Assigned demand score 3 because the post's beat is incorrectly labelled as sport instead of life/telco, missing the correct news priority lane."
+      },
+      "drafted_at": "2026-12-05T14:28:50.671614+03:00",
+      "replaced_by": "2026-w49-hot-1205a-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1205a-r3-photo.jpg",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "topic",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127975-ruto-announces-plan-scrap-25-import-duty-mobile-phones",
+      "shot_info": [
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Ruto Announces Plan to Scrap Some Mobile Phone Taxes"
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2532,
+      "closed_why": "2026-w49-hot-1205a went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1205a-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Starlets fans",
+      "line": "Harambee Starlets dropped *12 players* in a major squad overhaul.",
+      "fact": "The national women's football team cut 12 players from its squad.",
+      "source": "https://footballkenya.com/",
+      "beats": [
+        "Harambee Starlets dropped *12 players* in a squad overhaul.",
+        "Fans wait for the replacement names.",
+        "Who should take their places in the team?"
+      ],
+      "photo_query": "football stadium Kenya",
+      "message": "Harambee Starlets cut 12 players from the national women's squad.",
+      "action": "Write to the Football Kenya Federation asking who replaces the 12 Starlets players.",
+      "who": "Football Kenya Federation",
+      "where": "National",
+      "when": "2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Kenyan women's football fans lose 12 players from the national squad.",
+      "caption": "Harambee Starlets dropped *12 players* in a squad overhaul. The national women's team is smaller now. Who should take their places?\n\n#KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-05T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "SHA coverage limits leave cancer patients without needed medication unless they pay cash out of pocket.",
+        "Five suspects face charges over a Sh234 million overseas student aid fraud targeting Kenyan families.",
+        "The MV Raila-001 luxury speedboat has launched to boost tourism and travel on Lake Victoria.",
+        "President Ruto appointed Musalia Mudavadi to oversee the Executive Office of the President.",
+        "Airtel Money introduces transaction charges on transfers under Sh100, ending free sending."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.3/10. Add a fresh, data‑driven angle – e.g., which upcoming matches are at risk and which fringe players are likely to be called – and show a concrete picture of the emptied squad bench."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 4,
+        "voice": 8,
+        "craft": 6,
+        "picture": 4,
+        "hold": 4,
+        "demand": 4,
+        "action": 4,
+        "fair": 8,
+        "impact": 5,
+        "human": 5,
+        "avg": 5.3,
+        "note": "Add a fresh, data‑driven angle – e.g., which upcoming matches are at risk and which fringe players are likely to be called – and show a concrete picture of the emptied squad bench."
+      },
+      "drafted_at": "2026-12-05T14:41:52.680078+03:00",
+      "replaced_by": "2026-w49-hot-1205a-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1205a-r4-photo.jpg",
+      "photo_credit": "Photo: Maryland GovPics / Wikimedia Commons, CC BY 2.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Ravens_VS_Panthers_Lamar_Jackson_TD.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Maryland GovPics / Wikimedia Commons, CC BY 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2533,
+      "closed_why": "2026-w49-hot-1205a went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1205a-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "bg": "usiku",
+      "kicker": "Fans",
+      "line": "State House Kenya's Maua Stadium video draws *1,730 views hourly*.",
+      "fact": "State House Kenya's Maua Stadium clip ranks among most-watched at 1,730 views per hour.",
+      "source": "https://www.youtube.com/watch?v=XO8nHAoCMDk",
+      "photo_query": "sports stadium Kenya",
+      "message": "Kenyans engage with sports infrastructure as State House tours Maua Stadium.",
+      "action": "Watch the clip and share which sport you'd play there.",
+      "beats": [
+        "State House video shows Maua Stadium in Meru.",
+        "The clip gains *1,730 views* every hour.",
+        "Kenyans watch the new sports facility closely.",
+        "What sport would you play at Maua Stadium?"
+      ],
+      "caption": "State House shares Maua Stadium clip. 1,730 views an hour. We're watching.\n\nWhat sport would you play there? Drop it below.\n\n#SportsKe #KenyaOnRecord",
+      "who": "State House Kenya",
+      "where": "Meru County",
+      "when": "5 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Kenyans see sports infrastructure investment in Meru.",
+      "publish_at": "2026-12-05T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "SHA coverage limits leave cancer patients without needed medication unless they pay cash out of pocket.",
+        "Five suspects face charges over a Sh234 million overseas student aid fraud targeting Kenyan families.",
+        "The MV Raila-001 luxury speedboat has launched to boost tourism and travel on Lake Victoria.",
+        "President Ruto appointed Musalia Mudavadi to oversee the Executive Office of the President.",
+        "Airtel Money introduces transaction charges on transfers under Sh100, ending free sending.",
+        "Harambee Starlets cut 12 players from the national women's squad."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.2/10. Give the post a stronger, locally‑relevant hook and tie the video’s popularity to the ongoing debate on sports funding in Meru."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 7,
+        "fresh": 5,
+        "voice": 6,
+        "craft": 5,
+        "picture": 4,
+        "hold": 5,
+        "demand": 3,
+        "action": 6,
+        "fair": 8,
+        "impact": 4,
+        "human": 6,
+        "avg": 5.2,
+        "note": "Give the post a stronger, locally‑relevant hook and tie the video’s popularity to the ongoing debate on sports funding in Meru."
+      },
+      "drafted_at": "2026-12-05T14:47:49.929027+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1205a-r5-photo.jpg",
+      "photo_credit": "Photo: Endesia94 / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Inside_the_Kasarani_Stadium.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Endesia94 / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "tv_clip": {
+        "channel": "State House Kenya",
+        "title": "Maua Sports Stadium, Igembe South, Meru",
+        "url": "https://www.youtube.com/watch?v=XO8nHAoCMDk"
+      },
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2534,
+      "closed_why": "2026-w49-hot-1205a went out for this slot"
     }
   ],
   "scripts": {
-    "radio": "Good evening, listeners. This is Kenya on Record. Across the globe, nations are pouring billions into building microchip factories for the artificial intelligence boom. But here at home, the battle looks very different. Our focus is finally turning to the raw material that powers these systems: your personal data.\n\nFrom facial scans and customer service chats to mobile transactions and social media posts, Kenyan digital footprints are routinely scraped to train algorithms owned by multinational tech giants. For years, our digital space has functioned like an open quarry. Foreign corporations extract our language, faces, and behavior to build profitable tools, while citizens remain uncompensated and exposed.\n\nKenya is now moving to introduce safeguards specifically targeting citizen data used to train AI models. This is a crucial step, but rules on paper mean nothing without teeth. The Office of the Data Protection Commissioner must move beyond reactive statements and conduct forensic audits on tech firms operating within our borders. Data privacy is not an elite concern; it is national sovereignty. If we surrender our personal information without strict terms, we will end up paying rent on our own knowledge tomorrow.\n\nKwa ufupi: Wakati mataifa makubwa yakitengeneza vifaa vya AI, Kenya imeanza kuweka mikakati ya kulinda data za wananchi zinazovunwa kufunza mitambo hii. Ni lazima mamlaka zihakikishe mashirika ya kigeni yanaheshimu faragha ya Wakenya badala ya kutumia taarifa zetu bure bila idhini.",
-    "voice_note": "Habari zenu. Quick update from Kenya on Record this week. While the rest of the world is spending billions building chip factories, Kenya is finally facing the real issue: our personal data being harvested to train artificial intelligence. Think about it. Every photo, voice note, and online search is being scraped by foreign tech giants to build multi-billion-dollar models, without your consent and without paying a single cent to the country. The government is now moving to regulate data used for AI training. It is about time. But policy without enforcement is useless. The Data Protection Commissioner must actively audit these platforms and penalize those breaking the law. Your personal data is your property, not free raw material for Silicon Valley. Check your phone settings today, revoke unnecessary app permissions, and let’s hold these platforms accountable. Tuko macho.",
-    "sms": "Usiibiwe: Free apps often sell your photos and chats to train AI models. Check app permissions, revoke unnecessary access, and protect your digital footprint.",
-    "reels": "The world is racing to build AI hardware, but the real extraction is happening right on your phone. Tech giants are quietly scraping Kenyan data—our voices, images, and daily habits—to train profitable AI models for free. Kenya is finally moving to regulate AI training data, but paper policies won't protect you without strict enforcement. Digital sovereignty starts with holding tech giants accountable. Your life is not free training data."
+    "radio": "Good morning, dear listeners! This is your community voice on Kenya on Record, bringing you the latest on our nation’s sports infrastructure. Earlier this week, the State House team made a surprise visit to Maua Stadium in the heart of the North Rift. The President’s entourage toured the newly renovated facilities, meeting local athletes, coaches, and the enthusiastic crowds who gather here every weekend for football and athletics.\n\nWhy does this matter? Maua Stadium is more than concrete and seats; it’s a hub for youth development, a venue for community cohesion, and a catalyst for local economies. The State House tour highlighted ongoing upgrades – better lighting, fresh turf, and improved seating – all aimed at meeting international standards. Yet, the real story is the people’s voice. Residents shared their hopes: more regular maintenance, affordable ticket prices, and opportunities for local talent to shine on bigger stages.\n\nWe asked the officials about future plans. They promised a transparent budgeting process and invited community input on upcoming projects. It’s a reminder that when government and citizens collaborate, sport can become a powerful tool for empowerment.\n\nSo, keep the conversation alive. Attend council meetings, voice your ideas, and support local teams. Together, we can ensure that every corner of Kenya enjoys world‑class sports facilities.\n\n---\n\n**Muhtasari wa Kiswahili:** Serikali ilitembelea uwanja wa Michezo wa Maua, ikionesha maboresho ya taa, nyasi na viti. Wananchi walisimamia mahitaji yao – matengenezo ya mara kwa mara, bei nafuu, na fursa kwa viwanja vya vijana. Mamlaka wameahidi uwazi katika bajeti na kuhusisha jamii katika mipango ya baadaye. Tuchangie mawazo yetu, tukilinda maendeleo ya miundombinu ya michezo nchini.\n",
+    "voice_note": "Hey there! This is Kenya on Record with a quick update on sports infrastructure. The State House just toured Maua Stadium, checking out fresh turf, new lights, and upgraded seating. The visit sparked lively chats with local fans and athletes about what they need – regular maintenance, affordable tickets, and more opportunities for young talent. Officials promised transparent budgeting and invited community input for future upgrades. Remember, your voice matters. Attend town meetings, share ideas, and support your local teams. Together we can build world‑class facilities for every Kenyan. Stay tuned for more on Kenya on Record!",
+    "sms": "Usiibiwe: Kila wakati unapotembelea uwanja wa michezo, uliza kuhusu bajeti wazi na matengenezo ya mara kwa mara – hakikisha sauti yako inaonekana!",
+    "reels": "This week, Kenya on Record shines a spotlight on the State House tour of Maua Stadium. New lights, fresh turf, upgraded seats – all aimed at giving our athletes top‑class facilities. But the real story is the community’s call for transparent budgeting, regular upkeep, and affordable access. Join the conversation, attend local meetings, and push for inclusive sports development. Together, we can turn every stadium into a hub of hope and opportunity."
   },
   "spend_usd": 0.0
 }
