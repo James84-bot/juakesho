@@ -8598,13 +8598,313 @@
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
       "tg_msg": 2542
+    },
+    {
+      "id": "2026-w49-hot-1205e",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "Former Makueni Governor Kivutha Kibwana has urged *IEBC* to meet all leaders before 2027.",
+      "fact": "Kivutha Kibwana called on IEBC to hold talks with all political parties on electoral justice.",
+      "source": "People Daily, 2026-12-05",
+      "message": "Transparent election management builds public trust before the 2027 polls.",
+      "action": "Follow IEBC updates on parliament.go.ke and demand public dialogue",
+      "who": "IEBC",
+      "where": "National",
+      "when": "Dec 2026",
+      "side": "both",
+      "tone": "criticism",
+      "impact": "Voters need open dialogue on election rules to guarantee peaceful elections in 2027.",
+      "photo_query": "ballot box Kenya",
+      "event_query": "IEBC voter registration Nairobi",
+      "caption": "Kivutha Kibwana has appealed to IEBC to convene talks with political parties and civil society before the 2027 elections.\n\nIEBC must publish its plan for stakeholder dialogue by January 2027.\n\nDo you trust IEBC to deliver peaceful polls in 2027?\n\n#IEBC #KenyaOnRecord",
+      "beats": [
+        "Kibwana urges IEBC to meet all leaders before *2027*.",
+        "Holding IEBC accountable is a *joint mission* for leaders.",
+        "Voters want clear ground rules before campaigns start.",
+        "IEBC must publish its talk schedule by *January 2027*.",
+        "Do you trust IEBC to deliver peaceful *polls in 2027?*"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-05T20:00:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "SHA coverage limits leave cancer patients without needed medication unless they pay cash out of pocket.",
+        "Five suspects face charges over a Sh234 million overseas student aid fraud targeting Kenyan families.",
+        "The MV Raila-001 luxury speedboat has launched to boost tourism and travel on Lake Victoria.",
+        "President Ruto appointed Musalia Mudavadi to oversee the Executive Office of the President."
+      ],
+      "quotes": [
+        {
+          "text": "Holding IEBC legally accountable is a joint mission of the Opposition & Government. IEBC should urgently convene a conclave of both these parties and representatives of other sectors of our society for serious discussions on Electoral Justice. Kenyans deserve PEACE after 8/2027",
+          "speaker": "Kibwana",
+          "context": "“Holding IEBC legally accountable is a joint mission of the Opposition & Government. IEBC should urgently convene a conclave of both these parties and representatives of other sectors of our society for serious discussions on Electoral Justice. Kenyans deserve PEACE after 8/2027,” Kibwana stated.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/inside-politics/kenyans-deserve-peace-kibwana-makes-fresh-appeal-to-iebc-over-2027-polls"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Kenyans deserve peace: Kibwana makes fresh appeal to IEBC over 2027 polls",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTGpNNlljanQ0UnFfZXJHQU00WXRDSjU4QjQzWG9hMVdYUjRYa2c3ZW1nV2FsVjRfdHZqdlBubjdxVm5DSV9KdkdObDU4cXlfNFNBdU52YzhZRm9WQ3djVkI4WVFBSVZqRGNMcHhWNzAyN0ZrOGJXZm16SmZ3elBJY3psQmlrYXJxZVk4bUJta2dweXZiYWk2MDNJczhzanU2dXp1bFhpLXJLN2pfdUluU3hHLVpxb00?oc=5",
+          "published": "2026-12-05"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.2/10. Remove textbook phrases, static hashtags, and web links in the action beat, and write in sharp, natural Kenyan English."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 4,
+        "voice": 3,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 6,
+        "action": 2,
+        "fair": 7,
+        "impact": 4,
+        "human": 2,
+        "avg": 4.2,
+        "note": "Remove textbook phrases, static hashtags, and web links in the action beat, and write in sharp, natural Kenyan English."
+      },
+      "drafted_at": "2026-12-05T18:20:31.187303+03:00",
+      "replaced_by": "2026-w49-hot-1205e-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1205e-photo.jpg",
+      "photo_credit": "Photo: Aguahrz / Wikimedia Commons, CC0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:2022_Kenyan_gubernatorial_elections_by_County.png",
+      "shot_info": [
+        {
+          "credit": "Photo: Aguahrz / Wikimedia Commons, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2545
+    },
+    {
+      "id": "2026-w49-hot-1205e-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "bg": "usiku",
+      "kicker": "Voters",
+      "line": "The opposition has raised red flags over the *Sh14 billion* IEBC election tech tender.",
+      "fact": "IEBC is spending Sh14 billion to buy a new election technology system ahead of the 2027 polls.",
+      "source": "https://www.youtube.com/watch?v=MVr2O9nUfts",
+      "photo_query": "IEBC voter registration Kenya",
+      "message": "The IEBC must ensure full transparency in its Sh14 billion election tech tender.",
+      "action": "Demand the IEBC publish all evaluation reports for public scrutiny.",
+      "who": "IEBC and National Assembly",
+      "where": "National",
+      "when": "5 Dec 2026",
+      "side": "opposition",
+      "tone": "criticism",
+      "impact": "22 million voters rely on this Sh14 billion system to safeguard their votes in 2027.",
+      "demand": "1",
+      "trend": "IEBC",
+      "beats": [
+        "The *Sh14 billion* IEBC election tender faces heavy scrutiny.",
+        "Opposition leaders demand details on the winning technology firm.",
+        "Public trust in 2027 polls depends on open contracts.",
+        "Do you trust electronic voting systems in Kenya?"
+      ],
+      "caption": "The opposition has raised concerns over the Sh14 billion election technology contract awarded by IEBC. Buying election systems without transparency damages public confidence. The IEBC must publish all tender evaluation reports by 31 December 2026. Do you trust electronic voting systems in Kenya?\n\n#KenyaOnRecord #IEBC #Election2027",
+      "publish_at": "2026-12-05T20:00:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "SHA coverage limits leave cancer patients without needed medication unless they pay cash out of pocket.",
+        "Five suspects face charges over a Sh234 million overseas student aid fraud targeting Kenyan families.",
+        "The MV Raila-001 luxury speedboat has launched to boost tourism and travel on Lake Victoria.",
+        "President Ruto appointed Musalia Mudavadi to oversee the Executive Office of the President.",
+        "Transparent election management builds public trust before the 2027 polls."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.3/10. Replace textbook phrasing and generic photo queries with specific details like Miru Systems and the actual procurement documents."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 6,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 4,
+        "hold": 5,
+        "demand": 9,
+        "action": 5,
+        "fair": 6,
+        "impact": 5,
+        "human": 4,
+        "avg": 5.3,
+        "note": "Replace textbook phrasing and generic photo queries with specific details like Miru Systems and the actual procurement documents."
+      },
+      "drafted_at": "2026-12-05T18:23:08.945930+03:00",
+      "replaced_by": "2026-w49-hot-1205e-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1205e-r2-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127835-iebc-directs-political-parties-submit-names-authorised-persons-signatures-october-15",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "IEBC Announces Requirement for Political Parties Ahead of 2027 Polls, Sets Deadline"
+        }
+      ],
+      "tv_clip": {
+        "channel": "KTN News",
+        "title": "Maraga-Led Coalition Challenges IEBC Tender for 2027 Election Technology",
+        "url": "https://www.youtube.com/watch?v=eY9nyzS18DU"
+      },
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2546
+    },
+    {
+      "id": "2026-w49-hot-1205e-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Elections",
+      "line": "Miru Systems defends its professional record as the IEBC election tech tender faces *scrutiny*.",
+      "fact": "The company defended its tech deployment record following public questions raised by leaders.",
+      "source": "BBC, 2026-12-05",
+      "photo_query": "Kenya National Assembly Nairobi",
+      "message": "Miru Systems defended its IEBC election tech tender as leaders raise questions.",
+      "action": "Read the documents on parliament.go.ke",
+      "beats": [
+        "Miru Systems defends its record.",
+        "Leaders raised questions over election tech.",
+        "The firm insists its record meets standards.",
+        "Tell us below: should election tech tenders be debated openly?"
+      ],
+      "caption": "Miru Systems defends its record as the IEBC tech tender faces scrutiny. Transparency builds public trust before 2027.\n\nTell us below: should election tech tenders be debated openly?\n\n#KenyaOnRecord",
+      "who": "IEBC and Parliament",
+      "where": "Nairobi",
+      "when": "05 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Buying goods and services for election technology directly impacts the credibility of our votes.",
+      "bg": "usiku",
+      "publish_at": "2026-12-05T20:00:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "SHA coverage limits leave cancer patients without needed medication unless they pay cash out of pocket.",
+        "Five suspects face charges over a Sh234 million overseas student aid fraud targeting Kenyan families.",
+        "The MV Raila-001 luxury speedboat has launched to boost tourism and travel on Lake Victoria.",
+        "President Ruto appointed Musalia Mudavadi to oversee the Executive Office of the President.",
+        "Transparent election management builds public trust before the 2027 polls.",
+        "The IEBC must ensure full transparency in its Sh14 billion election tech tender."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "BBC",
+          "title": "Chelse news: Analysis - A first for Alonso as Chelsea impress",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTmVKdXptY0tyTDY5eVJTOXliVU1LZTkwZ2F4TkQwYWlPemI0eWRhYy0wUExiVUZxRHRwN0FOdWt3Q3J3M3B4NFJKRHdzQjFnWkpjMzVLa1NQZkY5Wm5CaVVYLXY0UGdTOGQyWG5WaWJ5ZjRvZ2IwaERqanJWX09PZ2hySWY0ZElVVXBCSGVPc05TNU45eGQwdXVwNkpRc1lrckdiMXVhTVFEQWlQc1g3dDBDOHM1SE1VYW82Nkt0cjhKOHZnSFhaTlI1NG9IZGYwYW9rX1hIUVVPa1RDb2dRZWJ4MXd4dzhldWdkakFCaXZrQQ?oc=5",
+          "published": "2026-12-05"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "the linked report is not about this story (Chelse news: Analysis - A first for Alonso as Chelsea impress): use the headline id of the report this post is really based on",
+          "weak: editor scored 5.2/10. Start with a punchier hook and cite the specific Ksh14 billion tender document to make the story instantly relatable."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 4,
+        "send": 5,
+        "clarity": 7,
+        "fresh": 5,
+        "voice": 7,
+        "craft": 6,
+        "picture": 4,
+        "hold": 5,
+        "demand": 1,
+        "action": 4,
+        "fair": 7,
+        "impact": 6,
+        "human": 7,
+        "avg": 5.2,
+        "note": "Start with a punchier hook and cite the specific Ksh14 billion tender document to make the story instantly relatable."
+      },
+      "drafted_at": "2026-12-05T18:24:38.957666+03:00",
+      "replaced_by": "2026-w49-hot-1205e-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1205e-r3-photo.jpg",
+      "photo_credit": "Photo: Khaleedasa / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Official_Kenyan_Presidential_Election_Result.png",
+      "shot_info": [
+        {
+          "credit": "Photo: Khaleedasa / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "tv_clip": {
+        "channel": "Citizen TV",
+        "title": "Sifuna questions IEBC over Miru Systems election technology tender",
+        "url": "https://www.youtube.com/watch?v=l2B5C6pASOY"
+      },
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2547
+    },
+    {
+      "id": "2026-w49-hot-1205e-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "bg": "usiku",
+      "publish_at": "2026-12-05T20:00:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "version": 3,
+      "status": "planned",
+      "avoid": [
+        "SHA coverage limits leave cancer patients without needed medication unless they pay cash out of pocket.",
+        "Five suspects face charges over a Sh234 million overseas student aid fraud targeting Kenyan families.",
+        "The MV Raila-001 luxury speedboat has launched to boost tourism and travel on Lake Victoria.",
+        "President Ruto appointed Musalia Mudavadi to oversee the Executive Office of the President.",
+        "Transparent election management builds public trust before the 2027 polls.",
+        "The IEBC must ensure full transparency in its Sh14 billion election tech tender.",
+        "Miru Systems defended its IEBC election tech tender as leaders raise questions."
+      ],
+      "fix": "failed a guard rule"
     }
   ],
   "scripts": {
-    "radio": "Good evening and welcome to Kenya on Record, your space for truth and accountability. I am your host.\n\nThis week, our attention turns to Carrington, where frustrated Manchester United supporters physically blocked the squad bus ahead of their fixture. For months, fans have raised concerns over poor results, weak leadership, and declining standards. By taking to the gates, supporters sent a clear message: loyalty is not a blank cheque for underperformance.\n\nThere is a fundamental lesson here for all of us in Kenya. Whether in professional sports, corporate management, or public governance, those who support the system have every right to demand performance. Loyalty should never be mistaken for silent compliance. When leaders or institutions fail to deliver on their basic mandates, peaceful and firm demand for answers is the only way to safeguard standards.\n\nKwa kifupi: Mashabiki wa Manchester United wamezuia basi la timu huko Carrington wakitaka uwajibikaji kufuatia matokeo mabaya. Hii ni funzo kwamba katika michezo au uongozi wa umma, wanaounga mkono mfumo wana haki ya kudai matokeo na uwajibikaji bila woga. Stand tall and demand standards everywhere.",
-    "voice_note": "Hujambo, this is your Kenya on Record weekly voice note.\n\nOver at Carrington, Manchester United fans took direct action by blocking the team bus ahead of their match, demanding accountability after a string of poor performances. \n\nYou might wonder why this matters to us. It matters because it highlights a universal truth: stakeholders hold the ultimate power. When leadership ignores persistent failure, people eventually show up at the gate. Whether it is a football club or local public service, true loyalty means holding those in charge to high standards. Never settle for mediocrity just because you're a long-time supporter. Share this with your group and let's keep demanding better.",
-    "sms": "Usiibiwe Tip: Loyalty without accountability leads to poor results. Demand performance from your leaders just like fans demand from their teams.",
-    "reels": "When performance drops, accountability must follow. Manchester United fans took matters into their own hands at Carrington, blocking the squad bus to demand answers. It’s a strong reminder that whether in sports or public service, supporters are stakeholders, not silent spectators. When standards fall, silence must end. This is Kenya on Record."
+    "radio": "Sasa wasikilizaji, karibu kwenye Kenya on Record. Mimi ni sauti yako ya kuaminika kwa uwazi na uwajibikaji. Wiki hii, macho yetu yako pale Bomas na kwa IEBC kuhusu zabuni tata ya teknolojia ya uchaguzi ya shilingi bilioni kumi na nne.\n\nKampuni ya Miru Systems kutoka Korea Kusini imetetea vikali zabuni hiyo, ikisisitiza kuwa mchakato ulikuwa wa wazi na kufuata sheria zote za ununuzi wa umma. Lakini viongozi na asasi za kiraia wanasalia na maswali mazito. Kumbuka uchaguzi uliopita? Kila wakati zabuni za uchaguzi zinapokaribia bilioni kumi, ndipo utata unapoibuka kuhusu usalama wa kura zetu na thamani ya pesa za mlipakodi.\n\nWananchi, hatuwezi kusubiri hadi dakika ya mwisho ndipo tuanze kuhoji. Teknolojia inayotumika kuchagua viongozi wetu lazima iwe wazi, isiyo na shaka, na yenye gharama inayoeleweka. Kenya on Record tutaendelea kufuatilia hili kwa ukaribu kuhakikisha hakuna usanii. Usiibiwe, simamia haki yako.\n\n[Swahili Summary]\nLeo kwenye Kenya on Record tunaangazia utetezi wa kampuni ya Miru Systems kuhusu zabuni ya IEBC ya shilingi bilioni 14 ya teknolojia ya uchaguzi. Viongozi na wananchi wanaendelea kuhoji mchakato huu ili kulinda pesa za umma na kuhakikisha uchaguzi ujao ni huru na wa haki.",
+    "voice_note": "Mambo vipi mwananchi? Hapa ni Kenya on Record. Hebu tusome alama za nyakati wiki hii. Kampuni ya Miru Systems imetokea kujitetea kuhusu ile zabuni ya shilingi bilioni kumi na nne ya teknolojia ya uchaguzi ya IEBC. Lakini viongozi wanasema maswali yako mengi kuliko majibu. Sasa wewe kama mkenya, unadhani hii pesa ya teknolojia inaleta uchaguzi wa kuaminika au ni njia tu ya kupoteza rasilimali zetu? Piga ripoti, fuatilia ukweli, na usikubali kuachwa gizani. Sambaza ujumbe huu kwa marafiki zako ili tuamke pamoja.",
+    "sms": "Usiibiwe Tip: Zabuni ya IEBC ya Sh14B ya teknolojia ya uchaguzi yazua maswali. Fuatilia jinsi pesa zako zinavyotumika. Kuwa macho, simamia uwazi!",
+    "reels": "[Visual: B-roll of IEBC offices, flashing election tech graphics, moving to a serious presenter facing the camera with a bold 'Sh14B' graphic on screen]\n\n[Voice-over, measured and sharp]\n\nShilingi bilioni kumi na nne. Hiyo ndiyo bei ya teknolojia ya uchaguzi ya IEBC iliyoshinda na kampuni ya Miru Systems.\n\nWanatetea mchakato kuwa safi… lakini viongozi na wananchi wako na maswali magumu.\n\nJe, hii ni teknolojia ya kuaminika, au ni mzigo mwingine kwa mlipakodi wa Kenya?\n\nUsikae kimya. Fuatilia Kenya on Record ujue ukweli wote. Usiibiwe."
   },
   "spend_usd": 0.0
 }
