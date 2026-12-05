@@ -534,7 +534,8 @@
       ],
       "track_credit": "Music: \"Newer Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2172
+      "tg_msg": 2172,
+      "fresh_checked": "2026-12-05T12:52:23.269261+03:00"
     },
     {
       "id": "2026-w49-d1-sauti-r5",
@@ -8007,7 +8008,7 @@
         }
       ],
       "quotes": [],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": [
@@ -8048,7 +8049,14 @@
       "reel": true,
       "tg_msg": 2519,
       "auto": true,
-      "decided_at": "2026-12-05T11:34:13.283531+03:00"
+      "decided_at": "2026-12-05T11:34:13.283531+03:00",
+      "published_at": "2026-12-05T12:53:24.307673+03:00",
+      "ig_id": "18136511770773555",
+      "fb_id": "1496595989066559",
+      "story_id": "18086593475429951",
+      "fb_story_id": "2383546615809703",
+      "yt_id": "9JUO9_wd9Jo",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
