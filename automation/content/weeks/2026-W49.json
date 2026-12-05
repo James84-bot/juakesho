@@ -393,90 +393,80 @@
       "closed_why": "every version failed a check (the editor's score is missing or under the bar)"
     },
     {
-      "id": "2026-w49-d6-kenya-r2",
+      "id": "2026-w49-d6-kenya-r3",
       "template": "kenya",
       "lane": "hustle",
       "series": "Built in Kenya",
-      "place": "Loiyangalani, Marsabit",
-      "line": "Lake Turkana Wind Power generates *310 megawatts* of clean energy.",
-      "fact": "Its 365 turbines in Loiyangalani, Marsabit County, can produce 310 megawatts.",
-      "source": "https://www.cnbc.com/2019/07/22/the-biggest-wind-farm-in-africa-is-officially-up-and-running.html",
-      "photo_query": "Lake Turkana Wind Power turbines Loiyangalani Marsabit Kenya",
-      "message": "Lake Turkana Wind Power uses 365 turbines in Marsabit to generate 310 megawatts of clean energy.",
-      "action": "Share this to celebrate clean energy built right here in Kenya.",
-      "beats": [
-        "Lake Turkana Wind Power generates *310 megawatts* of clean energy.",
-        "It uses 365 wind turbines in Loiyangalani, Marsabit County.",
-        "This project feeds electricity straight into our national grid.",
-        "Tag them: who would you take to see Marsabit?"
-      ],
-      "caption": "Built in Kenya: Lake Turkana Wind Power in Loiyangalani, Marsabit County. Its 365 wind turbines produce 310 megawatts of clean energy for the national grid.\n\nTag who you would take on a road trip to Marsabit.\n\n#BuiltInKenya #KenyaOnRecord",
-      "bg": "usiku",
-      "publish_at": "2026-12-05T11:15:00+03:00",
-      "side": "none",
+      "side": "government",
       "tone": "credit",
-      "version": 1,
-      "material": {
-        "kind": "bank",
-        "key": "bank:turkana-wind",
-        "id": "turkana-wind",
-        "series": "Built in Kenya",
-        "place": "Loiyangalani, Marsabit",
-        "name": "Lake Turkana Wind Power",
-        "fact": "Its 365 turbines in Loiyangalani, Marsabit County, can produce 310 megawatts.",
-        "source": "https://www.cnbc.com/2019/07/22/the-biggest-wind-farm-in-africa-is-officially-up-and-running.html",
-        "outlet": "CNBC",
-        "photo_query": "Lake Turkana Wind Power turbines Loiyangalani Marsabit Kenya"
-      },
+      "place": "Garissa",
+      "line": "*Lodwar* connects to the national electricity grid for the first time.",
+      "fact": "With 54.65 megawatts installed, REREC calls it the largest grid-connected solar plant in East and Central Africa.",
+      "message": "Lodwar connects to the national power grid for the first time since independence.",
+      "action": "Track local power connection projects in your county through Kenya Power.",
+      "photo_query": "Garissa solar power plant Kenya",
+      "source": "https://rerec.co.ke/garissa-solar-power-plant.php",
+      "caption": "Lodwar in Turkana County is connected to the national electricity grid for the first time since 1963.\n\nDid your area experience a power blackout this week?\n\n#BuiltInKenya #Lodwar #KenyaOnRecord",
+      "beats": [
+        "*Lodwar* connected to the national grid after 63 years.",
+        "The 132kV power line replaces local diesel generators.",
+        "Did your area experience a power blackout this week?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-05T11:28:00+03:00",
+      "version": 2,
       "source_links": [
         {
-          "outlet": "CNBC",
-          "title": "Lake Turkana Wind Power: Its 365 turbines in Loiyangalani, Marsabit County, can produce 310 megawatts.",
-          "link": "https://www.cnbc.com/2019/07/22/the-biggest-wind-farm-in-africa-is-officially-up-and-running.html",
+          "outlet": "REREC",
+          "title": "Garissa Solar Power Plant: With 54.65 megawatts installed, REREC calls it the largest grid-connected solar plant in East and Central Africa.",
+          "link": "https://rerec.co.ke/garissa-solar-power-plant.php",
           "published": ""
         }
       ],
-      "status": "awaiting",
+      "fix": "the editor's score is missing or under the bar",
+      "material": {
+        "kind": "bank",
+        "key": "bank:garissa-solar",
+        "id": "garissa-solar",
+        "series": "Built in Kenya",
+        "place": "Garissa",
+        "name": "Garissa Solar Power Plant",
+        "fact": "With 54.65 megawatts installed, REREC calls it the largest grid-connected solar plant in East and Central Africa.",
+        "source": "https://rerec.co.ke/garissa-solar-power-plant.php",
+        "outlet": "REREC",
+        "photo_query": "Garissa solar power plant Kenya"
+      },
+      "status": "needs_human",
       "guard": {
-        "errors": [],
-        "warnings": []
+        "errors": [
+          "source link does not open (https://rerec.co.ke/garissa-solar-power-plant.php): use a real page or a headline id",
+          "'63' is not in this post's material (With 54.65 megawatts installed, REREC calls it the largest grid-connected solar plant in E): use only the numbers it gives",
+          "weak: editor scored 6.1/10. The headline and photo text contradict each other: the text says Lodwar, but the photo query and source are about the Garissa solar plant.",
+          "no real photo of this place or project was found: redraft with another one"
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
       },
       "critic": {
-        "hook": 7,
-        "send": 8,
-        "clarity": 8,
-        "fresh": 7,
-        "voice": 8,
-        "craft": 8,
-        "picture": 8,
-        "hold": 8,
+        "hook": 6,
+        "send": 6,
+        "clarity": 5,
+        "fresh": 8,
+        "voice": 7,
+        "craft": 6,
+        "picture": 4,
+        "hold": 6,
         "demand": 8,
-        "action": 7,
-        "fair": 8,
+        "action": 5,
+        "fair": 7,
         "impact": 7,
-        "human": 8,
-        "avg": 7.7,
-        "note": "Strong evergreen showcase post with solid local detail, though evergreen items are judged on general daily appeal rather than breaking news demand."
+        "human": 4,
+        "avg": 6.1,
+        "note": "The headline and photo text contradict each other: the text says Lodwar, but the photo query and source are about the Garissa solar plant."
       },
-      "drafted_at": "2026-12-04T05:33:11.104483+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d6-kenya-r2-photo.jpg",
-      "photo_credit": "Photo: george garang / Wikimedia Commons, CC BY-SA 2.0",
-      "photo_kind": "place",
-      "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:Lake_turkana_wind_power_project.jpg",
-      "shot_info": [
-        {
-          "credit": "Photo: george garang / Wikimedia Commons, CC BY-SA 2.0",
-          "title": ""
-        }
-      ],
-      "video_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/videos/2026-w49-d6-kenya-r2-video.mp4",
-      "video_credit": "Footage: Matthias_Groeneveld / Pixabay",
-      "video_source": "https://pixabay.com/videos/id-282086/",
-      "track_credit": "Music: \"Adventures in Adventureland\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "reel": true,
-      "tg_msg": 2446,
-      "fresh_checked": "2026-12-05T03:22:36.024678+03:00"
+      "drafted_at": "2026-12-05T10:48:02.860305+03:00"
     },
     {
       "id": "2026-w49-d7-glasspoll",
@@ -7979,10 +7969,10 @@
     }
   ],
   "scripts": {
-    "radio": "Mambo vipi, msikilizaji wa Kenya on Record. Mimi ni sauti yako ya uwajibikaji. Leo, tunaangazia suala zito linalowakabili wagonjwa wa saratani kote nchini.\n\nAwamu hii ya pili ya mpango wa afya ya jamii, SHA, imekuwa ikipigiwaato mbiu kubwa kama suluhu ya matibabu. Lakini kwa wengi wanaopambana na saratani, hali ni tofauti kabisa. Mipaka ya malipo ya bima hii inawaacha wagonjwa bila dawa muhimu za kusaidia maisha, isipokuwa tu watoe pesa taslimu kutoka mifukoni mwao.\n\nFikiria familia ambayo imechangisha pesa kwa ajili ya bima, ikitegemea msaada, lakini ikifika hospitalini inaambiwa dawa za chemotherapy hazipatikani kupitia SHA. Matokeo yake? Watu wanauza mashamba na mifugo katikati ya ugonjwa ili kununua dawa za bei ghali. Hii si haki.\n\nJe, bima hii ya SHA inalenga nani ikiwa inamwachia mgonjwa mzigo huu mzito? Tunataka mamlaka husika zifafanue mipaka hii na kuhakikisha huduma za saratani hazina vikwazo vya siri.\n\n*Kwa muhtasari kwa ufupi:* Mipaka ya malipo ya SHA imewaacha wagonjwa wa saratani bila dawa muhimu isipokuwa walipe kwa pesa taslimu. Hii inaongeza mzigo mkubwa kwa familia maskini.",
-    "voice_note": "Habari za leo mwananchi. Hapa ni Kenya on Record. Leo tunaongelea ule mtihani mzito ambao wagonjwa wa saratani wanapitia chini ya mfumo mpya wa SHA. Unajua, bima ilitakiwa kupunguza mzigo, lakini mipaka ya malipo ya sasa inamaanisha dawa nyingi muhimu za saratani hazilipiwi. Mgonjwa analazimika kutoa pesa taslimu mfukoni ndio apate matibabu. Ukosefu wa pesa unamaanisha kukosa dawa. Hii sio sawa. Serikali na mamlaka ya SHA lazima zisuluhishe hili sasa hivi. Share ujumbe huu ili viongozi wasikie kilio cha wakenya.",
-    "sms": "KenyaOnRecord: SHA limits leave cancer patients without meds unless they pay cash. Mipaka ya bima isiwanyime wagonjwa haki yao ya matibabu. Usiibiwe!",
-    "reels": "[Visual: Frustrated family outside a pharmacy, holding prescription papers and looking at a mobile money phone] \n\nVoice-over (steady, serious Kenyan English): \n\n\"You paid for SHA, expecting peace of mind when cancer strikes... But at the pharmacy counter, the reality hits hard.\n\nCoverage limits. Unapproved drugs. Cash only.\n\nWhen a life-saving prescription depends on whether you have hard cash in your pocket today, insurance isn't working.\n\nDon't stay silent. Demand full transparency from SHA.\n\nKenya on Record. Hold them accountable.\""
+    "radio": "Habari zenu, welcome back to Kenya on Record.\n\nThis week, we look up north to Garissa County, where the Garissa Solar Plant is feeding 54.65 megawatts of clean, renewable energy straight into Kenya’s national grid. Sitting on over eighty acres, it remains one of the largest grid-connected solar installations in East and Central Africa, generating reliable daytime power while offsetting thousands of tonnes of carbon emissions every year.\n\nPublic investment into green energy is not just about international climate targets; it is fundamentally about our cost of living. When solar and geothermal shoulder the bulk of the daytime load, the country cuts down on expensive thermal power generators run on imported heavy fuel oil. That means, in theory, the fuel cost charge on your monthly tokens and electricity bills ought to come down.\n\nAccountability requires us to ask straightforward questions: If public resources and sovereign guarantees made this plant possible, is the cost-benefit reaching the ordinary household? Furthermore, while this clean power is evacuated across the country to light up factories and cities, the local communities hosting the plant must not be left behind in supply reliability or economic opportunities. The sun belongs to everyone, but the benefits must be accounted for.\n\nKwa ufupi: Mtambo wa jua wa Garissa unaingiza megawati 54.65 za umeme safi kwenye gridi yetu ya taifa. Ni wajibu wetu kufuatilia iwapo uwekezaji huu unapunguza bei halisi ya stima kwa mwananchi na kuleta maendeleo kwa wenyeji wa Garissa. Hii ni Kenya on Record.",
+    "voice_note": "Hey everyone, Kenya on Record here with a quick update. Did you know the Garissa Solar Plant supplies 54.65 megawatts of clean energy directly to our national grid? That’s a huge win for renewable capacity in East Africa. But here is the accountability angle we cannot ignore: when taxpayers fund big solar projects, the real goal must be reducing the cost of electricity. Sunshine is free. Every unit produced by Garissa should displace the expensive, private thermal generators that push up the fuel charge on our Kenya Power tokens. Check your token breakdown this week. As Kenya expands clean energy up north, that relief should be visible in your pocket, not swallowed up in bureaucratic inefficiencies. Pass this along to a friend.",
+    "sms": "Usiibiwe: Solar from Garissa feeds 54.65MW to the grid. Check your power token breakdown—fuel cost charges should drop when renewable input goes up.",
+    "reels": "54.65 megawatts. That’s the clean power Garissa Solar Plant injects into Kenya’s national grid every single sunny day. It cuts emissions and proves northern Kenya's massive potential as an energy powerhouse. But here is the accountability question: free sunshine must mean cheaper power. Next time you buy tokens, check that fuel energy charge. If the sun is powering the grid, our bills shouldn’t be burning our pockets."
   },
   "spend_usd": 0.0
 }
