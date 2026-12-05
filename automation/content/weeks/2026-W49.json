@@ -8882,12 +8882,30 @@
       "id": "2026-w49-hot-1205e-r4",
       "template": "sauti",
       "lane": "everyone",
+      "kicker": "Voters",
+      "line": "Rigathi Gachagua considers backing *Kalonzo or Sifuna* for the 2027 presidential contest.",
+      "fact": "Former DP Gachagua seeks alliances across Mount Kenya, Ukambani and Nairobi ahead of the 2027 race.",
+      "source": "Daily Nation, 2026-12-05",
+      "message": "Politicians are already forming 2027 election pacts while wananchi demand solutions to high living costs.",
+      "action": "Demand your MP accounts for their current term before making new election pacts.",
+      "photo_query": "Kenya National Assembly",
+      "beats": [
+        "Rigathi Gachagua is weighing an opposition pact with *Kalonzo or Sifuna*.",
+        "Leaders are already negotiating *new alliances* for the 2027 election.",
+        "Our problems remain unsolved while leaders focus on *sharing power*.",
+        "Has your MP visited your ward *this year*?"
+      ],
+      "caption": "Leaders are already lining up 2027 alliances while wananchi struggle with high living costs.\n\nWe need delivery on current promises before anyone asks for another term.\n\nHas your MP visited your ward this year to account for their work?\n\n#KenyaOnRecord",
+      "who": "Former DP Rigathi Gachagua",
+      "where": "National",
+      "when": "5 Dec 2026",
+      "side": "opposition",
+      "tone": "criticism",
+      "impact": "Political dealmaking distracts leaders from addressing basic public services and rising living costs.",
       "bg": "usiku",
       "publish_at": "2026-12-05T20:00:00+03:00",
       "hot": true,
       "beat": "politics",
-      "version": 3,
-      "status": "planned",
       "avoid": [
         "SHA coverage limits leave cancer patients without needed medication unless they pay cash out of pocket.",
         "Five suspects face charges over a Sh234 million overseas student aid fraud targeting Kenyan families.",
@@ -8897,14 +8915,192 @@
         "The IEBC must ensure full transparency in its Sh14 billion election tech tender.",
         "Miru Systems defended its IEBC election tech tender as leaders raise questions."
       ],
-      "fix": "failed a guard rule"
+      "version": 3,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Sifuna or Kalonzo? Why Gachagua appears torn on whom to back",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFBneTR6TGhfMENOSjU0cEJzalFKOTZUWXdQZjdtTEJmQUpGd3lHcGxCeVFWSjUtWE9ldE5YbVFiN3lhWjdRS3gwdWZHR09DUF9KOFFjQlF3bWpXUHlwZHhpLXpfM2xUMUNEUmFUaVVwWjdNTDlhZVZrSnhGODlfYkN6NHc0YU5vb2JUaGU2SlA2akhyR3g3SkV3bGJoN3NjUDJxU1FxMUhad2JRVXZZ?oc=5",
+          "published": "2026-12-05"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Walking away from dialogue before substantive discussions begin does not advance the resolution of electoral concerns",
+          "speaker": "Ethekon",
+          "context": "“Walking away from dialogue before substantive discussions begin does not advance the resolution of electoral concerns,” Ethekon said",
+          "outlet": "The Star, Kenya",
+          "link": "https://www.the-star.co.ke/news/2026-11-21-iebc-hits-out-at-opposition-after-talks-walkout"
+        },
+        {
+          "text": "The Commission strongly condemns any acts of intimidation, harassment or disruption directed at participants attending a lawful stakeholder engagement forum",
+          "speaker": "Ethekon",
+          "context": "‎“The Commission strongly condemns any acts of intimidation, harassment or disruption directed at participants attending a lawful stakeholder engagement forum,” Ethekon said.",
+          "outlet": "The Star, Kenya",
+          "link": "https://www.the-star.co.ke/news/2026-11-21-iebc-hits-out-at-opposition-after-talks-walkout"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.4/10. Remove textbook framing like '#KenyaOnRecord' and vague complaints about leaders, and lead instead with the specific names, dates, and numbers of the alliance talks."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 4,
+        "craft": 4,
+        "picture": 4,
+        "hold": 5,
+        "demand": 2,
+        "action": 3,
+        "fair": 7,
+        "impact": 4,
+        "human": 4,
+        "avg": 4.4,
+        "note": "Remove textbook framing like '#KenyaOnRecord' and vague complaints about leaders, and lead instead with the specific names, dates, and numbers of the alliance talks."
+      },
+      "drafted_at": "2026-12-05T18:46:50.258406+03:00",
+      "replaced_by": "2026-w49-hot-1205e-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1205e-r4-photo.jpg",
+      "photo_credit": "File photo: Dati Bendo /  European Union, 2023 / EC - Audiovis / Wikimedia Commons, CC BY 4.0",
+      "photo_kind": "file",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Ursula_von_der_Leyen,_Alice_Wahome_%26_Rigathi_Gachagua_-_2023.jpg",
+      "shot_info": [
+        {
+          "credit": "File photo: Dati Bendo /  European Union, 2023 / EC - Audiovis / Wikimedia Commons, CC BY 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2550
+    },
+    {
+      "id": "2026-w49-hot-1205e-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Kenyans",
+      "line": "Former Deputy President Rigathi Gachagua proposed zoning Ukambani to Wiper for *2027*.",
+      "fact": "Former Deputy President Rigathi Gachagua proposed that Ukambani be zoned exclusively for Wiper.",
+      "source": "Daily Nation, 2026-12-04",
+      "photo_query": "Kenyan flag and ballot box",
+      "message": "Politicians are drawing 2027 election maps while families face high living costs.",
+      "action": "Ask your local leader what they plan to do about food and fuel prices",
+      "beats": [
+        "Gachagua quoted locals asking how leaders tolerate critics like \"Kasongo\".",
+        "Former Deputy President Rigathi Gachagua proposed zoning Ukambani to Wiper.",
+        "Kenyans deserve leaders focused on service, not seats.",
+        "Tell us below: does political zoning change your vote?"
+      ],
+      "who": "Rigathi Gachagua",
+      "where": "National",
+      "when": "04 Dec 2026",
+      "side": "both",
+      "tone": "explainer",
+      "impact": "Political realignments shape the choices voters face in 2027.",
+      "caption": "Political zoning is back on the table. Former Deputy President Rigathi Gachagua proposes leaving Ukambani to Wiper as 2027 talks begin. What matters to you more: party maps or lower living costs? 👇\n\n#KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-05T20:00:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "SHA coverage limits leave cancer patients without needed medication unless they pay cash out of pocket.",
+        "Five suspects face charges over a Sh234 million overseas student aid fraud targeting Kenyan families.",
+        "The MV Raila-001 luxury speedboat has launched to boost tourism and travel on Lake Victoria.",
+        "President Ruto appointed Musalia Mudavadi to oversee the Executive Office of the President.",
+        "Transparent election management builds public trust before the 2027 polls.",
+        "The IEBC must ensure full transparency in its Sh14 billion election tech tender.",
+        "Miru Systems defended its IEBC election tech tender as leaders raise questions.",
+        "Politicians are already forming 2027 election pacts while wananchi demand solutions to high living costs."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "Hapa saa zingine naona mnachagua Kalonzo, na bado mnaweka watu wa Kavaluku, mnakaakaa mnaweka wengine wa Kasongo",
+          "speaker": "Gachagua",
+          "context": "\"Hapa saa zingine naona mnachagua Kalonzo, na bado mnaweka watu wa Kavaluku, mnakaakaa mnaweka wengine wa Kasongo,\" Gachagua said.",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/kalonzos-word-must-be-law-at-home-gachagua-tells-ukambani-to-rally-behind-wiper-leader-n395072"
+        },
+        {
+          "text": "People are asking me back at home (Mt Kenya), how do you expect him to become president when leaders from his own backyard are working against him, and you remain silent? Mbona vijana wanenda kumtukana huko na wakamba wananyamaza?",
+          "speaker": "Gachagua",
+          "context": "\"People are asking me back at home (Mt Kenya), how do you expect him to become president when leaders from his own backyard are working against him, and you remain silent? Mbona vijana wanenda kumtukana huko na wakamba wananyamaza?\" Gachagua posed.",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/kalonzos-word-must-be-law-at-home-gachagua-tells-ukambani-to-rally-behind-wiper-leader-n395072"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Gachagua proposes zoning of Ukambani to Wiper",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdUVSUWJURktYaHBaTW5LZDlORmdZSjJYUmg5OF9yLVV4ckM5VlZFV3VvREtGOGZqSVBXMkVVVmR4dmx3R042MWIxVlNhU3VNNmwyNmV5cGFrS2psUVpJZEVMU2pKUDlIUEZWSEZRdnRxN1o2UUVObHEyQUpCOFc1a1ZnVkw2VG4xSG50NnZVZVJjd213M3BwZlJ5WlU?oc=5",
+          "published": "2026-12-04"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "'Kasongo' is a mocking nickname: only as a quote of what Kenyans say (e.g. Kenyans call him \"Kasongo\"), never in our own voice",
+          "'Kasongo' needs the real name in the same post: William Ruto (President of Kenya)",
+          "hook: the first line has no figure and no named person, place or body: it is a topic, not a hook",
+          "beats[0] is too long: max 12 words / 72 characters",
+          "beats[1] is too long: max 12 words / 72 characters",
+          "weak: editor scored 6.1/10. Remove the generic hashtags and generic photo query to avoid machine-tells and make the scene specific."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 7,
+        "craft": 6,
+        "picture": 4,
+        "hold": 6,
+        "demand": 9,
+        "action": 6,
+        "fair": 7,
+        "impact": 5,
+        "human": 4,
+        "avg": 6.1,
+        "note": "Remove the generic hashtags and generic photo query to avoid machine-tells and make the scene specific."
+      },
+      "drafted_at": "2026-12-05T18:48:58.667790+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1205e-r5-photo.jpg",
+      "photo_credit": "File photo: Dati Bendo /  European Union, 2023 / EC - Audiovis / Wikimedia Commons, CC BY 4.0",
+      "photo_kind": "file",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Ursula_von_der_Leyen,_Alice_Wahome_%26_Rigathi_Gachagua_-_2023.jpg",
+      "shot_info": [
+        {
+          "credit": "File photo: Dati Bendo /  European Union, 2023 / EC - Audiovis / Wikimedia Commons, CC BY 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2551
     }
   ],
   "scripts": {
-    "radio": "Sasa wasikilizaji, karibu kwenye Kenya on Record. Mimi ni sauti yako ya kuaminika kwa uwazi na uwajibikaji. Wiki hii, macho yetu yako pale Bomas na kwa IEBC kuhusu zabuni tata ya teknolojia ya uchaguzi ya shilingi bilioni kumi na nne.\n\nKampuni ya Miru Systems kutoka Korea Kusini imetetea vikali zabuni hiyo, ikisisitiza kuwa mchakato ulikuwa wa wazi na kufuata sheria zote za ununuzi wa umma. Lakini viongozi na asasi za kiraia wanasalia na maswali mazito. Kumbuka uchaguzi uliopita? Kila wakati zabuni za uchaguzi zinapokaribia bilioni kumi, ndipo utata unapoibuka kuhusu usalama wa kura zetu na thamani ya pesa za mlipakodi.\n\nWananchi, hatuwezi kusubiri hadi dakika ya mwisho ndipo tuanze kuhoji. Teknolojia inayotumika kuchagua viongozi wetu lazima iwe wazi, isiyo na shaka, na yenye gharama inayoeleweka. Kenya on Record tutaendelea kufuatilia hili kwa ukaribu kuhakikisha hakuna usanii. Usiibiwe, simamia haki yako.\n\n[Swahili Summary]\nLeo kwenye Kenya on Record tunaangazia utetezi wa kampuni ya Miru Systems kuhusu zabuni ya IEBC ya shilingi bilioni 14 ya teknolojia ya uchaguzi. Viongozi na wananchi wanaendelea kuhoji mchakato huu ili kulinda pesa za umma na kuhakikisha uchaguzi ujao ni huru na wa haki.",
-    "voice_note": "Mambo vipi mwananchi? Hapa ni Kenya on Record. Hebu tusome alama za nyakati wiki hii. Kampuni ya Miru Systems imetokea kujitetea kuhusu ile zabuni ya shilingi bilioni kumi na nne ya teknolojia ya uchaguzi ya IEBC. Lakini viongozi wanasema maswali yako mengi kuliko majibu. Sasa wewe kama mkenya, unadhani hii pesa ya teknolojia inaleta uchaguzi wa kuaminika au ni njia tu ya kupoteza rasilimali zetu? Piga ripoti, fuatilia ukweli, na usikubali kuachwa gizani. Sambaza ujumbe huu kwa marafiki zako ili tuamke pamoja.",
-    "sms": "Usiibiwe Tip: Zabuni ya IEBC ya Sh14B ya teknolojia ya uchaguzi yazua maswali. Fuatilia jinsi pesa zako zinavyotumika. Kuwa macho, simamia uwazi!",
-    "reels": "[Visual: B-roll of IEBC offices, flashing election tech graphics, moving to a serious presenter facing the camera with a bold 'Sh14B' graphic on screen]\n\n[Voice-over, measured and sharp]\n\nShilingi bilioni kumi na nne. Hiyo ndiyo bei ya teknolojia ya uchaguzi ya IEBC iliyoshinda na kampuni ya Miru Systems.\n\nWanatetea mchakato kuwa safi… lakini viongozi na wananchi wako na maswali magumu.\n\nJe, hii ni teknolojia ya kuaminika, au ni mzigo mwingine kwa mlipakodi wa Kenya?\n\nUsikae kimya. Fuatilia Kenya on Record ujue ukweli wote. Usiibiwe."
+    "radio": "Welcome to Kenya on Record. I am your host, and today we need to speak the raw truth about what is happening in our country right now.\n\nWhile ordinary households across Nairobi, Kisumu, Eldoret, and Mombasa are grappling with the painful cost of living—struggling to put unga on the table, pay school fees, and keep the lights on—our leaders have already checked out of governance. Their eyes are firmly fixed on 2027. \n\nEvery weekend, we see them crisscrossing the country in choppers, launching premature campaigns, cutting deals, and redrawing political maps. They are busy securing their own futures while you are drowning in taxes and high commodity prices. When did serving the people become a part-time job overtaken by permanent campaigns?\n\nFellow Kenyans, we must wake up. A leader who abandons their constitutional duty today to chase power tomorrow does not deserve your vote when the ballot box opens. Do not be distracted by the tribal arithmetic and early alliances. Hold them accountable *now*. Demand service delivery, not empty rhetoric.\n\n*Kwa kifupi: Wakati wananchi wanahangaika na gharama kubwa ya maisha, wanasiasa wako bize kupanga siasa za 2027 badala ya kutatua shida zetu. Wacha tufungue macho.*",
+    "voice_note": "Mambo vipi mwananchi. Wewe unaumia na bei ya unga na stima, lakini unaona mwanasiasa wako kwa TV akiongea nini? Ni 2027 tu! Wanapanga mamlaka na vyama wakati mifuko yako iko mitupu. Wamesahau kazi waliyotumwa kufanya. Wacha tuamke; tusidanganywe na hii mitandao ya uchaguzi mapema. Pima kiongozi kwa kazi ya leo, si ahadi za kesho. Hapa ni Kenya on Record, hatudanganyiki!",
+    "sms": "Usiibiwe: Mwanasiasa anayepanga 2027 huku wananchi wakiteseka na bei ya juu haistahili kura yako. Dai huduma leo, si ahadi za kesho. Kenya on Record.",
+    "reels": "[Visual: Split screen showing a struggling market vendor counting coins on one side, and politicians waving from a chopper on the other.]\n\nVoice-over (steady, serious tone):\n\nPrices are up. Taxes are crushing families. But your MCA, MP, and Governor? They are not in the office. They are up in the air, drawing 2027 election maps.\n\nThey want you to argue about tribal arithmetic while they secure their own jobs.\n\nDon’t fall for it. Hold them to account today.\n\nKenya on Record. Facts, not noise."
   },
   "spend_usd": 0.0
 }
