@@ -7966,13 +7966,96 @@
       "fb_story_id": "1149663907981640",
       "yt_id": "MH_ZmEBbh2k",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w49-hot-1205",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Students and parents",
+      "line": "Detectives arrested five suspects over a *Sh234 million* international student aid fraud.",
+      "fact": "Police held five suspects for defrauding families of Sh234 million in fake foreign scholarships.",
+      "source": "Capital FM News, 2026-12-05",
+      "photo_query": "Kenyan passport documents",
+      "message": "Five suspects face charges over a Sh234 million overseas student aid fraud targeting Kenyan families.",
+      "action": "Verify any foreign student agency with the Ministry of Education before paying.",
+      "who": "Directorate of Criminal Investigations",
+      "where": "Nairobi",
+      "when": "5 Dec 2026",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Families lost Sh234 million in savings to fraudulent scholarship promises.",
+      "beats": [
+        "Detectives arrested five suspects over a *Sh234 million* scam.",
+        "Families lost their savings to fake *overseas university* promises.",
+        "DCI must recover every shilling for the *defrauded* families.",
+        "Have you or a friend ever encountered a *scholarship* scam?"
+      ],
+      "caption": "Capital FM News reports: Five suspects are in custody over a Sh234 million student aid scam that targeted Kenyan parents. Families paid huge sums hoping to secure overseas scholarships for their children. The DCI must speed up investigations and help recover the stolen millions. Have you ever encountered a fake scholarship agent?\n\n#Usiibiwe #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-05T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "SHA coverage limits leave cancer patients without needed medication unless they pay cash out of pocket."
+      ],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Five Arrested Over KSh234 Million International Student Aid Fraud",
+          "link": "https://capitalfm.africa/five-arrested-over-ksh234-million-international-student-aid-fraud/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-05"
+        }
+      ],
+      "quotes": [],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 9,
+        "send": 9,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 9,
+        "hold": 8,
+        "demand": 8,
+        "action": 8,
+        "fair": 8,
+        "impact": 9,
+        "human": 9,
+        "avg": 8.5,
+        "note": "All elements meet the strict news desk criteria."
+      },
+      "drafted_at": "2026-12-05T11:32:41.551270+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1205-photo.jpg",
+      "photo_credit": "Photo: Huddyhuddy / Wikimedia Commons, CC0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Cover_of_a_Colony_and_Protectorate_of_Kenya_passport,_1955.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Huddyhuddy / Wikimedia Commons, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2519,
+      "auto": true,
+      "decided_at": "2026-12-05T11:34:13.283531+03:00"
     }
   ],
   "scripts": {
-    "radio": "Habari zenu, welcome back to Kenya on Record.\n\nThis week, we look up north to Garissa County, where the Garissa Solar Plant is feeding 54.65 megawatts of clean, renewable energy straight into Kenya’s national grid. Sitting on over eighty acres, it remains one of the largest grid-connected solar installations in East and Central Africa, generating reliable daytime power while offsetting thousands of tonnes of carbon emissions every year.\n\nPublic investment into green energy is not just about international climate targets; it is fundamentally about our cost of living. When solar and geothermal shoulder the bulk of the daytime load, the country cuts down on expensive thermal power generators run on imported heavy fuel oil. That means, in theory, the fuel cost charge on your monthly tokens and electricity bills ought to come down.\n\nAccountability requires us to ask straightforward questions: If public resources and sovereign guarantees made this plant possible, is the cost-benefit reaching the ordinary household? Furthermore, while this clean power is evacuated across the country to light up factories and cities, the local communities hosting the plant must not be left behind in supply reliability or economic opportunities. The sun belongs to everyone, but the benefits must be accounted for.\n\nKwa ufupi: Mtambo wa jua wa Garissa unaingiza megawati 54.65 za umeme safi kwenye gridi yetu ya taifa. Ni wajibu wetu kufuatilia iwapo uwekezaji huu unapunguza bei halisi ya stima kwa mwananchi na kuleta maendeleo kwa wenyeji wa Garissa. Hii ni Kenya on Record.",
-    "voice_note": "Hey everyone, Kenya on Record here with a quick update. Did you know the Garissa Solar Plant supplies 54.65 megawatts of clean energy directly to our national grid? That’s a huge win for renewable capacity in East Africa. But here is the accountability angle we cannot ignore: when taxpayers fund big solar projects, the real goal must be reducing the cost of electricity. Sunshine is free. Every unit produced by Garissa should displace the expensive, private thermal generators that push up the fuel charge on our Kenya Power tokens. Check your token breakdown this week. As Kenya expands clean energy up north, that relief should be visible in your pocket, not swallowed up in bureaucratic inefficiencies. Pass this along to a friend.",
-    "sms": "Usiibiwe: Solar from Garissa feeds 54.65MW to the grid. Check your power token breakdown—fuel cost charges should drop when renewable input goes up.",
-    "reels": "54.65 megawatts. That’s the clean power Garissa Solar Plant injects into Kenya’s national grid every single sunny day. It cuts emissions and proves northern Kenya's massive potential as an energy powerhouse. But here is the accountability question: free sunshine must mean cheaper power. Next time you buy tokens, check that fuel energy charge. If the sun is powering the grid, our bills shouldn’t be burning our pockets."
+    "radio": "Good evening and welcome to Kenya on Record. I am your host, bringing you accountability updates that hit close to home.\n\nThis week, five suspects were arraigned in court in connection with a staggering 234-million-shilling overseas student aid syndicate. Hundreds of Kenyan families, stretching from Nairobi across our counties, sold land, emptied savings accounts, and took expensive loans, believing they were securing foreign scholarship placements and travel documents for their children. Instead, the promised visas never materialized, and the so-called educational consultancies vanished with their money.\n\nEducation fraud is not merely financial theft; it is an attack on a family's sacrifice and a young person's future. As these suspects face the law, we expect the justice system to pursue accountability to the end and explore restitution for victims. Moving forward, let us remember: legitimate academic scholarships rarely demand heavy facilitation fees channeled through private individuals or unverified accounts. Always verify any overseas academic agency with the Ministry of Education and the destination country's embassy.\n\nKwa ufupi kwa lugha ya Kiswahili: Washukiwa watano wamefikishwa mahakamani kwa tuhuma za wizi wa shilingi milioni 234 kupitia udanganyifu wa ufadhili wa masomo ng’ambo. Wazazi wengi walipoteza mali zao kwa ahadi hewa za visa na ufadhili wa masomo. Tunawasihi wananchi kuwa macho kabisa: usitoe pesa zozote za 'facilitation' bila kuthibitisha uhalali wa chuo husika kupitia ubalozi au Wizara ya Elimu. Tuwe waangalifu kulinda jasho letu.",
+    "voice_note": "Habari zenu. This is Kenya on Record with an urgent update for our family networks. This week, five suspects appeared in court over a massive scholarship syndicate that swindled Kenyan parents out of 234 million shillings. The syndicate promised guaranteed overseas university grants, collected heavy sums claiming they were processing fees, and left families stranded with nothing. Look, taking a child abroad to study is every parent's dream, and these con artists deliberately weaponize that hope. Please, if any agency or broker demands upfront cash to guarantee an overseas visa or scholarship without a verifiable admission process through the embassy, do not pay. Share this note with your family and church groups. Let us protect our parents from losing their retirement savings and land to criminals. Tuko macho.",
+    "sms": "Usiibiwe: Never pay upfront facilitation fees for overseas education aid without verifying directly with the foreign embassy or ministry.",
+    "reels": "Two hundred and thirty-four million shillings. That is the fortune taken from Kenyan parents who were promised overseas scholarships for their children. Five suspects are finally facing charges in court this week. This syndicate preyed on a parent’s greatest sacrifice: education. Before paying any facilitation fee for study abroad, demand written accreditation and verify directly with the embassy. We are watching this trial to the very end."
   },
   "spend_usd": 0.0
 }
