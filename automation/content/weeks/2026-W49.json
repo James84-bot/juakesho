@@ -9097,6 +9097,93 @@
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
       "tg_msg": 2551
+    },
+    {
+      "id": "2026-w49-searching-1205",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Saturday 5 December",
+      "rows": [
+        {
+          "query": "rb leipzig vs mainz",
+          "label": "500+",
+          "title": "Mainz schlägt Leipzig, Freiburg nur mit Remis",
+          "source": "blue News",
+          "url": "https://www.bluewin.ch/de/sport/fussball/mainz-schlaegt-leipzig-freiburg-nur-mit-remis-li.3699983"
+        },
+        {
+          "query": "villarreal vs real sociedad",
+          "label": "200+",
+          "title": "Villarreal vs Real Sociedad: Spanish La Liga stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cmwy45k4lxxjt"
+        },
+        {
+          "query": "table premier league",
+          "label": "200+",
+          "title": "Watch: Re-predicting the Premier League after 10-plus games - The Athletic",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/7802168/2026/11/22/re-predicting-the-premier-league/"
+        },
+        {
+          "query": "başakşehir vs fenerbahçe",
+          "label": "100+",
+          "title": "Eldor Shomurodov Fenerbahçe karşısında ilk 11’de başlayacak",
+          "source": "Zamin.uz",
+          "url": "https://zamin.uz/tr/spor/229006-eldor-shomurodov-fenerbahce-karsisinda-ilk-11de-baslayacak.html"
+        },
+        {
+          "query": "leipzig fc",
+          "label": "100+",
+          "title": "U19: Niederlage gegen Leipzig",
+          "source": "fcn.de",
+          "url": "https://www.fcn.de/news/artikel/u19-niederlage-gegen-leipzig/"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "blue News",
+          "link": "https://www.bluewin.ch/de/sport/fussball/mainz-schlaegt-leipzig-freiburg-nur-mit-remis-li.3699983",
+          "title": "Mainz schlägt Leipzig, Freiburg nur mit Remis"
+        },
+        {
+          "outlet": "BBC",
+          "link": "https://www.bbc.com/sport/football/live/cmwy45k4lxxjt",
+          "title": "Villarreal vs Real Sociedad: Spanish La Liga stats & head-to-head"
+        },
+        {
+          "outlet": "The New York Times",
+          "link": "https://www.nytimes.com/athletic/7802168/2026/11/22/re-predicting-the-premier-league/",
+          "title": "Watch: Re-predicting the Premier League after 10-plus games - The Athletic"
+        },
+        {
+          "outlet": "Zamin.uz",
+          "link": "https://zamin.uz/tr/spor/229006-eldor-shomurodov-fenerbahce-karsisinda-ilk-11de-baslayacak.html",
+          "title": "Eldor Shomurodov Fenerbahçe karşısında ilk 11’de başlayacak"
+        },
+        {
+          "outlet": "fcn.de",
+          "link": "https://www.fcn.de/news/artikel/u19-niederlage-gegen-leipzig/",
+          "title": "U19: Niederlage gegen Leipzig"
+        }
+      ],
+      "publish_at": "2026-12-05T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-05T20:03:16+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 2555,
+      "auto": true,
+      "decided_at": "2026-12-05T20:03:20.981554+03:00"
     }
   ],
   "scripts": {
