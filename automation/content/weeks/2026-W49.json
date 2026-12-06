@@ -469,73 +469,82 @@
       "drafted_at": "2026-12-05T10:48:02.860305+03:00"
     },
     {
-      "id": "2026-w49-d7-glasspoll",
+      "id": "2026-w49-d7-glasspoll-r2",
       "template": "glasspoll",
       "lane": "everyone",
-      "message": "Kenyans debate development records ahead of 2027.",
-      "action": "Comment A or B to cast your vote",
-      "beats": [
-        "Development records take centre stage ahead of *2027*.",
-        "Every voter has a view on local projects.",
-        "Cast your vote in the comments right now.",
-        "Who has delivered more for your county: A or B?"
-      ],
-      "photo_query": "ballot box Kenya",
-      "hook": "Your say on 2027",
-      "question": "Who delivered more for your county?",
-      "cta": "Comment A or B",
+      "hook": "Cash gifts to schools",
+      "question": "Should leaders hand out cash gifts?",
+      "cta": "Vote A or B in comments",
       "options": [
-        "A: National Government",
-        "B: County Government"
+        "Ban cash donations",
+        "Allow cash donations"
       ],
-      "caption": "Development records take centre stage as 2027 approaches. Who has delivered more for your county? Vote A or B in the comments.\n\n#KenyaOnRecord",
+      "message": "Cash gifts at school visits spark disputes over governance and public accountability.",
+      "action": "Ask your student union how guest donations are audited on campus.",
+      "photo_query": "Kenyan university campus",
+      "source": "Kenyans.co.ke, 2026-12-06",
+      "demand": 2,
+      "side": "government",
+      "tone": "explainer",
+      "beats": [
+        "Chuka students protested over a *Sh3 million* gift.",
+        "Critics say direct cash bypasses public finance rules.",
+        "Supporters say cash gives instant help to student bodies.",
+        "Should leaders stop giving cash gifts in schools?"
+      ],
+      "caption": "Students at Chuka University protested over a Sh3 million presidential cash gift.\n\nShould leaders hand out cash gifts?\n\nA: Ban cash donations\nB: Allow cash donations\n\nVote A or B in the comments.\n\n#ChukaUniversity #PublicMoney #KenyaOnRecord",
       "bg": "usiku",
       "publish_at": "2026-12-06T18:00:00+03:00",
       "size": "story",
-      "side": "both",
-      "tone": "explainer",
+      "version": 1,
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Chaos as University Students Stage Protests Demanding Ruto's Ksh3 Million Cash Gift",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORE02QXFwMS1EaEpkWEtLblNqcmhfUHItVGFMNWN3SC1ITlBaMEJodXZFaDRwbWd3Qi1YYUNfSTVVS3NLX3dUTTctX0wtWFNqcUlKZFJEMEhVU1lvSHNxRTNaYXAzZFBNRlFUSVZZa0dHTVBOck9XZnUtSnZXam0tdXFLLUtzWmx0RXFmZmwwRFQ2bHdiWVdTY09jR2x5SlppRWRDcVd6bldmY3c?oc=5",
+          "published": "2026-12-06"
+        }
+      ],
+      "fix": "failed a guard rule",
       "status": "awaiting",
       "guard": {
         "errors": [
-          "weak: editor scored 3.8/10. Ground the poll in a specific current debate, such as the Ruto vs. opposition development claims."
+          "weak: editor scored 5.6/10. Remove the generic hashtag and make the human voice sharper by stating the exact accountability gap in public cash gifts."
         ],
-        "warnings": [
-          "contains a year, % or amount with no `source`"
-        ]
+        "warnings": []
       },
       "critic": {
-        "hook": 4,
-        "send": 3,
-        "clarity": 5,
-        "fresh": 3,
-        "voice": 4,
-        "craft": 4,
-        "picture": 4,
-        "hold": 3,
-        "demand": 3,
-        "action": 4,
-        "fair": 6,
-        "impact": 4,
-        "human": 3,
-        "avg": 3.8,
-        "note": "Ground the poll in a specific current debate, such as the Ruto vs. opposition development claims."
+        "hook": 6,
+        "send": 6,
+        "clarity": 7,
+        "fresh": 6,
+        "voice": 5,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 2,
+        "action": 6,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.6,
+        "note": "Remove the generic hashtag and make the human voice sharper by stating the exact accountability gap in public cash gifts."
       },
-      "drafted_at": "2026-11-30T08:36:26.347285+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d7-glasspoll-photo.jpg",
-      "photo_credit": "Photo: Khaleedasa / Wikimedia Commons, CC BY-SA 4.0",
-      "photo_kind": "symbolic",
-      "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:Official_Kenyan_Presidential_Election_Result.png",
+      "drafted_at": "2026-12-06T16:54:16.701637+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-d7-glasspoll-r2-photo.jpg",
+      "photo_credit": "Photo: Empower",
+      "photo_kind": "posted",
+      "photo_outlet": "Empower",
+      "photo_source": "https://www.empower.com/the-currency/money/529-gifting-for-the-holidays-how-to-give-college-savings-as-a-present",
       "shot_info": [
         {
-          "credit": "Photo: Khaleedasa / Wikimedia Commons, CC BY-SA 4.0",
-          "title": ""
+          "credit": "Photo: Empower",
+          "title": "529 gifting for the holidays: How to give college savings as a present"
         }
       ],
-      "track_credit": "Music: \"Newer Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "track_credit": "Music: \"Funky Chunk\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2172,
-      "fresh_checked": "2026-12-05T12:52:23.269261+03:00"
+      "tg_msg": 2620
     },
     {
       "id": "2026-w49-d1-sauti-r5",
@@ -10096,10 +10105,10 @@
     }
   ],
   "scripts": {
-    "radio": "Habari za jioni and welcome to Kenya on Record.\n\nThis week, we examine the language of power when corners start closing in. In England, Manchester United co-owner Avi Glazer went on record saying he understands why fans are protesting his family's ownership. For years, supporters have marched outside Old Trafford, exhausted by piled-up debt, decaying infrastructure, and commercial extraction masquerading as sports administration.\n\nTo hear a majority owner say 'I understand your frustration' without conceding an inch of control is a familiar tactic. We see it in boardrooms and in governance closer to home. Empathy is cheap when it costs nothing to utter. In any institution—be it a historic sports franchise, a cooperative society, or a public agency—acknowledging citizen pain while protecting the exact policies driving that pain is not accountability. It is public relations.\n\nGenuine accountability does not ask people to be patient while their interests are sidelined. It requires opening up the books, addressing structural rot, and listening to the stakeholders who actually keep the lights on. Until leaders make tangible concessions, an apology is simply an attempt to manage the room.\n\nKwa ufupi: Mmiliki mwenza wa Manchester United, Avi Glazer, amesema anaelewa vilio na maandamano ya mashabiki dhidi ya usimamizi wake. Hata hivyo, maneno ya huruma bila mageuzi ya kimsingi na uwazi wa kifedha ni usanii tu wa kutuliza ghasia. Uwajibikaji wa kweli hupimwa kwa vitendo na mabadiliko ya mfumo, si maneno matupu.",
-    "voice_note": "Hey everyone, quick thought from Kenya on Record this week. Did you catch Manchester United co-owner Avi Glazer saying he understands why supporters are protesting? It sounds calm and reasonable on paper, but let's look at the pattern. That is the classic response of entrenched leadership everywhere: validate the anger just enough to take the sting out of the room, while keeping every lever of power untouched. For years, value was drained while the institution struggled, and now polished empathy is supposed to settle the score. Don't buy into that tactic—whether it's happening in English football, in your local sacco, or in public office. Sympathy without structural change is just PR. When duty bearers fail to deliver, demand receipts and governance reforms, not soothing words.",
-    "sms": "Usiibiwe: When leaders or service providers say 'tunasikia kilio chenu', demand concrete timelines and balance sheets. Words without action are pure PR.",
-    "reels": "Manchester United co-owner Avi Glazer says he understands why fans are protesting. But let’s be clear: acknowledging public anger is not the same as fixing the problem. You cannot oversee years of decay and debt, then pacify genuine grievances with polished corporate empathy. In football, as in public governance, real accountability isn't nodding at the picket lines. It is opening the books and stepping aside if you cannot deliver."
+    "radio": "Habari zenu, and welcome to Kenya on Record. This week, we are looking at a trend that looks like generosity on the surface, but leaves a trail of governance chaos behind: politicians carrying bundles of cash to school visits. We have seen it across the country—a VIP arrives, gives a rousing speech, and hands over brown envelopes filled with cash directly to a headteacher or a board chairman. The crowd cheers, but what happens after the convoy leaves? In school after school, those unreceipted cash gifts spark bitter suspicion between teachers, parents, and boards of management. How much was really given? Was it logged in the school accounts? Who decides how it is spent? Beyond the infighting, there is a bigger public accountability question. Classrooms, desks, and dormitories are basic rights that should be funded transparently through national and CDF budgets, where citizens can track every shilling. When leaders substitute statutory public spending with personal cash handouts, they bypass public audits and turn public institutions into private campaign stops. Schools are public trusts, not personal fiefdoms. If a leader wants to support a school, let the funds go through the official school bank account with a verifiable receipt.\n\nKwa ufupi: Pesa taslimu zinazotolewa shuleni na wanasiasa zinaleta migogoro na kuharibu uwajibikaji. Maendeleo ya shule yanapaswa kupitia mifumo rasmi ya bajeti na akaunti za benki, si bahasha za kibinafsi.",
+    "voice_note": "Habari zenu. This is Kenya on Record with something we all need to think about. You’ve seen politicians visiting our local public schools and handing over bundles of hard cash to the headteacher on camera. It looks generous, but look at what happens the next day. Parents start asking questions, the school board gets divided, and because there’s no official receipt or audit trail, accusations of theft immediately follow. More importantly, basic school infrastructure shouldn’t depend on the personal charity or mood of an elected official. It is their legal job to allocate our tax revenue through official budgets. If any leader genuinely wants to build classrooms, insist that money is deposited into the school’s official bank account with an accountable receipt. Don’t let PR handouts replace your right to proper public investment.",
+    "sms": "Usiibiwe: School funds are public funds. Any cash donation to a public school must be receipted and banked into official school accounts. Demand transparency.",
+    "reels": "A politician hands over an envelope of cash at a school assembly. The crowd cheers. But what happens next? No receipt, no audit trail, and school boards left fighting over who took what. Desks and classrooms are public rights funded by your taxes, not personal political favors. If it is genuine public support, bank it into the school account. Stop normalizing governance by handout."
   },
   "spend_usd": 0.0
 }
