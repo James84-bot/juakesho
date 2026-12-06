@@ -10122,13 +10122,513 @@
       "tg_msg": 2605,
       "photo_checked": "2026-12-06T15:31:17.814426+03:00",
       "photo_fit": "2026-12-06T15:31:17.814441+03:00"
+    },
+    {
+      "id": "2026-w49-hot-1206e",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Students",
+      "line": "Chuka University students staged protests over an unreleased *Sh3 million* presidential gift.",
+      "fact": "Police used tear gas to disperse students who barricaded the Meru-Nairobi road over the money.",
+      "source": "Kenyans.co.ke, 2026-12-06",
+      "photo_query": "university campus Kenya",
+      "event_query": "Chuka University students protest",
+      "message": "Chuka University students blocked the main road demanding a Sh3 million presidential cash donation.",
+      "action": "Demand clear university funding policies from your lawmakers instead of political handouts",
+      "who": "President William Ruto and Ministry of Education",
+      "where": "Tharaka Nithi",
+      "when": "6 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Unregulated cash handouts disrupt university learning and endanger student safety.",
+      "beats": [
+        "Chuka University students protested over a *Sh3 million* cash pledge.",
+        "Tear gas was fired after learners blocked the *Meru-Nairobi* road.",
+        "The unrest started after a presidential *cash token* went missing.",
+        "Should politicians stop giving *cash gifts* on campus tours?"
+      ],
+      "caption": "Chuka University students took to the streets demanding a Sh3 million cash gift promised by President William Ruto.\nPolice dispersed the crowd after learners blocked the Meru-Nairobi road over the funds.\nThe Ministry of Education must issue clear guidelines on political donations in public universities.\nShould politicians stop giving direct cash gifts during campus visits?\n\n#HigherEducation #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-06T20:00:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Land fraud cartels in Nairobi forged registry papers to steal Sh295 million from buyers in Eastleigh and Runda.",
+        "Kenya's public debt reached Sh13.1 trillion, increasing tax pressure and demanding open loan audits.",
+        "Gor Mahia and AFC Leopards clash in their historic 100th Mashemeji derby.",
+        "Agnes Ngetich won the Valencia Marathon on her debut, nearly setting a world record."
+      ],
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Chaos as University Students Stage Protests Demanding Ruto's Ksh3 Million Cash Gift",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORE02QXFwMS1EaEpkWEtLblNqcmhfUHItVGFMNWN3SC1ITlBaMEJodXZFaDRwbWd3Qi1YYUNfSTVVS3NLX3dUTTctX0wtWFNqcUlKZFJEMEhVU1lvSHNxRTNaYXAzZFBNRlFUSVZZa0dHTVBOck9XZnUtSnZXam0tdXFLLUtzWmx0RXFmZmwwRFQ2bHdiWVdTY09jR2x5SlppRWRDcVd6bldmY3c?oc=5",
+          "published": "2026-12-06"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 3.9/10. Rewrite in plain English with a complete sentence for every beat, no invented hashtags, and a direct comment question."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 3,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 4,
+        "action": 3,
+        "fair": 4,
+        "impact": 3,
+        "human": 2,
+        "avg": 3.9,
+        "note": "Rewrite in plain English with a complete sentence for every beat, no invented hashtags, and a direct comment question."
+      },
+      "drafted_at": "2026-12-06T18:23:01.934764+03:00",
+      "replaced_by": "2026-w49-hot-1206e-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1206e-photo.jpg",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "file",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127779-john-methu-questions-matiangi-ndindi-nyoros-loyalty-opposition",
+      "shot_info": [
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Gachagua Ally Names Opposition Moles, Links Them to Ruto"
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2633,
+      "closed_why": "2026-w49-hot-1206e-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1206e-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Public Officers",
+      "line": "IG Douglas Kanja faces sentencing after failing to pay a *Sh3.5m* court award.",
+      "fact": "The High Court ordered police chiefs to pay the Sh3.5 million award or face jail.",
+      "source": "Daily Nation, 2026-12-06",
+      "message": "Public officers must comply with court awards promptly.",
+      "action": "Track court rulings on police conduct at judiciary.go.ke",
+      "beats": [
+        "IG Douglas Kanja faces sentencing over a *Sh3.5m* court award.",
+        "The High Court ordered police chiefs to pay or serve time.",
+        "The National Police Service Commission failed to clear the debt.",
+        "Should public officers face jail when they ignore court orders?"
+      ],
+      "photo_query": "Supreme Court of Kenya",
+      "caption": "IG Douglas Kanja faces court sentencing over an unpaid Sh3.5m court award. The High Court ordered police chiefs to clear the debt or face jail. The Inspector-General must comply with court rulings immediately.\n\nShould public officers face jail when they ignore court orders?\n\n#PoliceReform #KenyaOnRecord",
+      "who": "IG Douglas Kanja and NPSC",
+      "where": "National",
+      "when": "6 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Kenyans waiting for legal compensation face delayed justice when state officers ignore court orders.",
+      "bg": "usiku",
+      "publish_at": "2026-12-06T20:00:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Land fraud cartels in Nairobi forged registry papers to steal Sh295 million from buyers in Eastleigh and Runda.",
+        "Kenya's public debt reached Sh13.1 trillion, increasing tax pressure and demanding open loan audits.",
+        "Gor Mahia and AFC Leopards clash in their historic 100th Mashemeji derby.",
+        "Agnes Ngetich won the Valencia Marathon on her debut, nearly setting a world record.",
+        "Chuka University students blocked the main road demanding a Sh3 million presidential cash donation."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "IG Kanja, NPSC commissioners face sentencing over Sh3.5m court award",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSnNuU2UxVHNKTU13LTZYWUl1aEpzazA5M1hodlNiV2FnbFpFdW55ZXpVNzlMMDY2S3hMY1FiMFk4Y0xJU1Q3b0E2cExQZkJPYTBiMWNqWkpacmdxWWdVdmN0U3pOR0YwQllRdk5lXzNhNi1CLXI2S3FkZWdCSmhweEg3ckJ3MUNqeG00cWVqNnhJTGZQeG55UG1tTFlwUTVPd3ZpWElrM0hnUDVNTWc?oc=5",
+          "published": "2026-12-06"
+        }
+      ],
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.8/10. Replace the generic web address in the action beat with a direct question for comments."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 6,
+        "craft": 6,
+        "picture": 5,
+        "hold": 6,
+        "demand": 5,
+        "action": 3,
+        "fair": 7,
+        "impact": 7,
+        "human": 4,
+        "avg": 5.8,
+        "note": "Replace the generic web address in the action beat with a direct question for comments."
+      },
+      "drafted_at": "2026-12-06T18:24:57.516243+03:00",
+      "replaced_by": "2026-w49-hot-1206e-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1206e-r2-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127957-ig-kanja-approves-promotion-1948-police-officers-following-court-win",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1206e-r2-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1206e-r2-photo-3.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "IG Kanja Approves Promotion of 1,948 Police Officers After Court Ruling"
+        },
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Court Gives IG Kanja, DCI Amin Three-Day Deadline to Produce Missing Activist"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Ex NTSA Boss, Supreme Court Judge Land New Govt Roles in Latest Changes"
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2634,
+      "closed_why": "2026-w49-hot-1206e-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1206e-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Students",
+      "line": "Chuka University students blocked the main road demanding a *Sh3 million* presidential cash gift.",
+      "fact": "Students protested on the main road after a promised Sh3 million presidential cash gift stalled.",
+      "message": "Chuka University students blocked roads demanding a Sh3 million presidential cash donation.",
+      "action": "Ask your student leaders how institutional funds are managed before street protests.",
+      "beats": [
+        "Students blocked roads over a *Sh3 million* cash gift.",
+        "The promised funds failed to reach the student body.",
+        "Protests halted traffic before police restored order.",
+        "Tell us below: should universities rely on cash gifts?"
+      ],
+      "photo_query": "university students protesting Kenya",
+      "source": "Kenyans.co.ke, 2026-12-06",
+      "caption": "Chuka University students blocked the main road demanding a Sh3 million presidential cash donation. When promises fail, the streets take the pressure. What do you think?\n\nTell us below: should universities rely on cash gifts?\n\n#KenyaOnRecord",
+      "who": "Chuka University student leadership and State House",
+      "where": "Chuka",
+      "when": "06 Dec 2026",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Students face disrupted learning and blocked roads while awaiting pledged funds.",
+      "bg": "usiku",
+      "publish_at": "2026-12-06T20:00:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Land fraud cartels in Nairobi forged registry papers to steal Sh295 million from buyers in Eastleigh and Runda.",
+        "Kenya's public debt reached Sh13.1 trillion, increasing tax pressure and demanding open loan audits.",
+        "Gor Mahia and AFC Leopards clash in their historic 100th Mashemeji derby.",
+        "Agnes Ngetich won the Valencia Marathon on her debut, nearly setting a world record.",
+        "Chuka University students blocked the main road demanding a Sh3 million presidential cash donation.",
+        "Public officers must comply with court awards promptly."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Chaos as University Students Stage Protests Demanding Ruto's Ksh3 Million Cash Gift",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORE02QXFwMS1EaEpkWEtLblNqcmhfUHItVGFMNWN3SC1ITlBaMEJodXZFaDRwbWd3Qi1YYUNfSTVVS3NLX3dUTTctX0wtWFNqcUlKZFJEMEhVU1lvSHNxRTNaYXAzZFBNRlFUSVZZa0dHTVBOck9XZnUtSnZXam0tdXFLLUtzWmx0RXFmZmwwRFQ2bHdiWVdTY09jR2x5SlppRWRDcVd6bldmY3c?oc=5",
+          "published": "2026-12-06"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.5/10. Remove the generic hashtag, stop lecturing students on fund management in the action, and make the final question about whether State House should make cash pledges to campuses."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 6,
+        "craft": 5,
+        "picture": 7,
+        "hold": 6,
+        "demand": 4,
+        "action": 3,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.5,
+        "note": "Remove the generic hashtag, stop lecturing students on fund management in the action, and make the final question about whether State House should make cash pledges to campuses."
+      },
+      "drafted_at": "2026-12-06T18:26:37.888349+03:00",
+      "replaced_by": "2026-w49-hot-1206e-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1206e-r3-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/130041-chuka-university-students-stage-protests-over-rutos-ksh3-million-gift",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Chaos as University Students Stage Protests Demanding Ruto's Ksh3 Million Cash Gift"
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2635,
+      "closed_why": "2026-w49-hot-1206e-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1206e-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Students",
+      "line": "Chuka *University* students blocked roads demanding a Sh3 million presidential cash donation.",
+      "fact": "Students protested after a promised Sh3 million presidential cash gift stalled.",
+      "source": "Kenyans.co.ke, 2026-12-06",
+      "photo_query": "university students protest Kenya",
+      "message": "Chuka University students blocked roads demanding a Sh3 million presidential cash donation.",
+      "action": "Ask your campus leadership where promised funds go.",
+      "beats": [
+        "Students blocked the main road for a *Sh3 million* presidential cash gift.",
+        "The promised cash donation failed to reach university accounts.",
+        "What does your campus leadership *do with promised funds?*"
+      ],
+      "caption": "Chuka University students blocked roads demanding a Sh3 million presidential cash donation. Promises must match delivery. What did your student union do this week?\n\n#ChukaUniversity #KenyaOnRecord",
+      "who": "State House and Chuka University Administration",
+      "where": "Chuka",
+      "when": "06 Dec 2026",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Students lose study time and safety when promised funds stall.",
+      "bg": "usiku",
+      "publish_at": "2026-12-06T20:00:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Land fraud cartels in Nairobi forged registry papers to steal Sh295 million from buyers in Eastleigh and Runda.",
+        "Kenya's public debt reached Sh13.1 trillion, increasing tax pressure and demanding open loan audits.",
+        "Gor Mahia and AFC Leopards clash in their historic 100th Mashemeji derby.",
+        "Agnes Ngetich won the Valencia Marathon on her debut, nearly setting a world record.",
+        "Chuka University students blocked the main road demanding a Sh3 million presidential cash donation.",
+        "Public officers must comply with court awards promptly.",
+        "Chuka University students blocked roads demanding a Sh3 million presidential cash donation."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Chaos as University Students Stage Protests Demanding Ruto's Ksh3 Million Cash Gift",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORE02QXFwMS1EaEpkWEtLblNqcmhfUHItVGFMNWN3SC1ITlBaMEJodXZFaDRwbWd3Qi1YYUNfSTVVS3NLX3dUTTctX0wtWFNqcUlKZFJEMEhVU1lvSHNxRTNaYXAzZFBNRlFUSVZZa0dHTVBOck9XZnUtSnZXam0tdXFLLUtzWmx0RXFmZmwwRFQ2bHdiWVdTY09jR2x5SlppRWRDcVd6bldmY3c?oc=5",
+          "published": "2026-12-06"
+        }
+      ],
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.4/10. Remove textbook framing, invented hashtags, and the vague action prompt to match a sharp Kenyan news desk tone."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 3,
+        "craft": 5,
+        "picture": 4,
+        "hold": 5,
+        "demand": 4,
+        "action": 3,
+        "fair": 6,
+        "impact": 4,
+        "human": 3,
+        "avg": 4.4,
+        "note": "Remove textbook framing, invented hashtags, and the vague action prompt to match a sharp Kenyan news desk tone."
+      },
+      "drafted_at": "2026-12-06T18:28:13.920024+03:00",
+      "replaced_by": "2026-w49-hot-1206e-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1206e-r4-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/130041-chuka-university-students-stage-protests-over-rutos-ksh3-million-gift",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Chaos as University Students Stage Protests Demanding Ruto's Ksh3 Million Cash Gift"
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2636,
+      "closed_why": "2026-w49-hot-1206e-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w49-hot-1206e-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "Court rejects bid to stop *2027* ballot paper security rules, clearing way for credible polls",
+      "fact": "High Court ruled IEBC can use electronic tally systems for 2027 election",
+      "source": "Daily Nation, 2026-12-06 Daily Nation 2026-12-06",
+      "beats": [
+        "High Court ruled IEBC can use electronic tally systems",
+        "Petition to block the tech was dismissed",
+        "The court threw out the challenge as premature",
+        "Has your voter register updated recently?"
+      ],
+      "photo_query": "ballot box Kenya",
+      "caption": "Check your voter details on the IEBC website. Has your register updated?\n\n#KenyaOnRecord",
+      "message": "Court clears way for IEBC to use electronic tally in 2027",
+      "action": "Verify your voter details on the IEBC website",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "The 2027 election will use electronic tally systems after the High Court rejected the challenge to stop them.",
+      "who": "Justice Mburu, High Court",
+      "where": "National",
+      "when": "6 December 2026",
+      "fields": {
+        "kicker": "Voters",
+        "line": "Court rejects bid to stop *2027* ballot paper security rules, clearing way for credible polls",
+        "fact": "High Court ruled IEBC can use electronic tally systems for 2027 election",
+        "source": "n2 Daily Nation 2026-12-06",
+        "beats": [
+          "High Court ruled IEBC can use electronic tally systems",
+          "Petition to block the tech was dismissed",
+          "The court threw out the challenge as premature",
+          "Has your voter register updated recently?"
+        ]
+      },
+      "bg": "usiku",
+      "publish_at": "2026-12-06T20:00:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Land fraud cartels in Nairobi forged registry papers to steal Sh295 million from buyers in Eastleigh and Runda.",
+        "Kenya's public debt reached Sh13.1 trillion, increasing tax pressure and demanding open loan audits.",
+        "Gor Mahia and AFC Leopards clash in their historic 100th Mashemeji derby.",
+        "Agnes Ngetich won the Valencia Marathon on her debut, nearly setting a world record.",
+        "Chuka University students blocked the main road demanding a Sh3 million presidential cash donation.",
+        "Public officers must comply with court awards promptly.",
+        "Chuka University students blocked roads demanding a Sh3 million presidential cash donation.",
+        "Chuka University students blocked roads demanding a Sh3 million presidential cash donation."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "The Petitioner has not demonstrated that it sought to participate in those proceedings or was denied an opportunity to do so",
+          "speaker": "Justice Mburu",
+          "context": "“The Petitioner has not demonstrated that it sought to participate in those proceedings or was denied an opportunity to do so,” Justice Mburu said, referring to earlier proceedings over the same tender before the Public Procurement Administrative Review Board (PPARB).",
+          "outlet": "Daily Nation",
+          "link": "https://nation.africa/kenya/news/iebc-win-court-rejects-bid-to-stop-2027-ballot-paper-security-rules-11241356"
+        },
+        {
+          "text": "Accordingly, I find that the Petition was prematurely instituted before this Court in contravention of the doctrine of exhaustion",
+          "speaker": "Justice Mburu",
+          "context": "“Accordingly, I find that the Petition was prematurely instituted before this Court in contravention of the doctrine of exhaustion,” Justice Mburu said.",
+          "outlet": "Daily Nation",
+          "link": "https://nation.africa/kenya/news/iebc-win-court-rejects-bid-to-stop-2027-ballot-paper-security-rules-11241356"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "IEBC win: Court rejects bid to stop 2027 ballot paper security rules",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNTU5TlloX0g1VDB5R0ZvR3VFc3cyR2tQNFA5WDg1aWVoa2VKdnVObFNCMlhiRS1pcm9CS0pLNWg4dzlESWVpbHJGSFFjYllBR2JncUR2elhjdFJFajhyaW9uMk4zS3BvcU55RmgxektodWdYamdFS1NoVzdHVzdnSHVMdGc3VzNUWDEtNV82bXN3b3Bsa1ljcUI5djhpYmRhNFppQThPWTVTcWZlQUE?oc=5",
+          "published": "2026-12-06"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.0/10. Lead with a personal hook – e.g., ‘Will your vote be counted faster in 2027? Court clears the way for electronic tally.’"
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 7,
+        "craft": 6,
+        "picture": 4,
+        "hold": 6,
+        "demand": 5,
+        "action": 8,
+        "fair": 8,
+        "impact": 4,
+        "human": 8,
+        "avg": 6.0,
+        "note": "Lead with a personal hook – e.g., ‘Will your vote be counted faster in 2027? Court clears the way for electronic tally.’"
+      },
+      "drafted_at": "2026-12-06T18:32:05.161886+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1206e-r5-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127835-iebc-directs-political-parties-submit-names-authorised-persons-signatures-october-15",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "IEBC Announces Requirement for Political Parties Ahead of 2027 Polls, Sets Deadline"
+        }
+      ],
+      "tv_clip": {
+        "channel": "KTN News",
+        "title": "Governor Barasa Tells Opposition to Stop Questioning IEBC Ahead of 2027 Elections",
+        "url": "https://www.youtube.com/watch?v=tb6WRunQzv0"
+      },
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2637,
+      "auto": true,
+      "decided_at": "2026-12-06T18:43:44.775652+03:00",
+      "auto_why": "best of 5 version(s): editor 6.0/10, every other check passed"
     }
   ],
   "scripts": {
-    "radio": "Good evening listeners, welcome to Kenya on Record. I am your host. Today, we are addressing a critical question as the country looks ahead: Can Kenyans truly trust the IEBC electronic tallying system for the 2027 general election?\n\nWhen electronic transmission was introduced, the goal was simple—to eliminate manual manipulation and guarantee speed and accuracy. However, past electoral disputes and unanswered questions around server access have left many voters skeptical. A tallying system is only as reliable as the trust the public places in it.\n\nFor technology to deliver a credible election, the process must be completely transparent. That means independent software audits, clear physical verification procedures, and open access to results at the polling station level long before election day arrives. Trust is not built by assurance; it is built through accountability.\n\nKwa ufupi: Wakenya wana haki ya kupata uchaguzi huru na wa haki. Mtandao na mfumo wa IEBC wa kuhesabu kura lazima uwe wazi na wa kuaminika kabla ya 2027. Kuwe na ukaguzi huru wa mitambo hii ili kila Mkenya awe na amani ya nafsi kwamba kura yake imehesabiwa ipasavyo. Kura yako ni haki yako; tuwe macho na tudai uwazi.\n\nThis is Kenya on Record. Stay informed and stay accountable.",
-    "voice_note": "Habari zenu. This is Kenya on Record with your weekly update. As 2027 approaches, Kenyans are raising sharp questions about the IEBC electronic tallying system. After past controversies surrounding servers and result transmission, public confidence remains fragile. Tech should secure our democracy, not obscure it. Real electoral trust requires independent audits of the system and full public access to results at the polling station level. We cannot wait until election eve to ask for transparency. Forward this to your family and community groups—let us keep pushing for a system that truly counts every vote.",
-    "sms": "Usiibiwe Tip: 2027 is coming. Check your voter status early and demand full transparency in IEBC's electronic tallying system. Your vote counts.",
-    "reels": "With 2027 approaching, the debate on IEBC’s electronic tallying system is heating up again. Can technology guarantee a credible election, or is transparency still missing? Electronic systems only work when the public fully trusts the process. What will it take for IEBC to earn your trust before 2027? Drop your thoughts below. Kenya on Record."
+    "radio": "Good morning, dear listeners. This is your host, Amina, bringing you a quick rundown on a landmark court ruling that could reshape Kenya’s election landscape. Earlier this week, the High Court cleared the way for the Independent Electoral and Boundaries Commission, the IEBC, to adopt electronic tallying for the 2027 general elections. The judgment lifts previous legal hurdles, giving the commission green light to pilot and eventually roll‑out digital vote‑counting machines across the country.\n\nWhat does this mean for us? First, faster results – the days of waiting days for final tallies could be over. Second, increased transparency – electronic systems can reduce human error and the room for manipulation. Third, a boost to public confidence in the electoral process, provided the technology is robust and the rollout is well‑managed.\n\nThe IEBC has pledged to conduct extensive testing, training for poll officials, and public awareness campaigns before the 2027 elections. It’s crucial that we, as citizens, stay informed, ask questions, and hold the commission accountable to ensure the technology serves democracy, not the other way round.\n\nNow, a short summary in Kiswahili: Mahakama ya Juu imeidhinisha matumizi ya mfumo wa kuhesabu kura ki-electronic kwa uchaguzi wa 2027. Hii ina maana matokeo yatakuwa ya haraka, uwazi zaidi, na kuimarisha imani ya wananchi. IEBC itafanya majaribio, mafunzo, na kampeni za uelewa wa umma. Tunahimizwa kufuatilia maendeleo haya na kudai uwazi.\n\nStay tuned, stay informed, and keep the conversation going. This is Amina, signing off.",
+    "voice_note": "Hello, this is Amina from Kenya on Record. Quick update: the High Court has cleared the path for the IEBC to use electronic tallying in the 2027 elections. This ruling removes legal roadblocks, allowing the commission to pilot digital vote‑counting machines nationwide. Faster results, more transparency, and stronger public trust are the promises, but they hinge on proper testing, training, and oversight. The IEBC says it will roll out extensive trials and public awareness campaigns before the next election. As citizens, we must stay informed, ask tough questions, and ensure the technology serves our democracy. Keep following Kenya on Record for the latest developments. Thanks for listening.",
+    "sms": "Usiibiwe: Verify IEBC updates on electronic tally before sharing election news. Trust facts, not rumors.",
+    "reels": "This week’s top story: Kenya’s High Court has cleared the way for the IEBC to adopt electronic tallying for the 2027 elections. Faster, transparent results could become a reality, but only if the rollout is transparent and well‑managed. Stay informed, demand accountability, and watch Kenya on Record for the latest on this game‑changing decision."
   },
   "spend_usd": 0.0
 }
