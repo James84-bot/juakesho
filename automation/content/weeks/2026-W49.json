@@ -9663,7 +9663,7 @@
           "The Eastleigh Voice"
         ]
       },
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": [
@@ -9706,7 +9706,14 @@
       "reel": true,
       "tg_msg": 2591,
       "auto": true,
-      "decided_at": "2026-12-06T14:15:40.275009+03:00"
+      "decided_at": "2026-12-06T14:15:40.275009+03:00",
+      "published_at": "2026-12-06T14:39:59.063114+03:00",
+      "ig_id": "18003351657001579",
+      "fb_id": "1157205530359015",
+      "story_id": "18049488569829289",
+      "fb_story_id": "1467872908175583",
+      "yt_id": "-qB2ibbQAVE",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w49-hot-1206a",
