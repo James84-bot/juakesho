@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T08:28:01.114366+00:00",
+  "fetched": "2026-12-06T09:43:24.152990+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -25,30 +25,8 @@
     },
     {
       "geo": "KE",
-      "title": "newcastle vs sunderland",
-      "traffic": "500+",
-      "news": [
-        {
-          "title": "Newcastle United vs Sunderland: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c6pqr4nnlzwwt",
-          "source": "BBC"
-        },
-        {
-          "title": "Newcastle v Sunderland: 5/2 Barnes to down derby rivals at last",
-          "url": "https://betting.betfair.com/football/premier-league/newcastle-v-sunderland-tips-5-2-barnes-to-down-derby-rivals-at-last-041226-719.html",
-          "source": "Betfair"
-        },
-        {
-          "title": "Watch Newcastle United vs Sunderland live today: Who is broadcasting the match on TV and via live stream?",
-          "url": "https://www.goal.com/en-ke/news/live-stream-online-tv-where-to-watch-newcastle-united-v-sunderland/blt0bd17d654c3a4e38",
-          "source": "Goal.com"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
       "title": "sim card",
-      "traffic": "200+",
+      "traffic": "500+",
       "news": [
         {
           "title": "Safaricom explains how customers can call, text and send money without a physical SIM card",
@@ -65,7 +43,7 @@
     {
       "geo": "KE",
       "title": "tottenham vs arsenal",
-      "traffic": "200+",
+      "traffic": "500+",
       "news": [
         {
           "title": "Tottenham Hotspur vs Arsenal: Premier League preview, team news, stats & head-to-head",
@@ -86,23 +64,23 @@
     },
     {
       "geo": "KE",
-      "title": "tomi adeyemi",
+      "title": "gor mahia vs afc leopards",
       "traffic": "200+",
       "news": [
         {
-          "title": "Tomi Adeyemi Apologizes After Speaking Out Against ‘Children of Blood and Bone’ Movie and Now Plans to Support It: ‘Sorry for Distracting From the Power of This Moment’",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/tomi-adeyemi-apologizes-speaking-against-194044494.html",
-          "source": "Yahoo"
+          "title": "Gor, Leopards clash in 100th instalment of ‘Mashemeji derby’",
+          "url": "https://nation.africa/kenya/sports/football/gor-leopards-clash-in-100th-instalment-of-mashemeji-derby--11240774",
+          "source": "Daily Nation"
         },
         {
-          "title": "\"Blood and Bone\" Author Now Proud Of Film",
-          "url": "https://www.darkhorizons.com/blood-and-bone-author-now-proud-of-film/",
-          "source": "Dark Horizons"
+          "title": "From William Chege to Alpha Onyango: Tracing the 56 Gor Mahia players who have scored in the Mashemeji Derby",
+          "url": "https://blog.ke.sportpesa.com/2026/12/05/from-william-chege-to-alpha-onyango-tracing-the-56-gor-mahia-players-who-have-scored-in-the-mashemeji-derby/",
+          "source": "SportPesa Blog"
         },
         {
-          "title": "Fantasy Author Publicly Disowns Hollywood Adaptation—Then Reverses Course and Apologizes Ahead of Release",
-          "url": "https://www.toy-people.com/en/?p=117393",
-          "source": "玩具人 TOY PEOPLE"
+          "title": "AFC Leopards SG Mulindi says he would consult spiritual powers to neutralise Gor Mahia if he had powers",
+          "url": "https://k24.digital/sports/kpl/afc-leopards-sg-mulindi-says-he-would-consult-spiritual-powers-to-neutralise-gor-mahia-if-he-had-powers",
+          "source": "K24 Digital"
         }
       ]
     },
@@ -128,42 +106,28 @@
         }
       ],
       "civic": true
-    },
-    {
-      "geo": "KE",
-      "title": "gor mahia vs afc leopards",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "Gor, Leopards clash in 100th instalment of ‘Mashemeji derby’",
-          "url": "https://nation.africa/kenya/sports/football/gor-leopards-clash-in-100th-instalment-of-mashemeji-derby--11240774",
-          "source": "Daily Nation"
-        },
-        {
-          "title": "From William Chege to Alpha Onyango: Tracing the 56 Gor Mahia players who have scored in the Mashemeji Derby",
-          "url": "https://blog.ke.sportpesa.com/2026/12/05/from-william-chege-to-alpha-onyango-tracing-the-56-gor-mahia-players-who-have-scored-in-the-mashemeji-derby/",
-          "source": "SportPesa Blog"
-        },
-        {
-          "title": "AFC Leopards SG Mulindi says he would consult spiritual powers to neutralise Gor Mahia if he had powers",
-          "url": "https://k24.digital/sports/kpl/afc-leopards-sg-mulindi-says-he-would-consult-spiritual-powers-to-neutralise-gor-mahia-if-he-had-powers",
-          "source": "K24 Digital"
-        }
-      ]
     }
   ],
   "dropped": [
+    {
+      "title": "lazio vs atalanta prediction",
+      "why": "unsafe: 'Odds'"
+    },
     {
       "title": "is marlon dead",
       "why": "unsafe: 'dead'"
     },
     {
       "title": "ukraine",
-      "why": "unsafe: 'killed'"
+      "why": "unsafe: 'Attack'"
+    },
+    {
+      "title": "newcastle vs sunderland",
+      "why": "unsafe: 'Odds'"
     },
     {
       "title": "marlyne barrett",
-      "why": "unsafe: 'dies'"
+      "why": "unsafe: 'Dies'"
     }
   ],
   "errors": {}
