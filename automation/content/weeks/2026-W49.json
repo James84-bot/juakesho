@@ -9395,13 +9395,201 @@
       "fb_story_id": "1628832295212943",
       "yt_id": "w0OKK4WpMkw",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w49-hot-1206",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "Kenya's public debt has surged to *Sh13.1 trillion*, leaving taxpayers to fund growing loan repayments.",
+      "fact": "Kenya's total public debt has climbed to Sh13.1 trillion, raising repayment burdens across the country.",
+      "source": "The Standard, 2026-12-06",
+      "photo_query": "National Treasury Nairobi",
+      "message": "Kenya's public debt reached Sh13.1 trillion, increasing tax pressure and demanding open loan audits.",
+      "action": "Check national borrowing reports directly at treasury.go.ke to track all loans",
+      "who": "National Treasury",
+      "where": "National",
+      "when": "6 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Higher debt servicing reduces funding for hospitals, roads and schools while taxes rise.",
+      "caption": "Kenya's public debt has climbed to Sh13.1 trillion. Higher debt servicing reduces funding for hospitals and schools while taxes rise. The National Treasury must publish the complete register of all commercial loans. What basic expense increased most for your family this month?\n\n#PublicDebt #KenyaOnRecord",
+      "beats": [
+        "Kenya's public debt has surged to *Sh13.1 trillion*.",
+        "Loan repayments consume over *half* of our taxes every month.",
+        "The Treasury must publish the full register of *commercial loans*.",
+        "What basic expense increased most for your family this month?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-06T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Land fraud cartels in Nairobi forged registry papers to steal Sh295 million from buyers in Eastleigh and Runda."
+      ],
+      "source_links": [
+        {
+          "outlet": "The Standard",
+          "title": "MPs clash in National Assembly over Kenya's surging Sh13.1t public debt",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRE92UGdsaXRudUxJSVBXaE5yckhkSUllVGRCN3VtZEpYcXlGdG0wQWR0emczLXBDejFFT0drYi0xSDVBSklzNHowZXE4Umc2amdMZkZqSHBodVdGelFuLUo4Q3hhci03LXRXOGRuSmZnd2xtc2MxYi1hVFZLeElwUU9iYy1ZLUJrQ1I1c0UxUVljS1JLVHROQklHQzVxSkdBV19ETm5FdWhrOXl3NXc3SFhMYThPMy1PSDExeEYzQVM?oc=5",
+          "published": "2026-12-06"
+        }
+      ],
+      "quotes": [],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.8/10. Match the post to the active news topics listed or current daily life concerns rather than stale debt stats."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 4,
+        "voice": 5,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 3,
+        "action": 5,
+        "fair": 6,
+        "impact": 6,
+        "human": 4,
+        "avg": 4.8,
+        "note": "Match the post to the active news topics listed or current daily life concerns rather than stale debt stats."
+      },
+      "drafted_at": "2026-12-06T11:32:02.295056+03:00",
+      "replaced_by": "2026-w49-hot-1206-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1206-photo.jpg",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "topic",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/128726-treasury-begins-bids-evaluation-460km-nairobi-mombasa-expressway",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1206-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1206-photo-3.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Treasury Gives Progress Update on Nairobi-Mombasa Expressway Project"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Treasury Reveals Planned Changes in November-December Fuel Prices"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Treasury Proposes New Car Loan and Mortgage Scheme for TSC"
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2580
+    },
+    {
+      "id": "2026-w49-hot-1206-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Mashemeji derby",
+      "line": "Gor Mahia and AFC Leopards clash in their *100th* derby.",
+      "fact": "Gor Mahia and AFC Leopards meet for their 100th Mashemeji derby match in Nairobi.",
+      "source": "Daily Nation, 2026-12-06",
+      "trend": "gor mahia vs afc leopards",
+      "message": "Gor Mahia and AFC Leopards clash in their historic 100th Mashemeji derby.",
+      "action": "Send this to a football fan before kickoff.",
+      "photo_query": "football stadium Kenya",
+      "caption": "Gor Mahia and AFC Leopards meet for their 100th Mashemeji derby.\n\nSend this to a football fan before kickoff.\n\nWhat is your score prediction today?\n\n#KenyaOnRecord",
+      "beats": [
+        "Gor Mahia and AFC Leopards clash in their *100th* derby.",
+        "Kenya's oldest rivals meet for a historic *century* clash.",
+        "What is your score prediction *today*?"
+      ],
+      "who": "Gor Mahia and AFC Leopards",
+      "where": "Nairobi",
+      "when": "6 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Football fans celebrate the 100th clash between Kenya's two oldest clubs.",
+      "bg": "usiku",
+      "publish_at": "2026-12-06T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Land fraud cartels in Nairobi forged registry papers to steal Sh295 million from buyers in Eastleigh and Runda.",
+        "Kenya's public debt reached Sh13.1 trillion, increasing tax pressure and demanding open loan audits."
+      ],
+      "version": 1,
+      "quotes": [],
+      "status": "approved",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Gor, Leopards clash in 100th instalment of ‘Mashemeji derby’",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVlA3OHdael9wLXVIZ2R4eGk1RmJOMlBqc196enlmZ1RxTGg2N2s4OUFfRy1YX3R3R3Y5S05CeU1YbVBqTUVTdmNIQmZ4eXBhMDV6alRlR0FOTW0xWnF6a0JOb3NGNURXYWx1cVlJLXN6SURtci1rLWRpeHdGSHkzZkI3elI5azR6elQ1NUU4cW9rT0Y3TzhzOGVGZENVZ1FjMV96Q05oRTZ6Qm5oTUNwNw?oc=5",
+          "published": "2026-12-06"
+        }
+      ],
+      "fix": "failed a guard rule",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 9,
+        "send": 9,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 9,
+        "craft": 9,
+        "picture": 9,
+        "hold": 9,
+        "demand": 9,
+        "action": 8,
+        "fair": 9,
+        "impact": 8,
+        "human": 9,
+        "avg": 8.8,
+        "note": "Ensure the action asks for a specific score prediction instead of a generic send prompt."
+      },
+      "drafted_at": "2026-12-06T11:37:56.725083+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1206-r2-photo.jpg",
+      "photo_credit": "Photo: Mozzart Sport Kenya",
+      "photo_kind": "posted",
+      "photo_outlet": "Mozzart Sport Kenya",
+      "photo_source": "https://www.mozzartsport.co.ke/football/news/gor-mahia-announce-price-and-where-to-buy-100th-mashemeji-derby-tickets/70990",
+      "shot_info": [
+        {
+          "credit": "Photo: Mozzart Sport Kenya",
+          "title": "Gor Mahia announce price and where to buy 100th mashemeji derby tickets"
+        }
+      ],
+      "tv_clip": {
+        "channel": "Citizen TV",
+        "title": "Gor Mahia, AFC Leopards coaches confident ahead of historic 100th Mashemeji Derby",
+        "url": "https://www.youtube.com/watch?v=mklHLobDCPA"
+      },
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/videos/2026-w49-hot-1206-r2-broll.mp4",
+      "broll_credit": "Footage: ThomaLutfpv / Pixabay",
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2581,
+      "auto": true,
+      "decided_at": "2026-12-06T11:44:16.226050+03:00"
     }
   ],
   "scripts": {
-    "radio": "Good afternoon listeners, welcome to Kenya on Record. Today we must address a painful reality facing anyone putting their hard-earned money into real estate in Nairobi.\n\nReports have confirmed that organized land cartels have stolen a staggering two hundred and ninety-five million shillings from property buyers in Eastleigh and Runda. Think about that figure—295 million shillings wiped out through carefully orchestrated land fraud.\n\nThese syndicates are not operating in the shadows. They are forging official registry documents, duplicating green cards, and presenting authentic-looking title deeds to unsuspecting buyers. They target both high-end residential clients in Runda and commercial investors in Eastleigh who trust smooth talkers and clean paperwork.\n\nIf you are planning to buy land anywhere in this country, you must step up your due diligence. Never rely solely on copies supplied by the seller or private agents. Always conduct an independent official search directly through the Ministry of Lands. Inspect the physical site, speak with long-term neighbors, and engage a verified legal professional to trace the ownership history.\n\nKwa ufupi: Magenge ya matapeli wa ardhi jijini Nairobi wamewaibia wanunuzi shilingi milioni 295 kule Eastleigh na Runda kwa kutumia hati miliki za kughushi. Kabla hujatoa pesa zako za kununua shamba, fanya utafiti wa kina katika wizara ya ardhi na utembelee kiwanja chenyewe. Usikubali kutapeliwa. Keep your eyes open, and let’s keep Kenya on Record.",
-    "voice_note": "Hujambo, this is Kenya on Record with an urgent warning for anyone buying property in Nairobi right now.\n\nLand fraud cartels have just managed to steal two hundred and ninety-five million shillings from buyers in Eastleigh and Runda using forged registry papers.\n\nThese cartels are printing fake title deeds and altering registry records to look entirely genuine. By the time you realize the green card was fake, the fraudsters are long gone with your money.\n\nProtect yourself. Never pay a deposit before completing an independent official search through official channels. Visit the ground, talk to surrounding plot owners, and verify every single document. Don't let your savings vanish. Share this note with anyone planning to buy land today.",
-    "sms": "USIIBIWE: Land cartels stole Sh295M in Eastleigh & Runda using fake titles. Always perform an independent search at Ardhi House & visit the ground first.",
-    "reels": "Two hundred and ninety-five million shillings. That’s how much land cartels in Nairobi just stole from buyers in Eastleigh and Runda using forged registry papers. These syndicates are printing fake green cards and title deeds that look completely legitimate. Before you hand over your life savings for a plot, demand an independent official search at the Ministry of Lands. Don't buy fake dreams. Stay alert."
+    "radio": "Hamjambo, and welcome to Kenya on Record. This weekend marks a monumental milestone in our sporting history: the 100th Mashemeji Derby between Gor Mahia and AFC Leopards. For over six decades, this fixture has captured our national soul—the pure passion, the tribal banter turned into shared culture, and the unmatched energy on the pitch.\n\nYet, as Nyayo Stadium fills to the rafters, accountability demands that we look beyond ninety minutes. A hundred derbies later, why do our two premier heritage clubs still scramble for basic corporate sponsorship, struggle to maintain modern training grounds, and operate without fully transparent payrolls? Year after year, fans turn up in tens of thousands, yet chaotic gate management and murky ticket revenues deny both institutions the financial security they deserve.\n\nOur players sacrifice their health, and our fans pour their hard-earned money into these teams. It is high time the federation and club leadership run these institutions like the multi-million-shilling enterprises they ought to be. Enjoy the match, but demand integrity from the boardroom.\n\nKwa ufupi: Tunaposherehekea mechi ya kihistoria ya mia moja kati ya K’Ogalo na Ingwe, lazima tujiulize kuhusu usimamizi wa soka letu. Ushindani huu hauwezi kustawi bila uwazi wa mapato ya tiketi, usalama thabiti viwanjani, na uwekezaji wa kweli kwa wachezaji wetu. Mpira ni maendeleo.",
+    "voice_note": "Habari zenu. Mashemeji Derby number 100 is finally here, and whether you bleed green or blue, this is huge for Kenyan football. But let’s keep it real. How are our two biggest clubs still operating hand-to-mouth after a century of historic clashes? Every derby, fans pack the stadium, but where does the gate collection actually end up? We cannot keep celebrating heritage while tolerating poor governance, opaque finances, and broken ticketing systems. If you're heading to the stadium, avoid black-market hustlers selling counterfeit passes, look out for one another, and keep it peaceful. But most importantly, let's keep reminding sports administrators that our loyalty is not a blank cheque. Enjoy the derby, back your team, and demand accountability.",
+    "sms": "USIIBIWE: Heading to Mashemeji Derby 100? Avoid black-market stadium gate tickets. Buy only via official club platforms to avoid fake passes and fraud.",
+    "reels": "One hundred matches. Six decades of pure passion. The Mashemeji Derby isn't just football; it's our heritage. But as Gor Mahia and AFC Leopards walk out for their centenary clash, we must ask: why are our biggest clubs still surviving hand-to-mouth? Real pride means transparent gate collections, safe stadiums, and professional contracts for our players. Celebrate the rivalry, enjoy the banter, but demand better governance for the game we love."
   },
   "spend_usd": 0.0
 }
