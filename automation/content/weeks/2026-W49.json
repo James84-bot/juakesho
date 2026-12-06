@@ -10625,6 +10625,81 @@
       "auto_why": "best of 5 version(s): editor 6.0/10, every other check passed",
       "photo_checked": "2026-12-06T19:24:00.001504+03:00",
       "photo_fit": "2026-12-06T19:24:00.001520+03:00"
+    },
+    {
+      "id": "2026-w49-searching-1206",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Sunday 6 December",
+      "rows": [
+        {
+          "query": "athletic vs real madrid",
+          "label": "20K+",
+          "title": "Salta la sorpresa con Mbappé: primera suplencia por molestias... y el Madrid busca un '9'",
+          "source": "MARCA",
+          "url": "https://www.marca.com/futbol/real-madrid/2026/12/06/salta-sorpresa-mbappe-primera-suplencia-molestias-madrid-busca-9.html"
+        },
+        {
+          "query": "lazio",
+          "label": "500+",
+          "title": "Serie A, la Lazio conserva l'imbattibilità ma rallenta nella prima con i tifosi: con l'Atalanta è 2-2. Frenano",
+          "source": "Il Fatto Quotidiano",
+          "url": "https://www.ilfattoquotidiano.it/2026/12/06/lazio-atalanta-pareggio-nuova-classifica-serie-a-capolista/8594735/"
+        },
+        {
+          "query": "antonio nusa",
+          "label": "100+",
+          "title": "Arsenal: Josh Kroenke green lights elite January transfer plan, with £84m Antonio Nusa stance revealed",
+          "source": "TEAMtalk",
+          "url": "https://www.teamtalk.com/arsenal/100m-antonio-nusa-january-transfer-josh-kroenke-green-light"
+        },
+        {
+          "query": "lyon",
+          "label": "100+",
+          "title": "Lyon se fait peur à Troyes mais reprend sa marche en avant, porté par sa jeunesse",
+          "source": "L'Équipe",
+          "url": "https://www.lequipe.fr/Football/Actualites/Porte-par-sa-jeunesse-l-ol-se-fait-peur-a-troyes-mais-reprend-sa-marche-en-avant-en-ligue-1/1748874"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "MARCA",
+          "link": "https://www.marca.com/futbol/real-madrid/2026/12/06/salta-sorpresa-mbappe-primera-suplencia-molestias-madrid-busca-9.html",
+          "title": "Salta la sorpresa con Mbappé: primera suplencia por molestias... y el Madrid busca un '9'"
+        },
+        {
+          "outlet": "Il Fatto Quotidiano",
+          "link": "https://www.ilfattoquotidiano.it/2026/12/06/lazio-atalanta-pareggio-nuova-classifica-serie-a-capolista/8594735/",
+          "title": "Serie A, la Lazio conserva l'imbattibilità ma rallenta nella prima con i tifosi: con l'Atalanta è 2-2. Frenano"
+        },
+        {
+          "outlet": "TEAMtalk",
+          "link": "https://www.teamtalk.com/arsenal/100m-antonio-nusa-january-transfer-josh-kroenke-green-light",
+          "title": "Arsenal: Josh Kroenke green lights elite January transfer plan, with £84m Antonio Nusa stance revealed"
+        },
+        {
+          "outlet": "L'Équipe",
+          "link": "https://www.lequipe.fr/Football/Actualites/Porte-par-sa-jeunesse-l-ol-se-fait-peur-a-troyes-mais-reprend-sa-marche-en-avant-en-ligue-1/1748874",
+          "title": "Lyon se fait peur à Troyes mais reprend sa marche en avant, porté par sa jeunesse"
+        }
+      ],
+      "publish_at": "2026-12-06T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-06T20:03:15+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 2641,
+      "auto": true,
+      "decided_at": "2026-12-06T20:03:19.853712+03:00"
     }
   ],
   "scripts": {
