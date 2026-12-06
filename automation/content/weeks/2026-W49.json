@@ -509,7 +509,7 @@
           "published": "2026-12-06"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 4.1/10. Remove textbook framing like 'Electronic vote tally systems determine...' and replace it with the specific technology procurement dispute and an actual reader question."
@@ -564,7 +564,8 @@
       },
       "track_credit": "Music: \"Aerosol of my Love\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2630
+      "tg_msg": 2630,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w49-d1-sauti-r5",
