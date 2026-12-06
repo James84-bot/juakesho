@@ -9793,7 +9793,7 @@
           "link": "https://www.tv47.digital/chepsaita-cross-country-bett-chekwemoi-shine-as-leaders-call-for-greater-support-for-kenyan-athletes-171218/"
         }
       ],
-      "status": "needs_human",
+      "status": "rejected",
       "guard": {
         "errors": [
           "visual QA: low contrast 2.1:1 (needs 3:1) on 'Bett and Chekwemoi won'",
@@ -9844,14 +9844,133 @@
       "broll_credit": "Footage: ninosouza / Pixabay",
       "ink": {
         "2": "#FFFFFF"
-      }
+      },
+      "replaced_by": "2026-w49-hot-1206a-r2"
+    },
+    {
+      "id": "2026-w49-hot-1206a-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Football fans",
+      "line": "Manchester United beat Coventry *3-1* after fan protests delayed kick-off at Old Trafford.",
+      "fact": "Mauricio Pochettino earned his first win as Manchester United manager in the 3-1 victory.",
+      "source": "Sky Sports, 2026-12-06",
+      "beats": [
+        "Pochettino: “We need to stop being toxic and think in a positive way”",
+        "Manchester United beat Coventry 3-1 in Mauricio Pochettino's first win.",
+        "Avi Glazer said he does not blame frustrated fans for protesting.",
+        "Which football club do you support in the Premier League?"
+      ],
+      "photo_query": "Old Trafford football stadium",
+      "message": "Manchester United beat Coventry 3-1 at Old Trafford as manager Mauricio Pochettino secured his first win.",
+      "action": "Track Premier League fixtures and results on verified sports channels.",
+      "who": "Manchester United and Coventry City",
+      "where": "International",
+      "when": "06 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Kenyan football fans follow Premier League results and club management changes closely.",
+      "caption": "Manchester United beat Coventry 3-1 at Old Trafford after fan protests delayed kick-off. Mauricio Pochettino secured his first win as manager while fans continued demonstrations over club leadership.\n\nWhich football club do you support in the Premier League?\n\n#PremierLeague #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-06T16:00:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Land fraud cartels in Nairobi forged registry papers to steal Sh295 million from buyers in Eastleigh and Runda.",
+        "Kenya's public debt reached Sh13.1 trillion, increasing tax pressure and demanding open loan audits.",
+        "Gor Mahia and AFC Leopards clash in their historic 100th Mashemeji derby.",
+        "Agnes Ngetich won the Valencia Marathon on her debut, nearly setting a world record.",
+        "Bett and Chekwemoi won senior crowns at Chepsaita as leaders pushed for better athlete support."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Sky Sports",
+          "title": "Man Utd 3-1 Coventry: Mauricio Pochettino earns first win after fan protests delay kick-off at Old Trafford",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMXJIUU9SM3RwUFBnZGk1bDFMZzdTajFzRUtpSFNvTVBpTzI2OWZSajNOWTNoa3VsRjBHc19YeVF4V1FHamRseXd3NlJLVHlLWkdJRFhSWW9leHI5RENIako2OUVHeUlKOWNrZkMwTU45YThYbjF4QW5mWDQyXzIyWVQ0aVU0U01UdUhST1Jqa2VwUXBpa2hXMVhxMjh6d0ZXR1NRcUpKR01wNUVuMmFNc3VYbjZLZ1RRTTZtV1BjNDJnZUhkcW1aQVNlZWRwNWgwVklIMEtmYmxzaWo4eVVLWDVGMW1kS2Z2QnlR?oc=5",
+          "published": "2026-12-06"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "When we finish and we all were very sad and frustrated, only my instruction was to be there and be all together",
+          "speaker": "Pochettino",
+          "context": "“When we finish and we all were very sad and frustrated, only my instruction was to be there and be all together,” Pochettino said on Monday. “And because the habit is to do the lap, I said, ‘Hey, all together. All together.’ And all together we need to accept the anger of the fans and the critics.",
+          "outlet": "LiveScore",
+          "link": "https://www.livescore.com/en/news/football/premier-league/man-utd-legend-urges-mauricio-pochettino-to-end-painful-old-trafford-tradition-si/"
+        },
+        {
+          "text": "We need to stop being toxic and think in a positive way,\\",
+          "speaker": "Pochettino",
+          "context": "Pochettino has had a nightmare start to life at Old Trafford losing his first two Premier League games 4-0 with United stuck in the relegation zone and on a 10-game winless run in the competition.Fans chanted 'you're not fit to wear the shirt' at the players after defeat to Brentford in Pochettino's first home match on",
+          "outlet": "Sky Sports",
+          "link": "https://www.skysports.com/football/news/13618521/man-utd-boss-mauricio-pochettino-wants-to-rid-old-trafford-of-toxic-thinking-and-create-different-reality"
+        },
+        {
+          "text": "We need to stop being toxic and think in a positive way",
+          "speaker": "Pochettino",
+          "context": "\"We need to stop being toxic and think in a positive way,\" Pochettino told Sky Sports.",
+          "outlet": "Sky Sports",
+          "link": "https://www.skysports.com/football/news/13618521/man-utd-boss-mauricio-pochettino-wants-to-rid-old-trafford-of-toxic-thinking-and-create-different-reality"
+        },
+        {
+          "text": "If you feel alone and the cohesion is not there it is difficult to perform",
+          "speaker": "Pochettino",
+          "context": "\"If you feel alone and the cohesion is not there it is difficult to perform,\" said Pochettino. \"If you feel you belong to an organisation that has a clear idea about what to do, that is when we start to add our quality.\"",
+          "outlet": "Sky Sports",
+          "link": "https://www.skysports.com/football/news/13618521/man-utd-boss-mauricio-pochettino-wants-to-rid-old-trafford-of-toxic-thinking-and-create-different-reality"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 7,
+        "send": 8,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 7,
+        "demand": 8,
+        "action": 6,
+        "fair": 7,
+        "impact": 6,
+        "human": 7,
+        "avg": 7.0,
+        "note": "Replace the generic action beat with a direct question about fan protests and club ownership."
+      },
+      "drafted_at": "2026-12-06T15:09:17.439666+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W49/photos/2026-w49-hot-1206a-r2-photo.jpg",
+      "photo_credit": "Photo: Red Devil Armada",
+      "photo_kind": "posted",
+      "photo_outlet": "Red Devil Armada",
+      "photo_source": "https://reddevilarmada.com/manchester-united-predicted-xi-vs-coventry-pochettino-faces-must-win-test-at-old-trafford-01m90r17297e",
+      "shot_info": [
+        {
+          "credit": "Photo: Red Devil Armada",
+          "title": "Manchester United predicted XI vs Coventry: Pochettino faces must-win test at Old Trafford"
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2601,
+      "auto": true,
+      "decided_at": "2026-12-06T15:11:03.636547+03:00"
     }
   ],
   "scripts": {
-    "radio": "Hamjambo na karibuni kwa Kenya on Record. Over the weekend at the Chepsaita Cross Country in Uasin Gishu, Leonard Bett and Joyline Chekwemoi showed us once again what sheer grit looks like, claiming the senior crowns against world-class fields.\n\nAs usual, the podium was packed with VIPs, speeches, and big promises. Leaders spoke passionately about setting up proper training camps, securing pension schemes for runners, and shielding vulnerable upcoming talent from exploitation and financial ruin. We hear these speeches at every major meet. But behind the podiums and running shoes is a familiar truth: Kenyan athletes still train on rough roads without public physiotherapy clinics, proper standard tracks, or legal protection against exploitative managers.\n\nWhen our champions raise the flag, everyone wants to share the glory. Accountability means tracking these promises after the dust settles in Chepsaita. What happened to county sports funds? Where are the promised academies? Our sports men and women do not need pity; they need institutional backing that outlasts political cycles.\n\nKwa ufupi kwa Kiswahili: Bett na Chekwemoi waling'aa Chepsaita, huku viongozi wakitoa ahadi tele za kuboresha maisha ya wanariadha. Ni wakati wa kuwawajibisha viongozi wetu ili ahadi hizi za kambi za mazoezi na bima zisiishie tu kwenye majukwaa ya hotuba.",
-    "voice_note": "Habari zenu. Leonard Bett and Joyline Chekwemoi gave us an absolute masterclass at the Chepsaita Cross Country, taking top honours in the senior races. But while the athletic performance was elite, the political talk was painfully predictable. Once again, leaders took to the microphone to promise better welfare, safety, and training infrastructure for our runners. But here is the accountability question we must ask: why do we only remember athlete welfare when the cameras are rolling? Our young runners continue to struggle with exploitative contracts, mental health crises, and zero pension security once their legs tire out. Celebrating Bett and Chekwemoi is great, but holding officials accountable to deliver standard sports facilities and social safety nets across the North Rift is what truly honours their sweat. Let’s demand follow-through, not just podium selfies.",
-    "sms": "Usiibiwe: Athletes, never sign sports management contracts or hand over prize money without a certified lawyer. Protect your hard-earned sweat from fake agents.",
-    "reels": "Leonard Bett and Joyline Chekwemoi conquered Chepsaita with sheer grit. But as the trophies were handed out, the VIP speeches started: promises of athlete pensions, better tracks, and protection for young talent. We’ve heard it all before. Our runners bring global glory, yet run on promises and dusty roads. Real support isn’t a political speech at the finish line—it’s policy, budget, and action. Time to match their sweat with real accountability."
+    "radio": "Good evening listeners, welcome to Kenya on Record. Across our estates and trading centres, football remains a shared heartbeat, bringing people together across social divides. This week, Manchester United supporters finally caught a break as manager Mauricio Pochettino secured his first win in charge, overcoming Coventry City 3-1 at Old Trafford.\n\nWhile football fans dissect Pochettino’s tactical shift, there is a quieter, local reality worth noting. Weekend matches bring bustling halls, community viewing dens, and unfortunately, predatory gambling adverts targeting young Kenyans. As we navigate a demanding economic season, we must remember that sports fandom should build community, not drain household savings. Accountability begins with how we steward our own resources. Enjoy the talent on the pitch, debate the referee’s decisions with your neighbours, but draw the line when the noise pushes you into betting rent and school fees on a 90-minute game. Let’s keep our spaces responsible and our youth focused.\n\nKwa ufupi kwa lugha ya taifa: Kocha wa Manchester United, Mauricio Pochettino, amejipatia ushindi wake wa kwanza uwanjani Old Trafford baada ya kuipiga Coventry City mabao matatu kwa moja. Tunapojumuika vibandani na mashabiki wenzetu, tusiingie kwenye mtego wa kucheza kamari na kupoteza fedha za kimsingi. Furahia mechi, lakini linda mfuko wako.",
+    "voice_note": "Habari zenu. Hapa ni Kenya on Record na ujumbe wa wiki hii. Over the weekend, Mauricio Pochettino registered his first win as Manchester United boss, beating Coventry 3-1 at Old Trafford. It’s a talking point in every base and barber shop right now. But here is the real accountability check for us on the ground: don't let football excitement turn into financial distress. With every big match comes endless betting pressure targeting youth in our neighbourhoods. Support your team, debate the tactics, but do not risk your hard-earned money on predictions. Enjoy the sport, protect your income, and look out for your friends. Tukuwe rada, tuwajibike.",
+    "sms": "Usiibiwe: Punguza presha ya kamari wikendi hii. Hakuna 'sure bet' kwa mechi za mpira. Linda akiba yako na pesa ya nyumba; usidanganywe na mawakala.",
+    "reels": "At Old Trafford, Mauricio Pochettino has finally secured his first win as Manchester United manager, easing past Coventry 3-1. While the tactics on the pitch are shifting, the real conversation off the pitch remains: keep your love for the game clean. Enjoy the football, hold your ground against predatory betting schemes, and protect your resources. Football is community, not a get-rich-quick gamble. Kenya on Record keeps you informed."
   },
   "spend_usd": 0.0
 }
