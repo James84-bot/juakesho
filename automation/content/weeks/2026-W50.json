@@ -285,132 +285,370 @@
     {
       "id": "2026-w50-d5-straight",
       "template": "straight",
-      "bg": "usiku",
       "lane": "hustle",
+      "series": "Myth or Fact",
+      "claim": "This Facebook post offering Black Friday deals as Jumia is fraudulent.",
+      "who": "a viral Facebook post, December 2026",
+      "truth": "Jumia confirmed the viral Black Friday deals post is fake.",
+      "pride": "Always check official shopping apps before paying.",
+      "claim_source": "[PesaCheck] HOAX: This Facebook post offering Black Friday deals as Jumia is fraudulent (2026-12-03)",
+      "source": "PesaCheck, 2026-12-03",
+      "proof": [
+        "PesaCheck flagged the viral post as a hoax.",
+        "Scammers use fake brand accounts to steal mobile money."
+      ],
+      "verdict": "false",
+      "beats": [
+        "A viral Facebook post promised *fake* Black Friday deals.",
+        "PesaCheck confirmed the account has no link to Jumia.",
+        "Scammers use fake promotions to steal mobile money.",
+        "Did you check official apps before sending *money* today?"
+      ],
+      "message": "PesaCheck confirmed that viral Black Friday deal posts on Facebook are scams.",
+      "action": "Report fraudulent social media shopping pages to the DCI",
+      "photo_query": "smartphone screen mobile money kenya",
+      "bg": "usiku",
       "publish_at": "2026-12-11T17:00:00+03:00",
-      "status": "planned",
       "angle": "myth",
-      "series": "Myth or Fact"
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Protects ordinary Kenyans from losing mobile money to fake online shopping scams.",
+      "where": "National",
+      "when": "3 Dec 2026",
+      "material": {
+        "kind": "myth",
+        "key": "news:https://news.google.com/rss/articles/CBMingFBVV95cUxNb3JoUTFNaVFvU3BJTU1JQy14UTBnV0ZGcVIzQXF1OFFGdkhKc29sdy1PaXgyNXNSZVZkVzVxWE03U25NdTNDYW03WGExV0lObnBRYUhuV3EycHBmLXdRd3FqSmh0T00wYkpzRV9XSmt1OGdGaDQ2Tm5UdnJQNWFtTEJuMkFYOGF4TlFpOVdTQmVNcldMX0d2aGxpakxLQQ?oc=5",
+        "title": "HOAX: This Facebook post offering Black Friday deals as Jumia is fraudulent",
+        "outlet": "PesaCheck",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb3JoUTFNaVFvU3BJTU1JQy14UTBnV0ZGcVIzQXF1OFFGdkhKc29sdy1PaXgyNXNSZVZkVzVxWE03U25NdTNDYW03WGExV0lObnBRYUhuV3EycHBmLXdRd3FqSmh0T00wYkpzRV9XSmt1OGdGaDQ2Tm5UdnJQNWFtTEJuMkFYOGF4TlFpOVdTQmVNcldMX0d2aGxpakxLQQ?oc=5",
+        "published": "2026-12-03"
+      },
+      "source_links": [
+        {
+          "outlet": "PesaCheck",
+          "title": "HOAX: This Facebook post offering Black Friday deals as Jumia is fraudulent",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb3JoUTFNaVFvU3BJTU1JQy14UTBnV0ZGcVIzQXF1OFFGdkhKc29sdy1PaXgyNXNSZVZkVzVxWE03U25NdTNDYW03WGExV0lObnBRYUhuV3EycHBmLXdRd3FqSmh0T00wYkpzRV9XSmt1OGdGaDQ2Tm5UdnJQNWFtTEJuMkFYOGF4TlFpOVdTQmVNcldMX0d2aGxpakxLQQ?oc=5",
+          "published": "2026-12-03"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "critic": {
+        "hook": 9,
+        "send": 8,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 9,
+        "craft": 9,
+        "picture": 9,
+        "hold": 9,
+        "demand": 10,
+        "action": 9,
+        "fair": 9,
+        "impact": 9,
+        "human": 9,
+        "avg": 8.9,
+        "note": "Clear structure and practical fraud warning."
+      },
+      "drafted_at": "2026-12-07T01:31:40.828456+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d5-straight-photo.jpg",
+      "photo_credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:KES1000r.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2654,
+      "auto": true,
+      "decided_at": "2026-12-07T01:42:18.594124+03:00"
     },
     {
       "id": "2026-w50-d6-kenya",
       "template": "kenya",
-      "bg": "usiku",
       "lane": "diaspora",
+      "series": "Built in Kenya",
+      "place": "Lamu",
+      "line": "Lamu Port's *first* berth opened in May 2021.",
+      "fact": "Lamu Port's first berth opened in May 2021; when complete the port will have 32 berths.",
+      "source": "https://capitalfm.africa/kenya-opens-new-32-berth-lamu-port/",
+      "beats": [
+        "Lamu Port's first berth opened in *May* 2021.",
+        "The grand design will have 32 berths when complete.",
+        "It connects our northern corridor to global trade.",
+        "Have you visited the coast through *Lamu* yet?"
+      ],
+      "message": "Lamu Port opened its first berth in May 2021 toward a 32-berth plan.",
+      "action": "Share this progress with a friend who loves Kenyan trade",
+      "photo_query": "Lamu Port Kenya ship berth",
+      "bg": "usiku",
       "publish_at": "2026-12-12T11:15:00+03:00",
-      "status": "planned",
-      "series": "Built in Kenya"
+      "side": "government",
+      "tone": "credit",
+      "material": {
+        "kind": "bank",
+        "key": "bank:lamu-port",
+        "id": "lamu-port",
+        "series": "Built in Kenya",
+        "place": "Lamu",
+        "name": "Lamu Port",
+        "fact": "Lamu Port's first berth opened in May 2021; when complete the port will have 32 berths.",
+        "source": "https://capitalfm.africa/kenya-opens-new-32-berth-lamu-port/",
+        "outlet": "Capital FM",
+        "photo_query": "Lamu Port Kenya ship berth"
+      },
+      "source_links": [
+        {
+          "outlet": "Capital FM",
+          "title": "Lamu Port: Lamu Port's first berth opened in May 2021; when complete the port will have 32 berths.",
+          "link": "https://capitalfm.africa/kenya-opens-new-32-berth-lamu-port/",
+          "published": ""
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 8,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 9,
+        "craft": 9,
+        "picture": 9,
+        "hold": 9,
+        "demand": 10,
+        "action": 9,
+        "fair": 9,
+        "impact": 8,
+        "human": 9,
+        "avg": 8.8,
+        "note": "Solid infrastructure progress point."
+      },
+      "drafted_at": "2026-12-07T01:31:40.828478+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d6-kenya-photo.jpg",
+      "photo_credit": "Photo: Erik (HASH) Hersman from Orlando / Wikimedia Commons, CC BY 2.0",
+      "photo_kind": "place",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:LamuIsland-PortAuthority.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Erik (HASH) Hersman from Orlando / Wikimedia Commons, CC BY 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Space Jazz\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2655,
+      "auto": true,
+      "decided_at": "2026-12-07T01:42:18.596822+03:00"
     },
     {
       "id": "2026-w50-d7-glasspoll",
       "template": "glasspoll",
-      "bg": "usiku",
       "lane": "everyone",
-      "publish_at": "2026-12-13T18:00:00+03:00",
-      "status": "planned",
-      "size": "story"
-    },
-    {
-      "id": "2026-w50-d1-sauti",
-      "template": "sauti",
-      "lane": "everyone",
-      "series": "The World Is Building",
-      "kicker": "Technology",
-      "line": "AirTrunk commits *$20bn* for data centres while Kenya and Microsoft dispute a project.",
-      "fact": "AirTrunk plans 900MW in Japan as Kenya and Microsoft differ on a Sh129bn facility.",
-      "message": "Global data centres expand rapidly while major technology deals face local delays.",
-      "action": "Follow public parliamentary reports on technology infrastructure agreements.",
-      "beats": [
-        "AirTrunk invests *$20bn* in Japan data centres.",
-        "Computers power internet and AI services.",
-        "Kenya and Microsoft differed on deals.",
-        "Should Kenya build state centres?"
+      "hook": "IEBC Tech Tender",
+      "question": "Should IEBC reopen election tech bids?",
+      "cta": "Comment A or B below.",
+      "options": [
+        "A. Yes, reopen tender",
+        "B. No, keep current"
       ],
-      "photo_query": "data centre server room",
-      "caption": "AirTrunk commits $20bn to add 900MW of data centre capacity in Japan. In Kenya, plans for a Sh129bn data centre faced differences between officials and Microsoft.\n\nShould Kenya build state data centres or partner with foreign firms?\n\n#TechKenya #KenyaOnRecord",
-      "source": "Data Center Dynamics, 2026-12-04; Business Daily, 2026-06-15",
+      "message": "Kenyans debate whether the IEBC should reopen its election technology tender.",
+      "action": "Comment A or B in the comments below",
+      "beats": [
+        "Leaders are clashing over the IEBC election tech tender.",
+        "Voters want full transparency on buying goods and services before 2027.",
+        "Do you think the commission should reopen the *process*?",
+        "Tell us your view: should they reopen the *tender*?"
+      ],
+      "photo_query": "ballot box Kenya",
+      "source": "Daily Nation, 2026-12-06",
+      "caption": "Should IEBC reopen election tech tenders? Vote A or B in the comments.\n\n#KenyaOnRecord",
       "bg": "usiku",
-      "publish_at": "2026-12-07T17:30:00+03:00",
-      "angle": "future",
+      "publish_at": "2026-12-13T18:00:00+03:00",
+      "size": "story",
       "side": "both",
       "tone": "explainer",
-      "who": "ICT CS William Kisang",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Gachagua to IEBC: Reconsider election tech tender or else...",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON1NWYmNWNTR4Q0hhenI5UWdELWNPSzd1QTRRUUZtb1dOQjlrSTVZamw2RUNNWTYtMWxyelZNbHFvLU9PRngteDZxTGlicl9lbEg2SGIyQ3BrcnJGNk9VNmRvRm1TOXJUQXEyNTNRa1RoN1kyZjZaTlVGaWNEUkQzcU5QUFVSMkNSb2djel96MjUySklLSGtUckVheXRhQTU1anVSRjVqYVQycDNo?oc=5",
+          "published": "2026-12-06"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 8,
+        "send": 7,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 9,
+        "craft": 9,
+        "picture": 8,
+        "hold": 8,
+        "demand": 9,
+        "action": 8,
+        "fair": 9,
+        "impact": 8,
+        "human": 9,
+        "avg": 8.4,
+        "note": "Good direct engagement on current IEBC debate."
+      },
+      "drafted_at": "2026-12-07T01:31:40.828484+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d7-glasspoll-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127835-iebc-directs-political-parties-submit-names-authorised-persons-signatures-october-15",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d7-glasspoll-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d7-glasspoll-photo-3.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "IEBC Announces Requirement for Political Parties Ahead of 2027 Polls, Sets Deadline"
+        },
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "UDA Issues Notice to Candidates, Sets 24-Hour Deadline"
+        },
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Political Parties Could Face New Nomination Rules Under Proposed Law"
+        }
+      ],
+      "tv_clip": {
+        "channel": "Citizen TV",
+        "title": "Ndindi Nyoro warns IEBC over election technology concerns as Caleb Amisi renews calls for protests",
+        "url": "https://www.youtube.com/watch?v=nw4eFErZSXs"
+      },
+      "track_credit": "Music: \"Who Likes to Party\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2656,
+      "auto": true,
+      "decided_at": "2026-12-07T01:42:18.596831+03:00"
+    },
+    {
+      "id": "2026-w50-d1-sauti-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "The World Is Building",
+      "line": "Global demand for *power* surges as data centres fill connection queues.",
+      "fact": "National Grid and SP Energy submit multi-billion dollar grid plans as data centres swamp UK connection queue.",
+      "source": "Data Center Dynamics, 2026-12-03; Capital FM Africa, 2026-09-07",
+      "beats": [
+        "National Grid faces grid congestion from data centres.",
+        "In Kenya, the new NBO2 data centre strengthens our digital hub bid.",
+        "These facilities run the apps and AI we use.",
+        "Will Kenya build more *green* energy for tech?"
+      ],
+      "message": "Global data centres strain power grids while Kenya builds its NBO2 digital hub.",
+      "action": "Share this with someone who builds tech in Kenya",
+      "photo_query": "data centre servers Kenya",
+      "caption": "Global data centres are swamping power grids, while Kenya expands its digital hub capacity with the NBO2 centre. How should our power sector adapt to AI growth?\n\n#Tech #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-07T17:30:00+03:00",
+      "series": "The World Is Building",
+      "angle": "future",
+      "who": "National Grid and SP Energy",
+      "side": "none",
+      "tone": "explainer",
+      "version": 1,
       "material": {
         "kind": "future",
-        "key": "news:https://news.google.com/rss/articles/CBMiswFBVV95cUxNbDJGYVpoUkxwNDgyalRXQWNmLW1EVDhWLUZ4ci1DYzZtNWZESXpyYUswMk8xS2RRMWhlbEo0LWJ5VEdBNXJOVzhpUjR4LTk0QUFZMk9KSWIxQk1MVHp6eUhkRFh1UkZrY25KdmpMeHZIdHlmODAtM29jV1JLWUV0M2I5RU05N0prQlllelRWclVQVnZzaWJGZHJRUXVyaEJTbmZUV3RpWUV3WEV4dVZhbHRhMA?oc=5",
-        "title": "AirTrunk to invest $20bn adding 900MW of data center capacity in Japan",
+        "key": "news:https://news.google.com/rss/articles/CBMi5wFBVV95cUxOM2tYWDBFSGxwOHNBX3RTcGVZWEVrc2VyUndkQ25kbHpWRC1rcW5heGpGaGlPMGt2emg4dVkyVEFEWWdZbUxoVlJ6c1k5aDVNS0NsQnQxbVBDMXdFRHZ3Z3M2UC1jUDN2VkJxc2k1YjBIeEk1MlhjM0c1aHk3b0hVYjdyc0UtOWFBLW1JNVNqRkhsSGZJUDJoY3d5SzVhUTV4LTdPcHgyZlpEbWNTb3U0Z1A2cnlPX1Q0S0U1QlR3OTNJMWZKUHVkNWhlWk9hQ1NNZUxSWXJvZWVIQ2U5ODAyUV9fakZ5OTg?oc=5",
+        "title": "National Grid and SP Energy submit multi-billion dollar grid plans as data centers swamp UK connection queue",
         "outlet": "Data Center Dynamics",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbDJGYVpoUkxwNDgyalRXQWNmLW1EVDhWLUZ4ci1DYzZtNWZESXpyYUswMk8xS2RRMWhlbEo0LWJ5VEdBNXJOVzhpUjR4LTk0QUFZMk9KSWIxQk1MVHp6eUhkRFh1UkZrY25KdmpMeHZIdHlmODAtM29jV1JLWUV0M2I5RU05N0prQlllelRWclVQVnZzaWJGZHJRUXVyaEJTbmZUV3RpWUV3WEV4dVZhbHRhMA?oc=5",
-        "published": "2026-12-04",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOM2tYWDBFSGxwOHNBX3RTcGVZWEVrc2VyUndkQ25kbHpWRC1rcW5heGpGaGlPMGt2emg4dVkyVEFEWWdZbUxoVlJ6c1k5aDVNS0NsQnQxbVBDMXdFRHZ3Z3M2UC1jUDN2VkJxc2k1YjBIeEk1MlhjM0c1aHk3b0hVYjdyc0UtOWFBLW1JNVNqRkhsSGZJUDJoY3d5SzVhUTV4LTdPcHgyZlpEbWNTb3U0Z1A2cnlPX1Q0S0U1QlR3OTNJMWZKUHVkNWhlWk9hQ1NNZUxSWXJvZWVIQ2U5ODAyUV9fakZ5OTg?oc=5",
+        "published": "2026-12-03",
         "kenya": {
-          "title": "Kenya, Microsoft differ on Sh129bn data centre",
-          "outlet": "Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUllOVXFTcHl4Tk5OaDhBU0lsZlMtSThPM3g3U2tLZDhFZGhWRm42T2lGRGRaQTVqTldrQ2VpbDNCVlF6RHZWUGxodzVqdjAxYi1Hem92OXBWMUhnSHdZeW8zaTZNUHZqNTlOR3NjMkZaeXZRUFh0amlwd1pLMTVubFF5c0tQV19HMmlXMWpfRndSdDNTVkZFdFo2T0c1OUFkZl9SWE5lS0M3bXZZRnc?oc=5",
-          "published": "2026-06-15"
+          "title": "New NBO2 data centre strengthens Kenya’s bid to become East Africa’s digital hub",
+          "outlet": "Capital FM Africa",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTHAyazJlOC0zcmtKSl82a0QyV3VtUkIxRVpMM2liVk5hLVhMVFZrdXduRHBWRlp6UlZ4SEI5NEtENk4wWkVmaDcwbXl2a1VKeC1lM2w4VzBQZ3lOQ3lab0Y5MXBwbV9iUmlNOFRMX21lWGxZRmhOaXE1Z1M3Wi00TDZxaFFnbS03OFEydEV4YXczSnN5V3praUtMZm41M3dtNkQ0SVpXQQ?oc=5",
+          "published": "2026-09-07"
         },
-        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMirgFBVV95cUxQUllOVXFTcHl4Tk5OaDhBU0lsZlMtSThPM3g3U2tLZDhFZGhWRm42T2lGRGRaQTVqTldrQ2VpbDNCVlF6RHZWUGxodzVqdjAxYi1Hem92OXBWMUhnSHdZeW8zaTZNUHZqNTlOR3NjMkZaeXZRUFh0amlwd1pLMTVubFF5c0tQV19HMmlXMWpfRndSdDNTVkZFdFo2T0c1OUFkZl9SWE5lS0M3bXZZRnc?oc=5"
+        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMipwFBVV95cUxPTHAyazJlOC0zcmtKSl82a0QyV3VtUkIxRVpMM2liVk5hLVhMVFZrdXduRHBWRlp6UlZ4SEI5NEtENk4wWkVmaDcwbXl2a1VKeC1lM2w4VzBQZ3lOQ3lab0Y5MXBwbV9iUmlNOFRMX21lWGxZRmhOaXE1Z1M3Wi00TDZxaFFnbS03OFEydEV4YXczSnN5V3praUtMZm41M3dtNkQ0SVpXQQ?oc=5"
       },
-      "event_query": "AirTrunk invest 20bn adding 900MW data center",
-      "where": "Japan",
-      "when": "4 Dec 2026",
+      "event_query": "National Grid SP Energy submit multi-billion",
+      "where": "UK",
+      "when": "3 Dec 2026",
       "impact": "",
       "source_links": [
         {
           "outlet": "Data Center Dynamics",
-          "title": "AirTrunk to invest $20bn adding 900MW of data center capacity in Japan",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbDJGYVpoUkxwNDgyalRXQWNmLW1EVDhWLUZ4ci1DYzZtNWZESXpyYUswMk8xS2RRMWhlbEo0LWJ5VEdBNXJOVzhpUjR4LTk0QUFZMk9KSWIxQk1MVHp6eUhkRFh1UkZrY25KdmpMeHZIdHlmODAtM29jV1JLWUV0M2I5RU05N0prQlllelRWclVQVnZzaWJGZHJRUXVyaEJTbmZUV3RpWUV3WEV4dVZhbHRhMA?oc=5",
-          "published": "2026-12-04"
+          "title": "National Grid and SP Energy submit multi-billion dollar grid plans as data centers swamp UK connection queue",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOM2tYWDBFSGxwOHNBX3RTcGVZWEVrc2VyUndkQ25kbHpWRC1rcW5heGpGaGlPMGt2emg4dVkyVEFEWWdZbUxoVlJ6c1k5aDVNS0NsQnQxbVBDMXdFRHZ3Z3M2UC1jUDN2VkJxc2k1YjBIeEk1MlhjM0c1aHk3b0hVYjdyc0UtOWFBLW1JNVNqRkhsSGZJUDJoY3d5SzVhUTV4LTdPcHgyZlpEbWNTb3U0Z1A2cnlPX1Q0S0U1QlR3OTNJMWZKUHVkNWhlWk9hQ1NNZUxSWXJvZWVIQ2U5ODAyUV9fakZ5OTg?oc=5",
+          "published": "2026-12-03"
         },
         {
-          "outlet": "Business Daily",
-          "title": "Kenya, Microsoft differ on Sh129bn data centre",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUllOVXFTcHl4Tk5OaDhBU0lsZlMtSThPM3g3U2tLZDhFZGhWRm42T2lGRGRaQTVqTldrQ2VpbDNCVlF6RHZWUGxodzVqdjAxYi1Hem92OXBWMUhnSHdZeW8zaTZNUHZqNTlOR3NjMkZaeXZRUFh0amlwd1pLMTVubFF5c0tQV19HMmlXMWpfRndSdDNTVkZFdFo2T0c1OUFkZl9SWE5lS0M3bXZZRnc?oc=5",
-          "published": "2026-06-15"
+          "outlet": "Capital FM Africa",
+          "title": "New NBO2 data centre strengthens Kenya’s bid to become East Africa’s digital hub",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTHAyazJlOC0zcmtKSl82a0QyV3VtUkIxRVpMM2liVk5hLVhMVFZrdXduRHBWRlp6UlZ4SEI5NEtENk4wWkVmaDcwbXl2a1VKeC1lM2w4VzBQZ3lOQ3lab0Y5MXBwbV9iUmlNOFRMX21lWGxZRmhOaXE1Z1M3Wi00TDZxaFFnbS03OFEydEV4YXczSnN5V3praUtMZm41M3dtNkQ0SVpXQQ?oc=5",
+          "published": "2026-09-07"
         }
       ],
-      "status": "needs_human",
+      "fix": "visual QA: low contrast 1.5:1 (needs 3:1) on 'AirTrunk commits'; visual QA: low contrast 1.6:1 (needs 3:1) on 'for data centres while Kenya a'",
+      "status": "awaiting",
       "guard": {
-        "errors": [
-          "visual QA: low contrast 1.5:1 (needs 3:1) on 'AirTrunk commits'",
-          "visual QA: low contrast 1.6:1 (needs 3:1) on 'for data centres while Kenya a'"
-        ],
+        "errors": [],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
           "caption has no send/share/save call: sends and saves drive reach"
         ]
       },
       "critic": {
-        "hook": 8,
+        "hook": 7,
         "send": 7,
         "clarity": 8,
-        "fresh": 7,
-        "voice": 8,
+        "fresh": 8,
+        "voice": 9,
         "craft": 8,
-        "picture": 7,
+        "picture": 8,
         "hold": 8,
-        "demand": 7,
+        "demand": 5,
         "action": 8,
-        "fair": 8,
-        "impact": 7,
+        "fair": 9,
+        "impact": 8,
         "human": 8,
-        "avg": 7.6,
-        "note": "Make the local contrast clearer in beat one."
+        "avg": 7.8,
+        "note": "Global angle fits the tech infrastructure series well."
       },
-      "drafted_at": "2026-12-06T17:29:59.997345+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d1-sauti-photo.jpg",
-      "photo_credit": "Photo: Telecompaper",
+      "drafted_at": "2026-12-07T01:31:40.828488+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d1-sauti-r2-photo.jpg",
+      "photo_credit": "Photo: Data Center Dynamics",
       "photo_kind": "posted",
-      "photo_outlet": "Telecompaper",
-      "photo_source": "https://www.telecompaper.com/news/airtrunk-plans-usd-20-bln-investment-in-new-japanese-data-centres--1590855",
+      "photo_outlet": "Data Center Dynamics",
+      "photo_source": "https://www.datacenterdynamics.com/en/news/national-grid-and-sp-energy-submit-multi-billion-dollar-grid-plans-as-data-centers-swamp-uk-connection-queue/",
       "shot_info": [
         {
-          "credit": "Photo: Telecompaper",
-          "title": "AirTrunk plans USD 20 bln investment in new Japanese data centres"
+          "credit": "Photo: Data Center Dynamics",
+          "title": "National Grid and SP Energy submit multi-billion dollar grid plans as data centers swamp UK connection queue"
         }
       ],
-      "ink": {
-        "2": "#FFFFFF"
-      }
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2657
     },
     {
       "id": "2026-w50-d3-sauti",
@@ -518,19 +756,110 @@
     {
       "id": "2026-w50-d6-sauti",
       "template": "sauti",
-      "bg": "usiku",
       "lane": "everyone",
+      "kicker": "The World Is Building",
+      "line": "Brazil invests *$536m* in two new data centres by 2028.",
+      "fact": "Brazil Serpro invests $536m in data centres.",
+      "source": "Data Center Dynamics, 2026-12-03; The Star, Kenya, 2026-09-08",
+      "beats": [
+        "Brazil is investing *$536m* in data centres.",
+        "Kenya plans a new licence for centres.",
+        "These projects secure digital tech jobs.",
+        "Are we ready for this growth?"
+      ],
+      "message": "Brazil invests $536m in data centres while Kenya's CA prepares new tech licences.",
+      "action": "Ask your MP about digital infrastructure policies",
+      "photo_query": "Nairobi skyline",
+      "caption": "Brazil is pumping $536m into new data centres, and Kenya is preparing standalone licences for local operators. Are we ready to lead Africa's digital transition?\n\n#Tech #KenyaOnRecord",
+      "bg": "usiku",
       "publish_at": "2026-12-12T14:00:00+03:00",
-      "status": "planned",
+      "series": "The World Is Building",
       "angle": "future",
-      "series": "The World Is Building"
+      "who": "Serpro Brazil",
+      "side": "government",
+      "tone": "explainer",
+      "material": {
+        "kind": "future",
+        "key": "news:https://news.google.com/rss/articles/CBMipwFBVV95cUxQSUtDQmJRM0NFTUUzRzZoYXlzZ3pETm1PSGNSd0EwNFk0dEtnTTc0ODdFaGRIekhCTmdiX3hFOUowVE5Pb3lhMFAyZF96SXhISEsxTmNhaGoyaE1BUFBlckdBNjhNNk9QV2NzY09NSExDR0pMdkF1VW1SS3JrMV9QWFUtOUZUaUdKeHNhdTJHNV9MZEVocVJQNXZBZ2dhQzZtSVZvRnJpTQ?oc=5",
+        "title": "Brazil's Serpro to invest $536m in two new data centers by 2028",
+        "outlet": "Data Center Dynamics",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSUtDQmJRM0NFTUUzRzZoYXlzZ3pETm1PSGNSd0EwNFk0dEtnTTc0ODdFaGRIekhCTmdiX3hFOUowVE5Pb3lhMFAyZF96SXhISEsxTmNhaGoyaE1BUFBlckdBNjhNNk9QV2NzY09NSExDR0pMdkF1VW1SS3JrMV9QWFUtOUZUaUdKeHNhdTJHNV9MZEVocVJQNXZBZ2dhQzZtSVZvRnJpTQ?oc=5",
+        "published": "2026-12-03",
+        "kenya": {
+          "title": "CA plans standalone licence for data centres in Kenya",
+          "outlet": "The Star, Kenya",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2p5SmhjdkY2eDA1eFJaUUE1VDZIbl9oYVBRQzg0T1BEZXJCalIzcFE2QzBha0lMdjdneUNaMmNTbVl3MHo1bXROMURLdF84VDM3eElTbHZUUFRqWWdtaWFWcEo0WW1HUElzdHBMVFptaHpvb1NkMHMtdFFNR0hoaDEwdDdWT09mMzhudE5zUHRtOU5XcDdZTURVSTJwaEpxNGVIM3ZHMUU0enM?oc=5",
+          "published": "2026-09-08"
+        },
+        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2p5SmhjdkY2eDA1eFJaUUE1VDZIbl9oYVBRQzg0T1BEZXJCalIzcFE2QzBha0lMdjdneUNaMmNTbVl3MHo1bXROMURLdF84VDM3eElTbHZUUFRqWWdtaWFWcEo0WW1HUElzdHBMVFptaHpvb1NkMHMtdFFNR0hoaDEwdDdWT09mMzhudE5zUHRtOU5XcDdZTURVSTJwaEpxNGVIM3ZHMUU0enM?oc=5"
+      },
+      "event_query": "Brazil Serpro invest 536m two data centers 2028",
+      "where": "Brazil",
+      "when": "3 Dec 2026",
+      "impact": "",
+      "source_links": [
+        {
+          "outlet": "Data Center Dynamics",
+          "title": "Brazil's Serpro to invest $536m in two new data centers by 2028",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSUtDQmJRM0NFTUUzRzZoYXlzZ3pETm1PSGNSd0EwNFk0dEtnTTc0ODdFaGRIekhCTmdiX3hFOUowVE5Pb3lhMFAyZF96SXhISEsxTmNhaGoyaE1BUFBlckdBNjhNNk9QV2NzY09NSExDR0pMdkF1VW1SS3JrMV9QWFUtOUZUaUdKeHNhdTJHNV9MZEVocVJQNXZBZ2dhQzZtSVZvRnJpTQ?oc=5",
+          "published": "2026-12-03"
+        },
+        {
+          "outlet": "The Star, Kenya",
+          "title": "CA plans standalone licence for data centres in Kenya",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2p5SmhjdkY2eDA1eFJaUUE1VDZIbl9oYVBRQzg0T1BEZXJCalIzcFE2QzBha0lMdjdneUNaMmNTbVl3MHo1bXROMURLdF84VDM3eElTbHZUUFRqWWdtaWFWcEo0WW1HUElzdHBMVFptaHpvb1NkMHMtdFFNR0hoaDEwdDdWT09mMzhudE5zUHRtOU5XcDdZTURVSTJwaEpxNGVIM3ZHMUU0enM?oc=5",
+          "published": "2026-09-08"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 2.8/10. Zero connection to top Kenyan news or daily life; use a topic Kenyans are actually talking about this week."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 3,
+        "send": 2,
+        "clarity": 4,
+        "fresh": 2,
+        "voice": 3,
+        "craft": 4,
+        "picture": 3,
+        "hold": 3,
+        "demand": 1,
+        "action": 2,
+        "fair": 5,
+        "impact": 2,
+        "human": 3,
+        "avg": 2.8,
+        "note": "Zero connection to top Kenyan news or daily life; use a topic Kenyans are actually talking about this week."
+      },
+      "drafted_at": "2026-12-07T01:31:40.828492+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d6-sauti-photo.jpg",
+      "photo_credit": "Flags: Wikimedia Commons (public domain)",
+      "photo_kind": "mark",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg",
+      "shot_info": [
+        {
+          "credit": "Flags: Wikimedia Commons (public domain)",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2658
     }
   ],
   "scripts": {
-    "radio": "Good evening. You are listening to Kenya on Record.\n\nThis week, accountability begins at the power socket. A new proposal seeks to slash commercial electricity tariffs down to twelve shillings per unit. For years, manufacturers have blamed exorbitant power bills for factory closures and lost jobs. While this proposed relief is welcome, the public must keep regulators honest: will the base tariff drop only for fuel cost and forex adjustments to creep back up? Cheap, predictable energy is not a privilege; it is an economic necessity.\n\nMeanwhile, security on your phone demands extra vigilance. Fraudsters are now combining stolen national identity details with fabricated mobile payment messages to fleece small businesses. If you sell goods, do not rely on an SMS shown by a customer. Check your own balance directly before releasing stock.\n\nOut in the Rift, our heritage offers a rare spectacle: four million flamingos have settled across Lakes Bogoria, Nakuru, and Elementaita. It is a powerful reminder that tourism thrives when habitats are protected.\n\nNa kwa ufupi: Kuna pendekezo la kupunguza bei ya stima hadi shilingi kumi na mbili kwa kila uniti kwa wafanyabiashara. Huu ni mpango mzuri wa kuokoa viwanda iwapo hautagubikwa na tozo za siri. Wakati huo huo, wafanyabiashara wanashauriwa kuwa waangalifu dhidi ya jumbe ghushi za malipo kwenye simu. Thibitisha pesa kwa akaunti yako kabla ya kupeana bidhaa. \n\nKeep your records straight and demand accountability.",
-    "voice_note": "Habari zenu. Here is your Kenya on Record weekly brief.\n\nFirst, electricity: there is a proposal on the table to cut power tariffs for businesses down to twelve shillings per unit. If delivered transparently without hidden levies creeping back in, it could give local enterprises the lifeline they desperately need.\n\nSecond, an alert for traders and shoppers. Cybercriminals are now using stolen ID records alongside fake payment confirmation messages to dupe sellers. Never trust a customer’s phone screen—always confirm incoming cash directly from your own statement.\n\nOn a brighter note, nature is showing off. Over four million flamingos are currently spread across Bogoria, Nakuru, and Elementaita, giving local tourism a massive boost.\n\nLastly, Kenya is quietly making historic moves in space communications, even as key tech deals face bureaucratic delays back on earth.\n\nPass this on to a fellow business owner. Let us stay sharp and accountable.",
-    "sms": "Usiibiwe: Scammers are sending fake M-Pesa alerts using stolen IDs. Always verify your balance directly via *334# or your SIM toolkit before releasing goods.",
-    "reels": "A unit of power down to twelve shillings? That is the latest promise on the table for Kenyan businesses. Right now, high electricity bills are choking manufacturing and driving jobs across our borders. If this proposed cut actually takes effect, it could reshape our economy. But Kenyans know the drill—base tariffs drop, then hidden fuel levies jump. Will regulators deliver genuine relief, or is this just another PR stunt? We are tracking the meter."
+    "radio": "Sasa, na karibu kwa Kenya on Record. Mimi ni wako wa ukweli, na leo tunapitia vitu viko kwa rada yetu hii wiki.\n\nKwanza kabisa, wacheni tuwe sober kuhusu hizi 'deals' za Black Friday ambazo zimejaa Facebook. PesaCheck wamethibitisha kwamba mingi ya hizi posti ni scams tupu. Usikimbie kuweka pesa zako mahali hujui. Kuwa mwangalifu.\n\nTukienda Lamu, kumbuka ilikuwa May 2021 wakati bandari yetu ilifungua berth ya kwanza, ikiwa ni mwanzo wa mpango wa kuwa na berths 32. Mambo yanapangwa polepole.\n\nKuhusu uchaguzi, kuna mjadala mzito mjini: je, IEBC ifungue tender ya teknolojia ya uchaguzi upya? Wakenya wanapima mambo kwa mizani.\n\nNa kwa upande wa teknolojia kubwa, dunia inasumbuka na nguvu za stima kwa sababu ya data centres. Wakati Brazil inawekeza dola milioni 536 kwa hizi centre, Kenya kupitia CA tunajiandaa na leseni mpya za tech, huku tukijenga hub yetu ya NBO2. Teknolojia inakua, lakini lazima tuwe chonjo.\n\n*Habari kwa ufupi:* PesaCheck imegundua kuwa minada na 'deals' za Black Friday kwa mtandao wa Facebook ni za utapeli mtupu. Kuwa mwangalifu na pesa yako wiki hii. Usiibiwe!",
+    "voice_note": "Eh mambo vipi, ni Kenya on Record. Hii wiki macho yako yawe wazi kabisa. PesaCheck wamethibitisha kuwa zile posti za Black Friday unazoziona Facebook ni scam tupu—mtu asikutangozee hela zako. Alafu kwa upande wa tech, huku Brazil ikimwaga milioni 536 kwenye data centres, mamlaka yetu ya CA nayo inajiandaa kutoa leseni mpya huku tukijenga hub yetu ya NBO2. Lakini kumbuka, kabla ya kutoa senti zako mtandaoni, tafakari mara mbili. Usiibiwe!",
+    "sms": "Usiibiwe: PesaCheck imethibitisha kuwa posti za Black Friday Facebook ni scams. Usitume pesa kabla ya kuhakikisha. Kuwa chonjo!",
+    "reels": "[Visual: Close-up of phone scrolling through Facebook with flashy 'Black Friday Sale' ads, stamped with a large red 'SCAM' seal. Cut to a shot of server racks blinking.]\n\nVoice-over (steady, serious tone):\n\n\"Hizo 'deals' za Black Friday unazoziona Facebook? PesaCheck wamethibitisha ni scam tupu. Usiachwe ukilia na pesa zako.\n\nWakati dunia inajenga data centres—kama Brazil inayowekeza milioni mia tano na ushee—Kenya CA inaleta leseni mpya kwa ajili ya NBO2.\n\nTeknolojia inasonga, lakini ufisadi na utapeli haupati nafasi kama uko chonjo.\n\nKenya on Record. Jua ukweli. Usiibiwe!\""
   },
   "spend_usd": 0.0
 }
