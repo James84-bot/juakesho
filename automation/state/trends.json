@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-06T11:19:58.183141+00:00",
+  "fetched": "2026-12-06T11:47:50.458841+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -47,6 +47,29 @@
     },
     {
       "geo": "KE",
+      "title": "william ruto",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "Ruto to Gachagua: Voters will decide who is king",
+          "url": "https://nation.africa/kenya/news/politics/ruto-to-gachagua-voters-will-decide-who-is-king-11240728",
+          "source": "Daily Nation"
+        },
+        {
+          "title": "From chai and mandazi to affordable housing, Ruto kicks off Mt Kenya tour",
+          "url": "https://citizen.digital/article/from-chai-and-mandazi-at-gatunga-market-to-affordable-housing-ruto-kicks-off-mt-kenya-blitz-n395114",
+          "source": "Citizen Digital"
+        },
+        {
+          "title": "Ruto attends church service in Murang’a as Mt Kenya tour enters its second day",
+          "url": "https://peopledaily.digital/inside-politics/ruto-attends-church-service-in-muranga-as-mt-kenya-tour-enters-its-second-day",
+          "source": "People Daily"
+        }
+      ],
+      "civic": true
+    },
+    {
+      "geo": "KE",
       "title": "ksh295 million nairobi land scheme",
       "traffic": "200+",
       "news": [
@@ -70,6 +93,28 @@
     },
     {
       "geo": "KE",
+      "title": "marseille vs nice",
+      "traffic": "100+",
+      "news": [
+        {
+          "title": "OM : le groupe face à Nice avec un grand retour mais des absents",
+          "url": "https://www.footmercato.net/a7089442608270202901-om-le-groupe-pour-le-derby-face-a-nice-avec-un-grand-retour-mais-des-absents",
+          "source": "Foot Mercato"
+        },
+        {
+          "title": "Marseille-Nice : les buteurs qui affolent les compteurs",
+          "url": "https://www.flashscore.fr/actualites/le-clash-du-dimanche-soir-amine-gouiri-x-elye-wahi/C0DJ7t43/",
+          "source": "Flashscore.fr"
+        },
+        {
+          "title": "« Avec ses consignes, ses aspects tactiques, il nous apporte de la sérénité » : comment Olivier Pantaloni a mené l’OGC Nice vers un choc pour l’Europe à Marseille",
+          "url": "https://www.nicematin.com/sports/football/avec-ses-consignes-ses-aspects-tactiques-il-nous-apporte-de-la-serenite-comment-olivier-pantaloni-a-mene-l-ogc-nice-vers-un-choc-pour-l-europe-a-marseille-10771963",
+          "source": "Nice-Matin"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
       "title": "oprah winfrey",
       "traffic": "100+",
       "news": [
@@ -89,51 +134,24 @@
           "source": "Yahoo"
         }
       ]
-    },
-    {
-      "geo": "KE",
-      "title": "ferdinand omanyala",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "From the tartan to the ice: Ferdinand Omanyala takes up new career after success in sprints",
-          "url": "https://capitalfm.africa/from-the-tartan-to-the-ice-ferdinand-omanyala-takes-up-new-career-after-success-in-sprints/",
-          "source": "Capital FM Africa"
-        },
-        {
-          "title": "Ferdinand Omanyala appointed president of the Kenya Bobsleigh and Skeleton Federation",
-          "url": "https://hapakenya.com/2026/12/06/ferdinand-omanyala-appointed-president-of-the-kenya-bobsleigh-and-skeleton-federation/",
-          "source": "HapaKenya -"
-        },
-        {
-          "title": "Ferdinand Omanyala lands prestigious role in winter sports federation",
-          "url": "https://www.mozzartsport.co.ke/athletics/news/ferdinand-omanyala-lands-prestigious-role-in-winter-sports-federation/71149",
-          "source": "Mozzart Sport Kenya"
-        }
-      ],
-      "civic": true
     }
   ],
   "dropped": [
+    {
+      "title": "burnley vs preston",
+      "why": "unsafe: 'Betting'"
+    },
     {
       "title": "genoa vs torino",
       "why": "unsafe: 'Betting'"
     },
     {
-      "title": "juventus vs udinese",
+      "title": "ac milan vs parma prediction",
       "why": "unsafe: 'Betting'"
     },
     {
-      "title": "getafe vs valencia",
+      "title": "troyes vs lyon",
       "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "is marlon dead",
-      "why": "unsafe: 'dead'"
-    },
-    {
-      "title": "ukraine",
-      "why": "unsafe: 'Attack'"
     }
   ],
   "errors": {}
