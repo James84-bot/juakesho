@@ -2107,7 +2107,7 @@
           "published": "2026-12-07"
         }
       ],
-      "status": "approved",
+      "status": "publish_failed",
       "guard": {
         "errors": [],
         "warnings": [
@@ -2166,7 +2166,9 @@
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "tg_msg": 2716,
       "auto": true,
-      "decided_at": "2026-12-07T19:37:07.176520+03:00"
+      "decided_at": "2026-12-07T19:37:07.176520+03:00",
+      "attempts": 1,
+      "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W50/2026-w50-hot-1207e-r7.mp4. Has GitHub Pages finished deploying?"
     }
   ],
   "scripts": {
