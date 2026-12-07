@@ -632,7 +632,7 @@
           "published": "2026-09-16"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 3.5/10. Pick a news story from the top 5 Kenyan trends list instead of an irrelevant international tech piece."
@@ -675,7 +675,8 @@
       "broll_credit": "Footage: Matthias_Groeneveld / Pixabay",
       "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2700
+      "tg_msg": 2700,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w50-d3-sauti",
