@@ -1503,7 +1503,7 @@
           "link": "https://citizen.digital/article/fkf-fifa-plan-30000-seater-stadium-for-mombasa-n395188"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": [
@@ -1546,7 +1546,14 @@
       "reel": true,
       "tg_msg": 2689,
       "auto": true,
-      "decided_at": "2026-12-07T14:30:16.262432+03:00"
+      "decided_at": "2026-12-07T14:30:16.262432+03:00",
+      "published_at": "2026-12-07T15:33:18.513169+03:00",
+      "ig_id": "18652600498028565",
+      "fb_id": "1029314370213651",
+      "story_id": "18005589104810908",
+      "fb_story_id": "1214113767971601",
+      "yt_id": "hGptQMj2ObE",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
