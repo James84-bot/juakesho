@@ -2252,7 +2252,7 @@
         }
       ],
       "publish_at": "2026-12-07T20:30:00+03:00",
-      "status": "publish_failed",
+      "status": "published",
       "drafted_at": "2026-12-07T20:03:32+03:00",
       "guard": {
         "errors": [],
@@ -2264,7 +2264,11 @@
       "auto": true,
       "decided_at": "2026-12-07T20:03:35.946189+03:00",
       "attempts": 1,
-      "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W50/2026-w50-searching-1207.jpg. Has GitHub Pages finished deploying?"
+      "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W50/2026-w50-searching-1207.jpg. Has GitHub Pages finished deploying?",
+      "published_at": "2026-12-07T20:43:13.645339+03:00",
+      "ig_id": "18112349663363035",
+      "fb_id": null,
+      "fb_story_id": "3670398206469178"
     }
   ],
   "scripts": {
