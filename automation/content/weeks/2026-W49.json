@@ -8585,7 +8585,7 @@
         }
       ],
       "quotes": [],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 3.1/10. Pick a trending local story from the top 5 list with a concrete number and named official instead of international football."
@@ -8628,7 +8628,8 @@
       "broll_credit": "Footage: Boal / Pixabay",
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2542
+      "tg_msg": 2542,
+      "closed_why": "36 h past its slot: the story is old"
     },
     {
       "id": "2026-w49-hot-1205e",
