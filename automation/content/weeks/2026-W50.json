@@ -2252,7 +2252,7 @@
         }
       ],
       "publish_at": "2026-12-07T20:30:00+03:00",
-      "status": "approved",
+      "status": "publish_failed",
       "drafted_at": "2026-12-07T20:03:32+03:00",
       "guard": {
         "errors": [],
@@ -2262,7 +2262,9 @@
       },
       "tg_msg": 2725,
       "auto": true,
-      "decided_at": "2026-12-07T20:03:35.946189+03:00"
+      "decided_at": "2026-12-07T20:03:35.946189+03:00",
+      "attempts": 1,
+      "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W50/2026-w50-searching-1207.jpg. Has GitHub Pages finished deploying?"
     }
   ],
   "scripts": {
