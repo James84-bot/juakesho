@@ -1109,7 +1109,7 @@
         }
       ],
       "quotes": [],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [
           "weak: editor scored 5.6/10. Ground this in one of this week's high-demand political or economic stories instead of a low-traffic county gazette notice."
@@ -1151,7 +1151,14 @@
       "tg_msg": 2678,
       "auto": true,
       "decided_at": "2026-12-07T12:12:36.783791+03:00",
-      "auto_why": "best of 5 version(s): editor 5.6/10, every other check passed"
+      "auto_why": "best of 5 version(s): editor 5.6/10, every other check passed",
+      "published_at": "2026-12-07T12:50:42.202473+03:00",
+      "ig_id": "18105971765387586",
+      "fb_id": "29282746941380192",
+      "story_id": "18099630164671743",
+      "fb_story_id": "41065201793078322",
+      "yt_id": "VQ-ZAn0vsdM",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w50-hot-1207-r3",
