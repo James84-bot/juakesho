@@ -1554,13 +1554,137 @@
       "fb_story_id": "1214113767971601",
       "yt_id": "hGptQMj2ObE",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w50-hot-1207b1542",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Job Seekers",
+      "line": "The National Police Service announces nationwide recruitment for *5,000* new constables.",
+      "fact": "The Inspector-General of Police announced the recruitment drive to add 5,000 constables across all sub-counties.",
+      "source": "NTV Kenya, 2026-12-07",
+      "photo_query": "Kenya police vehicle",
+      "message": "The National Police Service is recruiting 5,000 constables across the country.",
+      "action": "Check official newspaper notices for recruitment dates in your sub-county",
+      "beats": [
+        "Kanja: “Let all Kenyans know that police recruitment is free of charge”",
+        "Police are recruiting 5,000 new constables nationwide with applications open.",
+        "The Inspector-General warned applicants to avoid cartels demanding bribes.",
+        "Will you apply for this recruitment in your county?"
+      ],
+      "caption": "The National Police Service is recruiting 5,000 constables. Check the requirements and report anyone asking for bribes.\n\nWill you apply for this recruitment in your county?\n\n#KenyaOnRecord",
+      "who": "Inspector-General of Police",
+      "where": "National",
+      "when": "December 2026",
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Job seekers across all counties have a new chance to join the service.",
+      "bg": "usiku",
+      "publish_at": "2026-12-07T16:02:00+03:00",
+      "hot": true,
+      "avoid": [
+        "Agnes Ngetich won the Valencia Marathon on her 42km debut in 2:18:04.",
+        "Kiprono broke the schools world 1500m record in a stellar performance.",
+        "Machakos added four new municipalities to improve local services and development.",
+        "1.5 million Kenyan workers wait for promised PAYE relief as Parliament delays the tax bill."
+      ],
+      "breaking": {
+        "title": "Police Service announces nationwide recruitment of 5,000 constables",
+        "outlets": [
+          "KBC Digital",
+          "NTV Kenya",
+          "People Daily"
+        ]
+      },
+      "source_links": [
+        {
+          "outlet": "KBC Digital",
+          "title": "NPS warns against malpractice ahead of nationwide recruitment exercise",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81MU5uZUlLcFZrYzZTbTFudzl4ZEl2MlBIa0x0SXMtS1Q3OUlfanNKXzhkYWtjVzdKT256NExURVNxb3B6bjBIQUgxaXNrNDljMVpGVFNCTWt2SWhMcG43eXBmbzQ5RFZ4aVN2OVY3Qzh5SGdDeGJhdUVweFJFME0?oc=5",
+          "published": "2026-12-07"
+        },
+        {
+          "outlet": "People Daily",
+          "title": "Police recruitment 2026: IG Kanja announces strict rules ahead of nationwide exercise",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRlFteHJiaG5aOUh2cnBOQlBGREV1aUFzWnotbTBfNTdiX1FsN0dLbjJCS0l3dTljS3hvRHVUd21FLVJ4OWgzdDdkMkx0bHRtUnpwOWFSV2ZpNkRaZGxEVzJNRDhNUUV3SUc3WElScUFfcm9QVnY3d0JXYjVuMHlGSEltY0pGOUdXeUh5TTNlTGRKbTdORUJ2d2J4QmdBSzNtWFZqWnpuMWl4aEoyckRsZnhtYUFKMjR3?oc=5",
+          "published": "2026-12-07"
+        },
+        {
+          "outlet": "NTV Kenya",
+          "title": "Police Service announces nationwide recruitment of 5,000 constables",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU0FZUFFJeWhQMXVBLUZoaHVwa2hrRkRXYUVJNmJTMUE4ZThxVi1jY0Y3T2ppVzduZ1VXcVBJeGhDbWdXczNkYmEwZThnX0YtT2ZqOC01MkZ1eGltdUxieXBhUWpJM3dhWEhaV1FES2lqdGhZcW1nVVRRUXRfazhMaHFpMU9pNHBMMk5sVjM1VndpWmpqNGc3bDFxYw?oc=5",
+          "published": "2026-12-07"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Let all Kenyans know that police recruitment is free of charge",
+          "speaker": "Kanja",
+          "context": "“Let all Kenyans know that police recruitment is free of charge,” Kanja said, warning members of the public against individuals demanding money, land or other resources in exchange for promises of securing employment in the police service.",
+          "outlet": "NTV Kenya",
+          "link": "https://ntvkenya.co.ke/news/police-service-announces-nationwide-recruitment-of-5000-constables/"
+        },
+        {
+          "text": "No matter how hot your anger is, it cannot cook yams",
+          "speaker": "Masengeli",
+          "context": "“No matter how hot your anger is, it cannot cook yams,” Masengeli said, urging officers to remain sober and professional when dealing with applicants.",
+          "outlet": "NTV Kenya",
+          "link": "https://ntvkenya.co.ke/news/police-service-announces-nationwide-recruitment-of-5000-constables/"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "'fact' is 112 chars (max 110)",
+          "beats[1] is too long: max 12 words / 72 characters",
+          "beats[2] is too long: max 12 words / 72 characters",
+          "weak: editor scored 6.2/10. Start with a punchier hook (e.g., “5,000 police jobs up for grabs – will you be one of them?”) and use a concrete photo of a young applicant holding the recruitment notice to make the story instantly visual."
+        ],
+        "warnings": [
+          "serious allegation words: attribute them to the record ('the Auditor-General found', 'charged with', 'the court ruled') and keep the source in `source`",
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 7,
+        "craft": 6,
+        "picture": 4,
+        "hold": 6,
+        "demand": 5,
+        "action": 7,
+        "fair": 8,
+        "impact": 6,
+        "human": 7,
+        "avg": 6.2,
+        "note": "Start with a punchier hook (e.g., “5,000 police jobs up for grabs – will you be one of them?”) and use a concrete photo of a young applicant holding the recruitment notice to make the story instantly visual."
+      },
+      "drafted_at": "2026-12-07T15:47:43.540710+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1207b1542-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127957-ig-kanja-approves-promotion-1948-police-officers-following-court-win",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "IG Kanja Approves Promotion of 1,948 Police Officers After Court Ruling"
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2697
     }
   ],
   "scripts": {
-    "radio": "Good day listener, welcome back to Kenya on Record.\n\nToday, we are turning our focus to the Coast. The Football Kenya Federation, alongside FIFA, has announced ambitious plans to construct a modern 30,000-seater stadium in Mombasa. On the surface, this is fantastic news. Coastal football has historically produced incredible talent despite lacking proper facilities and institutional support. A world-class stadium could transform the regional sports economy, nurture young players, and bring international matches to the region.\n\nHowever, civic accountability demands that we look closer. Kenyans have heard grand stadium promises before that ended up stalled, overbudget, or completely abandoned. As this project gets underway, public oversight is critical from day one. We must ask: Is the designated land fully secured and legally cleared? What is the total financial commitment, and how much is coming from local taxpayers versus FIFA funding? Most importantly, what are the strict, trackable timelines for delivery?\n\nDevelopment should not just be a headline exercise; it must yield tangible results for our youth.\n\nKwa Kiswahili: FKF na FIFA wametangaza mipango ya kujenga uwanja wa mashabiki elfu tamsini jijini Mombasa ili kukuza soka ya Pwani. Ni wazo zuri, lakini ni lazima tufuatilie kwa karibu ili mradi huu usikwame kama mingine ya awali. Ni lazima tuulize kuhusu uwazi wa ardhi, bajeti, na muda wa kukamilika. Vijana wa Pwani wanastahili uwanja wa kweli, sio ahadi tu.\n\nKeep asking the tough questions. I am your host, until next time.",
-    "voice_note": "Hey family, quick update from Kenya on Record. FKF and FIFA have announced plans to build a 30,000-seater stadium in Mombasa to boost Coastal football. On paper, it's brilliant for our talent down at the coast. But let's keep our eyes open. We've seen grand stadium promises in this country end up as empty shells. This time, let's ask the right questions early: Who owns the land? Where is the budget breakdown? And what is the actual completion date? Coast football deserves proper infrastructure, not another press conference photo-op. Share this note and let's monitor this together!",
-    "sms": "FKF & FIFA promised a 30k-seat stadium in Mombasa. Demand project timelines & budget transparency early before work begins. Usiibiwe!",
-    "reels": "FKF and FIFA just announced plans for a 30,000-seater stadium in Mombasa to boost Coastal football. Sounds great, right? But history has taught us to look beyond press photos. We need clear timelines, transparent land acquisition, and full budget accountability before groundbreaking starts. Coast talent deserves real pitches, not broken promises. Follow Kenya on Record as we track this project from day one."
+    "radio": "Habari za leo, mwananchi. Welcome to Kenya on Record. Today, let’s talk about a major development coming out of Jogoo House: the National Police Service has announced the recruitment of 5,000 constables to serve across the country. \n\nNow, whenever a recruitment drive like this happens, hopes are high. Thousands of young Kenyans with their form four certificates are dusting off their documents, hoping for a chance at formal employment and a career in uniform. But as a channel dedicated to accountability, we must ask the critical questions. \n\nHow transparent will this process be? We have heard too many stories in the past about extortion, where desperate applicants are asked for bribes by brokers claiming they have 'connections' inside the vetting panels. Let this be clear: public service employment is a right based on merit, not how much money you can raise. \n\nWe urge the National Police Service to ensure absolute fairness across all constituencies. Every eligible Kenyan must be given a fair shake, free from nepotism and corruption. And to you, the applicant or parent: do not pay a single shilling to anyone promising you an appointment letter. If you see corruption, call it out.\n\n[Kiswahili Summary]\nMambo vipi mwananchi? Polisi ya Taifa inatangaza nafasi za kazi elfu tano za konstebo nchi nzima. Hakikisha mchakato huu ni wa haki na uwazi bila rushwa wala hongo kwa madalali wanaodai wana ushawishi. Kazi ni ya haki, sio kwa njia ya mkato.\n\nStay vigilant. This is Kenya on Record.",
+    "voice_note": "Mambo vipi kijana, ni Kenya on Record. Umesikia National Police Service inatafuta constables elfu tano? Sasa sikiza hapa. Kazi ya polisi si ya kulipia rushwa. Ukikutana na mtu yeyote anayejifanya broker eti atakusaidia kupata hiyo kazi kwa sababu anamjua fulani, huyo ni tapeli. Usitoe hata mia. Process iwe ya haki na wazi kwa kila Mkenya anayestahili. Share ujumbe huu na kijana mwingine ili tusije tukatapeliwa.",
+    "sms": "Usiibiwe! Polisi wanatafuta constables 5,000. Usilipie mtu yeyote hongo au rushwa ya 'connection' kupata kazi. Stahili yako ni ya bure na kwa haki. Kenya on Record.",
+    "reels": "[Visual: Close-up of official police recruitment notices, transitioning to a young Kenyan holding academic certificates thoughtfully]\n\n[Voice-over, measured and firm]: \nFive thousand police constables. That’s five thousand opportunities for young Kenyans looking to serve the nation. \n\n[Visual: Split screen showing a transparent recruitment line vs. a shadowy figure whispering with money changing hands]\n\n[Voice-over]: \nBut remember this: merit, not money, must open those doors. If someone asks you for cash to secure that uniform, they are stealing your future. \n\n[Visual: Kenya on Record logo stamp on screen]\n\n[Voice-over]: \nNo shortcuts. No bribes. Stay sharp, Kenya."
   },
   "spend_usd": 0.0
 }
