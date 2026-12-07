@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-07T08:28:44.897961+00:00",
+  "fetched": "2026-12-07T09:43:50.504939+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -7,9 +7,9 @@
       "traffic": "5000+",
       "news": [
         {
-          "title": "European football: Betis strike late to seal incredible 6-5 win over Atlético",
-          "url": "https://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventus",
-          "source": "The Guardian"
+          "title": "Real Betis beat Atletico Madrid in 11-goal classic, Inter stage latest comeback and Schalke lose again in the Euro Debrief",
+          "url": "https://www.skysports.com/football/news/13618379/real-betis-beat-atletico-madrid-in-11-goal-classic-inter-stage-latest-comeback-and-schalke-lose-again-in-the-euro-debrief",
+          "source": "Sky Sports"
         },
         {
           "title": "'I couldn't take it anymore!' - Abde reveals secret behind last-gasp winner as Isco hails Real Betis' historic 6-5 miracle at Atletico Madrid",
@@ -17,9 +17,9 @@
           "source": "Goal.com"
         },
         {
-          "title": "Atletico Madrid vs Real Betis Confirmed Lineups",
-          "url": "https://www.whoscored.com/news/RKhKtFMP40qUfULb9rHhuA/show/cng112-20261206-atletico-madrid-vs-real-betis-confirmed-lineup-1796583147",
-          "source": "WhoScored.com"
+          "title": "Simeone rues Betis ruthlessness, Atleti ‘disorganization’ in 6-5 loss",
+          "url": "https://www.intothecalderon.com/atletico-madrid-quotes/30584/simeone-atletico-madrid-real-betis-press-conference-la-liga",
+          "source": "Into the Calderon"
         }
       ]
     },
@@ -56,14 +56,14 @@
           "source": "BBC"
         },
         {
+          "title": "An Eisenkot-led Israeli gov’t offers little hope of change for Palestinians",
+          "url": "https://www.aljazeera.com/news/2026/12/7/an-eisenkot-israeli-govt-offers-little-hope-of-change-for-palestinians",
+          "source": "Al Jazeera"
+        },
+        {
           "title": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
           "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
           "source": "The Guardian"
-        },
-        {
-          "title": "Israel coalition live: Eisenkot says he has formed an emergency government",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government",
-          "source": "Al Jazeera"
         }
       ]
     },
@@ -152,6 +152,29 @@
     },
     {
       "geo": "KE",
+      "title": "parliament",
+      "traffic": "100+",
+      "news": [
+        {
+          "title": "MPs under scrutiny: Quiet in Parliament, controversial outside",
+          "url": "https://www.standardmedia.co.ke/politics/article/2001563782/mps-under-scrutiny-quiet-in-parliament-controversial-outside",
+          "source": "The Standard"
+        },
+        {
+          "title": "Parliament Issues New Update on PAYE and 2027 Tax Changes",
+          "url": "https://www.kenyans.co.ke/news/130000-parliament-rules-out-fresh-tax-hikes-govt-targets-tax-cheats",
+          "source": "Kenyans.co.ke"
+        },
+        {
+          "title": "Govt rules out tax hikes in 2027, reveals new plan to collect more revenue",
+          "url": "https://peopledaily.digital/news/govt-rules-out-tax-hikes-in-2027-reveals-new-plan-to-collect-more-revenue",
+          "source": "People Daily"
+        }
+      ],
+      "civic": true
+    },
+    {
+      "geo": "KE",
       "title": "aliko dangote",
       "traffic": "100+",
       "news": [
@@ -177,10 +200,6 @@
     {
       "title": "weather today",
       "why": "unsafe: 'Odds'"
-    },
-    {
-      "title": "dr jose chameleone",
-      "why": "unsafe: 'dies'"
     }
   ],
   "errors": {}
