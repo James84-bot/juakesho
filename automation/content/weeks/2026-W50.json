@@ -2176,6 +2176,93 @@
       "fb_story_id": "1045022191964230",
       "yt_id": "NjX64XVZ2Wk",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w50-searching-1207",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Monday 7 December",
+      "rows": [
+        {
+          "query": "chelsea f.c.",
+          "label": "1K+",
+          "title": "Palestra on the right attitude and his best Chelsea performance | News | Official Site",
+          "source": "Chelsea Football Club",
+          "url": "https://www.chelseafc.com/en/news/article/palestra-on-the-right-attitude-and-his-best-chelsea-performance"
+        },
+        {
+          "query": "kithure kindiki",
+          "label": "200+",
+          "title": "Gladys Wanga edges Kindiki in poll on Ruto's 2027 running mate",
+          "source": "The Standard",
+          "url": "https://www.standardmedia.co.ke/politics/article/2001563828/gladys-wanga-edges-kindiki-in-poll-on-rutos-2027-running-mate"
+        },
+        {
+          "query": "richarlison",
+          "label": "200+",
+          "title": "Richarlison: Crystal Palace and Sunderland eye move for Tottenham striker",
+          "source": "The Times",
+          "url": "https://www.thetimes.com/sport/football/article/richarlison-tottenham-hotspur-transfer-crystal-palace-sunderland-nhhztgjjb"
+        },
+        {
+          "query": "fiorentina vs cagliari",
+          "label": "100+",
+          "title": "Cagliari, esame Fiorentina: i rossoblù cercano il bis nel 2026",
+          "source": "Isola online 24",
+          "url": "https://www.isolaonline24.it/2026/12/07/cagliari-esame-fiorentina-i-rossoblu-cercano-il-bis-nel-2026/"
+        },
+        {
+          "query": "sam altman",
+          "label": "100+",
+          "title": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "Chelsea Football Club",
+          "link": "https://www.chelseafc.com/en/news/article/palestra-on-the-right-attitude-and-his-best-chelsea-performance",
+          "title": "Palestra on the right attitude and his best Chelsea performance | News | Official Site"
+        },
+        {
+          "outlet": "The Standard",
+          "link": "https://www.standardmedia.co.ke/politics/article/2001563828/gladys-wanga-edges-kindiki-in-poll-on-rutos-2027-running-mate",
+          "title": "Gladys Wanga edges Kindiki in poll on Ruto's 2027 running mate"
+        },
+        {
+          "outlet": "The Times",
+          "link": "https://www.thetimes.com/sport/football/article/richarlison-tottenham-hotspur-transfer-crystal-palace-sunderland-nhhztgjjb",
+          "title": "Richarlison: Crystal Palace and Sunderland eye move for Tottenham striker"
+        },
+        {
+          "outlet": "Isola online 24",
+          "link": "https://www.isolaonline24.it/2026/12/07/cagliari-esame-fiorentina-i-rossoblu-cercano-il-bis-nel-2026/",
+          "title": "Cagliari, esame Fiorentina: i rossoblù cercano il bis nel 2026"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "link": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity",
+          "title": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’"
+        }
+      ],
+      "publish_at": "2026-12-07T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-07T20:03:32+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 2725,
+      "auto": true,
+      "decided_at": "2026-12-07T20:03:35.946189+03:00"
     }
   ],
   "scripts": {
