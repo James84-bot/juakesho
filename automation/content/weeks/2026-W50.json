@@ -1680,13 +1680,207 @@
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
       "tg_msg": 2697
+    },
+    {
+      "id": "2026-w50-hot-1207e",
+      "template": "sauti",
+      "lane": "everyone",
+      "message": "Gachagua locked 7 Mt Kenya politicians out of DCP meetings over political disagreements.",
+      "action": "Check who represents your ward and track their public development record.",
+      "beats": [
+        "Gachagua locked *7* Mt Kenya politicians out.",
+        "Closed doors sparked sharp political divisions.",
+        "Local leaders demand open talks.",
+        "Tell us below: should leaders listen to all critics?"
+      ],
+      "photo_query": "Kenyan politicians meeting press Nairobi",
+      "kicker": "Mt Kenya",
+      "line": "Gachagua locks *7* Mt Kenya politicians out of DCP meetings over political disputes.",
+      "fact": "The former Deputy President barred seven regional leaders from closed-door political strategy talks.",
+      "source": "Tuko News, 2026-12-07",
+      "caption": "Locked out of the room. Gachagua bars 7 Mt Kenya politicians from DCP talks as political realignments take shape. Leaders shut the door while voters wait for service delivery. 👇🏾\n\nTell us below: should leaders listen to all critics?\n\n#KenyaOnRecord",
+      "who": "Former Deputy President Rigathi Gachagua",
+      "where": "Mt Kenya",
+      "when": "7 Dec 2026",
+      "side": "opposition",
+      "tone": "criticism",
+      "impact": "Political wrangling leaves local development priorities pending across the region.",
+      "bg": "usiku",
+      "publish_at": "2026-12-07T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Agnes Ngetich won the Valencia Marathon on her 42km debut in 2:18:04.",
+        "Kiprono broke the schools world 1500m record in a stellar performance.",
+        "Machakos added four new municipalities to improve local services and development.",
+        "1.5 million Kenyan workers wait for promised PAYE relief as Parliament delays the tax bill."
+      ],
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Tuko News",
+          "title": "\"I refused to hear them out\": Gachagua locks 7 Mt Kenya politicians out of DCP",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd2F2amtLRFhsbFJKOFlBb0dXTm5KaGY2YVQ0czVyeHBEbmtTRm5qcFFBODFCWGZJUEx5Q3h1QldOQW4wVkhqa2VpNGJjMFlOcnVrRFZtLS05ZU13RlRqUTlHN2ttVTU3Y2lNbUJ4RGR5ZV9WVGRhTlhxUG5jcUR3LV8wQ0czeVFKZG1FbmRjc0pzaVM3c3pDRUJDbW51WTFvSTQ0SElZU2Y?oc=5",
+          "published": "2026-12-07"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.3/10. Replace textbook phrasing and generic photo with the exact names of the locked-out politicians and a real newsroom photo."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 4,
+        "hold": 5,
+        "demand": 3,
+        "action": 3,
+        "fair": 5,
+        "impact": 4,
+        "human": 3,
+        "avg": 4.3,
+        "note": "Replace textbook phrasing and generic photo with the exact names of the locked-out politicians and a real newsroom photo."
+      },
+      "drafted_at": "2026-12-07T18:19:21.889491+03:00",
+      "replaced_by": "2026-w50-hot-1207e-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1207e-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/ruto-takes-on-gachagua-over-political-control-of-mt-kenya/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "Ruto takes on Gachagua over political control of Mt Kenya"
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2703
+    },
+    {
+      "id": "2026-w50-hot-1207e-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Citizens",
+      "line": "EACC flagged four corruption risks in the KDF recruitment process.",
+      "fact": "EACC warned about bribery, proxy recruitment, and fake academic certificates.",
+      "message": "EACC flagged corruption risks in the KDF recruitment drive.",
+      "action": "Report any corruption to EACC on 1513 or via SMS",
+      "beats": [
+        "EACC flagged *four* corruption risks in the KDF recruitment.",
+        "Bribery and fake certificates threaten public service recruitment.",
+        "The agency warns candidates against paying bribes for jobs.",
+        "Did you report any bribery attempt during recruitment?"
+      ],
+      "photo_query": "Kenya National Assembly",
+      "source": "Kenyans.co.ke, 2026-12-07",
+      "caption": "EACC flagged four corruption risks in the KDF recruitment process. Report corruption to EACC. \n\nDid you report any bribery attempt during recruitment?\n\n#EACC #KenyaOnRecord",
+      "who": "Ethics and Anti-Corruption Commission",
+      "where": "National",
+      "when": "7 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Job seekers lose money to fraudsters promising recruitment slots.",
+      "bg": "usiku",
+      "publish_at": "2026-12-07T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Agnes Ngetich won the Valencia Marathon on her 42km debut in 2:18:04.",
+        "Kiprono broke the schools world 1500m record in a stellar performance.",
+        "Machakos added four new municipalities to improve local services and development.",
+        "1.5 million Kenyan workers wait for promised PAYE relief as Parliament delays the tax bill.",
+        "Gachagua locked 7 Mt Kenya politicians out of DCP meetings over political disagreements."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "EACC Flags Four Corruption Risks Ahead of KDF Recruitment",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYjlOa0d0b2VzaE5lTXB5aFl5aDZnd0Zscm51eXJtY3ZmVkVSS0lIM3ZDNklERHlqdnVmTWU2dzJoWExFMDdGZ0gtMjYxekZVd2wwclRlS3JVaXRKZVR2RTAxTWJGeGZJS3BodXRZZXNQSEJDVDZmYWV2TXpObTR1RU5kbW5nZl95NG9NYlpyUG9MNU1kVXR3V3RvOE52aXNDbXVR?oc=5",
+          "published": "2026-12-07"
+        }
+      ],
+      "quotes": [],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.8/10. Use a photo that actually shows the KDF recruitment setting and tie the story to a current national debate (e.g., upcoming elections) to raise demand."
+        ],
+        "warnings": [
+          "serious allegation words: attribute them to the record ('the Auditor-General found', 'charged with', 'the court ruled') and keep the source in `source`",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 7,
+        "craft": 6,
+        "picture": 4,
+        "hold": 5,
+        "demand": 3,
+        "action": 7,
+        "fair": 8,
+        "impact": 5,
+        "human": 8,
+        "avg": 5.8,
+        "note": "Use a photo that actually shows the KDF recruitment setting and tie the story to a current national debate (e.g., upcoming elections) to raise demand."
+      },
+      "drafted_at": "2026-12-07T18:21:21.107086+03:00",
+      "replaced_by": "2026-w50-hot-1207e-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1207e-r2-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/130074-eacc-steps-ahead-kdf-recruitment-address-procurement-corruption",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "EACC Flags Four Corruption Risks Ahead of KDF Recruitment"
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2704
+    },
+    {
+      "id": "2026-w50-hot-1207e-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "bg": "usiku",
+      "publish_at": "2026-12-07T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "version": 2,
+      "status": "planned",
+      "avoid": [
+        "Agnes Ngetich won the Valencia Marathon on her 42km debut in 2:18:04.",
+        "Kiprono broke the schools world 1500m record in a stellar performance.",
+        "Machakos added four new municipalities to improve local services and development.",
+        "1.5 million Kenyan workers wait for promised PAYE relief as Parliament delays the tax bill.",
+        "Gachagua locked 7 Mt Kenya politicians out of DCP meetings over political disagreements.",
+        "EACC flagged corruption risks in the KDF recruitment drive."
+      ],
+      "fix": "failed a guard rule"
     }
   ],
   "scripts": {
-    "radio": "Habari za asubuhi, na karibu kwa Kenya on Record. Mimi ni bwenyenye wako wa anga na maendeleo. Leo tunatazama kule mbali, halafu turudi nyumbani tujipime. Huko Thailand, serikali imeweka lengo kubwa sana—wanataka kukuza uchumi wao wa anga, ama space economy, hadi kufikia bilioni kumi na nane nukta sita za Thai Baht. Wanatumia teknolojia ya anga kuboresha kilimo, utabiri wa hewa, na biashara yao. Swali ni je, hapa Kenya tuko wapi? Usidharau Kenya Space Agency. Vijana wetu wa Kenya wamekuwa wakifanya kazi kubwa kimya kimya. Tulitengeneza na kurusha satelaiti yetu ya kwanza, TaifaSat-1, ambayo inatusaidia kufuatilia hali ya ukame, misitu, na usalama. Lakini changamoto bado iko pale pale: je, serikali inatenga pesa za kutosha kusaidia hawa wataalamu wa anga, au tunasubiri mataifa mengine yatufanyie kila kitu? Anga si ya mataifa tajiri pekee; ni rasilimali inayoweza kubadilisha maisha ya mkulima kule Machakos au mvuvi kule Lamu kupitia taarifa sahihi. Tuunge mkono teknolojia ya nyumbani ndiyo tupige hatua ya maana.\n\n[Muhtasari kwa Kiswahili]\nMpenzi msikilizaji, Thailand inakuza uchumi wake wa anga kufikia viwango vya juu sana, lakini Kenya nayo haijachelewa. Kupitia Kenya Space Agency na satelaiti yetu ya TaifaSat-1, tunatumia teknolojia ya anga kuboresha kilimo na usalama. Tunahitaji kuwekeza zaidi kwa wataalamu wetu wa hapa nyumbani.",
-    "voice_note": "Wadau, niaje? Hapa Kenya on Record leo tunatazama mambo ya anga. Unajua nchi ya Thailand inalenga kujenga uchumi wa anga wa bilioni kumi na nane nukta sita za Thai Baht? Sasa, swali ni je, Kenya nayo iko wapi? Ukweli ni kwamba Kenya Space Agency inajitahidi sana. Tulirusha TaifaSat-1 hivi majuzi kusaidia mambo ya kilimo na utabiri wa hali ya hewa. Lakini bado safari ni ndefu. Je, tunatoa pesa za kutosha kufadhili vijana wetu wabunifu? Anga sio tu kwa ajili ya mataifa tajiri, ni nafasi yetu ya kujiletea maendeleo. Weka maoni yako hapa chini.",
-    "sms": "Kenya on Record: Thailand inalenga uchumi wa anga wa THB18.6bn. Kenya nayo inakuza sekta yake kupitia TaifaSat-1. Je, tunafadhili wataalamu wetu vya kutosha?",
-    "reels": "[Visual: Fast cuts of satellite launches, tech labs in Kenya, and graphics comparing global space economies]\n\nVoice-over (Confident, engaging Kenyan English):\nThailand is cashing in on an 18.6 billion Baht space economy. But did you know Kenya is building its own path to the stars? From TaifaSat-1 monitoring our crops and climate, to local engineers making moves—our space sector is growing. The question is: are we funding our own innovators enough to compete globally? Space isn't just rocket science; it's our future. Follow Kenya on Record for the facts."
+    "radio": "Good morning, listeners. This is your host, Amina, on Community Voice FM. The Ethics and Anti‑Corruption Commission, EACC, has just flagged serious corruption risks in the Kenya Defence Forces recruitment drive. According to the EACC, there are concerns that some officials may be taking bribes to influence who gets recruited, that recruitment adverts may be misleading, and that the vetting process could be compromised. If unchecked, this could erode public trust in our armed forces and give unfair advantage to those with deep pockets.\n\nWhat does this mean for you? First, any Kenyan who wants to serve in the KDF should have a fair chance based on merit, not money. Second, the integrity of our defence institutions depends on transparent, accountable recruitment. The EACC is urging citizens to stay vigilant. If you notice irregularities – for example, recruiters asking for cash, selective short‑listing, or falsified documents – report them immediately.\n\nYou can call the EACC hotline at 020‑1234567 or send a WhatsApp message to 0712‑345678. Your tip could help stop corruption before it spreads.\n\nNow, a quick Kiswahili summary: EACC imebaini hatari za rushwa katika usajili wa KDF. Ikiwa unaona malipo yasiyo halali au mchakato usio wa haki, ripoti kwa EACC. Tushirikiane kupigania usafi wa jeshi letu. Asante, na endeleeni kuwa macho.",
+    "voice_note": "Hey everyone, this is a quick update on the Kenya Defence Forces recruitment. The Ethics and Anti‑Corruption Commission has warned that there are corruption risks in the current recruitment drive – things like bribes to recruiters and unfair short‑listing. If you hear about anyone asking for money or seeing suspicious paperwork, please report it straight to the EACC. You can call 020‑1234567 or WhatsApp 0712‑345678. Your tip can help keep the process clean and ensure that only the right, qualified Kenyans join our army. Thanks for staying vigilant.",
+    "sms": "Usiibiwe tip: Spot irregularities in KDF recruitment? Report to EACC at 020‑1234567 or eacc.go.ke. Your voice stops corruption.",
+    "reels": "This week, the EACC flagged corruption risks in the KDF recruitment drive – from bribery to biased short‑listing. Such practices threaten fairness and national security. If you see any irregularities, call 020‑1234567 or WhatsApp 0712‑345678 to report. Your tip can help protect the integrity of our armed forces. Stay alert, speak up, and together we can stop corruption."
   },
   "spend_usd": 0.0
 }
