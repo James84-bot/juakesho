@@ -907,7 +907,7 @@
       "hot": true,
       "beat": "life",
       "quotes": [],
-      "status": "approved",
+      "status": "published",
       "source_links": [
         {
           "outlet": "Daily Nation",
@@ -964,7 +964,14 @@
       "auto": true,
       "decided_at": "2026-12-07T08:32:51.949163+03:00",
       "photo_checked": "2026-12-07T09:23:55.819225+03:00",
-      "photo_fit": "2026-12-07T09:23:55.819242+03:00"
+      "photo_fit": "2026-12-07T09:23:55.819242+03:00",
+      "published_at": "2026-12-07T09:49:46.365673+03:00",
+      "ig_id": "18109017596376395",
+      "fb_id": "1183153997401988",
+      "story_id": "18134220415698191",
+      "fb_story_id": "1861613051532610",
+      "yt_id": "763QV6PK2hY",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
