@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-07T15:14:59.442135+00:00",
+  "fetched": "2026-12-07T15:39:19.338920+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -12,36 +12,14 @@
           "source": "Si Phillips Talks Chelsea"
         },
         {
-          "title": "Ranking the six centre-backs on Chelsea’s January transfer shortlist",
-          "url": "https://www.thechelseachronicle.com/columnist/ranking-the-six-centre-backs-on-chelseas-january-transfer-shortlist/",
-          "source": "The Chelsea Chronicle"
-        },
-        {
           "title": "Three players Chelsea should target in January to fix problem position for Alonso",
           "url": "https://theprideoflondon.com/three-players-chelsea-should-target-in-january-to-fix-problem-position-for-alonso",
           "source": "The Pride of London"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "el niño",
-      "traffic": "500+",
-      "news": [
-        {
-          "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
-          "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
-          "source": "The New York Times"
         },
         {
-          "title": "Strongest El Niño on record could cost global economy $7 trillion, economists say",
-          "url": "https://thehill.com/policy/energy-environment/6262918-super-el-nino-global-economy?utm_medium=App&utm_source=Newswav",
-          "source": "The Hill"
-        },
-        {
-          "title": "Why This Year’s El Niño Is So Terrifying",
-          "url": "https://www.newyorker.com/science/elements/why-this-years-el-nino-is-so-terrifying",
-          "source": "The New Yorker"
+          "title": "Ranking the six centre-backs on Chelsea’s January transfer shortlist",
+          "url": "https://www.thechelseachronicle.com/columnist/ranking-the-six-centre-backs-on-chelseas-january-transfer-shortlist/",
+          "source": "The Chelsea Chronicle"
         }
       ]
     },
@@ -91,25 +69,26 @@
     },
     {
       "geo": "KE",
-      "title": "fiorentina vs cagliari",
+      "title": "kithure kindiki",
       "traffic": "100+",
       "news": [
         {
-          "title": "Cagliari, esame Fiorentina: i rossoblù cercano il bis nel 2026",
-          "url": "https://www.isolaonline24.it/2026/12/07/cagliari-esame-fiorentina-i-rossoblu-cercano-il-bis-nel-2026/",
-          "source": "Isola online 24"
+          "title": "Kindiki: It’s Ruto and I in 2027",
+          "url": "https://nation.africa/kenya/news/politics/kindiki-it-s-ruto-and-i-in-2027-11237390",
+          "source": "Daily Nation"
         },
         {
-          "title": "Venezia-Sassuolo, chi partirà dal primo minuto al Penzo?",
-          "url": "https://www.diretta.it/news/calcio-serie-a-live-venezia-sassuolo-7-12-2026/QyeKSkpK/",
-          "source": "Diretta"
+          "title": "Duale rules out seeking another elective seat, says he will retire alongside Ruto",
+          "url": "https://peopledaily.digital/inside-politics/aden-duale-rules-out-seeking-another-elective-seat-says-he-will-retire-alongside-ruto",
+          "source": "People Daily"
         },
         {
-          "title": "La Fiorentina al Franchi in cerca di ossigeno",
-          "url": "https://corrierefiorentino.corriere.it/notizie/sport/26_dicembre_07/la-fiorentina-al-franchi-in-cerca-di-ossigeno-f4143b75-979f-41aa-9da3-d1cc8a4a6xlk.shtml",
-          "source": "Corriere Fiorentino"
+          "title": "“The IEBC is a referee, not a player. Let them do their work.” – Deputy President Kithure Kindiki.",
+          "url": "https://www.facebook.com/kenyanewsagency/videos/the-iebc-is-a-referee-not-a-player-let-them-do-their-work-deputy-president-kithu/1133320569615001/",
+          "source": "Facebook"
         }
-      ]
+      ],
+      "civic": true
     },
     {
       "geo": "KE",
@@ -122,9 +101,9 @@
           "source": "Diario AS"
         },
         {
-          "title": "Sevilla-Málaga, lunes en LaLiga: el Sevilla llega con cuatro bajas",
-          "url": "https://www.tufutbolero.com/novedades/sevilla-malaga-lunes-en-laliga-el-sevilla-llega-con-cuatro-b-1afd6e",
-          "source": "Tu Futbolero"
+          "title": "LISTA DE 25 CONVOCADOS PARA RECIBIR AL MÁLAGA CF",
+          "url": "https://sevillafc.es/es/actualidad/noticias/convocatoria-sevilla-malaga-laliga-2627",
+          "source": "Sevilla FC"
         },
         {
           "title": "Scuri y Adrián dentro de la convocatoria de 25 para enfrentarse al Málaga",
@@ -166,26 +145,30 @@
           "source": "Al Jazeera"
         },
         {
-          "title": "People must remain in control of the future",
-          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-          "source": "OpenAI"
-        },
-        {
           "title": "Top AI builders are telling us plainly: They don't trust themselves to control what they're making",
           "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
           "source": "Axios"
+        },
+        {
+          "title": "Sam Altman says startups with '3 founders and a fleet of AI agents' offer a glimpse of the future economy",
+          "url": "https://www.businessinsider.com/sam-altman-openai-agents-startups-future-economy-business-2026-12",
+          "source": "Business Insider"
         }
       ]
     }
   ],
   "dropped": [
     {
+      "title": "fiorentina vs cagliari prediction",
+      "why": "unsafe: 'Betting'"
+    },
+    {
       "title": "venezia vs sassuolo",
       "why": "unsafe: 'Betting'"
     },
     {
       "title": "uganda",
-      "why": "unsafe: 'killed'"
+      "why": "unsafe: 'funeral'"
     }
   ],
   "errors": {}
