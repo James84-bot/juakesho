@@ -1,6 +1,51 @@
 {
-  "fetched": "2026-12-08T13:42:54.216149+00:00",
+  "fetched": "2026-12-08T15:12:51.109660+00:00",
   "safe": [
+    {
+      "geo": "KE",
+      "title": "loan",
+      "traffic": "2000+",
+      "news": [
+        {
+          "title": "Kenya Secures Ksh32.7 Billion Loan for Kiambu Road Expansion",
+          "url": "https://www.kenyans.co.ke/news/130096-kenya-secures-ksh327-billion-chinese-loan-kiambu-road-dualling",
+          "source": "Kenyans.co.ke"
+        },
+        {
+          "title": "Kenya Secures $251 Million Yuan Loan From China to Fund Highway",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/kenya-secures-251-million-yuan-loan-from-china-to-fund-highway",
+          "source": "Bloomberg"
+        },
+        {
+          "title": "Kenya signs loan deal worth $250 million with China for highway expansion",
+          "url": "https://www.marketscreener.com/news/kenya-signs-loan-deal-worth-250-million-with-china-for-highway-expansion-ce7850dadb89fe20",
+          "source": "marketscreener.com"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "vehicle registration plate",
+      "traffic": "2000+",
+      "news": [
+        {
+          "title": "Kenyans Risk Heavy Penalties for Tampering With Vehicle Number Plates",
+          "url": "https://www.kenyans.co.ke/news/130060-explained-ntsa-rules-motorists-risk-breaking-masking-number-plates",
+          "source": "Kenyans.co.ke"
+        },
+        {
+          "title": "Kenya Plate Rules: KSh10,000 Listed Fine; KSh300,000 Is a Court Maximum",
+          "url": "https://streamlinefeed.co.ke/news/why-masking-a-number-plate-can-cost-kenyan-drivers-up-to-ksh300000",
+          "source": "https://streamlinefeed.co.ke/"
+        },
+        {
+          "title": "New Tennessee proof of citizenship vehicle registration requirement begins Jan. 1",
+          "url": "https://wcyb.com/news/local/new-tennessee-proof-of-citizenship-vehicle-registration-requirement-begins-jan-1",
+          "source": "WCYB"
+        }
+      ],
+      "civic": true
+    },
     {
       "geo": "KE",
       "title": "police",
@@ -26,138 +71,92 @@
     },
     {
       "geo": "KE",
-      "title": "vehicle registration plate",
-      "traffic": "1000+",
+      "title": "theft",
+      "traffic": "200+",
       "news": [
         {
-          "title": "Kenyans Risk Heavy Penalties for Tampering With Vehicle Number Plates",
-          "url": "https://www.kenyans.co.ke/news/130060-explained-ntsa-rules-motorists-risk-breaking-masking-number-plates",
-          "source": "Kenyans.co.ke"
+          "title": "Georgetown police seek help identifying people in catalytic converter theft investigation",
+          "url": "https://www.wkyt.com/2026/12/08/georgetown-police-seek-help-identifying-people-catalytic-converter-theft-investigation/",
+          "source": "WKYT"
         },
         {
-          "title": "Kenya Plate Rules: KSh10,000 Listed Fine; KSh300,000 Is a Court Maximum",
-          "url": "https://streamlinefeed.co.ke/news/why-masking-a-number-plate-can-cost-kenyan-drivers-up-to-ksh300000",
-          "source": "https://streamlinefeed.co.ke/"
+          "title": "Fraudsters targeted elderly, sick and bereaved, recordings reveal",
+          "url": "https://www.ekathimerini.com/news/1323389/fraudsters-targeted-elderly-sick-and-bereaved-recordings-reveal/",
+          "source": "eKathimerini.com"
         },
         {
-          "title": "NTSA Warns Drivers Against Concealing Vehicle Number Plates.",
-          "url": "https://uzalendonews.co.ke/ntsa-warns-drivers-against-concealing-vehicle-number-plates",
-          "source": "Uzalendo News"
+          "title": "'Put Your Wedding Ring in the Bag': Recordings Reveal How Greek Gang Fleeced the Elderly",
+          "url": "https://www.iefimerida.gr/english/put-your-wedding-ring-bag-recordings-reveal-how-greek-gang-fleeced-elderly",
+          "source": "iefimerida.gr"
         }
       ],
       "civic": true
     },
     {
       "geo": "KE",
-      "title": "loan",
-      "traffic": "500+",
-      "news": [
-        {
-          "title": "Kenya Secures Ksh32.7 Billion Loan for Kiambu Road Expansion",
-          "url": "https://www.kenyans.co.ke/news/130096-kenya-secures-ksh327-billion-chinese-loan-kiambu-road-dualling",
-          "source": "Kenyans.co.ke"
-        },
-        {
-          "title": "Kenya Secures $251 Million Yuan Loan From China to Fund Highway",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/kenya-secures-251-million-yuan-loan-from-china-to-fund-highway",
-          "source": "Bloomberg.com"
-        },
-        {
-          "title": "Kenya receives Ksh32.7B loan from China to expand Muthaiga-Kiambu Road",
-          "url": "https://peopledaily.digital/news/kenya-receives-ksh32-7b-loan-from-china-to-expand-muthaiga-kiambu-road",
-          "source": "People Daily"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "barack obama",
-      "traffic": "500+",
-      "news": [
-        {
-          "title": "Trump Touts Memo Tying Obama to 2016 Crossfire Hurricane Discussion",
-          "url": "https://www.newsweek.com/barack-obama-declassified-memo-crossfire-hurricane-meeting-12797919",
-          "source": "Newsweek"
-        },
-        {
-          "title": "Memo Sheds New Light on Obama's Role in 'Russia Hoax'",
-          "url": "https://www.yahoo.com/news/politics/articles/memo-sheds-light-obamas-role-204243054.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Bombshell declassified memo puts Obama inside Crossfire Hurricane probe during 2016 election",
-          "url": "https://voz.us/en/politics/261206/1001183/bombshell-declassified-memo-puts-obama-inside-crossfire-hurricane-probe-during-2016-electi.html",
-          "source": "voz.us"
-        }
-      ],
-      "civic": true
-    },
-    {
-      "geo": "KE",
-      "title": "nairobi water",
-      "traffic": "200+",
-      "news": [
-        {
-          "title": "Nairobi Water rolls out new rationing schedule as city faces worsening shortages",
-          "url": "https://nation.africa/kenya/counties/nairobi/nairobi-water-rolls-out-new-rationing-schedule-as-city-faces-worsening-shortages-11243158",
-          "source": "Daily Nation"
-        },
-        {
-          "title": "Nairobi Water to begin water rationing programme",
-          "url": "https://citizen.digital/article/nairobi-water-unveils-rationing-program-as-shortage-bites-n395283",
-          "source": "Citizen Digital"
-        },
-        {
-          "title": "Nairobi Water speaks after residents complain about prolonged water shortages",
-          "url": "https://peopledaily.digital/news/nairobi-water-speaks-after-residents-complain-about-prolonged-water-shortages",
-          "source": "People Daily"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "godwill kukonki",
-      "traffic": "200+",
-      "news": [
-        {
-          "title": "Manchester United receive huge injury boost with talented defender close to returning",
-          "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-receive-huge-injury-35019152",
-          "source": "Manchester Evening News"
-        },
-        {
-          "title": "Godwill Kukonki: Man United defender back in training after long lay-off",
-          "url": "https://thepeoplesperson.com/2026/12/07/godwill-kukonki-man-united-defender-back-in-training-after-long-lay-off-324495/",
-          "source": "The Peoples Person"
-        },
-        {
-          "title": "Man Utd handed major injury boost as star returns to training after three months out",
-          "url": "https://www.aol.co.uk/articles/man-utd-handed-major-injury-091800000.html",
-          "source": "AOL.co.uk"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "william ruto",
+      "title": "persija jakarta",
       "traffic": "100+",
       "news": [
         {
-          "title": "Kindiki Faces Fresh Challenge as Mt Kenya MP Eyes Ruto’s Deputy Seat",
-          "url": "https://www.kenyans.co.ke/news/130099-ndia-mp-george-macharia-eyes-kindikis-position-rutos-deputy-new-twist",
-          "source": "Kenyans.co.ke"
+          "title": "Latest BRI Super League Standings: Arema FC Climbs to 7th, Persija Threatened by Persita",
+          "url": "https://aktualita.co/en/sports/latest-bri-super-league-standings",
+          "source": "Aktualita.co"
         },
         {
-          "title": "Stella Mambo on how discipline and work ethic can open doors",
-          "url": "https://nation.africa/kenya/life-and-style/saturday-magazine/stella-mambo-on-how-discipline-and-work-ethic-can-open-doors-11239802",
-          "source": "Daily Nation"
+          "title": "Persija Jakarta Stay Top of BRI Super League on 26 Points After 0-0 Draw",
+          "url": "https://m.dongqiudi.com/en/news/356455",
+          "source": "懂球帝"
         },
         {
-          "title": "Another Mt Kenya politician joins race to be Ruto's running mate",
-          "url": "https://chagua.co.ke/news/another-mt-kenya-politician-joins-race-to-be-rutos-running-mate/",
-          "source": "chagua.co.ke"
+          "title": "Persijap Jepara - Arema Cronus FC prediction & tips 05.12.2026",
+          "url": "https://www.transfermarkt.com/betting/tips/persijap-jepara-vs-arema-cronus-fc-prediction-05-12-2026/",
+          "source": "Transfermarkt"
         }
-      ],
-      "civic": true
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "international student",
+      "traffic": "100+",
+      "news": [
+        {
+          "title": "As visa uncertainty grows, international students face new hurdles coming to the U of I",
+          "url": "https://ipmnewsroom.org/as-visa-uncertainty-grows-international-students-face-new-hurdles-coming-to-the-u-of-i/",
+          "source": "IPM Newsroom"
+        },
+        {
+          "title": "UK revokes university’s licence to sponsor international students from Nigeria, Pakistan, Bangladesh and elsewhere over immigration compliance failures",
+          "url": "https://africa.businessinsider.com/local/markets/uk-revokes-universitys-licence-to-sponsor-international-students-from-nigeria/6q25lhw",
+          "source": "Business Insider Africa"
+        },
+        {
+          "title": "UK visa licence crackdown ‘putting off overseas applicants’",
+          "url": "https://www.timeshighereducation.com/news/uk-visa-licence-crackdown-putting-overseas-applicants",
+          "source": "Times Higher Education"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "xi jinping",
+      "traffic": "100+",
+      "news": [
+        {
+          "title": "China's Xi Calls For Stronger Dialogue With Poland Amid Global Turmoil",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/xi-calls-for-stronger-dialogue-with-poland-amid-global-turmoil",
+          "source": "Bloomberg.com"
+        },
+        {
+          "title": "Pragmatism with a purpose helps shape Sino-Polish ties",
+          "url": "https://www.chinadaily.com.cn/a/202612/08/WS6b1756dae4b03ebf851a0d51.html",
+          "source": "China Daily"
+        },
+        {
+          "title": "Foreign Ministry Spokesperson Guo Jiakun’s Regular Press Conference on December 4, 2026",
+          "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261204_12073630.html",
+          "source": "中华人民共和国外交部"
+        }
+      ]
     },
     {
       "geo": "KE",
@@ -180,34 +179,16 @@
           "source": "Posta"
         }
       ]
-    },
-    {
-      "geo": "KE",
-      "title": "aston villa vs psg",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "Ibrahim Mbaye: Aston Villa forward hoping to haunt former club Paris St-Germain in Champions League",
-          "url": "https://www.bbc.com/sport/football/articles/c68x0711jdylo",
-          "source": "BBC"
-        },
-        {
-          "title": "'Don't let them run!' - Pau Torres reveals Aston Villa's key tactical plan to stop back-to-back champions Paris Saint-Germain",
-          "url": "https://www.goal.com/en-ke/news/pau-torres-aston-villa-paris-saint-germain-champions-league/blt5075b5bbc9560e42",
-          "source": "Goal.com"
-        },
-        {
-          "title": "Emery: \"El partido con el PSG será diferente a los anteriores\"",
-          "url": "https://onefootball.com/en/video/emery-el-partido-con-el-psg-sera-diferente-a-los-anteriores-43918489",
-          "source": "OneFootball"
-        }
-      ]
     }
   ],
   "dropped": [
     {
-      "title": "viking vs feyenoord",
+      "title": "viking vs feyenoord prediction",
       "why": "unsafe: 'Betting'"
+    },
+    {
+      "title": "william ruto",
+      "why": "unsafe: 'war'"
     }
   ],
   "errors": {}
