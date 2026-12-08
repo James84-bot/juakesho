@@ -4015,7 +4015,7 @@
         }
       ],
       "quotes": [],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [
           "weak: editor scored 5.8/10. Fix human score by replacing textbook phrasing and generic hashtag block with genuine conversational Kenyan context."
@@ -4059,7 +4059,14 @@
       "tg_msg": 2786,
       "auto": true,
       "decided_at": "2026-12-08T18:55:34.533166+03:00",
-      "auto_why": "best of 5 version(s): editor 5.8/10, every other check passed"
+      "auto_why": "best of 5 version(s): editor 5.8/10, every other check passed",
+      "published_at": "2026-12-08T20:37:00.635828+03:00",
+      "ig_id": "18380474731246459",
+      "fb_id": "1902204334133541",
+      "story_id": "18137358262762587",
+      "fb_story_id": "1216736607344775",
+      "yt_id": "KjkpNzlOwxw",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
