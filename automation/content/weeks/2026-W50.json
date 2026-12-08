@@ -3600,7 +3600,7 @@
           "published": "2026-12-08"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 4.8/10. Remove the generic textbook phrasing and hashtags; use specific details on which stalled projects or rallies are being referred to."
@@ -3647,7 +3647,8 @@
       },
       "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2779
+      "tg_msg": 2779,
+      "closed_why": "2026-w50-hot-1208e-r5 went out for this slot"
     },
     {
       "id": "2026-w50-hot-1208e-r2",
@@ -3710,7 +3711,7 @@
           "link": "https://peopledaily.digital/news/china-begins-ksh19-5b-project-in-kilifi-5000-jobs-expected"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 4.7/10. Match your post to today's actual trending stories like the Ruto-Gachagua fallout or the IEBC jobs deadline instead of a generic development brief."
@@ -3749,7 +3750,8 @@
       ],
       "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2780
+      "tg_msg": 2780,
+      "closed_why": "2026-w50-hot-1208e-r5 went out for this slot"
     },
     {
       "id": "2026-w50-hot-1208e-r3",
@@ -3806,7 +3808,7 @@
           "published": "2026-12-08"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 4.7/10. Fix the human score by removing generic hashtag spam and writing with concrete local details instead of textbook framing."
@@ -3848,18 +3850,37 @@
       ],
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2781
+      "tg_msg": 2781,
+      "closed_why": "2026-w50-hot-1208e-r5 went out for this slot"
     },
     {
       "id": "2026-w50-hot-1208e-r4",
       "template": "sauti",
       "lane": "everyone",
+      "kicker": "Job Seekers",
+      "line": "IEBC opened applications for *107* permanent jobs ahead of the 2027 polls.",
+      "fact": "Applications close on 21 December 2026 through the official IEBC portal.",
+      "source": "People Daily, 2026-12-08",
+      "message": "IEBC is recruiting 107 permanent staff ahead of the 2027 General Election.",
+      "action": "Apply on iebc.or.ke before 21 December 2026",
+      "photo_query": "IEBC voter registration Kenya",
+      "who": "IEBC",
+      "where": "National",
+      "when": "21 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Job seekers get direct access to permanent public service roles.",
+      "caption": "IEBC has opened applications for 107 permanent jobs ahead of the 2027 General Election. Positions are open across multiple departments before the 21 December 2026 deadline. Apply directly on iebc.or.ke and check all requirements. Will you apply for these jobs?\n\n#IEBC #KenyaJobs #KenyaOnRecord",
+      "beats": [
+        "IEBC opened applications for *107* permanent jobs before the 2027 polls.",
+        "The roles include election officers and technical staff across counties.",
+        "Applications close on 21 December 2026 through the official portal.",
+        "Will you apply for these positions before the deadline?"
+      ],
       "bg": "usiku",
       "publish_at": "2026-12-08T19:30:00+03:00",
       "hot": true,
       "beat": "politics",
-      "version": 3,
-      "status": "planned",
       "avoid": [
         "Half of Kenyans in kala-azar risk areas lack timely access to essential medical care.",
         "Moi University struggles with heavy debt and unpaid staff wages.",
@@ -3869,14 +3890,183 @@
         "China started a Sh19.5bn project in Kilifi promising 5,000 jobs.",
         "Kilifi gets a Sh19.5bn Chinese infrastructure project promising 5,000 jobs."
       ],
-      "fix": "failed a guard rule"
+      "version": 3,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "IEBC announces 107 permanent jobs ahead of 2027 General Election, gives December 21 deadline",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNEllNHJUYlJjVE81c25HWjhURjZmS2RfMlNWUnYybDZHemsxZDM3ZDdFd3AtVlhJOEJyZEtmaXVNN2dGOVdlVDZUMzFSZXNmeDhsb1BWS0N3a2RHREhsbnRWSy1PMEUwYWFKakdVZUdjcl92RlNYcWRrYmZ4MjBzUU5YQkVXeU1KZGFoYjRzc3Vpci1laU82b0U1cnFEeHFsWjhlT2xlNWFHXzlPTXp2S25QSE5XbFRXNmNrOHJWbVUyUQ?oc=5",
+          "published": "2026-12-08"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "The continued absence of a substantive Secretary affects the Commission’s ability to discharge these critical functions and has implications for its preparedness for the forthcoming General Election",
+          "speaker": "Mr Owiye",
+          "context": "“The continued absence of a substantive Secretary affects the Commission’s ability to discharge these critical functions and has implications for its preparedness for the forthcoming General Election,” Mr Owiye says.",
+          "outlet": "Daily Nation",
+          "link": "https://nation.africa/kenya/news/blocking-the-hiring-of-ceo-could-affect-2027-election-plans-iebc-warns-11219434"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "same story as 2026-w50-hot-1208-r3, already written for today: pick a different story"
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 9,
+        "clarity": 10,
+        "fresh": 8,
+        "voice": 9,
+        "craft": 9,
+        "picture": 7,
+        "hold": 9,
+        "demand": 9,
+        "action": 8,
+        "fair": 10,
+        "impact": 8,
+        "human": 9,
+        "avg": 8.7,
+        "note": "Fix the action beat so it does not end with a web address."
+      },
+      "drafted_at": "2026-12-08T18:45:40.354851+03:00",
+      "replaced_by": "2026-w50-hot-1208e-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1208e-r4-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke · Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127835-iebc-directs-political-parties-submit-names-authorised-persons-signatures-october-15",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1208e-r4-photo-2.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "IEBC Announces Requirement for Political Parties Ahead of 2027 Polls, Sets Deadline"
+        },
+        {
+          "credit": "Photo: KBC",
+          "title": "Kenyans, not IEBC, decide elections, Mvurya tells opposition"
+        }
+      ],
+      "tv_clip": {
+        "channel": "Citizen TV",
+        "title": "IEBC election technology tender suspended after Laxton challenges Miru Systems award",
+        "url": "https://www.youtube.com/watch?v=Sdmeqz6sX-o"
+      },
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2785,
+      "closed_why": "2026-w50-hot-1208e-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w50-hot-1208e-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Business owners",
+      "line": "Treasury CS John Mbadi orders KRA to clear pending *VAT refunds* for local firms.",
+      "fact": "Delayed tax refunds hold back business cash flow across Kenya.",
+      "source": "Capital FM Africa, 2026-12-08",
+      "message": "Treasury directs KRA to clear delayed VAT refunds to ease business cash flow.",
+      "action": "KRA must publish a clear timeline for clearing all pending VAT refunds.",
+      "photo_query": "National Treasury Nairobi",
+      "who": "Treasury CS John Mbadi and KRA",
+      "where": "National",
+      "when": "8 Dec 2026",
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Fast VAT refunds restore working capital for local businesses.",
+      "beats": [
+        "Treasury CS John Mbadi ordered KRA to speed up *VAT refunds*.",
+        "Delayed tax refunds choke cash flow for local businesses.",
+        "KRA must publish the full timeline for clearing these claims.",
+        "Has your business faced delays receiving VAT refunds from KRA?"
+      ],
+      "caption": "Treasury CS John Mbadi has directed KRA to accelerate VAT refunds and resolve tax disputes to support local businesses. Cash flow keeps enterprises running. KRA must publish clear timelines for clearing all verified claims.\n\nHas your business faced delays receiving VAT refunds from KRA?\n\n#KRA #VATRefunds #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-08T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Half of Kenyans in kala-azar risk areas lack timely access to essential medical care.",
+        "Moi University struggles with heavy debt and unpaid staff wages.",
+        "EACC warns that corruption in buying goods and services for defence could endanger KDF soldiers.",
+        "The Sisibo Marathon wants 10,000 runners for Eldoret.",
+        "Political feuds draw focus away from public service delivery across the country.",
+        "China started a Sh19.5bn project in Kilifi promising 5,000 jobs.",
+        "Kilifi gets a Sh19.5bn Chinese infrastructure project promising 5,000 jobs.",
+        "IEBC is recruiting 107 permanent staff ahead of the 2027 General Election."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Capital FM Africa",
+          "title": "Mbadi Calls for Faster VAT Refunds and Tax Dispute Resolution",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQajRKcWJZd1FmbV9yUnJ3NVNJUElxVVpvNjFqS0FfbmNLU3RVaDhJajE4cHVkVUwzaGNPYnUxTmpkdW5kWTdzaE1lazBfTW5nT0tvUkVmaVVNbjlORGEtek9jWmliSXo4SkRrYmdEaU0wS0NKUDVoNjFXb3pESkhMZk44MWNXeG5MTmlzYThTb0I?oc=5",
+          "published": "2026-12-08"
+        }
+      ],
+      "quotes": [],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.8/10. Fix human score by replacing textbook phrasing and generic hashtag block with genuine conversational Kenyan context."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 6,
+        "craft": 6,
+        "picture": 7,
+        "hold": 6,
+        "demand": 1,
+        "action": 6,
+        "fair": 7,
+        "impact": 7,
+        "human": 4,
+        "avg": 5.8,
+        "note": "Fix human score by replacing textbook phrasing and generic hashtag block with genuine conversational Kenyan context."
+      },
+      "drafted_at": "2026-12-08T18:48:48.773573+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1208e-r5-photo.jpg",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "file",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127886-kra-staff-earn-3-bonuses-exceeding-revenue-targets-under-new-law",
+      "shot_info": [
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "KRA Staff to Get Additional Bonuses Under New Law"
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2786,
+      "auto": true,
+      "decided_at": "2026-12-08T18:55:34.533166+03:00",
+      "auto_why": "best of 5 version(s): editor 5.8/10, every other check passed"
     }
   ],
   "scripts": {
-    "radio": "Sasa, you're tuned in to Kenya on Record. I'm your host, and today we are looking at the big news coming out of the Coast. \n\nKilifi County has just landed a massive Sh19.5 billion Chinese infrastructure project. That is heavy cash, and the promise on the table is 5,000 direct jobs for our people. Now, we love to see development. We want our youth employed, our local businesses supplying materials, and the economy growing. But as grown-ups, we know we must look beyond the press releases and the ribbon-cutting ceremonies.\n\nWhen billions are pumped into local projects, accountability is not optional—it is mandatory. Who are the primary contractors? What is the local content policy? Are these 5,000 jobs going to locals for skilled and unskilled labor alike, or are we importing workforce for jobs our people can do? We need transparent public participation, clear timelines, and strict oversight from our county leadership.\n\nDevelopment is only real development when it uplifts the community sustainably and leaves no room for shady backroom deals. Let us keep our eyes open and demand value for every shilling.\n\n*Kwa kifupi:* Kaunti ya Kilifi imepokea mradi wa miundombinu wa Sh bilioni 19.5 kutoka China unaotarajiwa kutoa ajira elfu tano. Wananchi, tunahitaji uwazi ili tuhakikishe hizi ajira na miradi zinanufaisha wenyeji kikamilifu bila udanganyifu.",
-    "voice_note": "Mambo vipi mwananchi? Hapa ni Kenya on Record. Habari kubwa wiki hii iko Kilifi, ambapo wamepata mradi mkubwa wa miundombinu wa bilioni kumi na tisa unusu kutoka China unaoahidi ajira elfu tano. Sasa, hii ni pesa nyingi sana na ni fursa nzuri kwa vijana wetu. Lakini kama wazalendo, lazima tuwe macho. Hizi siasa za kupeana mikataba gizani zisiwepo. Tunataka kujua: je, hizi ajira ni za wananchi wa kawaida au ni za karatasi tu? Je, kampuni za kienyeji zitapata zabuni? Kazi yetu ni kulinda rasilimali zetu na kuhakikisha hakuna anayemezea mate pesa za maendeleo. Fuatilia ukweli, usiibiwe!",
-    "sms": "Kilifi got a Sh19.5bn infrastructure deal promising 5,000 jobs. Great news, but let’s demand transparency on local employment and contracts. Usiibiwe!",
-    "reels": "[Visual: Aerial shot of Kilifi coast transitioning to a bustling construction site, text overlay: 'Sh19.5 Billion Project in Kilifi']\n\n[Audio - Confident, grown-up tone]: Sh19.5 billion. That’s the price tag of Kilifi’s new Chinese infrastructure project, promising 5,000 jobs.\n\n[Visual: Cut to local youth working, then thoughtful citizen looking at documents]\n\n[Audio]: Sounds like a game-changer, right? But big money brings big responsibility. Are those 5,000 jobs really going to our youth? Are local suppliers getting a fair cut?\n\n[Visual: Kenya on Record logo stamp, text: 'Demand Accountability']\n\n[Audio]: Development is good, but oversight is better. Don't just watch the ribbon-cutting—watch the terms. Usiibiwe."
+    "radio": "Welcome to Kenya on Record. This week, we are looking at business cash flow and government accountability.\n\nThe National Treasury has officially directed the Kenya Revenue Authority to clear all delayed Value Added Tax refunds to help businesses survive a tough economy. For a long time, local manufacturers, retailers, and small traders have voiced frustration over billions of shillings sitting in KRA’s vaults. When government holds on to legitimate refunds, it chokes private enterprise, forces businesses into expensive loans, and slows down job creation.\n\nWhile this directive from Treasury is a step in the right direction, a directive without a clear timeline is just talk. KRA must provide a transparent schedule showing when every eligible business will receive its money, without bureaucratic red tape or informal demands for 'facilitation.'\n\nKwa ufupi: Wizara ya Fedha imeiagiza KRA kulipa mara moja madai yote ya kurejesha kodi ya VAT yaliyocheleweshwa ili kuongeza mfuko wa fedha kwa wafanyabiashara. Kama una biashara, fuatilia madai yako kwa mtandao wa iTax na uhakikishe unapata haki yako. Hii ni Kenya on Record.",
+    "voice_note": "Habari zenu. Here is this week’s key story on Kenya on Record. The National Treasury has finally directed KRA to clear all pending VAT refunds to ease cash flow for businesses. For months, local traders and manufacturers have complained that their working capital is locked up with the taxman, even while they are expected to pay taxes on time. It shouldn't take special directives for KRA to release money that legally belongs to businesses. If you run an enterprise with an outstanding refund claim, now is the time to log onto iTax and push your application through. Share this voice note with any business owner who needs their cash back. Stay sharp.",
+    "sms": "Usiibiwe: Treasury ordered KRA to pay delayed VAT refunds. Check your iTax portal, track your refund claim, and demand your business capital back.",
+    "reels": "Delayed VAT refunds have been strangling Kenyan businesses for years. Now, the Treasury has directed KRA to clear all pending refunds to ease cash flow. Tax compliance shouldn't mean choking working capital or taking high-interest bank loans to survive. KRA must set a clear payment timeline now. Hold them accountable—track your VAT refund claim on iTax today."
   },
   "spend_usd": 0.0
 }
