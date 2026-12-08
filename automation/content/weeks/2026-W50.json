@@ -2692,7 +2692,7 @@
           "published": "2026-12-07"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [
           "weak: editor scored 4.8/10. Start with a punchier hook that shows why Kajiado residents should care right now, e.g., a specific problem the board will fix."
@@ -2736,7 +2736,14 @@
       "tg_msg": 2740,
       "auto": true,
       "decided_at": "2026-12-08T09:16:01.514036+03:00",
-      "auto_why": "best of 5 version(s): editor 4.8/10, every other check passed"
+      "auto_why": "best of 5 version(s): editor 4.8/10, every other check passed",
+      "published_at": "2026-12-08T09:48:02.847334+03:00",
+      "ig_id": "18148000948719716",
+      "fb_id": "1944305133610036",
+      "story_id": "18417444583093509",
+      "fb_story_id": "1688139289580606",
+      "yt_id": "aBCcmsq-V9s",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
