@@ -143,7 +143,7 @@
           "published": ""
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": []
@@ -182,7 +182,14 @@
       "tg_msg": 2624,
       "auto": true,
       "decided_at": "2026-12-06T17:37:40.730241+03:00",
-      "fresh_checked": "2026-12-07T14:04:51.841871+03:00"
+      "fresh_checked": "2026-12-07T14:04:51.841871+03:00",
+      "published_at": "2026-12-08T11:21:41.945509+03:00",
+      "ig_id": "18502208539104822",
+      "fb_id": "1168757252614108",
+      "story_id": "18076781729776648",
+      "fb_story_id": "2280742179175928",
+      "yt_id": "Ykx2uQLEpVQ",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w50-d3-promise",
@@ -779,7 +786,8 @@
       "broll_credit": "Footage: Matthias_Groeneveld / Pixabay",
       "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2626
+      "tg_msg": 2626,
+      "fresh_checked": "2026-12-08T11:20:43.558172+03:00"
     },
     {
       "id": "2026-w50-d6-sauti",
