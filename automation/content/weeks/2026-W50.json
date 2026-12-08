@@ -4067,6 +4067,93 @@
       "fb_story_id": "1216736607344775",
       "yt_id": "KjkpNzlOwxw",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w50-searching-1208",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Tuesday 8 December",
+      "rows": [
+        {
+          "query": "barcelona vs espanyol",
+          "label": "200+",
+          "title": "Barça-Espanyol: regreso liguero con derbi en el Johan",
+          "source": "Mundo Deportivo",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260115/barca-espanyol-regreso-liguero-derbi-johan.html"
+        },
+        {
+          "query": "cody gakpo",
+          "label": "200+",
+          "title": "Injury update | Cody Gakpo and Ryan Gravenberch latest ahead of Liverpool v Porto",
+          "source": "Liverpool FC",
+          "url": "https://www.liverpoolfc.com/news/injury-update-cody-gakpo-ryan-gravenberch-fc-porto"
+        },
+        {
+          "query": "uefa",
+          "label": "100+",
+          "title": "UEFA'dan Cihan Aydın'a Görev",
+          "source": "TFF",
+          "url": "https://www.tff.org/default.aspx?pageID=248&ftxtID=52123"
+        },
+        {
+          "query": "health care",
+          "label": "100+",
+          "title": "OSF HealthCare Forsyth Adds Behavioral Health",
+          "source": "OSF HealthCare",
+          "url": "https://newsroom.osfhealthcare.org/forsyth-osf-healthcare-forsyth-clinic-adds-behavioral-health-providers/"
+        },
+        {
+          "query": "maxence lacroix",
+          "label": "100+",
+          "title": "Chelsea handed surprise Lacroix injury boost amid Joao Pedro update",
+          "source": "London Evening Standard",
+          "url": "https://www.standard.co.uk/sport/football/chelsea-fc-injury-update-lacroix-joao-pedro-b1308153.html"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "Mundo Deportivo",
+          "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260115/barca-espanyol-regreso-liguero-derbi-johan.html",
+          "title": "Barça-Espanyol: regreso liguero con derbi en el Johan"
+        },
+        {
+          "outlet": "Liverpool FC",
+          "link": "https://www.liverpoolfc.com/news/injury-update-cody-gakpo-ryan-gravenberch-fc-porto",
+          "title": "Injury update | Cody Gakpo and Ryan Gravenberch latest ahead of Liverpool v Porto"
+        },
+        {
+          "outlet": "TFF",
+          "link": "https://www.tff.org/default.aspx?pageID=248&ftxtID=52123",
+          "title": "UEFA'dan Cihan Aydın'a Görev"
+        },
+        {
+          "outlet": "OSF HealthCare",
+          "link": "https://newsroom.osfhealthcare.org/forsyth-osf-healthcare-forsyth-clinic-adds-behavioral-health-providers/",
+          "title": "OSF HealthCare Forsyth Adds Behavioral Health"
+        },
+        {
+          "outlet": "London Evening Standard",
+          "link": "https://www.standard.co.uk/sport/football/chelsea-fc-injury-update-lacroix-joao-pedro-b1308153.html",
+          "title": "Chelsea handed surprise Lacroix injury boost amid Joao Pedro update"
+        }
+      ],
+      "publish_at": "2026-12-08T21:01:21.383346+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-08T20:41:21+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 2795,
+      "auto": true,
+      "decided_at": "2026-12-08T20:41:24.634581+03:00"
     }
   ],
   "scripts": {
