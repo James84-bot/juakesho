@@ -3315,13 +3315,146 @@
       "tg_msg": 2761,
       "photo_checked": "2026-12-08T12:48:40.169801+03:00",
       "photo_fit": "2026-12-08T12:48:40.169816+03:00"
+    },
+    {
+      "id": "2026-w50-hot-1208b1303",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Patients",
+      "line": "High Court voids the *Kenya-US health agreement* for violating the constitution.",
+      "fact": "The High Court ruled the deal invalid for bypassing public participation and data protection laws.",
+      "source": "CNBC Africa, Citizen Digital, NTV Kenya",
+      "message": "The High Court voided the Kenya-US health deal over public participation and constitutional breaches.",
+      "action": "Read high court rulings on public health agreements on Kenya Law.",
+      "who": "High Court of Kenya",
+      "where": "Nairobi",
+      "when": "8 Dec 2026",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Public health agreements must follow the constitution and involve public input.",
+      "photo_query": "High Court of Kenya",
+      "beats": [
+        "High Court ruled the *Kenya-US health pact* unconstitutional.",
+        "Nyaundi: “Constitutional compliance is not optional.”",
+        "Judges found the deal bypassed public input and data laws.",
+        "Should major health deals face public participation first?"
+      ],
+      "caption": "The High Court has voided the Kenya-US health agreement for failing to follow public participation and constitutional rules. The ruling means major public agreements must follow the law before signing. What do you think about this ruling?\n\n#HealthSector #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-08T13:23:00+03:00",
+      "hot": true,
+      "avoid": [
+        "Half of Kenyans in kala-azar risk areas lack timely access to essential medical care.",
+        "Moi University struggles with heavy debt and unpaid staff wages.",
+        "EACC warns that corruption in buying goods and services for defence could endanger KDF soldiers.",
+        "The Sisibo Marathon wants 10,000 runners for Eldoret."
+      ],
+      "breaking": {
+        "title": "Kenyan court voids US health funding pact, saying it contravened the constitution",
+        "outlets": [
+          "CNBC Africa",
+          "Citizen Digital",
+          "NTV Kenya"
+        ]
+      },
+      "quotes": [
+        {
+          "text": "The agreement bears a defect that goes to its foundation. Constitutional compliance is not optional. … The resulting agreement cannot withstand constitutional scrutiny",
+          "speaker": "Nyaundi",
+          "context": "“The agreement bears a defect that goes to its foundation. Constitutional compliance is not optional. … The resulting agreement cannot withstand constitutional scrutiny,” Nyaundi said.",
+          "outlet": "CNBC Africa",
+          "link": "https://www.cnbcafrica.com/2026/kenyan-court-says-us-health-funding-deal-inconsistent-with-the-constitution/"
+        },
+        {
+          "text": "The agreement bears a defect that goes to its foundation. Constitutional compliance is not optional. … The resulting agreement cannot withstand constitutional scrutiny",
+          "speaker": "Nyaundi",
+          "context": "“The agreement bears a defect that goes to its foundation. Constitutional compliance is not optional. … The resulting agreement cannot withstand constitutional scrutiny,” Nyaundi said.",
+          "outlet": "NTV Kenya",
+          "link": "https://ntvkenya.co.ke/news/kenyan-court-voids-us-health-funding-pact-saying-it-contravened-the-constitution/"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Citizen Digital",
+          "title": "Court nullifies US-Kenya health deal for non-compliance with constitution, data laws",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaXp3Y3FkVDRCNVBIeFgyY0xCREF5MUh3ZE1OckRhUmpnM3J1RFR0dUhtenFROVVIbW1vNmJUTklzNnBCWEJSMjFVSnpTSXV6dXAteTdHV0p1bzFMeDlqb3AtSU5LbmVfdGdJNXJVN2dabW9uWGRfZTIzVmhGbzB3ZXFOemVtdkh5eDAxQ0tzT05kMm1EOG5GVWZ6T01kcGVxSUcwbzFJc1ltRGJLd3lqMXhmVW1oNVlJRkJyV0lVM2s?oc=5",
+          "published": "2026-12-08"
+        },
+        {
+          "outlet": "CNBC Africa",
+          "title": "Kenyan court says US health funding deal inconsistent with the constitution",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYW41Skdsb0RyOWtJZ2dYT0ZTRHRzaWYxN1pwQ0J3TERiNVp4Ul9pQUhWVGl6WkNrajJkVVA0SUk5amxtNVJQTFk4SENORVFIVGdySXJnVXpLemdjQldwSnNySzdWZzN1bW1vTlFzblo2WTdGRWpHNGttd1JzM19jaVl3Ym9MVV9URGFMRVl2T1ZrS1NrU1BkZDk2Y2oxenRWWW9XdUhoZTNrWUJj?oc=5",
+          "published": "2026-12-08"
+        },
+        {
+          "outlet": "NTV Kenya",
+          "title": "Kenyan court voids US health funding pact, saying it contravened the constitution",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFFwSnhtV0dna0V1b1Zwb2tMaDRwX3QwS2xPUTRHZjE1ZlA3RWdiRmpfaVpJU1IyaFNFYVBpdXY0ZmZYWW0zSzZMWWotVlE2YkppZUhnUTE4Z1VaM3RxLWZaS2VvQ3FMUmlWc2RLSDBsN2UzRW5NVlpPeHZSZDFRTmlrRktxcmN1ZGl2ODN3aWZuTGVCRGNOYTFmcXo1TW9xSjMwOXBMV2hYb1JMaWc?oc=5",
+          "published": "2026-12-08"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.1/10. Action beat names a website instead of a lawful demand on a named office, and human score is low due to textbook phrasing.",
+          "same story as 2026-w50-hot-1208b1049, already written for today: pick a different story"
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 6,
+        "fresh": 6,
+        "voice": 5,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 5,
+        "action": 3,
+        "fair": 6,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.1,
+        "note": "Action beat names a website instead of a lawful demand on a named office, and human score is low due to textbook phrasing."
+      },
+      "drafted_at": "2026-12-08T13:21:26.354327+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1208b1303-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/130088-high-court-declares-kenya-us-health-data-agreement-unconstitutional",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1208b1303-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1208b1303-photo-3.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Court Deals Blow to Govt Over Kenya-U.S. Health Data Agreement"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "CJ Koome Establishes New High Court Division"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Supreme Court Makes Major Ruling on High-Rise Buildings in Nairobi"
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2768
     }
   ],
   "scripts": {
-    "radio": "Good evening listeners, welcome to Kenya on Record. Today we are looking at a major ruling from the High Court that reinforces the power of citizen voice.\n\nThis week, the High Court nullified a Sh208 billion health agreement between the government of Kenya and the United States. The judges stepped in after finding that the entire process violated constitutional rules—specifically, the failure to conduct proper public participation.\n\nThink about that figure for a moment: 208 billion shillings. That is a massive deal directly affecting public healthcare across our country. Yet, state officials attempted to push it through without giving Kenyans a genuine opportunity to interrogate the terms, ask questions, or give feedback.\n\nThe court's decision sends a firm message to all public offices: public participation is not a mere formality or a box-checking exercise to be rushed through after decisions are already made. It is a mandatory constitutional duty. When leaders bypass the people to sign multi-billion shilling contracts, those deals remain illegal.\n\nThis ruling belongs to every citizen who demands transparency. It reminds us that when we insist on constitutional processes, the law stands on our side.\n\nKwa ufupi: Mahakama Kuu imefutilia mbali mkataba wa afya wa Shilingi bilioni 208 kati ya Kenya na Marekani kwa sababu serikali haikuwashirikisha wananchi. Ushirikishwaji wa umma ni haki yako ya kikatiba, sio hisani ya viongozi.\n\nStay informed, stay vigilant, and let us keep holding our public officers accountable.",
-    "voice_note": "Habari zenu. Here’s something every Kenyan needs to pay attention to. The High Court has officially thrown out that 208-billion-shilling health agreement between Kenya and the US. The reason? The government completely failed to conduct public participation.\n\nToo often, major bilateral deals are negotiated and signed behind closed doors, and citizens only get informed through press releases. But the High Court has reminded state officials that public participation under Article 10 isn't optional. If an agreement touches on your public healthcare and billions in public funds, your voice must be heard before any ink touches paper.\n\nShare this voice note in your groups. Let’s keep demanding real transparency in how this country is managed.",
-    "sms": "USIIBIWE: Public participation is a constitutional requirement, not a favour. If government signs major deals without your input, courts can throw them out.",
-    "reels": "A Sh208 billion health deal between Kenya and the US has just been nullified by the High Court. Why? The government skipped public participation. The law is clear: before signing massive agreements touching on public healthcare and taxpayer money, citizens must have a say. Public participation isn't a formality—it’s your constitutional right. Keep them accountable."
+    "radio": "Habari zenu na karibuni kwa Kenya on Record community update. I am your host, bringing you the week's key accountability report.\n\nThis week, the High Court delivered a landmark judgment by nullifying a two point five billion dollar health agreement between Kenya and the United States. The court declared the multi-billion shilling deal null and void due to a lack of meaningful public participation and fundamental constitutional breaches.\n\nUnder Article 10 and Article 118 of our Constitution, public participation is not a mere procedural formality or an afterthought—it is a binding constitutional requirement. The High Court affirmed that state officers cannot negotiate away public assets, national healthcare systems, or citizen rights behind closed doors without consulting the people of Kenya.\n\nThis ruling serves as a vital reminder to public authorities: national policy must align with legal frameworks, transparency, and civic consultation. When public officials bypass the Constitution to fast-track major foreign agreements, the judiciary remains an essential check on executive overreach.\n\nKwa ufupi: Mahakama Kuu imetupilia mbali mkataba wa afya wa dola bilioni mbili nukta tano kati ya Kenya na Marekani. Mahakama imesema serikali ilivunja Katiba kwa kutowashirikisha wananchi. Maamuzi yanayohusu afya ya Umma lazima yazingatie sheria na uwazi. Afya yako ni haki yako.\n\nThank you for listening. Stay informed, stay vigilant, and stand up for governance that works for all Kenyans.",
+    "voice_note": "Hujambo, here is your quick update from Kenya on Record. The High Court has officially voided that 2.5 billion dollar Kenya-US health deal. The reason? The government completely bypassed public participation and breached core constitutional principles. The judges made it clear that public participation under Article 10 is mandatory—state officials cannot sign off on massive public health policy in secret without involving Kenyans. This is a significant win for governance and civic oversight. It proves that when citizens demand legal fidelity, the courts can hold the line against executive shortcuts. Share this with your network and let us keep asking the hard questions whenever public assets and deals are on the line.",
+    "sms": "Usiibiwe: High Court voided the $2.5B health deal over zero public participation. Major public deals require your input by law. Demand transparency!",
+    "reels": "Two point five billion dollars. That is the scale of the Kenya-US health deal the High Court just struck down. The reason? Zero public participation and direct constitutional breaches. Under Article 10, citizen input is mandatory, not optional. State officials cannot negotiate public health policy in secret. This ruling proves civic vigilance and legal oversight work. Stay informed with Kenya on Record."
   },
   "spend_usd": 0.0
 }

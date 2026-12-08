@@ -1,6 +1,28 @@
 {
-  "fetched": "2026-12-08T09:42:31.045901+00:00",
+  "fetched": "2026-12-08T10:03:19.697539+00:00",
   "safe": [
+    {
+      "geo": "KE",
+      "title": "new jkia terminal construction progress",
+      "traffic": "1000+",
+      "news": [
+        {
+          "title": "Govt reveals where construction of Ksh154 billion new JKIA terminal is taking place",
+          "url": "https://peopledaily.digital/news/govt-reveals-where-construction-of-ksh154-billion-new-jkia-terminal-is-taking-place",
+          "source": "People Daily"
+        },
+        {
+          "title": "JKIA New Terminal: US$1.19bn Project Advances in Nairobi",
+          "url": "https://constructionreviewonline.com/jkia-new-terminal-us1-19bn-project-advances-in-nairobi/",
+          "source": "Construction Review"
+        },
+        {
+          "title": "JFK’s new Terminal 6 unveiled: ‘We can have nice things’",
+          "url": "https://www.cnn.com/2026/12/01/travel/jfk-new-terminal-6-opening",
+          "source": "CNN"
+        }
+      ]
+    },
     {
       "geo": "KE",
       "title": "benni mccarthy",
@@ -47,45 +69,23 @@
     },
     {
       "geo": "KE",
-      "title": "new jkia terminal construction progress",
-      "traffic": "500+",
-      "news": [
-        {
-          "title": "Govt reveals where construction of Ksh154 billion new JKIA terminal is taking place",
-          "url": "https://peopledaily.digital/news/govt-reveals-where-construction-of-ksh154-billion-new-jkia-terminal-is-taking-place",
-          "source": "People Daily"
-        },
-        {
-          "title": "JKIA New Terminal: US$1.19bn Project Advances in Nairobi",
-          "url": "https://constructionreviewonline.com/jkia-new-terminal-us1-19bn-project-advances-in-nairobi/",
-          "source": "Construction Review"
-        },
-        {
-          "title": "JFK’s new Terminal 6 unveiled: ‘We can have nice things’",
-          "url": "https://www.cnn.com/2026/12/01/travel/jfk-new-terminal-6-opening",
-          "source": "CNN"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
       "title": "iebc",
       "traffic": "500+",
       "news": [
         {
-          "title": "Government turns IEBC accountability questions into ethnic debate",
-          "url": "https://www.standardmedia.co.ke/politics/article/2001563721/government-turns-iebc-accountability-questions-into-ethnic-debate",
+          "title": "Gachagua to IEBC: Reconsider election tech tender or else...",
+          "url": "https://nation.africa/kenya/news/politics/gachagua-to-iebc-reconsider-election-tech-tender-or-else--11241590",
+          "source": "Daily Nation"
+        },
+        {
+          "title": "Gachagua insists opposition will take to the streets in January, calls Murkomen clueless",
+          "url": "https://citizen.digital/article/gachagua-insists-opposition-will-take-to-the-streets-in-january-calls-murkomen-clueless-n395160",
+          "source": "Citizen Digital"
+        },
+        {
+          "title": "What you need to know about Miru Systems and its disputed election technology record",
+          "url": "https://www.standardmedia.co.ke/national/article/2001563674/inside-miru-systems-troubled-record-in-africa-and-asia",
           "source": "The Standard"
-        },
-        {
-          "title": "Opposition fighting IEBC Kenya’s most dangerous election ritual",
-          "url": "https://www.the-star.co.ke/siasa/2026-12-06-opposition-fighting-iebc-kenyas-most-dangerous-election-ritual",
-          "source": "The Star, Kenya"
-        },
-        {
-          "title": "Ngirici raises alarm over IEBC independence as 2027 elections approach",
-          "url": "https://peopledaily.digital/inside-politics/ngirici-raises-alarm-over-iebc-independence-as-2027-elections-approach",
-          "source": "People Daily"
         }
       ],
       "civic": true
@@ -179,31 +179,13 @@
           "source": "AOL.co.uk"
         }
       ]
-    },
-    {
-      "geo": "KE",
-      "title": "premier league football",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "The unexpected and surprising details in the 958-page Man City document",
-          "url": "https://www.bbc.com/sport/football/articles/ckvg241m46y5o",
-          "source": "BBC"
-        },
-        {
-          "title": "Club Statement",
-          "url": "https://www.mancity.com/news/club/manchester-city-statement-63932161",
-          "source": "Manchester City FC"
-        },
-        {
-          "title": "Full verdict on Man City financial rule breaches: All you need to know",
-          "url": "https://www.aljazeera.com/sports/2026/12/7/full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know",
-          "source": "Al Jazeera"
-        }
-      ]
     }
   ],
   "dropped": [
+    {
+      "title": "premier league football",
+      "why": "unsafe: 'attack'"
+    },
     {
       "title": "frehiwot gesese",
       "why": "unsafe: 'dies'"
