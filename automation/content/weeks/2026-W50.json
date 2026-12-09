@@ -2830,7 +2830,7 @@
           "published": "2026-12-08"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 4.6/10. Fix the action beat to ask a direct question and remove the machine tell hashtag."
@@ -2883,7 +2883,8 @@
       },
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2748
+      "tg_msg": 2748,
+      "closed_why": "36 h past its slot: the story is old"
     },
     {
       "id": "2026-w50-hot-1208",
