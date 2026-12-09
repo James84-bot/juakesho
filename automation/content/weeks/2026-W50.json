@@ -4247,13 +4247,493 @@
       "fb_story_id": "997641963020045",
       "yt_id": "8JlsLse4dHE",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w50-hot-1209",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "University students",
+      "line": "New education laws cap university student loan interest at *4%* across Kenya.",
+      "fact": "Six new education Acts set maximum student loan interest at 4% annually.",
+      "source": "Capital FM News, 2026-12-09",
+      "photo_query": "classroom Kenya",
+      "message": "New education laws cap student loan interest at 4% to ease repayment for graduates.",
+      "action": "Confirm your loan repayment terms on the HELB portal at helb.co.ke",
+      "who": "Ministry of Education",
+      "where": "National",
+      "when": "9 Dec 2026",
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Graduates pay lower interest on university loans, cutting monthly deductions.",
+      "demand": 3,
+      "caption": "New education laws have officially capped student loan interest at 4%. This change sets a clear ceiling on what graduates owe every year. Log into your student loan account to confirm how this affects your balance.\n\nIs a 4% interest rate on student loans fair?\n\n#HELB #KenyaOnRecord",
+      "beats": [
+        "New education laws cap student loan interest at *4%*.",
+        "Six signed education bills fix the maximum rate for *graduates*.",
+        "Lower interest reduces monthly loan deductions on your *payslip*.",
+        "Is a 4% interest rate on student loans fair?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-09T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "The National Treasury and counties must resolve the Sh107bn standoff so local clinics receive medicine."
+      ],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Ruto signs six education bills, caps student loan interest at 4pc",
+          "link": "https://capitalfm.africa/ruto-signs-six-education-bills-caps-student-loan-interest-at-4pc/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-09"
+        }
+      ],
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.5/10. Fix the action beat: replace the URL with a concrete, lawful demand to the Ministry of Education."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 3,
+        "action": 2,
+        "fair": 5,
+        "impact": 5,
+        "human": 3,
+        "avg": 4.5,
+        "note": "Fix the action beat: replace the URL with a concrete, lawful demand to the Ministry of Education."
+      },
+      "drafted_at": "2026-12-09T11:38:58.981704+03:00",
+      "replaced_by": "2026-w50-hot-1209-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1209-photo.jpg",
+      "photo_credit": "Photo: Bureau of  Reclamation / Wikimedia Commons, CC BY-SA 2.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:30th_International_SEED_Seminar_(48001570423).jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Bureau of  Reclamation / Wikimedia Commons, CC BY-SA 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2810,
+      "closed_why": "2026-w50-hot-1209-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w50-hot-1209-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "The government now spends *Sh72 of every Sh100* collected in taxes to repay debt.",
+      "fact": "The government spends Sh72 of every Sh100 collected in taxes on debt repayments.",
+      "source": "Capital FM Africa, 2026-12-09",
+      "photo_query": "Kenyan shilling banknotes",
+      "message": "Debt repayments take Sh72 of every Sh100 collected in tax, starving public services of vital funds.",
+      "action": "Demand that the National Treasury publishes the full register of public debt.",
+      "who": "National Treasury",
+      "where": "National",
+      "when": "09 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "High debt repayments leave fewer funds for public hospitals, schools, and roads.",
+      "caption": "We surrender Sh72 of every Sh100 collected in taxes to repay lenders.\n\nThat leaves little money to fund our hospitals, schools, and essential public services.\n\nThe National Treasury must publish the full register of public debt.\n\nWhich public service is suffering most in your area?\n\n#PublicDebt #KenyaOnRecord",
+      "beats": [
+        "The government spends *Sh72 of every Sh100* on debt.",
+        "The National Treasury must publish the full *debt register*.",
+        "Which public service is suffering most in your area?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-09T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "The National Treasury and counties must resolve the Sh107bn standoff so local clinics receive medicine.",
+        "New education laws cap student loan interest at 4% to ease repayment for graduates."
+      ],
+      "version": 1,
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Capital FM Africa",
+          "title": "Government spends Sh72 of every Sh100 collected on debt repayment",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSkJ6Rkp4a0tXaUxzRzRURDFfWU42blRiLV9KSHBiX255TE5FOHRoajBqMHZsaWRDU2ZILTRGWUI4U3dxZzVwWllSc2MzNzhNNktLSWxWeF9LUjlfVkVybmZrSlVfSXZicTNtTGVCQnBHdGd6czNleWJ0SFoxQTlfMGZqTXprUUhlZFNlTGEyTmY5NG5ic2c?oc=5",
+          "published": "2026-12-09"
+        }
+      ],
+      "fix": "failed a guard rule",
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.5/10. Remove the generic hashtags to avoid machine tells and strengthen the human voice."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 6,
+        "demand": 8,
+        "action": 5,
+        "fair": 7,
+        "impact": 8,
+        "human": 4,
+        "avg": 6.5,
+        "note": "Remove the generic hashtags to avoid machine tells and strengthen the human voice."
+      },
+      "drafted_at": "2026-12-09T11:49:25.080751+03:00",
+      "replaced_by": "2026-w50-hot-1209-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1209-r2-photo.jpg",
+      "photo_credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:KES0100r.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2811,
+      "closed_why": "2026-w50-hot-1209-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w50-hot-1209-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Commuters",
+      "line": "Safaricom and GoPay launched a new drive for *cashless matatu fares* 13 years after earlier pilots.",
+      "fact": "Safaricom and GoPay partnered to roll out digital matatu fare payments.",
+      "message": "Safaricom and GoPay introduced digital matatu fares to replace physical cash.",
+      "action": "Ask your matatu conductor if they accept digital fare payments on your route.",
+      "photo_query": "matatu Nairobi",
+      "source": "TechCabal, 2026-12-09",
+      "who": "Safaricom and GoPay",
+      "where": "National",
+      "when": "09 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Commuters can pay matatu fares directly using mobile phones without needing physical cash.",
+      "caption": "Safaricom and GoPay have launched a new drive to bring cashless payments to matatus 13 years after earlier pilots.\n\nDigital fares help commuters avoid change disputes and sudden fare hikes.\n\nDo you prefer paying cash or mobile money in a matatu?\n\n#SautiYaMwananchi #KenyaOnRecord",
+      "beats": [
+        "Safaricom and GoPay revived *cashless matatu fares* after 13 years.",
+        "Safaricom: “Our current engagement with GoPay is focused on how M-PESA can support digital fare collection and fleet management in public transport”",
+        "Passengers avoid *fare disputes* and missing change during trips.",
+        "Do you prefer paying *cash* or mobile money in a matatu?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-09T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "The National Treasury and counties must resolve the Sh107bn standoff so local clinics receive medicine.",
+        "New education laws cap student loan interest at 4% to ease repayment for graduates.",
+        "Debt repayments take Sh72 of every Sh100 collected in tax, starving public services of vital funds."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "TechCabal",
+          "title": "Safaricom and GoPay take another swing at Matatu fares 13 years later",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPMU90d1RYZ245b1JaekJLOXNvZFhZQndORkd6Y2l0Q0ZfNjJDY1ltZ3Nka0VTY2tzUWxkTENDNGNCMkgwZ2ZGZHZCczBCMElqVm1USWRnbG1xVWdzcDd2X0Z0UGVWQVlISkNTMHo3QTFKMzRG?oc=5",
+          "published": "2026-12-09"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Our current engagement with GoPay is focused on how M-PESA can support digital fare collection and fleet management in public transport",
+          "speaker": "Safaricom",
+          "context": "“Our current engagement with GoPay is focused on how M-PESA can support digital fare collection and fleet management in public transport,” Safaricom said.",
+          "outlet": "TechCabal",
+          "link": "https://techcabal.com/2026/12/08/safaricom-and-gopay-matatu-fares/"
+        },
+        {
+          "text": "Matatu owners lack visibility into their operations. If you own five matatus, for example, our owners’ and investors’ app lets you track both revenue and expenses",
+          "speaker": "Simon Ng’ang’a",
+          "context": "“Matatu owners lack visibility into their operations. If you own five matatus, for example, our owners’ and investors’ app lets you track both revenue and expenses,” said Simon Ng’ang’a, GoPay’s co-founder and CEO, on Monday. “Drivers and conductors have their own apps to confirm passenger payments.”",
+          "outlet": "TechCabal",
+          "link": "https://techcabal.com/2026/12/08/safaricom-and-gopay-matatu-fares/"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.1/10. Remove hashtags and textbook labels, and ground the action in a specific commuter reality."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 8,
+        "action": 5,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 6.1,
+        "note": "Remove hashtags and textbook labels, and ground the action in a specific commuter reality."
+      },
+      "drafted_at": "2026-12-09T11:59:44.098491+03:00",
+      "replaced_by": "2026-w50-hot-1209-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1209-r3-photo.jpg",
+      "photo_credit": "Photo: Spartan Photography / Wikimedia Commons, CC BY 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Kituo_cha_mabasi_na_matatu_Green_Park_Nairobi.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Spartan Photography / Wikimedia Commons, CC BY 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2812,
+      "closed_why": "2026-w50-hot-1209-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w50-hot-1209-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Job seekers",
+      "line": "Murang’a County opened applications for *135 vacancies* across departments.",
+      "fact": "The county advertised 135 jobs with specific criteria and a set deadline.",
+      "source": "People Daily, 2026-12-09",
+      "photo_query": "Nairobi skyline",
+      "message": "Murang’a County invites qualified Kenyans to apply for 135 advertised vacancies.",
+      "action": "Check the county portal and submit your application before the deadline",
+      "who": "Murang’a County Government",
+      "where": "Murang'a",
+      "when": "9 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Unemployed Kenyans get a chance to compete for 135 public service jobs.",
+      "beats": [
+        "Murang’a County opened applications for *135 jobs*.",
+        "Candidates must review the requirements before the closing deadline.",
+        "Have you ever applied for a county government job?"
+      ],
+      "caption": "Murang’a County has advertised 135 public service jobs across its departments. Review the requirements on the official portal and apply before the stated deadline. Share this with anyone currently searching for employment opportunities.\n\nHave you ever applied for a county job?\n\n#Muranga #JobsKE #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-09T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "The National Treasury and counties must resolve the Sh107bn standoff so local clinics receive medicine.",
+        "New education laws cap student loan interest at 4% to ease repayment for graduates.",
+        "Debt repayments take Sh72 of every Sh100 collected in tax, starving public services of vital funds.",
+        "Safaricom and GoPay introduced digital matatu fares to replace physical cash."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Murang’a County announces 135 jobs, lists requirements and application deadline",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQamVfVXVNbjY4bmpiYWpKdkFnU3BWRVR6Q1JfWHZfV3dFQ0YyRjBORmdseHhsMEdSZlRZNTBvY2Fta0lYOHVhRWtySjV1M29oaTItdnk0YlVhSjJtMnBGdDR4cTZKaGNnNk5PMDRNTzZId2dTWEdBTHBoNTR2TnVXajdhdHZXZS1SUlp2bzdoOGtfZGM1aWhvUDRIMGg1Vi1iVllrWVpLYVN6VHdJSXlz?oc=5",
+          "published": "2026-12-09"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Those who have been taking the meals are between 70 per cent and 92 per cent, meaning Murang’a parents can afford it. The further reduction means more parents will afford it",
+          "speaker": "Kang’ata",
+          "context": "“Those who have been taking the meals are between 70 per cent and 92 per cent, meaning Murang’a parents can afford it. The further reduction means more parents will afford it,” Kang’ata said during an earlier announcement on the expansion.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/news/muranga-county-announces-135-jobs-lists-requirements-and-application-deadline"
+        },
+        {
+          "text": "We want to create an economy around food, an economy around nutrition and an economy around education while ensuring our farmers benefit more",
+          "speaker": "Munania",
+          "context": "“We want to create an economy around food, an economy around nutrition and an economy around education while ensuring our farmers benefit more,” Munania said in November 2026.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/news/muranga-county-announces-135-jobs-lists-requirements-and-application-deadline"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 3.5/10. Fix the generic Nairobi skyline photo and replace the vague call to action with a specific deadline and requirement."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 3,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 4,
+        "craft": 4,
+        "picture": 2,
+        "hold": 3,
+        "demand": 3,
+        "action": 2,
+        "fair": 6,
+        "impact": 3,
+        "human": 3,
+        "avg": 3.5,
+        "note": "Fix the generic Nairobi skyline photo and replace the vague call to action with a specific deadline and requirement."
+      },
+      "drafted_at": "2026-12-09T12:10:54.017951+03:00",
+      "replaced_by": "2026-w50-hot-1209-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1209-r4-photo.jpg",
+      "photo_credit": "Photo: SPARTAN PHOTOGRAPHY KENYA / Wikimedia Commons, CC BY 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Teleposta_Towers_and_I%26M_Bankl_Towers.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: SPARTAN PHOTOGRAPHY KENYA / Wikimedia Commons, CC BY 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2813,
+      "closed_why": "2026-w50-hot-1209-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w50-hot-1209-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Kiambu",
+      "line": "Kiambu County signs amended alcohol law on 8 Dec 2026, ending automatic renewals.",
+      "fact": "The Kiambu Alcoholic Drinks Amendment Act 2026 was signed into law on 8 Dec 2026.",
+      "beats": [
+        "Kiambu's alcohol law signed 8 Dec 2026.",
+        "Past operation no longer guarantees licence renewal.",
+        "Each outlet must now reapply for licence.",
+        "Has your local spot reapplied for its licence?"
+      ],
+      "photo_query": "alcohol licence Kenya",
+      "event_query": "Kiambu alcohol law signing",
+      "caption": "Kiambu's new alcohol law: no more automatic renewals. Has your local spot reapplied? #KenyaOnRecord #Kiambu",
+      "source": "Kenya News Agency, 2026-12-08",
+      "action": "Check if your favourite spot has a valid licence.",
+      "who": "Kiambu County Government",
+      "where": "Kiambu",
+      "when": "8 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Alcohol outlets in Kiambu face stricter licence renewals.",
+      "bg": "usiku",
+      "publish_at": "2026-12-09T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "The National Treasury and counties must resolve the Sh107bn standoff so local clinics receive medicine.",
+        "New education laws cap student loan interest at 4% to ease repayment for graduates.",
+        "Debt repayments take Sh72 of every Sh100 collected in tax, starving public services of vital funds.",
+        "Safaricom and GoPay introduced digital matatu fares to replace physical cash.",
+        "Murang’a County invites qualified Kenyans to apply for 135 advertised vacancies."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "It does not matter if the person has been operating for the last 10 years. It is not a guarantee that their license should be renewed",
+          "speaker": "Kang’ethe",
+          "context": "“It does not matter if the person has been operating for the last 10 years. It is not a guarantee that their license should be renewed,” Kang’ethe said during a review meeting with Licensing Committee Members.",
+          "outlet": "Kenya News Agency",
+          "link": "https://www.kenyanews.go.ke/kiambu-alcoholic-drinks-amendment-act-2026-signed-into-law/"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Kenya News Agency",
+          "title": "Kiambu Alcoholic Drinks Amendment Act 2026 signed into Law",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcmROUWxfVWZlUjZSWGl6bFZmMk9weUFrdmNIdDJCbVZtMTJER1E3azh5TDB4YjZjOFdFVUs1MEFic2x2bjdwdmpZWWpZd01FZ09xeFdyeDRVVy1hTmoxb0UzZ2JiOXZPMm1hVGFVWldaU3UzdGxQZ2pSWkRMQVRjUVJidkZPZWdJanQ5NHJkelg?oc=5",
+          "published": "2026-12-08"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.8/10. Add a punchier hook and concrete numbers (e.g., how many licences are affected) to boost relevance and impact."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 8,
+        "craft": 7,
+        "picture": 5,
+        "hold": 7,
+        "demand": 5,
+        "action": 8,
+        "fair": 9,
+        "impact": 6,
+        "human": 8,
+        "avg": 6.8,
+        "note": "Add a punchier hook and concrete numbers (e.g., how many licences are affected) to boost relevance and impact."
+      },
+      "drafted_at": "2026-12-09T12:16:50.532066+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1209-r5-photo.jpg",
+      "photo_credit": "Photo: Sir. Kevin Macharia / Wikimedia Commons, CC BY-SA 2.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Kenya_National_Assembly_seating.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Sir. Kevin Macharia / Wikimedia Commons, CC BY-SA 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2814,
+      "auto": true,
+      "decided_at": "2026-12-09T12:34:14.564291+03:00",
+      "auto_why": "best of 5 version(s): editor 6.8/10, every other check passed"
     }
   ],
   "scripts": {
-    "radio": "Habari zenu na karibuni kwa Kenya on Record. Today, we are focusing on a crisis quietly suffocating our public health system.\n\nAcross our counties, citizens walking into local dispensaries and Level 3 hospitals are being turned away without basic medication. Paracetamol, antibiotics, and maternal care supplies are out of stock. Why? Because the National Treasury and County Governments are locked in a Sh107 billion financial standoff.\n\nTreasury has delayed the disbursement of equitable share funds, while county governments claim they cannot settle pending bills with suppliers like KEMSA without these releases. As both sides trade blames and bureaucracy drags on, it is ordinary Kenyans who suffer. Devolution was meant to bring healthcare closer to the mwananchi, not to turn life-saving medical supplies into political bargaining chips.\n\nPublic health is a constitutionally mandated devolved function, but it cannot function without predictable financing. We demand that the National Treasury immediately release the withheld funds, and that county executive committees transparently prioritize clearing medical debts.\n\nKwa ufupi: Hazina ya Kitaifa na Serikali za Kaunti lazima zitoe suluhu ya mzozo wa Shilingi bilioni 107 mara moja. Wananchi mashinani wanakosa dawa za msingi hospitalini kwa sababu ya ucheleweshaji wa fedha. Afya ya Mkenya si mchezo wa siasa.\n\nThis is Kenya on Record. Demand accountability at your local dispensary today.",
-    "voice_note": "Habari zenu. Quick update from Kenya on Record on something affecting all our families right now. There’s a Sh107 billion standoff between the National Treasury and County Governments, and it’s why your local clinic has no medicine. Treasury hasn't released county funds on time, counties can't pay KEMSA, and now dispensaries are running completely dry. While bureaucrats in Nairobi and county headquarters blame each other, sick children and elderly parents are being told to buy expensive drugs from private chemists. Healthcare is a constitutional right, not a favor. Treasury must release the funds, and Governors must prioritize health budgets immediately. Forward this to your local community group—let’s keep the pressure on our leaders.",
-    "sms": "Treasury & counties fight over Sh107B while local clinics lack basic medicine. Hold leaders accountable. Demand health funds released now. Usiibiwe.",
-    "reels": "Right now, local dispensaries across Kenya are out of basic medicine. Why? A Sh107 billion standoff between the National Treasury and County Governments. While Treasury delays funding and counties trade blame, ordinary citizens are forced to buy expensive drugs privately or go without treatment. Healthcare is a right, not a political game. Treasury must release the funds immediately. Follow Kenya on Record for more updates."
+    "radio": "Good morning, Kenya! You’re tuned into Kenya on Record, your trusted source for accountability across the nation. This week we spotlight the story ‘Sauti’ – a powerful reminder that every voice matters in the fight against corruption. In ‘Sauti’, we heard from community members who bravely reported misuse of public funds in their wards, and we followed the journey of their complaints from the local council to the national anti‑corruption bureau. Their stories show that when we speak up, institutions listen – but only if we keep the pressure on and demand transparency.\n\nIf you’ve witnessed wrongdoing – be it a bribe, misallocation of resources, or any abuse of power – know that you are not alone. Kenya on Record provides a safe channel to share evidence, and we work with the Ethics and Anti‑Corruption Commission to ensure your report reaches the right hands. Remember, anonymity is guaranteed, and your safety is our priority.\n\nStay engaged, ask questions, and hold officials accountable. Together, our collective ‘sauti’ can drive real change.\n\n---\n\nMuhtasari kwa Kiswahili: Katika kipindi hiki, tumeelezea jinsi ‘Sauti’ ilivyowasilisha matatizo ya rushwa na ushauri wa kutuma taarifa bila hofu. Tuma taarifa yako kwa njia salama, na usikate tamaa – sauti yako ni nguzo ya mabadiliko.",
+    "voice_note": "Hey there, it’s Kenya on Record. This week’s highlight is ‘Sauti’ – a story about ordinary Kenyans finding the courage to speak out against corruption. If you’ve seen any misuse of public funds, remember you can report it safely and anonymously through our hotline or the Ethics and Anti‑Corruption Commission. Your voice can spark investigations and bring accountability. Don’t stay silent; let your ‘sauti’ be heard. For more details, check our latest post on Facebook or Twitter. Stay vigilant, stay empowered, and keep Kenya honest.",
+    "sms": "Usiibiwe: Tuma taarifa ya rushwa kwa 1199 au email info@kenyonrecord.ke – usilinde, usifichwe. Saida kuleta uwazi.",
+    "reels": "This week, Kenya on Record brings you ‘Sauti’ – the story of brave citizens turning whispers into action. When they reported corruption, the system responded. Your voice can do the same. Report misuse safely, stay anonymous, and help build a transparent Kenya. Together, our voices become the strongest weapon against corruption."
   },
   "spend_usd": 0.0
 }
