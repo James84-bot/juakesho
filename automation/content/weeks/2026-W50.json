@@ -4800,7 +4800,7 @@
           "link": "https://www.skysports.com/football/news/13621471/barcelona-2-1-man-city-barca-underline-champions-league-credentials-with-statement-win"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 4.3/10. Use an actual trending Kenyan news story from the list instead of a European football match not in the news."
@@ -4842,7 +4842,8 @@
       ],
       "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2822
+      "tg_msg": 2822,
+      "closed_why": "2026-w50-hot-1209a-r3 went out for this slot"
     },
     {
       "id": "2026-w50-hot-1209a-r2",
@@ -4890,7 +4891,7 @@
           "published": "2026-12-08"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 6.2/10. Replace generic textbook phrasing with a specific athlete's name or medal count from Brazil."
@@ -4932,7 +4933,8 @@
       ],
       "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2823
+      "tg_msg": 2823,
+      "closed_why": "2026-w50-hot-1209a-r3 went out for this slot"
     },
     {
       "id": "2026-w50-hot-1209a-r3",
@@ -5361,7 +5363,7 @@
         }
       ],
       "quotes": [],
-      "status": "approved",
+      "status": "publish_failed",
       "guard": {
         "errors": [
           "weak: editor scored 6.1/10. Give the story a sharper hook and show why the welcome matters – e.g., crowd size, security deployment, or how it affects ordinary voters."
@@ -5407,7 +5409,9 @@
       "tg_msg": 2843,
       "auto": true,
       "decided_at": "2026-12-09T18:51:00.645519+03:00",
-      "auto_why": "best of 5 version(s): editor 6.1/10, every other check passed"
+      "auto_why": "best of 5 version(s): editor 6.1/10, every other check passed",
+      "attempts": 1,
+      "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W50/2026-w50-hot-1209e-r4.mp4. Has GitHub Pages finished deploying?"
     },
     {
       "id": "2026-w50-hot-1209e-r5",
