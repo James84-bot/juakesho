@@ -4159,13 +4159,92 @@
       "ig_id": "18153171790600729",
       "fb_id": null,
       "fb_story_id": "1713389243686190"
+    },
+    {
+      "id": "2026-w50-hot-1209m",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "County residents",
+      "line": "The National Treasury and counties are fighting over a *Sh107 billion* revenue gap.",
+      "fact": "Governors demand Sh107 billion from the Treasury to fund local hospitals and essential services.",
+      "source": "The Eastleigh Voice, 2026-12-08",
+      "message": "The National Treasury and counties must resolve the Sh107bn standoff so local clinics receive medicine.",
+      "action": "Demand that your Governor and Senator publish the monthly county cash receipts.",
+      "photo_query": "hospital ward Kenya",
+      "who": "National Treasury and Council of Governors",
+      "where": "National",
+      "when": "8 Dec 2026",
+      "side": "both",
+      "tone": "criticism",
+      "impact": "Delayed county disbursements leave public clinics without basic drugs.",
+      "caption": "County dispensaries cannot treat patients when cash runs dry. The National Treasury and governors are deadlocked over a Sh107 billion funding gap. When disbursements delay, local clinics run out of medicine and workers go unpaid.\n\nThe National Treasury must disburse all delayed county funds immediately.\n\nDid you find medicine at your local clinic this month?\n\n#Devolution #HealthKE #KenyaOnRecord",
+      "beats": [
+        "Counties face a *Sh107 billion* shortfall from the National Treasury.",
+        "Delayed disbursements leave *county hospitals* without basic drugs.",
+        "The Treasury must *release county cash* without further delay.",
+        "Did you find *medicine* at your local clinic this month?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-09T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Counties and Treasury clash over Sh107 billion revenue gap as governors demand more funds",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWjJYQ3R3bEJMWEpoc2w0ei1yUWhsY21ZOVY5R1VDZlRTMFFtNGNHeUtIWWwwMFB5dVBEbGFuWkdHaV83YjhZSV9acm10cWVuODEtLVNpOEkyYlZxdVpfQmFDeG5mTUhQa1Rnd2QzVlg1TUx2bWZ3YmVqcTItN05faU02Vmw0ZGhvdFk1dGFOd0lSeXdGaFhrc3hSMEwxclJVUlhmbEREcVNybmR6TVY3U0xHRnIzc3BzZWkxMkhfSUx6Z0NsRFhodkFaSllGaTQ?oc=5",
+          "published": "2026-12-08"
+        }
+      ],
+      "quotes": [],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 9,
+        "send": 8,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 8,
+        "hold": 9,
+        "demand": 8,
+        "action": 8,
+        "fair": 8,
+        "impact": 9,
+        "human": 9,
+        "avg": 8.4,
+        "note": "Ensure the demand names a specific office like the Council of Governors rather than a general prompt."
+      },
+      "drafted_at": "2026-12-09T08:30:38.436207+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1209m-photo.jpg",
+      "photo_credit": "Photo: Money254",
+      "photo_kind": "posted",
+      "photo_outlet": "Money254",
+      "photo_source": "https://www.money254.co.ke/post/taxpayers-to-cover-ksh5-billion-nairobi-expressway-losses---treasury-reveals-news",
+      "shot_info": [
+        {
+          "credit": "Photo: Money254",
+          "title": "Taxpayers to Cover Ksh5 Billion Nairobi Expressway Losses - Treasury Reveals"
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2802,
+      "auto": true,
+      "decided_at": "2026-12-09T08:36:19.529951+03:00"
     }
   ],
   "scripts": {
-    "radio": "Welcome to Kenya on Record. This week, we are looking at business cash flow and government accountability.\n\nThe National Treasury has officially directed the Kenya Revenue Authority to clear all delayed Value Added Tax refunds to help businesses survive a tough economy. For a long time, local manufacturers, retailers, and small traders have voiced frustration over billions of shillings sitting in KRA’s vaults. When government holds on to legitimate refunds, it chokes private enterprise, forces businesses into expensive loans, and slows down job creation.\n\nWhile this directive from Treasury is a step in the right direction, a directive without a clear timeline is just talk. KRA must provide a transparent schedule showing when every eligible business will receive its money, without bureaucratic red tape or informal demands for 'facilitation.'\n\nKwa ufupi: Wizara ya Fedha imeiagiza KRA kulipa mara moja madai yote ya kurejesha kodi ya VAT yaliyocheleweshwa ili kuongeza mfuko wa fedha kwa wafanyabiashara. Kama una biashara, fuatilia madai yako kwa mtandao wa iTax na uhakikishe unapata haki yako. Hii ni Kenya on Record.",
-    "voice_note": "Habari zenu. Here is this week’s key story on Kenya on Record. The National Treasury has finally directed KRA to clear all pending VAT refunds to ease cash flow for businesses. For months, local traders and manufacturers have complained that their working capital is locked up with the taxman, even while they are expected to pay taxes on time. It shouldn't take special directives for KRA to release money that legally belongs to businesses. If you run an enterprise with an outstanding refund claim, now is the time to log onto iTax and push your application through. Share this voice note with any business owner who needs their cash back. Stay sharp.",
-    "sms": "Usiibiwe: Treasury ordered KRA to pay delayed VAT refunds. Check your iTax portal, track your refund claim, and demand your business capital back.",
-    "reels": "Delayed VAT refunds have been strangling Kenyan businesses for years. Now, the Treasury has directed KRA to clear all pending refunds to ease cash flow. Tax compliance shouldn't mean choking working capital or taking high-interest bank loans to survive. KRA must set a clear payment timeline now. Hold them accountable—track your VAT refund claim on iTax today."
+    "radio": "Habari zenu na karibuni kwa Kenya on Record. Today, we are focusing on a crisis quietly suffocating our public health system.\n\nAcross our counties, citizens walking into local dispensaries and Level 3 hospitals are being turned away without basic medication. Paracetamol, antibiotics, and maternal care supplies are out of stock. Why? Because the National Treasury and County Governments are locked in a Sh107 billion financial standoff.\n\nTreasury has delayed the disbursement of equitable share funds, while county governments claim they cannot settle pending bills with suppliers like KEMSA without these releases. As both sides trade blames and bureaucracy drags on, it is ordinary Kenyans who suffer. Devolution was meant to bring healthcare closer to the mwananchi, not to turn life-saving medical supplies into political bargaining chips.\n\nPublic health is a constitutionally mandated devolved function, but it cannot function without predictable financing. We demand that the National Treasury immediately release the withheld funds, and that county executive committees transparently prioritize clearing medical debts.\n\nKwa ufupi: Hazina ya Kitaifa na Serikali za Kaunti lazima zitoe suluhu ya mzozo wa Shilingi bilioni 107 mara moja. Wananchi mashinani wanakosa dawa za msingi hospitalini kwa sababu ya ucheleweshaji wa fedha. Afya ya Mkenya si mchezo wa siasa.\n\nThis is Kenya on Record. Demand accountability at your local dispensary today.",
+    "voice_note": "Habari zenu. Quick update from Kenya on Record on something affecting all our families right now. There’s a Sh107 billion standoff between the National Treasury and County Governments, and it’s why your local clinic has no medicine. Treasury hasn't released county funds on time, counties can't pay KEMSA, and now dispensaries are running completely dry. While bureaucrats in Nairobi and county headquarters blame each other, sick children and elderly parents are being told to buy expensive drugs from private chemists. Healthcare is a constitutional right, not a favor. Treasury must release the funds, and Governors must prioritize health budgets immediately. Forward this to your local community group—let’s keep the pressure on our leaders.",
+    "sms": "Treasury & counties fight over Sh107B while local clinics lack basic medicine. Hold leaders accountable. Demand health funds released now. Usiibiwe.",
+    "reels": "Right now, local dispensaries across Kenya are out of basic medicine. Why? A Sh107 billion standoff between the National Treasury and County Governments. While Treasury delays funding and counties trade blame, ordinary citizens are forced to buy expensive drugs privately or go without treatment. Healthcare is a right, not a political game. Treasury must release the funds immediately. Follow Kenya on Record for more updates."
   },
   "spend_usd": 0.0
 }
