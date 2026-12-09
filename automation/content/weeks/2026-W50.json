@@ -687,108 +687,106 @@
       "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
-      "id": "2026-w50-d3-sauti",
+      "id": "2026-w50-d3-sauti-r2",
       "template": "sauti",
       "lane": "everyone",
       "series": "The World Is Building",
-      "kicker": "Space",
-      "line": "*Hilary Kipkosgey* announces space calls",
-      "fact": "Russia expands orbital fleets as Kenya prepares its maiden live call to orbiting astronauts.",
-      "message": "Global nations expand space networks as Kenyan space communications take historic steps.",
-      "action": "Read the Kenya Space Agency strategic framework published on their official portal.",
+      "kicker": "The World Is Building",
+      "line": "New Zealand is building a *300MW* data centre campus as Kenya opens a 6.4MW facility.",
+      "fact": "Datagrid signed a power deal for a 300MW site while Nairobi hosts a 6.4MW facility.",
+      "source": "Data Center Dynamics, 2026-12-09; Data Center Dynamics, 2026-09-08",
+      "photo_query": "data centre server room",
+      "message": "Global tech demand drives 300MW data centres while Kenya expands with a 6.4MW facility.",
+      "action": "Tell us: what should Kenya do to attract bigger tech infrastructure?",
       "beats": [
-        "*Hilary Kipkosgey* announces space calls in Kenya.",
-        "Orbital networks provide global broadband links.",
-        "Kenya planned a live call to astronauts.",
-        "Do you use satellite internet?"
+        "New Zealand is building a massive *300MW* data centre campus.",
+        "Digital Realty opened a *6.4MW* facility in Nairobi.",
+        "Data centres house computers that power modern apps and AI.",
+        "Should Kenya build larger AI data centres or rent space abroad?"
       ],
-      "photo_query": "satellite dish telecommunications",
-      "caption": "Russia expands satellite networks in orbit as space technology advances across the globe. Kenya Space Agency DG Hilary Kipkosgey recently marked progress by preparing a first live call to space astronauts.\n\nDo you rely on satellite internet in your area?\n\n#KenyaInSpace #KenyaOnRecord",
-      "source": "Reuters, 2026-12-03; Kenyans.co.ke, 2026-07-31",
-      "bg": "usiku",
-      "publish_at": "2026-12-09T16:45:00+03:00",
-      "angle": "future",
       "side": "none",
       "tone": "explainer",
-      "who": "Kenya Space Agency DG Hilary Kipkosgey",
+      "caption": "New Zealand is expanding tech infrastructure with a planned 300MW data centre campus, while Kenya launched a 6.4MW facility in Nairobi. Data centres house the computers that power modern apps, cloud storage, and AI services.\n\nShould Kenya build its own massive AI data centres or keep renting space abroad? Drop your thoughts below.\n\n#TheWorldIsBuilding #TechKenya #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-09T17:28:00+03:00",
+      "angle": "future",
+      "version": 1,
+      "fix": "failed a guard rule",
       "material": {
         "kind": "future",
-        "key": "news:https://news.google.com/rss/articles/CBMiygFBVV95cUxNYUkyNXU2X3VyZlhGeGMwdVU5cUcxenRMMlZIcFRrcklxczJlZ1Q2MUpVSjVKSXlUdU55VUpWaVZ3NTl4cVdUMGVkcWlsWlBOQXV3dTZOczJOcWRHX3ZFU2pMVF9VU092NExueEF6MFRuVHplVzdVWWJHYUJLblJHUUZseXEybDM4MS1MRWpZQXBLSERSWFZYNnZTWlo1R3BkcmlpS3A2MVJoclBvalZXTVJtb0hnTGxwdjZvTXpvUFVmRGktODJRRjBR?oc=5",
-        "title": "Russia expands its rival satellite network to Musk's Starlink with an eye on Ukraine",
-        "outlet": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYUkyNXU2X3VyZlhGeGMwdVU5cUcxenRMMlZIcFRrcklxczJlZ1Q2MUpVSjVKSXlUdU55VUpWaVZ3NTl4cVdUMGVkcWlsWlBOQXV3dTZOczJOcWRHX3ZFU2pMVF9VU092NExueEF6MFRuVHplVzdVWWJHYUJLblJHUUZseXEybDM4MS1MRWpZQXBLSERSWFZYNnZTWlo1R3BkcmlpS3A2MVJoclBvalZXTVJtb0hnTGxwdjZvTXpvUFVmRGktODJRRjBR?oc=5",
-        "published": "2026-12-03",
+        "key": "news:https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRVNkd0htd21EbktzdjY3ejlJNjM3cWZqTFhkQnpmMEVMcTN2aG1ycElvZzljV1VSb0l1WENGaDBPYWZyNDMtU3lrRTBSRF9PQXE2a0NMeVlpbTBqdm5ueVJ4ZXdsRHFvbWUyS1h1ZVdoNVBfbDZJS1N1TEtFWC1tVXdTaHllLXhvdWQyMjZ0Q0lGc0hBZGxhclY2aHVnMFg1UU9fV09BYzIycEM0NzhYMndMTjd5cjRYSVlES3FaYU5wRWMtS19GU2h2LUQwQVFycUdsV05vbmw1TnpQbG1lOUZrNU8wWXpnc0RrbGUwTndpNVk?oc=5",
+        "title": "Datagrid signs deal with Transpower to build substation for planned 300MW data center campus in Southland, New Zealand",
+        "outlet": "Data Center Dynamics",
+        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRVNkd0htd21EbktzdjY3ejlJNjM3cWZqTFhkQnpmMEVMcTN2aG1ycElvZzljV1VSb0l1WENGaDBPYWZyNDMtU3lrRTBSRF9PQXE2a0NMeVlpbTBqdm5ueVJ4ZXdsRHFvbWUyS1h1ZVdoNVBfbDZJS1N1TEtFWC1tVXdTaHllLXhvdWQyMjZ0Q0lGc0hBZGxhclY2aHVnMFg1UU9fV09BYzIycEM0NzhYMndMTjd5cjRYSVlES3FaYU5wRWMtS19GU2h2LUQwQVFycUdsV05vbmw1TnpQbG1lOUZrNU8wWXpnc0RrbGUwTndpNVk?oc=5",
+        "published": "2026-12-09",
         "kenya": {
-          "title": "Kenya to Make First-Ever Live Call to Space Astronauts",
-          "outlet": "Kenyans.co.ke",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb21jcUh5cktOdVhhbGFwWDhqUk42Wmt4Um4zZ2VPUEViS0xZdmZzSDBSWDhyR2k2aVZwS1FDV1E4dkNoUHE5dEVmVHlxSTAyaXVXcklrVVB1cWpSYW9fZ2M4OEdGWGk2X0FSVzd0N2pkZFNDc2lycV9vQUlpUWd5U0pyNzliSVFBZHY5ZDFIT1RFZFVNN3VFaTljYXNaRFo3aXVvaXhlVWlpWEs5VElxQzd1dDh1U1c0?oc=5",
-          "published": "2026-07-31"
+          "title": "Digital Realty launches 6.4MW data center in Nairobi, Kenya",
+          "outlet": "Data Center Dynamics",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWhKVjN0ZEdhNTZDVzd6NUNobmRzOHljel9nRU9qM0dBWm9McHpPMmF3TU4tQjNhZUhCc2xxUDlpakhZRFNCTzFST0hjM3o1MzE3NFBmbGp5Y0dZc1MyN0hKRHA4dFRKc0psXzM3VThXbnplbk1idUpocVk1QkFuaU9pUUY3R0ZqcjdBRlNDaldkNUZsUm1aMld5NTNCbjRKZ2dn?oc=5",
+          "published": "2026-09-08"
         },
-        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb21jcUh5cktOdVhhbGFwWDhqUk42Wmt4Um4zZ2VPUEViS0xZdmZzSDBSWDhyR2k2aVZwS1FDV1E4dkNoUHE5dEVmVHlxSTAyaXVXcklrVVB1cWpSYW9fZ2M4OEdGWGk2X0FSVzd0N2pkZFNDc2lycV9vQUlpUWd5U0pyNzliSVFBZHY5ZDFIT1RFZFVNN3VFaTljYXNaRFo3aXVvaXhlVWlpWEs5VElxQzd1dDh1U1c0?oc=5"
+        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWhKVjN0ZEdhNTZDVzd6NUNobmRzOHljel9nRU9qM0dBWm9McHpPMmF3TU4tQjNhZUhCc2xxUDlpakhZRFNCTzFST0hjM3o1MzE3NFBmbGp5Y0dZc1MyN0hKRHA4dFRKc0psXzM3VThXbnplbk1idUpocVk1QkFuaU9pUUY3R0ZqcjdBRlNDaldkNUZsUm1aMld5NTNCbjRKZ2dn?oc=5"
       },
-      "event_query": "Russia expands rival satellite network Musk",
-      "where": "Russia",
-      "when": "3 Dec 2026",
+      "event_query": "Datagrid signs deal Transpower build substation",
+      "who": "Digital Realty",
+      "where": "New Zealand",
+      "when": "9 Dec 2026",
       "impact": "",
       "source_links": [
         {
-          "outlet": "Reuters",
-          "title": "Russia expands its rival satellite network to Musk's Starlink with an eye on Ukraine",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYUkyNXU2X3VyZlhGeGMwdVU5cUcxenRMMlZIcFRrcklxczJlZ1Q2MUpVSjVKSXlUdU55VUpWaVZ3NTl4cVdUMGVkcWlsWlBOQXV3dTZOczJOcWRHX3ZFU2pMVF9VU092NExueEF6MFRuVHplVzdVWWJHYUJLblJHUUZseXEybDM4MS1MRWpZQXBLSERSWFZYNnZTWlo1R3BkcmlpS3A2MVJoclBvalZXTVJtb0hnTGxwdjZvTXpvUFVmRGktODJRRjBR?oc=5",
-          "published": "2026-12-03"
+          "outlet": "Data Center Dynamics",
+          "title": "Datagrid signs deal with Transpower to build substation for planned 300MW data center campus in Southland, New Zealand",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRVNkd0htd21EbktzdjY3ejlJNjM3cWZqTFhkQnpmMEVMcTN2aG1ycElvZzljV1VSb0l1WENGaDBPYWZyNDMtU3lrRTBSRF9PQXE2a0NMeVlpbTBqdm5ueVJ4ZXdsRHFvbWUyS1h1ZVdoNVBfbDZJS1N1TEtFWC1tVXdTaHllLXhvdWQyMjZ0Q0lGc0hBZGxhclY2aHVnMFg1UU9fV09BYzIycEM0NzhYMndMTjd5cjRYSVlES3FaYU5wRWMtS19GU2h2LUQwQVFycUdsV05vbmw1TnpQbG1lOUZrNU8wWXpnc0RrbGUwTndpNVk?oc=5",
+          "published": "2026-12-09"
         },
         {
-          "outlet": "Kenyans.co.ke",
-          "title": "Kenya to Make First-Ever Live Call to Space Astronauts",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb21jcUh5cktOdVhhbGFwWDhqUk42Wmt4Um4zZ2VPUEViS0xZdmZzSDBSWDhyR2k2aVZwS1FDV1E4dkNoUHE5dEVmVHlxSTAyaXVXcklrVVB1cWpSYW9fZ2M4OEdGWGk2X0FSVzd0N2pkZFNDc2lycV9vQUlpUWd5U0pyNzliSVFBZHY5ZDFIT1RFZFVNN3VFaTljYXNaRFo3aXVvaXhlVWlpWEs5VElxQzd1dDh1U1c0?oc=5",
-          "published": "2026-07-31"
+          "outlet": "Data Center Dynamics",
+          "title": "Digital Realty launches 6.4MW data center in Nairobi, Kenya",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWhKVjN0ZEdhNTZDVzd6NUNobmRzOHljel9nRU9qM0dBWm9McHpPMmF3TU4tQjNhZUhCc2xxUDlpakhZRFNCTzFST0hjM3o1MzE3NFBmbGp5Y0dZc1MyN0hKRHA4dFRKc0psXzM3VThXbnplbk1idUpocVk1QkFuaU9pUUY3R0ZqcjdBRlNDaldkNUZsUm1aMld5NTNCbjRKZ2dn?oc=5",
+          "published": "2026-09-08"
         }
       ],
       "status": "awaiting",
       "guard": {
         "errors": [
-          "weak: editor scored 3.6/10. This evergreen space filler does not touch what Kenyans are on this week and uses a generic web-link action."
+          "weak: editor scored 3.5/10. Switch to a story Kenyans are actually on this week from the news list, such as the KJSEA results or the GSU at JKIA."
         ],
         "warnings": [
-          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
-          "caption has no send/share/save call: sends and saves drive reach"
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
         ]
       },
       "critic": {
-        "hook": 4,
+        "hook": 3,
         "send": 3,
         "clarity": 5,
-        "fresh": 3,
-        "voice": 5,
+        "fresh": 4,
+        "voice": 3,
         "craft": 4,
         "picture": 4,
-        "hold": 4,
-        "demand": 2,
-        "action": 2,
-        "fair": 6,
-        "impact": 2,
+        "hold": 3,
+        "demand": 1,
+        "action": 3,
+        "fair": 7,
+        "impact": 3,
         "human": 3,
-        "avg": 3.6,
-        "note": "This evergreen space filler does not touch what Kenyans are on this week and uses a generic web-link action."
+        "avg": 3.5,
+        "note": "Switch to a story Kenyans are actually on this week from the news list, such as the KJSEA results or the GSU at JKIA."
       },
-      "drafted_at": "2026-12-06T17:29:59.997348+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d3-sauti-photo.jpg",
+      "drafted_at": "2026-12-09T16:46:14.984410+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d3-sauti-r2-photo.jpg",
       "photo_credit": "Flags: Wikimedia Commons (public domain)",
       "photo_kind": "mark",
       "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_Russia.svg",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Zealand.svg",
       "shot_info": [
         {
           "credit": "Flags: Wikimedia Commons (public domain)",
           "title": ""
         }
       ],
-      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/videos/2026-w50-d3-sauti-broll.mp4",
-      "broll_credit": "Footage: Matthias_Groeneveld / Pixabay",
-      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2626,
-      "fresh_checked": "2026-12-08T11:20:43.558172+03:00"
+      "tg_msg": 2832
     },
     {
       "id": "2026-w50-d6-sauti",
@@ -5041,10 +5039,10 @@
     }
   ],
   "scripts": {
-    "radio": "Good evening listeners, welcome to Kenya on Record. Today we are talking about fairness, rules, and what happens when the system makes a wrong call.\n\nOver the weekend, football fans across Kenya were locked in heated debates. The Premier League’s independent Key Match Incidents panel has now officially confirmed what many saw: Arsenal actually benefited from a missed penalty call during their match against Manchester City. \n\nIf you are an Arsenal fan, you might be happy with the points. But let’s look at the bigger picture. Accountability demands that mistakes are named, regardless of who benefits. It is easy to stay silent when a system error works in our favour, but a broken rule eventually hurts everyone. Whether it is refereeing on a football pitch or governance in our local communities, standards must remain consistent. We cannot demand justice only when we lose; true transparency means calling out bad decisions every single time.\n\nKwa kifupi: Jopo la waamuzi nchini Uingereza limethibitisha kuwa Arsenal ilinufaika na kosa la mwamuzi aliyekosa kutoa penalti dhidi ya Man City. Somo kuu kwetu ni kwamba uwajibikaji na sheria lazima zizingatiwe kila wakati. Mfumo unapofanya makosa, lazima tuseme ukweli hata kama kosa hilo linatufaidi leo. Usawa hauchagui upande.\n\nThank you for tuning in. Keep standing up for fairness wherever you are!",
-    "voice_note": "Habari zenu family! Quick update from Kenya on Record. The Premier League’s Key Match Incidents panel has officially confirmed that Arsenal got away with one against Manchester City—a clear penalty wasn’t given. Now, we know how noisy the sports WhatsApp groups get! But here is the real takeaway: we can't only demand accountability when our side is cheated. If the system fails, we have to call it out even when the mistake favours us. True standards don't bend for convenience, whether in football or in our daily civic affairs. Have a great week and keep demanding fair calls everywhere!",
-    "sms": "USIIBIWE: Rules must apply equally to everyone. When referees or leaders make bad calls, silence makes us complicit. Demand fairness always.",
-    "reels": "Arsenal fans, lower your voices a bit! The Premier League’s official panel just confirmed Arsenal benefited from a missed penalty call against Man City. Look, football is emotional, but accountability doesn't take sides. When a system makes a bad call, we must speak up—even if the mistake helped our team. Fairness isn't optional. Kenya on Record!"
+    "radio": "Hujambo listeners, welcome back to Kenya on Record. Today, let’s talk about data centres and our national power grid. Around the world, global tech demand is driving the construction of massive data centres pulling over 300 megawatts of electricity—enough power to light up major cities. Meanwhile, Kenya is expanding its footprint with a new 6.4 megawatt facility.\n\nNow, growing our digital infrastructure is good for tech innovation and local jobs. But here is the accountability question: as big tech moves into our backyard, how prepared is our energy grid? A 6.4 megawatt facility might sound modest compared to global giants, but it still places significant long-term demand on our domestic supply. Are our power utilities ensuring that everyday citizens don't bear the burden through inflated electricity tariffs or unstable supply? We need full transparency from the Ministry of Energy and Kenya Power regarding power allocation and pricing agreements for large commercial data hubs. Digital progress should never come at the expense of affordable power for the ordinary citizen.\n\nKwa ufupi: Wakati Kenya inapanua vituo vya takwimu kwa megawati 6.4, lazima tuhakikishe kuwa umeme wa mwananchi wa kawaida hauingiliwi au bei kupanda. Maendeleo ya kidijitali yasiumize mwananchi.",
+    "voice_note": "Hey family, quick update from Kenya on Record. Globally, big tech is putting up data centres that pull up to 300 megawatts of power. Right here at home, Kenya has just expanded with a 6.4 megawatt facility. Look, digital investment is great for our tech ecosystem, but we must stay sharp. Electricity is already a heavy burden for most households. As these high-consumption facilities plug into our national grid, we need to ask: who is paying for the added capacity? Are corporate deals driving up citizen tariffs? We need clear answers on energy allocation from the authorities. Let’s keep asking the right questions.",
+    "sms": "USIIBIWE: As Kenya expands 6.4MW data centers, demand clear power tariff details. Tech growth must not drive up citizen electricity bills!",
+    "reels": "Global tech demand is driving 300-megawatt data centres worldwide. Kenya just added a 6.4-megawatt facility to its grid. Sounds like progress, right? But as big tech plugs in, we must ask: who pays for the power? Will citizens absorb higher electricity costs for corporate growth? Follow the energy. Demand transparency. Kenya on Record."
   },
   "spend_usd": 0.0
 }
