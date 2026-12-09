@@ -746,7 +746,7 @@
         "kenya_key": "kenya:https://news.google.com/rss/articles/CBMilAFBVV95cUxQanpUT3FURDFCUTRWcFZBWDhveG1ZaU9QVGw4QUd4cFdLWl81MHg5QnhvZFoxWDktUGdMaEtMdUZQWFA0QmpxclFORnB2WFVOWlNadEM1Nkt4X1BmTWVyWmw4bkNfdzFKX2dTSVFmUUxaa3NOQS11OFZremplOGxycmFGOWNFZ3I1Q3o4eWxKTVl3YmNB?oc=5"
       },
       "event_query": "UK Delays 2 Billion Satellite Contract Award Next",
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 4.8/10. Lead with the 30 Kenyan space jobs to make the hook instantly relevant to local readers."
@@ -787,7 +787,8 @@
       ],
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2839
+      "tg_msg": 2839,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w50-d6-sauti",
