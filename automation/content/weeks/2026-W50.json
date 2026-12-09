@@ -4982,7 +4982,7 @@
           "link": "https://www.skysports.com/football/news/13621840/man-city-should-have-been-awarded-penalty-vs-arsenal-after-viktor-gyokeres-handball-rules-key-match-incidents-panel"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "source_links": [
         {
           "outlet": "Sky Sports",
@@ -5030,7 +5030,14 @@
       "reel": true,
       "tg_msg": 2824,
       "auto": true,
-      "decided_at": "2026-12-09T14:39:00.217279+03:00"
+      "decided_at": "2026-12-09T14:39:00.217279+03:00",
+      "published_at": "2026-12-09T15:35:11.491467+03:00",
+      "ig_id": "17903592021613154",
+      "fb_id": "1153629407523217",
+      "story_id": "18111718724347627",
+      "fb_story_id": "2652430538528792",
+      "yt_id": "AAuejZULb8U",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
