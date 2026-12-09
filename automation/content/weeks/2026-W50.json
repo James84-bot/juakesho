@@ -295,7 +295,8 @@
       ],
       "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2625
+      "tg_msg": 2625,
+      "fresh_checked": "2026-12-09T12:49:40.325050+03:00"
     },
     {
       "id": "2026-w50-d5-straight",
@@ -4682,7 +4683,7 @@
           "published": "2026-12-08"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [
           "weak: editor scored 6.8/10. Add a punchier hook and concrete numbers (e.g., how many licences are affected) to boost relevance and impact."
@@ -4726,7 +4727,14 @@
       "tg_msg": 2814,
       "auto": true,
       "decided_at": "2026-12-09T12:34:14.564291+03:00",
-      "auto_why": "best of 5 version(s): editor 6.8/10, every other check passed"
+      "auto_why": "best of 5 version(s): editor 6.8/10, every other check passed",
+      "published_at": "2026-12-09T12:52:35.237409+03:00",
+      "ig_id": "18137720236599328",
+      "fb_id": "1646687126452887",
+      "story_id": "17959506903276374",
+      "fb_story_id": "1478905066943608",
+      "yt_id": "b28vgctjrp0",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
