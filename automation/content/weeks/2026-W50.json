@@ -687,97 +687,98 @@
       "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
-      "id": "2026-w50-d3-sauti-r2",
+      "id": "2026-w50-d3-sauti-r3",
       "template": "sauti",
       "lane": "everyone",
       "series": "The World Is Building",
       "kicker": "The World Is Building",
-      "line": "New Zealand is building a *300MW* data centre campus as Kenya opens a 6.4MW facility.",
-      "fact": "Datagrid signed a power deal for a 300MW site while Nairobi hosts a 6.4MW facility.",
-      "source": "Data Center Dynamics, 2026-12-09; Data Center Dynamics, 2026-09-08",
-      "photo_query": "data centre server room",
-      "message": "Global tech demand drives 300MW data centres while Kenya expands with a 6.4MW facility.",
-      "action": "Tell us: what should Kenya do to attract bigger tech infrastructure?",
+      "line": "The UK delayed its *£2 billion* satellite contract award to next year.",
+      "fact": "The Kenya Space Agency announced 30 job vacancies on 18 August 2026.",
+      "message": "The UK delayed a £2 billion satellite contract, while Kenya advertised 30 space jobs.",
+      "action": "Check the Kenya Space Agency jobs notice and apply if you qualify.",
       "beats": [
-        "New Zealand is building a massive *300MW* data centre campus.",
-        "Digital Realty opened a *6.4MW* facility in Nairobi.",
-        "Data centres house computers that power modern apps and AI.",
-        "Should Kenya build larger AI data centres or rent space abroad?"
+        "The UK delayed a *£2 billion* satellite contract to next year.",
+        "A satellite sends signals from space for phones and weather.",
+        "The Kenya Space Agency announced *30 job vacancies* for Kenyans.",
+        "Should Kenya build its own satellites or rent space abroad?"
       ],
+      "photo_query": "satellite orbiting Earth",
+      "caption": "The United Kingdom delayed a £2 billion satellite contract award to next year.\nA satellite sends signals from space for phones and weather services.\nThe Kenya Space Agency announced 30 job vacancies for Kenyans on 18 August 2026.\nShould Kenya build its own satellites or rent space abroad?\n\n#KenyaOnRecord #WorldIsBuilding",
+      "source": "Bloomberg.com, 2026-12-09; People Daily, 2026-08-18",
+      "who": "UK Government and Kenya Space Agency",
+      "where": "UK",
+      "when": "9 Dec 2026",
       "side": "none",
       "tone": "explainer",
-      "caption": "New Zealand is expanding tech infrastructure with a planned 300MW data centre campus, while Kenya launched a 6.4MW facility in Nairobi. Data centres house the computers that power modern apps, cloud storage, and AI services.\n\nShould Kenya build its own massive AI data centres or keep renting space abroad? Drop your thoughts below.\n\n#TheWorldIsBuilding #TechKenya #KenyaOnRecord",
-      "bg": "usiku",
-      "publish_at": "2026-12-09T17:28:00+03:00",
-      "angle": "future",
-      "version": 1,
-      "fix": "failed a guard rule",
-      "material": {
-        "kind": "future",
-        "key": "news:https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRVNkd0htd21EbktzdjY3ejlJNjM3cWZqTFhkQnpmMEVMcTN2aG1ycElvZzljV1VSb0l1WENGaDBPYWZyNDMtU3lrRTBSRF9PQXE2a0NMeVlpbTBqdm5ueVJ4ZXdsRHFvbWUyS1h1ZVdoNVBfbDZJS1N1TEtFWC1tVXdTaHllLXhvdWQyMjZ0Q0lGc0hBZGxhclY2aHVnMFg1UU9fV09BYzIycEM0NzhYMndMTjd5cjRYSVlES3FaYU5wRWMtS19GU2h2LUQwQVFycUdsV05vbmw1TnpQbG1lOUZrNU8wWXpnc0RrbGUwTndpNVk?oc=5",
-        "title": "Datagrid signs deal with Transpower to build substation for planned 300MW data center campus in Southland, New Zealand",
-        "outlet": "Data Center Dynamics",
-        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRVNkd0htd21EbktzdjY3ejlJNjM3cWZqTFhkQnpmMEVMcTN2aG1ycElvZzljV1VSb0l1WENGaDBPYWZyNDMtU3lrRTBSRF9PQXE2a0NMeVlpbTBqdm5ueVJ4ZXdsRHFvbWUyS1h1ZVdoNVBfbDZJS1N1TEtFWC1tVXdTaHllLXhvdWQyMjZ0Q0lGc0hBZGxhclY2aHVnMFg1UU9fV09BYzIycEM0NzhYMndMTjd5cjRYSVlES3FaYU5wRWMtS19GU2h2LUQwQVFycUdsV05vbmw1TnpQbG1lOUZrNU8wWXpnc0RrbGUwTndpNVk?oc=5",
-        "published": "2026-12-09",
-        "kenya": {
-          "title": "Digital Realty launches 6.4MW data center in Nairobi, Kenya",
-          "outlet": "Data Center Dynamics",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWhKVjN0ZEdhNTZDVzd6NUNobmRzOHljel9nRU9qM0dBWm9McHpPMmF3TU4tQjNhZUhCc2xxUDlpakhZRFNCTzFST0hjM3o1MzE3NFBmbGp5Y0dZc1MyN0hKRHA4dFRKc0psXzM3VThXbnplbk1idUpocVk1QkFuaU9pUUY3R0ZqcjdBRlNDaldkNUZsUm1aMld5NTNCbjRKZ2dn?oc=5",
-          "published": "2026-09-08"
-        },
-        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWhKVjN0ZEdhNTZDVzd6NUNobmRzOHljel9nRU9qM0dBWm9McHpPMmF3TU4tQjNhZUhCc2xxUDlpakhZRFNCTzFST0hjM3o1MzE3NFBmbGp5Y0dZc1MyN0hKRHA4dFRKc0psXzM3VThXbnplbk1idUpocVk1QkFuaU9pUUY3R0ZqcjdBRlNDaldkNUZsUm1aMld5NTNCbjRKZ2dn?oc=5"
-      },
-      "event_query": "Datagrid signs deal Transpower build substation",
-      "who": "Digital Realty",
-      "where": "New Zealand",
-      "when": "9 Dec 2026",
       "impact": "",
+      "bg": "usiku",
+      "publish_at": "2026-12-09T19:26:00+03:00",
+      "angle": "future",
       "source_links": [
         {
-          "outlet": "Data Center Dynamics",
-          "title": "Datagrid signs deal with Transpower to build substation for planned 300MW data center campus in Southland, New Zealand",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRVNkd0htd21EbktzdjY3ejlJNjM3cWZqTFhkQnpmMEVMcTN2aG1ycElvZzljV1VSb0l1WENGaDBPYWZyNDMtU3lrRTBSRF9PQXE2a0NMeVlpbTBqdm5ueVJ4ZXdsRHFvbWUyS1h1ZVdoNVBfbDZJS1N1TEtFWC1tVXdTaHllLXhvdWQyMjZ0Q0lGc0hBZGxhclY2aHVnMFg1UU9fV09BYzIycEM0NzhYMndMTjd5cjRYSVlES3FaYU5wRWMtS19GU2h2LUQwQVFycUdsV05vbmw1TnpQbG1lOUZrNU8wWXpnc0RrbGUwTndpNVk?oc=5",
+          "outlet": "Bloomberg.com",
+          "title": "UK Delays £2 Billion Satellite Contract Award to Next Year",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWWVOODFnQmM1aGhkYndEbTFkaVc5Ql9WdVFGWW1YZWtZSnRjOGw3TkZ6VXJ0Z0FFc2l0bjc1dWRCT2tWUEtIOWIwdnlmYm9LOHNEU2FsN0FLSDFyT2xSc0xnVmZ1WTNhY2h0djF2V2c4bmxOdGFnYnhnYWtjYVozR0NvUVFLeFVhNFBzTXhlT1FfZ0s1cWdrWjJRd29ocF9XUXphbHRxeTJ3NDhfX1dNYg?oc=5",
           "published": "2026-12-09"
         },
         {
-          "outlet": "Data Center Dynamics",
-          "title": "Digital Realty launches 6.4MW data center in Nairobi, Kenya",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWhKVjN0ZEdhNTZDVzd6NUNobmRzOHljel9nRU9qM0dBWm9McHpPMmF3TU4tQjNhZUhCc2xxUDlpakhZRFNCTzFST0hjM3o1MzE3NFBmbGp5Y0dZc1MyN0hKRHA4dFRKc0psXzM3VThXbnplbk1idUpocVk1QkFuaU9pUUY3R0ZqcjdBRlNDaldkNUZsUm1aMld5NTNCbjRKZ2dn?oc=5",
-          "published": "2026-09-08"
+          "outlet": "People Daily",
+          "title": "Kenya Space Agency announces 30 job vacancies for Kenyans",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQanpUT3FURDFCUTRWcFZBWDhveG1ZaU9QVGw4QUd4cFdLWl81MHg5QnhvZFoxWDktUGdMaEtMdUZQWFA0QmpxclFORnB2WFVOWlNadEM1Nkt4X1BmTWVyWmw4bkNfdzFKX2dTSVFmUUxaa3NOQS11OFZremplOGxycmFGOWNFZ3I1Q3o4eWxKTVl3YmNB?oc=5",
+          "published": "2026-08-18"
         }
       ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "material": {
+        "kind": "future",
+        "key": "news:https://news.google.com/rss/articles/CBMisAFBVV95cUxOWWVOODFnQmM1aGhkYndEbTFkaVc5Ql9WdVFGWW1YZWtZSnRjOGw3TkZ6VXJ0Z0FFc2l0bjc1dWRCT2tWUEtIOWIwdnlmYm9LOHNEU2FsN0FLSDFyT2xSc0xnVmZ1WTNhY2h0djF2V2c4bmxOdGFnYnhnYWtjYVozR0NvUVFLeFVhNFBzTXhlT1FfZ0s1cWdrWjJRd29ocF9XUXphbHRxeTJ3NDhfX1dNYg?oc=5",
+        "title": "UK Delays £2 Billion Satellite Contract Award to Next Year",
+        "outlet": "Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWWVOODFnQmM1aGhkYndEbTFkaVc5Ql9WdVFGWW1YZWtZSnRjOGw3TkZ6VXJ0Z0FFc2l0bjc1dWRCT2tWUEtIOWIwdnlmYm9LOHNEU2FsN0FLSDFyT2xSc0xnVmZ1WTNhY2h0djF2V2c4bmxOdGFnYnhnYWtjYVozR0NvUVFLeFVhNFBzTXhlT1FfZ0s1cWdrWjJRd29ocF9XUXphbHRxeTJ3NDhfX1dNYg?oc=5",
+        "published": "2026-12-09",
+        "kenya": {
+          "title": "Kenya Space Agency announces 30 job vacancies for Kenyans",
+          "outlet": "People Daily",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQanpUT3FURDFCUTRWcFZBWDhveG1ZaU9QVGw4QUd4cFdLWl81MHg5QnhvZFoxWDktUGdMaEtMdUZQWFA0QmpxclFORnB2WFVOWlNadEM1Nkt4X1BmTWVyWmw4bkNfdzFKX2dTSVFmUUxaa3NOQS11OFZremplOGxycmFGOWNFZ3I1Q3o4eWxKTVl3YmNB?oc=5",
+          "published": "2026-08-18"
+        },
+        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMilAFBVV95cUxQanpUT3FURDFCUTRWcFZBWDhveG1ZaU9QVGw4QUd4cFdLWl81MHg5QnhvZFoxWDktUGdMaEtMdUZQWFA0QmpxclFORnB2WFVOWlNadEM1Nkt4X1BmTWVyWmw4bkNfdzFKX2dTSVFmUUxaa3NOQS11OFZremplOGxycmFGOWNFZ3I1Q3o4eWxKTVl3YmNB?oc=5"
+      },
+      "event_query": "UK Delays 2 Billion Satellite Contract Award Next",
       "status": "awaiting",
       "guard": {
         "errors": [
-          "weak: editor scored 3.5/10. Switch to a story Kenyans are actually on this week from the news list, such as the KJSEA results or the GSU at JKIA."
+          "weak: editor scored 4.8/10. Lead with the 30 Kenyan space jobs to make the hook instantly relevant to local readers."
         ],
         "warnings": [
-          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
         ]
       },
       "critic": {
         "hook": 3,
-        "send": 3,
-        "clarity": 5,
-        "fresh": 4,
-        "voice": 3,
-        "craft": 4,
-        "picture": 4,
-        "hold": 3,
-        "demand": 1,
-        "action": 3,
-        "fair": 7,
-        "impact": 3,
-        "human": 3,
-        "avg": 3.5,
-        "note": "Switch to a story Kenyans are actually on this week from the news list, such as the KJSEA results or the GSU at JKIA."
+        "send": 2,
+        "clarity": 6,
+        "fresh": 5,
+        "voice": 7,
+        "craft": 5,
+        "picture": 3,
+        "hold": 4,
+        "demand": 2,
+        "action": 6,
+        "fair": 8,
+        "impact": 5,
+        "human": 6,
+        "avg": 4.8,
+        "note": "Lead with the 30 Kenyan space jobs to make the hook instantly relevant to local readers."
       },
-      "drafted_at": "2026-12-09T16:46:14.984410+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d3-sauti-r2-photo.jpg",
+      "drafted_at": "2026-12-09T18:43:11.154994+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d3-sauti-r3-photo.jpg",
       "photo_credit": "Flags: Wikimedia Commons (public domain)",
       "photo_kind": "mark",
       "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Zealand.svg",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(1-2).svg",
       "shot_info": [
         {
           "credit": "Flags: Wikimedia Commons (public domain)",
@@ -786,7 +787,7 @@
       ],
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2832
+      "tg_msg": 2839
     },
     {
       "id": "2026-w50-d6-sauti",
@@ -5036,13 +5037,491 @@
       "fb_story_id": "2652430538528792",
       "yt_id": "AAuejZULb8U",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w50-hot-1209e",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Retired Workers",
+      "line": "The government owes retired public workers *Sh43.65bn* in money still owed.",
+      "fact": "Official records show the government has failed to settle Sh43.65bn in money still owed to senior citizens.",
+      "message": "The Treasury owes retired public workers Sh43.65bn in money still owed.",
+      "action": "The National Treasury must pay the Sh43.65bn owed to retired public workers.",
+      "who": "The National Treasury",
+      "where": "National",
+      "when": "9 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Thousands of retired public servants go without basic monthly pension income.",
+      "photo_query": "National Treasury Nairobi",
+      "source": "Kenyans.co.ke, 2026-12-09",
+      "caption": "The government owes retired public workers Sh43.65 billion in money still owed. Thousands of senior citizens who served the public wait for payouts while monthly bills accumulate.\n\nThe National Treasury must release the full Sh43.65bn owed to retirees immediately.\n\nHave retirees in your family received their full pension?\n\n#PensionArrears #KenyaOnRecord",
+      "beats": [
+        "The Treasury owes retired workers *Sh43.65bn* in money still owed.",
+        "Thousands of senior citizens wait for their monthly pension payout.",
+        "The Treasury must clear all money still owed to retirees.",
+        "Have retirees in your family received their full pension?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-09T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "The National Treasury and counties must resolve the Sh107bn standoff so local clinics receive medicine.",
+        "New education laws cap student loan interest at 4% to ease repayment for graduates.",
+        "Debt repayments take Sh72 of every Sh100 collected in tax, starving public services of vital funds.",
+        "Safaricom and GoPay introduced digital matatu fares to replace physical cash."
+      ],
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Govt on the Spot Over Ksh43.65 Billion Owed in Arrears to Retired Workers",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaWo0YWlNWkM3NmhHU0MxaUlDV3MzYktzQkNNN3JtUnBLVUFVbm9yeTNSWGQ2SWdITzBsdFp2V3VMYldvcUxhNjh6NldnczQ5aHdTNzhja0k2dEM5dm45VEpEbHJjVXRQLWlXTWlnMXpOMnBWUnMzbFNWSGhMVWd6UG5nWi1GbXFPVW90clMyUWE3N3FRdk9adkVHS3FtVUMtbWxOWVNlaDJoVEk?oc=5",
+          "published": "2026-12-09"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 3.8/10. Fix the repetitive phrasing ('money still owed'), replace the textbook label, and use a fresh news item from the active list."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 3,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 2,
+        "action": 3,
+        "fair": 5,
+        "impact": 4,
+        "human": 3,
+        "avg": 3.8,
+        "note": "Fix the repetitive phrasing ('money still owed'), replace the textbook label, and use a fresh news item from the active list."
+      },
+      "drafted_at": "2026-12-09T18:28:32.748548+03:00",
+      "replaced_by": "2026-w50-hot-1209e-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1209e-photo.jpg",
+      "photo_credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:KES1000r.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2840,
+      "closed_why": "2026-w50-hot-1209e-r4 went out for this slot"
+    },
+    {
+      "id": "2026-w50-hot-1209e-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "The anti-corruption court jailed former MP Jonah Mburu for *three years* over a Sh27m CDF fraud.",
+      "fact": "The court found former Gatanga MP Jonah Mburu guilty of misusing Sh27m from the NG-CDF kitty, as reported by Daily Nation and court records.",
+      "message": "Former MP Jonah Mburu was jailed three years for stealing Sh27m in CDF funds meant for schools.",
+      "action": "Track CDF spending in your ward and report stalled projects to EACC",
+      "beats": [
+        "Former MP Jonah Mburu was jailed *three years* over Sh27m CDF money.",
+        "He was convicted for stealing *Sh27 million* from public school funds.",
+        "The NG-CDF Board must *audit* every stalled school project in Kenya.",
+        "Has your MP finished the school *projects* promised in your ward?"
+      ],
+      "photo_query": "Kenya National Assembly",
+      "source": "Daily Nation, 2026-12-09",
+      "caption": "Our taxes are meant to build classrooms for public school children, according to court records.\nThe court jailed former MP Jonah Mburu for three years over Sh27m CDF fraud.\nThe NG-CDF Board must audit every stalled school project in our constituencies.\nHas your MP finished the CDF classrooms promised in your ward?\n\n#CDF #KenyaOnRecord",
+      "who": "Anti-Corruption Court",
+      "where": "Nairobi",
+      "when": "9 Dec 2026",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Stolen CDF money deprives public school learners of vital classrooms.",
+      "bg": "usiku",
+      "publish_at": "2026-12-09T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "The National Treasury and counties must resolve the Sh107bn standoff so local clinics receive medicine.",
+        "New education laws cap student loan interest at 4% to ease repayment for graduates.",
+        "Debt repayments take Sh72 of every Sh100 collected in tax, starving public services of vital funds.",
+        "Safaricom and GoPay introduced digital matatu fares to replace physical cash.",
+        "The Treasury owes retired public workers Sh43.65bn in money still owed."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Ex-MP Jonah Mburu jailed three years over Sh27m NG-CDF scandal",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1AweC1mMGZ1OHIxT1FwU1dNdmRkYXZHV0F0d1FQTVVOSEItN2tCTnh4UUxwdENPUGpHSHpYenQwb3p2b3JIUEx1dE5DRW5KcVduLW9VRTRjMFJRbVBXZzNEblJlcHlyQkEtU1ZmZTUyQ2xlVzdqQXdrYzlYbktJcXJ5a216UjI0b1lSQnJIbUVvZjJfUkRsVHdJcDhMSHNvS2JDbWRNQQ?oc=5",
+          "published": "2026-12-09"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "'fact' is 140 chars (max 110)",
+          "accusation: a named person with an allegation needs two outlets or an official source (court, EACC, DPP, Auditor-General, a .go.ke page)",
+          "weak: editor scored 5.6/10. Use an actual court document or sentence photo instead of a generic parliament building to make the picture deliver the message in one second."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 6,
+        "craft": 6,
+        "picture": 4,
+        "hold": 6,
+        "demand": 3,
+        "action": 6,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.6,
+        "note": "Use an actual court document or sentence photo instead of a generic parliament building to make the picture deliver the message in one second."
+      },
+      "drafted_at": "2026-12-09T18:34:12.527130+03:00",
+      "replaced_by": "2026-w50-hot-1209e-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1209e-r2-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/130141-former-lari-mp-and-8-others-jailed-over-ksh27-million-ng-cdf-scandal",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Former MP Jailed Over Ksh 27M Scandal"
+        }
+      ],
+      "ink": {
+        "2/1": "#FFFFFF"
+      },
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2841,
+      "closed_why": "2026-w50-hot-1209e-r4 went out for this slot"
+    },
+    {
+      "id": "2026-w50-hot-1209e-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Retired Workers",
+      "line": "The Treasury owes retired public workers *Sh43.65 billion* in delayed pension payments.",
+      "fact": "The government has not paid Sh43.65 billion in overdue pensions to retired workers.",
+      "source": "Kenyans.co.ke, 2026-12-09",
+      "photo_query": "National Treasury Nairobi",
+      "message": "The government owes retired workers Sh43.65 billion in overdue pensions.",
+      "action": "You can ask your MP when the Treasury will pay retired workers.",
+      "beats": [
+        "Retired workers are still waiting for *Sh43.65 billion*.",
+        "Kenyans.co.ke reported the unpaid pensions on 9 December 2026.",
+        "The Treasury must pay retired workers their overdue pensions now.",
+        "How many months have retired workers in your county waited?"
+      ],
+      "caption": "The Treasury owes our retired public workers Sh43.65 billion in overdue pensions.\nKenyans.co.ke reported the unpaid pensions on 9 December 2026.\nThe National Treasury must pay retired workers Sh43.65 billion in overdue pensions.\nWill you ask your MP when retired workers will finally be paid?\n\n#KenyaOnRecord",
+      "who": "The National Treasury",
+      "where": "National",
+      "when": "9 December 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Retired workers have not received Sh43.65 billion in pensions the government owes them.",
+      "bg": "usiku",
+      "publish_at": "2026-12-09T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "The National Treasury and counties must resolve the Sh107bn standoff so local clinics receive medicine.",
+        "New education laws cap student loan interest at 4% to ease repayment for graduates.",
+        "Debt repayments take Sh72 of every Sh100 collected in tax, starving public services of vital funds.",
+        "Safaricom and GoPay introduced digital matatu fares to replace physical cash.",
+        "The Treasury owes retired public workers Sh43.65bn in money still owed.",
+        "Former MP Jonah Mburu was jailed three years for stealing Sh27m in CDF funds meant for schools."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.5/10. Add a stronger hook and concrete impact numbers (e.g., number of retirees affected and average shortfall) to make the story urgent and relatable."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Govt on the Spot Over Ksh43.65 Billion Owed in Arrears to Retired Workers",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaWo0YWlNWkM3NmhHU0MxaUlDV3MzYktzQkNNN3JtUnBLVUFVbm9yeTNSWGQ2SWdITzBsdFp2V3VMYldvcUxhNjh6NldnczQ5aHdTNzhja0k2dEM5dm45VEpEbHJjVXRQLWlXTWlnMXpOMnBWUnMzbFNWSGhMVWd6UG5nWi1GbXFPVW90clMyUWE3N3FRdk9adkVHS3FtVUMtbWxOWVNlaDJoVEk?oc=5",
+          "published": "2026-12-09"
+        }
+      ],
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 4,
+        "voice": 8,
+        "craft": 6,
+        "picture": 4,
+        "hold": 6,
+        "demand": 0,
+        "action": 5,
+        "fair": 6,
+        "impact": 6,
+        "human": 8,
+        "avg": 5.5,
+        "note": "Add a stronger hook and concrete impact numbers (e.g., number of retirees affected and average shortfall) to make the story urgent and relatable."
+      },
+      "drafted_at": "2026-12-09T18:37:44.266270+03:00",
+      "replaced_by": "2026-w50-hot-1209e-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1209e-r3-photo.jpg",
+      "photo_credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:KES1000r.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2842,
+      "closed_why": "2026-w50-hot-1209e-r4 went out for this slot"
+    },
+    {
+      "id": "2026-w50-hot-1209e-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Supporters",
+      "line": "*Hundreds* of Kenyans thronged JKIA to welcome Edwin Sifuna from his United States tour.",
+      "fact": "Sifuna returned from the United States before supporters welcomed him at JKIA.",
+      "message": "Hundreds of Kenyans welcomed Edwin Sifuna at JKIA after his United States tour.",
+      "action": "Share this report with a voter who followed Sifuna's return to JKIA.",
+      "beats": [
+        "*Hundreds* of Kenyans welcomed Sifuna at JKIA.",
+        "He returned from a tour of the United States.",
+        "Were you at JKIA for Sifuna's welcome?"
+      ],
+      "photo_query": "Jomo Kenyatta International Airport",
+      "event_query": "Edwin Sifuna JKIA welcome Nairobi",
+      "caption": "Hundreds of Kenyans welcomed Edwin Sifuna at JKIA after his United States tour.\nHe returned to Nairobi from a tour of the United States.\nWere you at JKIA for the welcome?\n\n#JKIA #SifunaMpakakwaDebe #KenyaOnRecord",
+      "source": "Tuko News, 2026-12-09",
+      "who": "Senator Edwin Sifuna",
+      "where": "Nairobi",
+      "when": "9 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Supporters travelled to JKIA to welcome Edwin Sifuna home to Nairobi.",
+      "bg": "usiku",
+      "publish_at": "2026-12-09T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "The National Treasury and counties must resolve the Sh107bn standoff so local clinics receive medicine.",
+        "New education laws cap student loan interest at 4% to ease repayment for graduates.",
+        "Debt repayments take Sh72 of every Sh100 collected in tax, starving public services of vital funds.",
+        "Safaricom and GoPay introduced digital matatu fares to replace physical cash.",
+        "The Treasury owes retired public workers Sh43.65bn in money still owed.",
+        "Former MP Jonah Mburu was jailed three years for stealing Sh27m in CDF funds meant for schools.",
+        "The government owes retired workers Sh43.65 billion in overdue pensions."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Tuko News",
+          "title": "Hundreds of Kenyans Throng JKIA to Welcome Edwin Sifuna from US Tour",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY1UtWTNnWFZLWWhWRkNVdHNueWg4cC11Z3VCd2UzaXYtbXg5dGNoNTRDb0Y5SVFRUEszSzh3THA3cXNOQjVJUlB5QnVQdHpwQUFVWThSU0ZTV1E1RVBheWtucng5NDZzdEJjV1k0eURBbWhieGpwMG96alZtSm56ZGxXa3d1WFhQWTRxQ3d6WQ?oc=5",
+          "published": "2026-12-09"
+        }
+      ],
+      "quotes": [],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.1/10. Give the story a sharper hook and show why the welcome matters – e.g., crowd size, security deployment, or how it affects ordinary voters."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 4,
+        "voice": 7,
+        "craft": 6,
+        "picture": 7,
+        "hold": 5,
+        "demand": 8,
+        "action": 5,
+        "fair": 8,
+        "impact": 4,
+        "human": 7,
+        "avg": 6.1,
+        "note": "Give the story a sharper hook and show why the welcome matters – e.g., crowd size, security deployment, or how it affects ordinary voters."
+      },
+      "trend": "#SifunaMpakakwaDebe",
+      "drafted_at": "2026-12-09T18:39:40.286217+03:00",
+      "replaced_by": "2026-w50-hot-1209e-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1209e-r4-photo.jpg",
+      "photo_credit": "Flags: Wikimedia Commons (public domain)",
+      "photo_kind": "mark",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg",
+      "shot_info": [
+        {
+          "credit": "Flags: Wikimedia Commons (public domain)",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2843,
+      "auto": true,
+      "decided_at": "2026-12-09T18:51:00.645519+03:00",
+      "auto_why": "best of 5 version(s): editor 6.1/10, every other check passed"
+    },
+    {
+      "id": "2026-w50-hot-1209e-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Job seekers",
+      "line": "Inspector General Kanja has warned *fraudsters* as police recruitment begins.",
+      "fact": "IG Kanja warned fraudsters as police recruitment began, People Daily reported on 9 December 2026.",
+      "message": "Police recruitment has begun and IG Kanja has warned job seekers against fraudsters.",
+      "action": "Apply only at official police recruitment centres and report fraudsters to the police.",
+      "beats": [
+        "Kanja: “Let all Kenyans know that police recruitment is free of charge”",
+        "IG Kanja warns fraudsters are demanding money from applicants.",
+        "Will you report anyone asking for money to join the police?"
+      ],
+      "photo_query": "Kenya police vehicle",
+      "event_query": "Kanja police recruitment Kenya",
+      "caption": "IG Kanja has warned fraudsters as police recruitment begins, People Daily reports.\nThe National Police Service must publish the official recruitment dates and centres.\nHas anyone asked you for money to join the police?\n\n#KenyaOnRecord",
+      "source": "People Daily, 2026-12-09",
+      "who": "Inspector General Kanja",
+      "where": "National",
+      "when": "9 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Job seekers risk losing money to fraudsters who target police recruitment.",
+      "bg": "usiku",
+      "publish_at": "2026-12-09T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "The National Treasury and counties must resolve the Sh107bn standoff so local clinics receive medicine.",
+        "New education laws cap student loan interest at 4% to ease repayment for graduates.",
+        "Debt repayments take Sh72 of every Sh100 collected in tax, starving public services of vital funds.",
+        "Safaricom and GoPay introduced digital matatu fares to replace physical cash.",
+        "The Treasury owes retired public workers Sh43.65bn in money still owed.",
+        "Former MP Jonah Mburu was jailed three years for stealing Sh27m in CDF funds meant for schools.",
+        "The government owes retired workers Sh43.65 billion in overdue pensions.",
+        "Hundreds of Kenyans welcomed Edwin Sifuna at JKIA after his United States tour."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "Let all Kenyans know that police recruitment is free of charge",
+          "speaker": "Kanja",
+          "context": "\"Let all Kenyans know that police recruitment is free of charge,\" Kanja said, warning members of the public against individuals demanding money, land or other resources in exchange for promises of securing employment in the police service.",
+          "outlet": "Daily Nation",
+          "link": "https://nation.africa/kenya/news/5-000-police-jobs-up-for-grabs-as-ig-kanja-warns-cartels-11242128"
+        },
+        {
+          "text": "No matter how hot your anger is, it cannot cook yams",
+          "speaker": "Masengeli",
+          "context": "\"No matter how hot your anger is, it cannot cook yams,\" Masengeli said, urging officers to remain sober and professional when dealing with applicants.",
+          "outlet": "Daily Nation",
+          "link": "https://nation.africa/kenya/news/5-000-police-jobs-up-for-grabs-as-ig-kanja-warns-cartels-11242128"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "IG Kanja warns fraudsters as police recruitment begins",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFVWZ0JYM0FrQlJ1RldzN3ZmUVBXQ2dlX05aWnBTQU4tSUhSWURnZkxfRGQwaHcyZW9wUVdFSWtaRjNUUm1YLUxDOTlsYlQwTGhjcTU4UU5kZXY3MlJRUW9NS0pnSW1GSDRQRC1YaUV6cGc4M0Rhb05lZGt5ai0xZm56Ukt6Y1B3OXl2ek8ySTI?oc=5",
+          "published": "2026-12-09"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.6/10. Start with a striking fact – e.g., ‘Last year 1,200 Kenyans lost Ksh 2 million to fake police recruitment scams’ – to make the hook grab attention."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 4,
+        "voice": 8,
+        "craft": 6,
+        "picture": 4,
+        "hold": 5,
+        "demand": 0,
+        "action": 7,
+        "fair": 9,
+        "impact": 6,
+        "human": 7,
+        "avg": 5.6,
+        "note": "Start with a striking fact – e.g., ‘Last year 1,200 Kenyans lost Ksh 2 million to fake police recruitment scams’ – to make the hook grab attention."
+      },
+      "drafted_at": "2026-12-09T18:41:56.991686+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1209e-r5-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/gender-regional-and-ethnic-balance-must-be-observed/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "No bribes, no shortcuts: IG Kanja sets rules for police recruitment"
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2844,
+      "closed_why": "2026-w50-hot-1209e-r4 went out for this slot"
     }
   ],
   "scripts": {
-    "radio": "Hujambo listeners, welcome back to Kenya on Record. Today, let’s talk about data centres and our national power grid. Around the world, global tech demand is driving the construction of massive data centres pulling over 300 megawatts of electricity—enough power to light up major cities. Meanwhile, Kenya is expanding its footprint with a new 6.4 megawatt facility.\n\nNow, growing our digital infrastructure is good for tech innovation and local jobs. But here is the accountability question: as big tech moves into our backyard, how prepared is our energy grid? A 6.4 megawatt facility might sound modest compared to global giants, but it still places significant long-term demand on our domestic supply. Are our power utilities ensuring that everyday citizens don't bear the burden through inflated electricity tariffs or unstable supply? We need full transparency from the Ministry of Energy and Kenya Power regarding power allocation and pricing agreements for large commercial data hubs. Digital progress should never come at the expense of affordable power for the ordinary citizen.\n\nKwa ufupi: Wakati Kenya inapanua vituo vya takwimu kwa megawati 6.4, lazima tuhakikishe kuwa umeme wa mwananchi wa kawaida hauingiliwi au bei kupanda. Maendeleo ya kidijitali yasiumize mwananchi.",
-    "voice_note": "Hey family, quick update from Kenya on Record. Globally, big tech is putting up data centres that pull up to 300 megawatts of power. Right here at home, Kenya has just expanded with a 6.4 megawatt facility. Look, digital investment is great for our tech ecosystem, but we must stay sharp. Electricity is already a heavy burden for most households. As these high-consumption facilities plug into our national grid, we need to ask: who is paying for the added capacity? Are corporate deals driving up citizen tariffs? We need clear answers on energy allocation from the authorities. Let’s keep asking the right questions.",
-    "sms": "USIIBIWE: As Kenya expands 6.4MW data centers, demand clear power tariff details. Tech growth must not drive up citizen electricity bills!",
-    "reels": "Global tech demand is driving 300-megawatt data centres worldwide. Kenya just added a 6.4-megawatt facility to its grid. Sounds like progress, right? But as big tech plugs in, we must ask: who pays for the power? Will citizens absorb higher electricity costs for corporate growth? Follow the energy. Demand transparency. Kenya on Record."
+    "radio": "Good morning, listeners! This is your host, Amina, on Kenya on Record. Today we unpack two stories that sit at the crossroads of space, diplomacy and jobs.\n\nFirst, the United Kingdom has put a pause on a £2 billion satellite contract that was slated to involve Kenyan firms. The deal, originally promised to boost our satellite industry and bring in cutting‑edge technology, has been delayed due to a review of procurement procedures in London. While the UK’s reasons are its own, the knock‑on effect is real: Kenyan companies are left in limbo, funding streams are uncertain, and the promised boost to our local tech ecosystem is on hold.\n\nOn a brighter note, the Kenyan Ministry of Information, Communications and the Digital Economy has just advertised 30 new positions in the space sector. From engineers to data analysts, these roles are a clear signal that Kenya is serious about building a homegrown space capability. It’s an invitation for our talent to step up, fill the gaps and ensure that when the satellite deal finally lands, we have the expertise to reap its benefits.\n\nWhat does this mean for you? Stay informed, keep your skills sharp, and watch for opportunities in the emerging space market. Our future in space is a collective effort – we all have a part to play.\n\n---\n\n**Muhtasari kwa Kiswahili:** Uingereza imechelewesha mkataba wa satelaiti wa bilioni £2, ambao ulikuwa na faida kubwa kwa Kenya. Wakati huo huo, serikali yetu imetangaza nafasi 30 za kazi katika sekta ya anga. Hii inaonyesha kuwa Kenya inaendelea kujenga uwezo wa teknolojia ya anga, na tunahimizwa kuwa tayari kuchukua nafasi hizi ili kuimarisha sekta yetu ya satelaiti.",
+    "voice_note": "Hey there, this is Amina from Kenya on Record. Quick update: the UK has delayed a £2 billion satellite contract that was set to involve Kenyan firms, causing uncertainty for local tech players. Meanwhile, our own government just posted 30 new space‑related jobs – from engineers to data analysts – signalling a push to grow a homegrown space sector. Stay alert, keep your skills up to date, and watch these openings. This could be your chance to get involved in Kenya’s journey to the stars. That's all for now – stay tuned for more on Kenya on Record.",
+    "sms": "Usiibiwe: Kila makubaliano ya kimataifa, hakikisha cheti cha utekelezaji kipo kabla ya kusaini.",
+    "reels": "This week, the UK delayed a £2 billion satellite contract, putting Kenyan tech firms on hold. At the same time, Kenya announced 30 new space jobs, a clear sign our own space ambitions are rising. Stay ready, stay skilled – the future of Kenya in space is waiting."
   },
   "spend_usd": 0.0
 }
