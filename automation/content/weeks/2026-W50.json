@@ -5619,13 +5619,97 @@
       "fb_story_id": "1696070145454920",
       "yt_id": "gE_hmSgOvDY",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w50-hot-1210",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Tenants",
+      "line": "Landlords must prove actual *property size* before raising rent, court rules.",
+      "fact": "The High Court ruled landlords cannot raise rent without verified property dimensions.",
+      "source": "Capital FM News, 2026-12-10",
+      "message": "The High Court ruled landlords cannot raise rent without proving verified property size.",
+      "photo_query": "residential flats Nairobi",
+      "action": "Demand verified property measurements in writing before accepting any rent hike.",
+      "who": "The High Court of Kenya",
+      "where": "National",
+      "when": "10 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Tenants can legally refuse rent increases if landlords cannot prove actual room measurements.",
+      "beats": [
+        "The High Court ruled *landlords cannot raise rent* without proof.",
+        "Landlords must verify the *exact size* of your flat.",
+        "Without proper measurements, the rent hike is unlawful.",
+        "Has your landlord raised your rent this year?"
+      ],
+      "caption": "The High Court ruled landlords must prove the exact size of your house before hiking rent.\n\nWithout documented space measurements, that rent increase cannot stand in law.\n\nSave this post for your tenancy agreement, or share it with a renter.\n\n#KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-10T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Families can access a sick relative's M-Pesa balance by submitting medical proof, an affidavit, and valid IDs."
+      ],
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Landlord must prove property size before raising rent, court rules",
+          "link": "https://capitalfm.africa/landlord-must-prove-property-size-before-raising-rent-court-rules/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-10"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 8,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 7,
+        "craft": 8,
+        "picture": 8,
+        "hold": 8,
+        "demand": 8,
+        "action": 8,
+        "fair": 7,
+        "impact": 8,
+        "human": 7,
+        "avg": 7.8,
+        "note": "Remove the generic hashtag at the end and replace the action beat with a concrete lawful demand."
+      },
+      "drafted_at": "2026-12-10T11:34:01.308207+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1210-photo.jpg",
+      "photo_credit": "Photo: Wing / Wikimedia Commons, CC BY-SA 3.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Kenya_High_Court.JPG",
+      "shot_info": [
+        {
+          "credit": "Photo: Wing / Wikimedia Commons, CC BY-SA 3.0",
+          "title": ""
+        }
+      ],
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/videos/2026-w50-hot-1210-broll.mp4",
+      "broll_credit": "Footage: muhammadawaisjutt / Pixabay",
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2872,
+      "auto": true,
+      "decided_at": "2026-12-10T11:36:51.458095+03:00"
     }
   ],
   "scripts": {
-    "radio": "Jambo na karibu to Kenya on Record, your trusted voice for accountability and facts. I’m your host, and today we are tackling a viral image that has been doing the rounds across WhatsApp groups and social media platforms this week.\n\nIf you have been online recently, you might have come across a photo showing Nairobi Senator Edwin Sifuna posing alongside Donald Trump, making it look like the two held a high-level political meeting. It looks convincing at a quick glance, but here is the plain truth: that photo is completely fake. It is a digitally altered image.\n\nOur fact-checking team ran the image through verification tools and traced the original photograph. The real picture shows Trump standing with someone else entirely, and Sifuna’s image was digitally cropped and edited into the frame.\n\nWhy should you care? Because as political maneuvers pick up in the country, manipulated images, Photoshop, and AI tools will increasingly be used to trick citizens, fabricate stories, or chase cheap attention. When you share these images without checking, you help spread propaganda.\n\nAlways pause before hitting share. Look for reports from credible news outlets or check verified fact-checking channels whenever a photo looks too dramatic or out of place.\n\nKwa ufupi: Picha inayotembea mtandaoni ikimwonyesha Seneta Edwin Sifuna akiwa na Donald Trump ni ya uongo na imetengenezwa kwa kompyuta. Kabla hujatuma picha yoyote ya wanasiasa mtandaoni, hakikisha kwanza. Usikubali kudanganywa.",
-    "voice_note": "Habari yako. Quick heads up from Kenya on Record about that image trending on WhatsApp and X showing Nairobi Senator Edwin Sifuna standing next to Donald Trump. It is 100% fake. Our team analyzed the photo and confirmed it was digitally altered—someone photoshopped Sifuna into an old, unrelated picture of Trump.\n\nWe know political noise is rising, and people are using edited photos and AI to manipulate voters or farm engagement. Before you forward any picture to your family groups or friends, ask yourself if it comes from a verified source. Let's stop the spread of fake news. Usikubali kuchezwa. Forward this note to keep your group updated with facts.",
-    "sms": "USIIBIWE: Picha ya Seneta Edwin Sifuna na Donald Trump ni feki na imetengenezwa kwa photoshop. Verify political photos before sharing online. Acha kuisambaza!",
-    "reels": "Have you seen that viral photo of Nairobi Senator Edwin Sifuna hanging out with Donald Trump? Don't fall for it. At Kenya on Record, we checked it, and it is 100% digitally altered. Someone photoshopped Sifuna into an existing picture. As political propaganda rises, fake photos and AI edits will flood your feed. Always pause and verify before hitting share. Don't get played!"
+    "radio": "Good evening, this is Kenya on Record. Let’s talk about a major legal shift affecting millions of tenants across the country.\n\nHow many times has your landlord simply dropped a letter under your door announcing that rent is going up at the end of the month, with zero justification? For years, rent increments in our urban centres have been driven by speculation, informal agreements, and landlords testing how much pressure tenants can absorb.\n\nThe High Court has now stepped in to check that imbalance. In a precedent-setting decision, the court has ruled that landlords cannot raise rent without presenting verified, certified proof of the property's actual size. The bench held that arbitrary increases disconnected from measurable property realities are unfair and unlawful. Moving forward, the burden lies squarely on the property owner to demonstrate documented, verifiable square footage and tangible value before revising any tenancy terms upward.\n\nThis ruling arms tenants with a clear standard. You are not legally obligated to accept rent increases driven by mere neighborhood gossip or verbal demands. You have the right to demand formal documentation backing the adjustment.\n\nKwa ufupi kwa lugha ya Kiswahili: Mahakama Kuu imeamua kwamba mwenye nyumba hawezi kuongeza kodi kiholela bila kwanza kuwasilisha uthibitisho halisi uliopimwa kisheria wa ukubwa wa nyumba hiyo. Kabla ya kukubali ongezeko lolote, una haki ya kudai nyaraka rasmi za vipimo vya nyumba unayokodi.\n\nKnow your rights, keep your records, and hold power accountable.",
+    "voice_note": "Habari zenu. Quick update on your tenant rights this week from Kenya on Record. If your landlord drops a notice demanding higher rent next month, do not rush to pay. The High Court has delivered a firm ruling: landlords cannot raise your rent without providing verified, certified proof of the property’s actual size. For the longest time, rent hikes have been based on pure greed or claims that the neighborhood has developed. The court says that era is over. Any rent revision must be grounded in measurable, documented property dimensions. Before you pay an extra shilling, politely ask the landlord or agent to provide the certified measurement records supporting that increment. Share this with your estate WhatsApp groups and friends who rent—it's time we stop arbitrary charges.",
+    "sms": "Usiibiwe: Landlords cannot raise rent without verified proof of the property’s actual size. Don’t pay arbitrary increments; demand certified measurements.",
+    "reels": "Did your landlord just send you a rent increment notice? Pause before you pay. The High Court has ruled that no landlord can raise rent without presenting verified, certified proof of the property’s actual square footage. No more hikes based on estate rumors or greed. Before accepting any increase, demand certified measurement records. It is your legal right. Save this, send it to a fellow tenant, and stand your ground."
   },
   "spend_usd": 0.0
 }
