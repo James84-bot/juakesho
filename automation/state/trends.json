@@ -1,33 +1,10 @@
 {
-  "fetched": "2026-12-10T13:57:27.340152+00:00",
+  "fetched": "2026-12-10T15:11:17.708277+00:00",
   "safe": [
     {
       "geo": "KE",
-      "title": "tax",
-      "traffic": "2000+",
-      "news": [
-        {
-          "title": "Opinion | Hochul’s tax plan is bad. Mamdani’s is worse.",
-          "url": "https://www.washingtonpost.com/opinions/2026/12/09/hochuls-post-election-tax-reversal-doesnt-go-far-enough-mamdani/",
-          "source": "The Washington Post"
-        },
-        {
-          "title": "Mamdani’s Millionaire Tax Changes the Calculus for NYC’s Wealthy",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-10/mamdani-s-millionaires-tax-sends-nyc-wealthy-looking-for-options?srnd=homepage-americas",
-          "source": "Bloomberg.com"
-        },
-        {
-          "title": "Mamdani warns billionaires like Bezos and Musk are ‘terrified’ as he pushes $8B ‘tax the rich’ hike",
-          "url": "https://www.foxbusiness.com/politics/mamdani-warns-billionaires-like-bezos-musk-terrified-he-pushes-8b-tax-rich-hike",
-          "source": "Fox Business"
-        }
-      ],
-      "civic": true
-    },
-    {
-      "geo": "KE",
-      "title": "tsc",
-      "traffic": "500+",
+      "title": "tsc online",
+      "traffic": "1000+",
       "news": [
         {
           "title": "TSC Releases List of Teachers Selected for Promotion; How to Check",
@@ -35,14 +12,14 @@
           "source": "Kenyans.co.ke"
         },
         {
-          "title": "TSC releases list of successful candidates for 2026/2027 promotions",
-          "url": "https://educationnews.co.ke/news/tsc-releases-list-of-successful-candidates-for-2026-2027-promotions",
-          "source": "Education News"
-        },
-        {
           "title": "TSC Issues Update on Teachers’ Promotion Applications",
           "url": "https://nairobileo.co.ke/news/article/31976/tsc-issues-update-on-teachers-promotion-applications",
           "source": "Nairobi Leo"
+        },
+        {
+          "title": "TSC releases list of successful candidates for 2026/2027 promotions",
+          "url": "https://educationnews.co.ke/news/tsc-releases-list-of-successful-candidates-for-2026-2027-promotions",
+          "source": "Education News"
         }
       ]
     },
@@ -65,6 +42,50 @@
           "title": "Marakwet farmers cautioned against selling off scarce food produce",
           "url": "https://www.kenyanews.go.ke/marakwet-farmers-cautioned-against-selling-off-scarce-food-produce/",
           "source": "Kenya News Agency"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "american bar association",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "Trump administration withdraws American Bar Association’s authority to accredit law schools",
+          "url": "https://www.cnn.com/2026/12/09/politics/american-bar-association-accreditation-revoked-education-department",
+          "source": "CNN"
+        },
+        {
+          "title": "Education Department terminates federal recognition of ABA law-school accreditor",
+          "url": "https://casrai.org/news/education-department-aba-recognition-termination-2026",
+          "source": "CASRAI"
+        },
+        {
+          "title": "Trump administration revokes American Bar Association's role accrediting law schools in escalating feud",
+          "url": "https://www.reuters.com/world/american-bar-association-stripped-ability-accredit-law-schools-wsj-reports-2026-12-09/",
+          "source": "Reuters"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "forex factory",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+          "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+          "source": "CNBC"
+        },
+        {
+          "title": "Will US Consumer Price Index data reinforce expectations for 2027 Fed rate hikes?",
+          "url": "https://www.fxstreet.com/news/us-cpi-set-to-cool-as-markets-look-beyond-feds-december-rate-hike-202612100930",
+          "source": "FXStreet"
+        },
+        {
+          "title": "BREAKING: US prices fell for the first time since June, but the dollar remains strong",
+          "url": "https://www.xtb.com/int/market-analysis/news-and-research/breaking-us-prices-fell-for-the-first-time-since-june-but-the-dollar-remains-strong",
+          "source": "XTB.com"
         }
       ]
     },
@@ -93,22 +114,44 @@
     {
       "geo": "KE",
       "title": "passport",
-      "traffic": "100+",
+      "traffic": "200+",
       "news": [
-        {
-          "title": "Government immigration systems around the world exposed millions of people's passports and travel data",
-          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
-          "source": "TechCrunch"
-        },
         {
           "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
           "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
           "source": "WIRED"
         },
         {
+          "title": "Government immigration systems around the world exposed millions of people's passports and travel data",
+          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+          "source": "TechCrunch"
+        },
+        {
           "title": "Black Hat researcher: Six countries' immigration portals exposed millions of passports, including Sam Altman's",
           "url": "https://mlq.ai/news/black-hat-researcher-six-countries-immigration-portals-exposed-millions-of-passports-including-sam-altmans/",
           "source": "MLQ.ai"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "artificial intelligence",
+      "traffic": "100+",
+      "news": [
+        {
+          "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
+          "url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk",
+          "source": "CNN"
+        },
+        {
+          "title": "Multiple state unemployment sites unavailable amid 'cybersecurity incidents'",
+          "url": "https://abcnews.com/US/multiple-state-unemployment-sites-unavailable-amid-cybersecurity-incidents/story?id=138813621",
+          "source": "ABC News - Breaking News, Latest News and Videos"
+        },
+        {
+          "title": "Unemployment sites in more than a dozen states hit by major cyberattacks",
+          "url": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/",
+          "source": "The Washington Post"
         }
       ]
     },
@@ -133,35 +176,9 @@
           "source": "Investing.com"
         }
       ]
-    },
-    {
-      "geo": "KE",
-      "title": "yesterday football results",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "Team news for Leipzig clash",
-          "url": "https://www.manutd.com/en/news/team-news-for-leipzig-clash-from-mauricio-pochettino",
-          "source": "Manchester United Website"
-        },
-        {
-          "title": "Man Utd 1-1 RB Leipzig: Alarming defensive stats highlight Mauricio Pochettino's need for signings in January transfer window",
-          "url": "https://www.skysports.com/football/news/13621591/man-utd-1-1-rb-leipzig-alarming-defensive-stats-highlight-mauricio-pochettinos-need-for-signings-in-january-transfer-window",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "UEFA Champions League LIVE - Real Madrid beat Arsenal to qualify for the knockout stages, Liverpool suffer shock defeat to Porto",
-          "url": "https://www.tntsports.co.uk/football/champions-league/2026-2027/uefa-champions-league-live-reaction-and-highlights-as-manchester-united-survive-leipzig-onslaught-manchester-city-beaten-by-barcelona-villa-draw_lci50032229/liveevent.shtml",
-          "source": "TNT Sports"
-        }
-      ]
     }
   ],
   "dropped": [
-    {
-      "title": "forex factory",
-      "why": "unsafe: 'attack'"
-    },
     {
       "title": "milk",
       "why": "unsafe: 'bet'"

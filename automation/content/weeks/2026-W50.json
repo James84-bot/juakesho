@@ -208,110 +208,101 @@
       "drafted_at": "2026-12-10T11:11:52.495954+03:00"
     },
     {
-      "id": "2026-w50-d4-money-r2",
+      "id": "2026-w50-d4-money-r3",
       "template": "money",
       "lane": "young_pro",
       "series": "The Real Price",
-      "hook": "EPRA regulates *electric bodas* in Kenya",
-      "number": "EPRA",
-      "unit": "electric boda rules",
-      "what": "Kenya is preparing supply regulations for electric boda bodas as high fuel costs bite.",
-      "why": "Setting electric bike standards protects riders seeking cheaper transport options.",
-      "check": "Track electric vehicle standards and regulatory notices from the Ministry of Energy.",
-      "message": "Kenya is setting supply rules for electric boda bodas as fuel costs force riders toward electric transport.",
-      "action": "Track EPRA notices before buying an electric boda.",
-      "impact": "Rising fuel costs push boda boda riders toward electric transport as government plans regulations.",
-      "who": "Ministry of Energy and EPRA",
+      "hook": "High Court stops unproven rent hikes",
+      "number": "High Court",
+      "unit": "rent ruling",
+      "what": "High Court ruled landlords must prove exact property size before raising rent.",
+      "why": "It protects tenants from arbitrary rent increases that lack verified square footage.",
+      "check": "Check High Court tenant rulings on Kenya Law official portal.",
+      "message": "Landlords must legally prove property size before demanding higher rent from tenants.",
+      "action": "Request written property size proof if your landlord demands a rent increase.",
+      "who": "High Court of Kenya",
       "where": "National",
       "when": "10 Dec 2026",
       "side": "none",
       "tone": "explainer",
-      "photo_query": "electric motorcycle Nairobi",
-      "source": "People Daily, 2026-12-10",
-      "caption": "Fuel costs are pushing boda boda riders toward electric transport across Kenya. The government has started exploring supply regulations for electric motorcycles to set clear safety and quality standards. Track EPRA updates before buying or riding new electric models.\n\nHave you used an electric boda boda in your area yet?\n\n#BodaBoda #KenyaOnRecord",
+      "impact": "Tenants gain legal backing to reject rent increases unsupported by property dimensions.",
+      "photo_query": "apartment building Nairobi",
+      "source": "Capital FM News, 2026-12-10",
+      "caption": "The High Court ruled landlords must prove exact property size before raising rent.\n\nThis ruling protects tenants across Kenya from arbitrary rent hikes.\n\nDemand written proof of property size if your landlord raises your rent.\n\nHas your landlord raised your rent this year?\n\n#RentRights #TenantRights #KenyaOnRecord",
       "beats": [
-        "EPRA regulates *electric bodas* in Kenya.",
-        "High fuel prices push riders toward battery power.",
-        "New rules set safety standards for electric bikes.",
-        "Have you ridden an *electric boda* yet?"
+        "The High Court blocked rent hikes that lack *verified* property size.",
+        "Landlords in Kenya must *prove* exact square footage before raising rent.",
+        "Tenants can legally challenge any unproven rent increase in *court*.",
+        "Has your landlord raised your *rent* this year?"
       ],
       "bg": "usiku",
-      "publish_at": "2026-12-10T18:00:00+03:00",
+      "publish_at": "2026-12-10T18:58:00+03:00",
       "angle": "real_price",
-      "version": 1,
-      "fix": "failed a guard rule",
-      "material": {
-        "kind": "price",
-        "key": "news:https://news.google.com/rss/articles/CBMivwFBVV95cUxPOV9iNkNQeTh3U29pVVY5WXQ0WUJra002LUFyNktGVWlncjhTSUZWNmkwTG9seEkya2s3X1owREpKM2VpZktxMmpvdUVnSTFVQnJ1dzMxRFJrYmtzejQzZTFjYTI4X2dFamtoTFlzRFJETTlwaWJYQUhrcllWUHdTS0dobVNvUlp6ZjlLbVBzTlgzUS1UVWxBaHJyaF9FMzdLNDk0LTNTVDl6SFhkVzd5a1VSM1drMXdqUFJpN2hCMA?oc=5",
-        "title": "Kenya starts exploring supply regulation of electric boda bodas as cost of fuel bites",
-        "outlet": "People Daily",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOV9iNkNQeTh3U29pVVY5WXQ0WUJra002LUFyNktGVWlncjhTSUZWNmkwTG9seEkya2s3X1owREpKM2VpZktxMmpvdUVnSTFVQnJ1dzMxRFJrYmtzejQzZTFjYTI4X2dFamtoTFlzRFJETTlwaWJYQUhrcllWUHdTS0dobVNvUlp6ZjlLbVBzTlgzUS1UVWxBaHJyaF9FMzdLNDk0LTNTVDl6SFhkVzd5a1VSM1drMXdqUFJpN2hCMA?oc=5",
-        "published": "2026-12-10"
-      },
+      "version": 2,
       "source_links": [
         {
-          "outlet": "People Daily",
-          "title": "Kenya starts exploring supply regulation of electric boda bodas as cost of fuel bites",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOV9iNkNQeTh3U29pVVY5WXQ0WUJra002LUFyNktGVWlncjhTSUZWNmkwTG9seEkya2s3X1owREpKM2VpZktxMmpvdUVnSTFVQnJ1dzMxRFJrYmtzejQzZTFjYTI4X2dFamtoTFlzRFJETTlwaWJYQUhrcllWUHdTS0dobVNvUlp6ZjlLbVBzTlgzUS1UVWxBaHJyaF9FMzdLNDk0LTNTVDl6SFhkVzd5a1VSM1drMXdqUFJpN2hCMA?oc=5",
+          "outlet": "Capital FM News",
+          "title": "Landlord must prove property size before raising rent, court rules",
+          "link": "https://capitalfm.africa/landlord-must-prove-property-size-before-raising-rent-court-rules/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
           "published": "2026-12-10"
         }
       ],
+      "fix": "failed a guard rule",
+      "material": {
+        "kind": "price",
+        "key": "news:https://capitalfm.africa/landlord-must-prove-property-size-before-raising-rent-court-rules/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+        "title": "Landlord must prove property size before raising rent, court rules",
+        "outlet": "Capital FM News",
+        "link": "https://capitalfm.africa/landlord-must-prove-property-size-before-raising-rent-court-rules/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+        "published": "2026-12-10"
+      },
       "status": "awaiting",
       "guard": {
-        "errors": [
-          "weak: editor scored 4.6/10. The demand score is low because electric boda regulations are not a major news driver this week, and the human score suffers from textbook phrasing and generic hashtags."
-        ],
+        "errors": [],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
           "caption has no send/share/save call: sends and saves drive reach"
         ]
       },
       "critic": {
-        "hook": 5,
-        "send": 4,
-        "clarity": 6,
-        "fresh": 5,
-        "voice": 5,
-        "craft": 5,
-        "picture": 5,
-        "hold": 5,
-        "demand": 2,
-        "action": 3,
-        "fair": 7,
-        "impact": 5,
-        "human": 3,
-        "avg": 4.6,
-        "note": "The demand score is low because electric boda regulations are not a major news driver this week, and the human score suffers from textbook phrasing and generic hashtags."
+        "hook": 8,
+        "send": 8,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 6,
+        "action": 8,
+        "fair": 8,
+        "impact": 8,
+        "human": 9,
+        "avg": 7.9,
+        "note": "Strong, practical consumer service journalism that directly impacts renters in Nairobi."
       },
-      "drafted_at": "2026-12-10T16:48:41.243220+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d4-money-r2-photo.jpg",
-      "photo_credit": "Photo: Kenyans.co.ke · File photo: Kenyans.co.ke",
-      "photo_kind": "posted",
+      "drafted_at": "2026-12-10T18:16:49.015627+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d4-money-r3-photo.jpg",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "topic",
       "photo_outlet": "Kenyans.co.ke",
-      "photo_source": "https://www.kenyans.co.ke/news/128932-fuel-supply-disruption-looms-independent-dealers-threaten-halt-purchases",
+      "photo_source": "https://www.kenyans.co.ke/news/129057-over-90-families-displaced-nairobi-orders-evacuation-apartment-building",
       "extra_photos": [
-        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d4-money-r2-photo-2.jpg",
-        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d4-money-r2-photo-3.jpg"
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d4-money-r3-photo-2.jpg"
       ],
       "shot_info": [
         {
-          "credit": "Photo: Kenyans.co.ke",
-          "title": "Fuel Shortage Looms as Dealers Threaten to Halt Supply, Issue Ultimatum"
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "City Hall Orders Evacuation of Nairobi Apartment After Emergence of Huge Cracks"
         },
         {
           "credit": "File photo: Kenyans.co.ke",
-          "title": "EPRA Increases Petrol, Diesel and Kerosene Prices for October-November Cycle"
-        },
-        {
-          "credit": "File photo: Kenyans.co.ke",
-          "title": "EPRA Boss Issues Fresh Warning to Motorists After Latest Fuel Price Increase"
+          "title": "Parliament Steps In After 100 Tenants Evacuate Apartments Over Cracks"
         }
       ],
-      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2892,
-      "photo_checked": "2026-12-10T17:00:48.982704+03:00",
-      "photo_fit": "2026-12-10T17:00:48.982718+03:00"
+      "tg_msg": 2895
     },
     {
       "id": "2026-w50-d5-straight-r2",
@@ -6248,10 +6239,10 @@
     }
   ],
   "scripts": {
-    "radio": "Habari zenu na karibuni kwa Kenya on Record. High fuel costs are squeezing our boda boda operators daily, forcing thousands to make the switch to electric motorbikes. In response, the government is now setting up supply rules to regulate the importation, assembly, and distribution of e-bodas across the country.\n\nNow, regulation is necessary. We need clear standards for battery safety, quality motors, and universal charging systems so riders aren't trapped by single suppliers. But in Kenya, regulation can be a double-edged sword. Is the state acting to protect hardworking riders from defective equipment and extortionate battery swap rates? Or are these new supply rules being tailored to benefit a few well-connected importers while locking out local assemblers?\n\nElectric transport should cut daily operational costs for riders, not replace expensive petrol with overpriced power subscriptions. If you are a rider, a stage chairman, or an investor, keep your eyes open. The green transition must be fair, affordable, and transparent.\n\nKwa ufupi: Serikali inaweka sheria mpya za usambazaji wa pikipiki za stima huku bei ya juu ya mafuta ikisukuma wahudumu kubadilisha mfumo. Ni lazima sheria hizi zilinde madereva dhidi ya betri duni na gharama za juu za kubadilisha stima, badala ya kufaidisha makampuni machache yenye ushawishi. Kuwa macho na udai haki yako.",
-    "voice_note": "Hujambo, welcome to this week’s Kenya on Record audio update. High fuel prices have left many boda boda riders with no choice but to shift to electric bikes. Now, the government is introducing supply rules for e-bodas. On paper, quality standards are good—they keep unsafe batteries off our roads. But we must ask the tough questions. Will these rules guarantee genuine quality and affordable battery swaps, or will they be used to create monopolies for tender barons and squeeze small assemblers out of business? As a rider or commuter, demand clear pricing on battery swaps and insist on proper warranties. Don't let a green transition become another avenue for exploitation. Share this note with your local stage chairman.",
-    "sms": "Usiibiwe Tip: E-boda rules are coming. Check battery warranty, swap fees, and spares availability before buying or financing an electric bike.",
-    "reels": "High fuel prices are pushing thousands of boda boda riders to electric transport. Now, the government is setting supply rules for e-bodas. But here is the real question: are these standards meant to protect riders from bad batteries and inflated swap fees, or to create lucrative monopolies for connected importers? As Kenya goes green, accountability must come first. Stay informed with Kenya on Record."
+    "radio": "Habari zenu na karibuni kwa Kenya on Record. I am your host, and today we are talking about your rights as a tenant.\n\nWith the cost of living hitting hard, every single shilling counts. Lately, we have received complaints from tenants whose landlords suddenly demand higher rent, claiming their units are bigger than initially agreed or larger than neighboring apartments in the same plot.\n\nHere is the legal reality: a landlord cannot legally demand higher rent based on property size unless they provide official, certified proof of that measurement. You cannot be forced to pay more based on a landlord's verbal claim or informal measurements taken on the spot. If property size is the justification for a rent increase, the onus is on the landlord to produce verifiable documentation, such as approved building plans or an official surveyor’s report.\n\nWithout this proof, any rent hike based on claimed square footage is improper. Before you stretch your budget to pay extra, politely ask for legal documentation. Protecting your wallet starts with knowing the law.\n\nKwa ufupi: Kama mwenye nyumba anataka kuongeza kodi kwa kudai nyumba yako ni kubwa, sheria inamtaka atoe thibitisho rasmi wa kisheria kuhusu vipimo vya hiyo nyumba kwanza. Usilipe pesa za ziada bila stakabadhi halisi. Usikubali kudhulumika.\n\nThis is Kenya on Record. Stay informed, stay empowered.",
+    "voice_note": "Hapo kwa Group! Quick accountability check from Kenya on Record. Many tenants across Kenya are facing arbitrary rent hikes. You know the story—the landlord comes and says, 'Ah, your unit is larger, so rent goes up next month.' Here is what you need to know: legally, a landlord cannot use property size as a reason to demand higher rent without providing verifiable, official proof of that square footage. If they claim your unit is bigger, ask them for the official survey or approved architectural plans proving it. Do not accept verbal claims or informal measurements done with a tape measure on the spot. Know your rights as a tenant and protect your hard-earned money. Share this with someone paying rent today!",
+    "sms": "Landlord increasing rent because your house is 'bigger'? The law requires them to legally prove property size first. Know your rights. Usiibiwe!",
+    "reels": "Has your landlord ever raised your rent claiming your house is suddenly bigger than others in the plot? Don’t just pay up. Under Kenyan law, a landlord cannot demand higher rent based on property size without providing official, legal proof of the actual square footage. Demand the documentation before you sign or pay an extra shilling. Stand your ground. Stay informed with Kenya on Record."
   },
   "spend_usd": 0.0
 }
