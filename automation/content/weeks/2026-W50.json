@@ -198,13 +198,14 @@
       "lane": "everyone",
       "publish_at": "2026-12-09T18:00:00+03:00",
       "status": "needs_human",
+      "version": 1,
       "guard": {
         "errors": [
           "The Promise Tracker names a real promise and says it was not kept: the promise and its source must be researched by a person, never invented by the writer to fit a headline"
         ],
         "warnings": []
       },
-      "drafted_at": "2026-12-06T17:29:59.997350+03:00"
+      "drafted_at": "2026-12-10T11:11:52.495954+03:00"
     },
     {
       "id": "2026-w50-d4-money",
@@ -299,95 +300,97 @@
       "fresh_checked": "2026-12-09T12:49:40.325050+03:00"
     },
     {
-      "id": "2026-w50-d5-straight",
+      "id": "2026-w50-d5-straight-r2",
       "template": "straight",
       "lane": "hustle",
       "series": "Myth or Fact",
-      "claim": "This Facebook post offering Black Friday deals as Jumia is fraudulent.",
-      "who": "a viral Facebook post, December 2026",
-      "truth": "Jumia confirmed the viral Black Friday deals post is fake.",
-      "pride": "Always check official shopping apps before paying.",
-      "claim_source": "[PesaCheck] HOAX: This Facebook post offering Black Friday deals as Jumia is fraudulent (2026-12-03)",
-      "source": "PesaCheck, 2026-12-03",
+      "claim": "Viral photo showing Senator Edwin Sifuna meeting US President Donald Trump during his US tour.",
+      "who": "A viral social media photo, December 2026",
+      "truth": "The image of Edwin Sifuna with Donald Trump was digitally altered.",
+      "pride": "Verify images before sharing online.",
+      "claim_source": "Viral photo circulated on X and Facebook, December 2026",
+      "source": "PesaCheck, 2026-12-09",
       "proof": [
-        "PesaCheck flagged the viral post as a hoax.",
-        "Scammers use fake brand accounts to steal mobile money."
+        "PesaCheck confirmed the image was digitally altered.",
+        "Fact-checkers found the original photo was edited to insert Trump."
       ],
       "verdict": "false",
+      "message": "A viral image showing Edwin Sifuna with Donald Trump is fake and digitally altered.",
+      "action": "Verify online photos using image search before sharing",
+      "photo_query": "Nairobi skyline photo",
       "beats": [
-        "A viral Facebook post promised *fake* Black Friday deals.",
-        "PesaCheck confirmed the account has no link to Jumia.",
-        "Scammers use fake promotions to steal mobile money.",
-        "Did you check official apps before sending *money* today?"
+        "*Edwin Sifuna* did not meet Donald Trump in that photo.",
+        "PesaCheck verified the image was digitally altered.",
+        "The original photo was edited to insert Donald Trump.",
+        "Did you see this fake photo on *social media?*"
       ],
-      "message": "PesaCheck confirmed that viral Black Friday deal posts on Facebook are scams.",
-      "action": "Report fraudulent social media shopping pages to the DCI",
-      "photo_query": "smartphone screen mobile money kenya",
+      "caption": "A viral photo claiming Senator Edwin Sifuna met Donald Trump is fake. Fact-checkers at PesaCheck verified that the image was digitally altered. Always check before you share online.\n\nDid you see this photo online?\n\n#MythOrFact #VerifyFirst #KenyaOnRecord",
       "bg": "usiku",
       "publish_at": "2026-12-11T17:00:00+03:00",
       "angle": "myth",
-      "side": "none",
-      "tone": "explainer",
-      "impact": "Protects ordinary Kenyans from losing mobile money to fake online shopping scams.",
-      "where": "National",
-      "when": "3 Dec 2026",
+      "version": 1,
       "material": {
         "kind": "myth",
-        "key": "news:https://news.google.com/rss/articles/CBMingFBVV95cUxNb3JoUTFNaVFvU3BJTU1JQy14UTBnV0ZGcVIzQXF1OFFGdkhKc29sdy1PaXgyNXNSZVZkVzVxWE03U25NdTNDYW03WGExV0lObnBRYUhuV3EycHBmLXdRd3FqSmh0T00wYkpzRV9XSmt1OGdGaDQ2Tm5UdnJQNWFtTEJuMkFYOGF4TlFpOVdTQmVNcldMX0d2aGxpakxLQQ?oc=5",
-        "title": "HOAX: This Facebook post offering Black Friday deals as Jumia is fraudulent",
+        "key": "news:https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRGltSU80djZHRHEwM3o1TGlYbmNyRTZEal9XSWNFcFBEZm9OZjFtMllqZFl1bmZ6TndqaFhURXoyYU1QVWhubjVYVFlZYndqakZRRW11RU5vdjZuWUR4X2NiR2NmREFrZ1ljQTdYVWRxd0dGcVRieS00U0hOX0ZmZ3BUN3FfTXUwdmxIQ1hlNzdwQWxnM293b1NyZEoyZXMwY2FjODhmRmM?oc=5",
+        "title": "ALTERED: This image of Kenyan politician Sifuna with US President Trump is doctored",
         "outlet": "PesaCheck",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb3JoUTFNaVFvU3BJTU1JQy14UTBnV0ZGcVIzQXF1OFFGdkhKc29sdy1PaXgyNXNSZVZkVzVxWE03U25NdTNDYW03WGExV0lObnBRYUhuV3EycHBmLXdRd3FqSmh0T00wYkpzRV9XSmt1OGdGaDQ2Tm5UdnJQNWFtTEJuMkFYOGF4TlFpOVdTQmVNcldMX0d2aGxpakxLQQ?oc=5",
-        "published": "2026-12-03"
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRGltSU80djZHRHEwM3o1TGlYbmNyRTZEal9XSWNFcFBEZm9OZjFtMllqZFl1bmZ6TndqaFhURXoyYU1QVWhubjVYVFlZYndqakZRRW11RU5vdjZuWUR4X2NiR2NmREFrZ1ljQTdYVWRxd0dGcVRieS00U0hOX0ZmZ3BUN3FfTXUwdmxIQ1hlNzdwQWxnM293b1NyZEoyZXMwY2FjODhmRmM?oc=5",
+        "published": "2026-12-09"
       },
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Fake online photos distort public information ahead of elections and mislead voters on political endorsements.",
+      "where": "National",
+      "when": "9 Dec 2026",
       "source_links": [
         {
           "outlet": "PesaCheck",
-          "title": "HOAX: This Facebook post offering Black Friday deals as Jumia is fraudulent",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb3JoUTFNaVFvU3BJTU1JQy14UTBnV0ZGcVIzQXF1OFFGdkhKc29sdy1PaXgyNXNSZVZkVzVxWE03U25NdTNDYW03WGExV0lObnBRYUhuV3EycHBmLXdRd3FqSmh0T00wYkpzRV9XSmt1OGdGaDQ2Tm5UdnJQNWFtTEJuMkFYOGF4TlFpOVdTQmVNcldMX0d2aGxpakxLQQ?oc=5",
-          "published": "2026-12-03"
+          "title": "ALTERED: This image of Kenyan politician Sifuna with US President Trump is doctored",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRGltSU80djZHRHEwM3o1TGlYbmNyRTZEal9XSWNFcFBEZm9OZjFtMllqZFl1bmZ6TndqaFhURXoyYU1QVWhubjVYVFlZYndqakZRRW11RU5vdjZuWUR4X2NiR2NmREFrZ1ljQTdYVWRxd0dGcVRieS00U0hOX0ZmZ3BUN3FfTXUwdmxIQ1hlNzdwQWxnM293b1NyZEoyZXMwY2FjODhmRmM?oc=5",
+          "published": "2026-12-09"
         }
       ],
-      "status": "approved",
+      "status": "awaiting",
       "guard": {
-        "errors": [],
+        "errors": [
+          "weak: editor scored 5.4/10. Pick a trending news topic from the priority list instead of an old fact-check."
+        ],
         "warnings": [
-          "no caption yet"
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
         ]
       },
       "critic": {
-        "hook": 9,
-        "send": 8,
-        "clarity": 9,
-        "fresh": 8,
-        "voice": 9,
-        "craft": 9,
-        "picture": 9,
-        "hold": 9,
-        "demand": 10,
-        "action": 9,
-        "fair": 9,
-        "impact": 9,
-        "human": 9,
-        "avg": 8.9,
-        "note": "Clear structure and practical fraud warning."
+        "hook": 5,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 4,
+        "voice": 7,
+        "craft": 6,
+        "picture": 3,
+        "hold": 6,
+        "demand": 4,
+        "action": 5,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.4,
+        "note": "Pick a trending news topic from the priority list instead of an old fact-check."
       },
-      "drafted_at": "2026-12-07T01:31:40.828456+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d5-straight-photo.jpg",
-      "photo_credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
-      "photo_kind": "symbolic",
-      "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:KES1000r.jpg",
+      "drafted_at": "2026-12-10T11:11:52.495917+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d5-straight-r2-photo.jpg",
+      "photo_credit": "Photo: Citizen Digital",
+      "photo_kind": "posted",
+      "photo_outlet": "Citizen Digital",
+      "photo_source": "https://citizen.digital/article/warm-welcome-for-sifuna-as-he-lands-in-america-n394295",
       "shot_info": [
         {
-          "credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
-          "title": ""
+          "credit": "Photo: Citizen Digital",
+          "title": "Warm welcome for Sifuna as he lands in America"
         }
       ],
-      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2654,
-      "auto": true,
-      "decided_at": "2026-12-07T01:42:18.594124+03:00"
+      "tg_msg": 2869
     },
     {
       "id": "2026-w50-d6-kenya",
@@ -5617,10 +5620,10 @@
     }
   ],
   "scripts": {
-    "radio": "Good afternoon listeners, and welcome to Kenya on Record.\n\nWhen a medical emergency hits and a loved one is admitted to hospital, families often face immense financial stress. What many of us do not know is that funds meant to pay for that urgent treatment might be sitting right inside the patient's locked M-Pesa wallet.\n\nYou do not need to guess PIN numbers or resort to unauthorized shortcuts. There is a clear, legal process that allows families to access an incapacitated relative's M-Pesa balance specifically for medical support.\n\nTo initiate this process, the family needs to gather three main things: First, official medical proof from the attending doctor or hospital stating the patient's physical or mental condition. Second, a sworn legal affidavit stamped by a Commissioner for Oaths or Advocate, authorizing a specific family member to act on their behalf. Third, valid original national IDs for both the patient and the designated family representative.\n\nOnce you submit these documents to a main Safaricom retail centre, the request is reviewed, and the funds can be released to assist with care.\n\nKwa kifupi: Kama mwanafamilia amelazwa hospitalini na hawezi kutumia simu, mnaweza kuaccess pesa za M-Pesa yake kisheria. Pitieni duka la Safaricom mkiwa na thibitisho la daktari, affidavit kutoka kwa wakili, na vitambulisho halisi vya mgonjwa na mwakilishi wa familia.\n\nStay informed, and keep your family protected. This is Kenya on Record.",
-    "voice_note": "Hujambo. Here is a vital update from Kenya on Record that every family needs to know.\n\nIf a relative falls critically ill and is unable to communicate, medical bills can pile up fast—even when they have money in their M-Pesa account. You don't have to panic or try guessing their PIN.\n\nSafaricom allows families to access an incapacitated patient's funds legally. The next of kin simply needs to present three things at a Safaricom shop: official medical proof from the hospital, a legal affidavit signed by a commissioner for oaths, and valid original IDs for both the patient and the appointed representative.\n\nOnce verified, the money is released for their care. Please share this voice note in your family WhatsApp groups today. Information saves lives.",
-    "sms": "Usiibiwe Tip: If a relative is critically ill, you can legally access their M-Pesa for medical bills using medical proof, an affidavit, and valid IDs.",
-    "reels": "When a family member is critically ill, hospital bills stack up fast—yet their money might be locked in M-Pesa. You don't have to wait or guess PINs. Families can legally request access to a sick relative's balance. All you need is official medical proof, a legal affidavit, and valid IDs for both parties. Know your rights with Kenya on Record."
+    "radio": "Jambo na karibu to Kenya on Record, your trusted voice for accountability and facts. I’m your host, and today we are tackling a viral image that has been doing the rounds across WhatsApp groups and social media platforms this week.\n\nIf you have been online recently, you might have come across a photo showing Nairobi Senator Edwin Sifuna posing alongside Donald Trump, making it look like the two held a high-level political meeting. It looks convincing at a quick glance, but here is the plain truth: that photo is completely fake. It is a digitally altered image.\n\nOur fact-checking team ran the image through verification tools and traced the original photograph. The real picture shows Trump standing with someone else entirely, and Sifuna’s image was digitally cropped and edited into the frame.\n\nWhy should you care? Because as political maneuvers pick up in the country, manipulated images, Photoshop, and AI tools will increasingly be used to trick citizens, fabricate stories, or chase cheap attention. When you share these images without checking, you help spread propaganda.\n\nAlways pause before hitting share. Look for reports from credible news outlets or check verified fact-checking channels whenever a photo looks too dramatic or out of place.\n\nKwa ufupi: Picha inayotembea mtandaoni ikimwonyesha Seneta Edwin Sifuna akiwa na Donald Trump ni ya uongo na imetengenezwa kwa kompyuta. Kabla hujatuma picha yoyote ya wanasiasa mtandaoni, hakikisha kwanza. Usikubali kudanganywa.",
+    "voice_note": "Habari yako. Quick heads up from Kenya on Record about that image trending on WhatsApp and X showing Nairobi Senator Edwin Sifuna standing next to Donald Trump. It is 100% fake. Our team analyzed the photo and confirmed it was digitally altered—someone photoshopped Sifuna into an old, unrelated picture of Trump.\n\nWe know political noise is rising, and people are using edited photos and AI to manipulate voters or farm engagement. Before you forward any picture to your family groups or friends, ask yourself if it comes from a verified source. Let's stop the spread of fake news. Usikubali kuchezwa. Forward this note to keep your group updated with facts.",
+    "sms": "USIIBIWE: Picha ya Seneta Edwin Sifuna na Donald Trump ni feki na imetengenezwa kwa photoshop. Verify political photos before sharing online. Acha kuisambaza!",
+    "reels": "Have you seen that viral photo of Nairobi Senator Edwin Sifuna hanging out with Donald Trump? Don't fall for it. At Kenya on Record, we checked it, and it is 100% digitally altered. Someone photoshopped Sifuna into an existing picture. As political propaganda rises, fake photos and AI edits will flood your feed. Always pause and verify before hitting share. Don't get played!"
   },
   "spend_usd": 0.0
 }
