@@ -208,96 +208,108 @@
       "drafted_at": "2026-12-10T11:11:52.495954+03:00"
     },
     {
-      "id": "2026-w50-d4-money",
+      "id": "2026-w50-d4-money-r2",
       "template": "money",
       "lane": "young_pro",
       "series": "The Real Price",
-      "hook": "*David Mugonyi* reports rising mobile scams across Kenya",
-      "number": "Rising scams",
-      "unit": "fake payment alerts",
-      "what": "Fraudsters use fake messages and stolen identities to steal money through digital payment platforms.",
-      "why": "Unchecked mobile fraud wipes out hard-earned cash from small trader tills and personal accounts.",
-      "check": "Confirm genuine transaction codes on your mobile provider app before handing over goods.",
-      "message": "Scammers target phone users with fake payment messages and stolen identity details.",
-      "action": "Never reverse funds yourself; always direct the caller to official network customer care.",
+      "hook": "EPRA regulates *electric bodas* in Kenya",
+      "number": "EPRA",
+      "unit": "electric boda rules",
+      "what": "Kenya is preparing supply regulations for electric boda bodas as high fuel costs bite.",
+      "why": "Setting electric bike standards protects riders seeking cheaper transport options.",
+      "check": "Track electric vehicle standards and regulatory notices from the Ministry of Energy.",
+      "message": "Kenya is setting supply rules for electric boda bodas as fuel costs force riders toward electric transport.",
+      "action": "Track EPRA notices before buying an electric boda.",
+      "impact": "Rising fuel costs push boda boda riders toward electric transport as government plans regulations.",
+      "who": "Ministry of Energy and EPRA",
+      "where": "National",
+      "when": "10 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "photo_query": "electric motorcycle Nairobi",
+      "source": "People Daily, 2026-12-10",
+      "caption": "Fuel costs are pushing boda boda riders toward electric transport across Kenya. The government has started exploring supply regulations for electric motorcycles to set clear safety and quality standards. Track EPRA updates before buying or riding new electric models.\n\nHave you used an electric boda boda in your area yet?\n\n#BodaBoda #KenyaOnRecord",
       "beats": [
-        "*David Mugonyi* reports rising scams in Kenya.",
-        "Conmen send alerts to fool traders.",
-        "Verify balances directly on SIM menus.",
-        "Did you receive fake texts?"
+        "EPRA regulates *electric bodas* in Kenya.",
+        "High fuel prices push riders toward battery power.",
+        "New rules set safety standards for electric bikes.",
+        "Have you ridden an *electric boda* yet?"
       ],
-      "photo_query": "mobile phone payment Kenya",
-      "caption": "Fake messages and stolen identities fuel rising digital payment scams in Kenya, as reported by The Eastleigh Voice. Always verify incoming payments by checking your official account balance before releasing goods.\n\nHave you received a fake transaction message this month?\n\n#Usiibiwe #KenyaOnRecord",
-      "source": "The Eastleigh Voice, 2026-12-05",
       "bg": "usiku",
       "publish_at": "2026-12-10T18:00:00+03:00",
       "angle": "real_price",
-      "side": "none",
-      "tone": "criticism",
-      "impact": "Protects small trader tills and personal accounts from fraudulent cash losses.",
-      "who": "Communications Authority Director General David Mugonyi",
-      "where": "National",
-      "when": "5 Dec 2026",
+      "version": 1,
+      "fix": "failed a guard rule",
       "material": {
         "kind": "price",
-        "key": "news:https://news.google.com/rss/articles/CBMivgFBVV95cUxPckhjVHZlQ3dWdEZMd2FSQlNscDdpLTFJVk10ZHgwU3JLNVBKdmNRRC1NZk9zSGxtS2FCYzRKS3JkUEU4UVlZZ2h0Umg0cXh6ZUVUdTVITHU4aTA2RHJZOWl4X0V6a21tb0JUU2NXcjZKU3FkZFZ5WDQtSm1EaGZEa1o4bC1adDh1d2xoa0lvdi12QVFJdHVkRDBueUZhakFUYnloMFVicFlheWVqZzg0SUY0Sk42clBhVFRFWjZR?oc=5",
-        "title": "Fake messages, stolen identities fuel rising digital payment fraud in Kenya",
-        "outlet": "The Eastleigh Voice",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPckhjVHZlQ3dWdEZMd2FSQlNscDdpLTFJVk10ZHgwU3JLNVBKdmNRRC1NZk9zSGxtS2FCYzRKS3JkUEU4UVlZZ2h0Umg0cXh6ZUVUdTVITHU4aTA2RHJZOWl4X0V6a21tb0JUU2NXcjZKU3FkZFZ5WDQtSm1EaGZEa1o4bC1adDh1d2xoa0lvdi12QVFJdHVkRDBueUZhakFUYnloMFVicFlheWVqZzg0SUY0Sk42clBhVFRFWjZR?oc=5",
-        "published": "2026-12-05"
+        "key": "news:https://news.google.com/rss/articles/CBMivwFBVV95cUxPOV9iNkNQeTh3U29pVVY5WXQ0WUJra002LUFyNktGVWlncjhTSUZWNmkwTG9seEkya2s3X1owREpKM2VpZktxMmpvdUVnSTFVQnJ1dzMxRFJrYmtzejQzZTFjYTI4X2dFamtoTFlzRFJETTlwaWJYQUhrcllWUHdTS0dobVNvUlp6ZjlLbVBzTlgzUS1UVWxBaHJyaF9FMzdLNDk0LTNTVDl6SFhkVzd5a1VSM1drMXdqUFJpN2hCMA?oc=5",
+        "title": "Kenya starts exploring supply regulation of electric boda bodas as cost of fuel bites",
+        "outlet": "People Daily",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOV9iNkNQeTh3U29pVVY5WXQ0WUJra002LUFyNktGVWlncjhTSUZWNmkwTG9seEkya2s3X1owREpKM2VpZktxMmpvdUVnSTFVQnJ1dzMxRFJrYmtzejQzZTFjYTI4X2dFamtoTFlzRFJETTlwaWJYQUhrcllWUHdTS0dobVNvUlp6ZjlLbVBzTlgzUS1UVWxBaHJyaF9FMzdLNDk0LTNTVDl6SFhkVzd5a1VSM1drMXdqUFJpN2hCMA?oc=5",
+        "published": "2026-12-10"
       },
       "source_links": [
         {
-          "outlet": "The Eastleigh Voice",
-          "title": "Fake messages, stolen identities fuel rising digital payment fraud in Kenya",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPckhjVHZlQ3dWdEZMd2FSQlNscDdpLTFJVk10ZHgwU3JLNVBKdmNRRC1NZk9zSGxtS2FCYzRKS3JkUEU4UVlZZ2h0Umg0cXh6ZUVUdTVITHU4aTA2RHJZOWl4X0V6a21tb0JUU2NXcjZKU3FkZFZ5WDQtSm1EaGZEa1o4bC1adDh1d2xoa0lvdi12QVFJdHVkRDBueUZhakFUYnloMFVicFlheWVqZzg0SUY0Sk42clBhVFRFWjZR?oc=5",
-          "published": "2026-12-05"
+          "outlet": "People Daily",
+          "title": "Kenya starts exploring supply regulation of electric boda bodas as cost of fuel bites",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOV9iNkNQeTh3U29pVVY5WXQ0WUJra002LUFyNktGVWlncjhTSUZWNmkwTG9seEkya2s3X1owREpKM2VpZktxMmpvdUVnSTFVQnJ1dzMxRFJrYmtzejQzZTFjYTI4X2dFamtoTFlzRFJETTlwaWJYQUhrcllWUHdTS0dobVNvUlp6ZjlLbVBzTlgzUS1UVWxBaHJyaF9FMzdLNDk0LTNTVDl6SFhkVzd5a1VSM1drMXdqUFJpN2hCMA?oc=5",
+          "published": "2026-12-10"
         }
       ],
       "status": "awaiting",
       "guard": {
         "errors": [
-          "'hook' is 56 chars (max 40)"
+          "weak: editor scored 4.6/10. The demand score is low because electric boda regulations are not a major news driver this week, and the human score suffers from textbook phrasing and generic hashtags."
         ],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
-          "caption has no send/share/save call: sends and saves drive reach",
-          "possible named person(s) beside an allegation: Communications Authority Director, David Mugonyi, General David Mugonyi, Kenya Fake, Kenya Rising. Civic posts target systems, not people."
+          "caption has no send/share/save call: sends and saves drive reach"
         ]
       },
       "critic": {
-        "hook": 9,
-        "send": 8,
-        "clarity": 9,
-        "fresh": 8,
-        "voice": 9,
-        "craft": 9,
-        "picture": 9,
-        "hold": 9,
-        "demand": 9,
-        "action": 9,
-        "fair": 9,
-        "impact": 9,
-        "human": 9,
-        "avg": 8.8,
-        "note": ""
+        "hook": 5,
+        "send": 4,
+        "clarity": 6,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 2,
+        "action": 3,
+        "fair": 7,
+        "impact": 5,
+        "human": 3,
+        "avg": 4.6,
+        "note": "The demand score is low because electric boda regulations are not a major news driver this week, and the human score suffers from textbook phrasing and generic hashtags."
       },
-      "drafted_at": "2026-12-06T17:29:59.997342+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d4-money-photo.jpg",
-      "photo_credit": "Photo: Queen Asali / Wikimedia Commons, CC BY-SA 4.0",
-      "photo_kind": "symbolic",
-      "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:Energy_in_Kenya-_Petrocity_Petroln_Station_in_Gigiri.jpg",
+      "drafted_at": "2026-12-10T16:48:41.243220+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d4-money-r2-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/128932-fuel-supply-disruption-looms-independent-dealers-threaten-halt-purchases",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d4-money-r2-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d4-money-r2-photo-3.jpg"
+      ],
       "shot_info": [
         {
-          "credit": "Photo: Queen Asali / Wikimedia Commons, CC BY-SA 4.0",
-          "title": ""
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Fuel Shortage Looms as Dealers Threaten to Halt Supply, Issue Ultimatum"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "EPRA Increases Petrol, Diesel and Kerosene Prices for October-November Cycle"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "EPRA Boss Issues Fresh Warning to Motorists After Latest Fuel Price Increase"
         }
       ],
       "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2625,
-      "fresh_checked": "2026-12-09T12:49:40.325050+03:00"
+      "tg_msg": 2892
     },
     {
       "id": "2026-w50-d5-straight-r2",
@@ -6234,10 +6246,10 @@
     }
   ],
   "scripts": {
-    "radio": "Good morning, listeners! This is your host, Amina, on Kenya on Record. Today we turn our ears to the beautiful game, where Gucha Stars are gearing up for a historic clash against FC Talanta. Former national team striker and football analyst, Okoth, believes the Stars can finally notch their first win over Talanta. He points to the recent tactical shift under coach James Muriuki, tighter defense and a more aggressive midfield that could tip the balance.\n\nOkoth notes that Talanta have been strong at home, but the Stars have shown resilience in recent fixtures, especially their 2-2 draw against Nakuru United. He stresses the importance of mental preparation and community support – the fans’ chants could be the extra push the Stars need.\n\nWe’ll be following the match closely, bringing you live updates and post‑game analysis. Stay tuned for our exclusive interview with Coach Muriuki after the final whistle, where we’ll ask about the game plan and what a win would mean for Gucha’s football future.\n\nRemember, Kenya on Record is your platform for accountability and informed conversation. Share your thoughts on social media using #KORFootball, and let’s keep the dialogue respectful and fact‑based.\n\n---\n\nKwa muhtasari wa Kiswahili: Okoth anaamini Gucha Stars watafanikiwa kupata ushindi wao wa kwanza dhidi ya FC Talanta. Mabadiliko ya mkakati, ulinzi thabiti, na roho ya ushindani ndio yatakayoleta matokeo. Fuata taarifa zetu za moja kwa moja na mahojiano baada ya mchezo. #KORFootball",
-    "voice_note": "Hey team, this is Amina from Kenya on Record. Quick update on the upcoming Gucha Stars versus FC Talanta match. Former striker Okoth is confident the Stars can finally claim their first win over Talanta, thanks to a new defensive setup and a more attacking midfield. He says the fans' energy could be the game‑changer. We'll have live updates and a post‑match interview with Coach Muriuki. Stay tuned, keep the conversation respectful, and share your thoughts using #KORFootball. That's all for now – thanks for listening!",
-    "sms": "Usiibiwe: Kwanza ushiriki taarifa za michezo, hakikisha chanzo sahihi kabla ya kusambaza dhana au utabiri. #KORTip",
-    "reels": "This week’s top story: former striker Okoth backs Gucha Stars to finally beat FC Talanta. He cites a fresh defensive strategy and a motivated midfield as game‑changers. Stay tuned for live coverage and post‑match insights on Kenya on Record. #KORFootball"
+    "radio": "Habari zenu na karibuni kwa Kenya on Record. High fuel costs are squeezing our boda boda operators daily, forcing thousands to make the switch to electric motorbikes. In response, the government is now setting up supply rules to regulate the importation, assembly, and distribution of e-bodas across the country.\n\nNow, regulation is necessary. We need clear standards for battery safety, quality motors, and universal charging systems so riders aren't trapped by single suppliers. But in Kenya, regulation can be a double-edged sword. Is the state acting to protect hardworking riders from defective equipment and extortionate battery swap rates? Or are these new supply rules being tailored to benefit a few well-connected importers while locking out local assemblers?\n\nElectric transport should cut daily operational costs for riders, not replace expensive petrol with overpriced power subscriptions. If you are a rider, a stage chairman, or an investor, keep your eyes open. The green transition must be fair, affordable, and transparent.\n\nKwa ufupi: Serikali inaweka sheria mpya za usambazaji wa pikipiki za stima huku bei ya juu ya mafuta ikisukuma wahudumu kubadilisha mfumo. Ni lazima sheria hizi zilinde madereva dhidi ya betri duni na gharama za juu za kubadilisha stima, badala ya kufaidisha makampuni machache yenye ushawishi. Kuwa macho na udai haki yako.",
+    "voice_note": "Hujambo, welcome to this week’s Kenya on Record audio update. High fuel prices have left many boda boda riders with no choice but to shift to electric bikes. Now, the government is introducing supply rules for e-bodas. On paper, quality standards are good—they keep unsafe batteries off our roads. But we must ask the tough questions. Will these rules guarantee genuine quality and affordable battery swaps, or will they be used to create monopolies for tender barons and squeeze small assemblers out of business? As a rider or commuter, demand clear pricing on battery swaps and insist on proper warranties. Don't let a green transition become another avenue for exploitation. Share this note with your local stage chairman.",
+    "sms": "Usiibiwe Tip: E-boda rules are coming. Check battery warranty, swap fees, and spares availability before buying or financing an electric bike.",
+    "reels": "High fuel prices are pushing thousands of boda boda riders to electric transport. Now, the government is setting supply rules for e-bodas. But here is the real question: are these standards meant to protect riders from bad batteries and inflated swap fees, or to create lucrative monopolies for connected importers? As Kenya goes green, accountability must come first. Stay informed with Kenya on Record."
   },
   "spend_usd": 0.0
 }
