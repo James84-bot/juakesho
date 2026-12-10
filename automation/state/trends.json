@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-10T21:11:13.976382+00:00",
+  "fetched": "2026-12-10T21:22:42.945698+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -29,6 +29,11 @@
       "traffic": "200+",
       "news": [
         {
+          "title": "Trio um Vlahovic fehlt bei Pokus Rückkehr: Die letzten Fragen vor Bayer gegen Besiktas",
+          "url": "https://www.kicker.de/trio-um-vlahovic-fehlt-bei-pokus-rueckkehr-die-letzten-fragen-vor-bayer-gegen-besiktas-1279073/artikel",
+          "source": "Kicker"
+        },
+        {
           "title": "Besiktas-Spiel in Leverkusen verspätet: Klub-Bosse wüten über deutsche Polizei",
           "url": "https://www.t-online.de/sport/fussball/europa-league/id_101571866/besiktas-spiel-gegen-leverkusen-verspaetet-verantwortliche-wueten-.html",
           "source": "T-Online"
@@ -37,13 +42,31 @@
           "title": "Europa League Übertragung heute: TV und Live-Stream der Spiele am Donnerstag",
           "url": "https://www.swp.de/sport/sport-mix/europa-league-uebertragung-heute-tv-und-live-stream-der-spiele-am-donnerstag-79842263.html",
           "source": "swp.de"
-        },
-        {
-          "title": "Die Sport-Höhepunkte am Donnerstag, 10. Dezember",
-          "url": "https://mail.freenet.de/sport/mehrsport/die-sport-hoehepunkte-am-donnerstag-10.-dezember-40522420.html",
-          "source": "freenet Mail"
         }
       ]
+    },
+    {
+      "geo": "KE",
+      "title": "gadi eisenkot",
+      "traffic": "100+",
+      "news": [
+        {
+          "title": "Gadi Eisenkot is Israel's new PM – how could it change Israel?",
+          "url": "https://www.bbc.com/news/articles/cw1mdyp0z55po",
+          "source": "BBC"
+        },
+        {
+          "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+          "source": "Al Jazeera"
+        },
+        {
+          "title": "Voting underway in crucial session that could oust Netanyahu: Live updates",
+          "url": "https://www.cnn.com/2026/12/10/world/live-news/israel-knesset-parliament-vote-netanyahu-eisenkot-live",
+          "source": "CNN"
+        }
+      ],
+      "civic": true
     },
     {
       "geo": "KE",
@@ -73,6 +96,11 @@
       "traffic": "100+",
       "news": [
         {
+          "title": "Calvin Bassey makes his mind up over Fulham stay amid growing Man Utd interest - Exclusive",
+          "url": "https://www.teamtalk.com/news/calvin-bassey-makes-mind-up-fulham-stay-amid-growing-man-utd-interest-exclusive",
+          "source": "TEAMtalk"
+        },
+        {
           "title": "Calvin Bassey reaches final decision on Fulham future as Man Utd step up interest in January transfer",
           "url": "https://www.goal.com/en-ke/news/fulham-calvin-bassey-contract-man-utd-transfer-interest/blt2e613d9a56ee87a6",
           "source": "Goal.com"
@@ -81,11 +109,6 @@
           "title": "Gary Neville Criticizes Manchester United and Explains Overlap Success",
           "url": "https://demokratis.co.id/en/neville-united-overlap-analysis",
           "source": "Demokratis.co.id"
-        },
-        {
-          "title": "Man Utd dealt transfer blow as £50m target holds positive contract talks",
-          "url": "https://readmanutd.com/2026/12/10/calvin-bassey-manchester-united-transfer-fulham-contract/",
-          "source": "Read Man Utd"
         }
       ]
     },
@@ -146,10 +169,6 @@
     {
       "title": "europa conference league",
       "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "milan vs sunderland",
-      "why": "unsafe: 'Odds'"
     }
   ],
   "errors": {}
