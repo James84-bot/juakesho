@@ -6236,13 +6236,101 @@
       "reel": true,
       "tg_msg": 2884,
       "closed_why": "2026-w50-hot-1210a-r3 went out for this slot"
+    },
+    {
+      "id": "2026-w50-hot-1210e",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Uhuru and Gachagua",
+      "line": "Former President Uhuru and Gachagua met in *Ichaweri* to build new political alliances.",
+      "fact": "The meeting brings together political figures as regional realignments take shape ahead of 2027.",
+      "source": "Tuko News, 2026-12-10",
+      "photo_query": "Ichaweri Kiambu home",
+      "message": "Uhuru and Gachagua met in Ichaweri to forge new political alliances for 2027.",
+      "action": "Tell us below: will this meeting change the vote in your county?",
+      "beats": [
+        "Former President Uhuru and Gachagua met in *Ichaweri*.",
+        "The closed-door talks focus on building new political alliances.",
+        "Leaders are shifting positions ahead of the 2027 general election.",
+        "Tell us below: will these new alliances change your vote?"
+      ],
+      "caption": "Ichaweri talks: former President Uhuru Kenyatta and Gachagua meet to build new political alliances. What does this shift mean for your vote?\n\nTell us below: will these new alliances change your vote?",
+      "who": "Former President Uhuru Kenyatta and Gachagua",
+      "where": "Ichaweri, Kiambu",
+      "when": "10 Dec 2026",
+      "side": "opposition",
+      "tone": "explainer",
+      "impact": "Political realignments shape the choices voters face in the next election.",
+      "bg": "usiku",
+      "publish_at": "2026-12-10T20:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Families can access a sick relative's M-Pesa balance by submitting medical proof, an affidavit, and valid IDs.",
+        "The High Court ruled landlords cannot raise rent without proving verified property size.",
+        "Kenya Shujaa trains with South Africa's Blitzboks ahead of the HSBC SVNS series.",
+        "Kenyan school athletes achieved a 17-medal haul in their Rio Global School Games debut."
+      ],
+      "quotes": [],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": []
+      },
+      "source_links": [
+        {
+          "outlet": "Tuko News",
+          "title": "Political foes to friends: Details of Gachagua's meeting with Uhuru in Ichaweri",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWmVFQ2pVakpIdmtpaDliWm9zQ25YbDFHUmozeUNGNVNNekZ4TW11bkR3bEZBRjQyT29IaUV6UTV2THg1Tms4dElSWkRSVW9CRlM1WHpLVDdNSjMyTUtyUDQxWVY2cVlfSEFkaEtYampWdkZZREVveUZDREdvaGlzUktUSG9Ha3oxS3lVWWp4elRwS2RCekxwbUpXbUt0dnc1NjhaaDlIOA?oc=5",
+          "published": "2026-12-10"
+        }
+      ],
+      "critic": {
+        "hook": 8,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 7,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 10,
+        "action": 7,
+        "fair": 8,
+        "impact": 7,
+        "human": 8,
+        "avg": 7.7,
+        "note": "Make the photo query specific to the meeting's setting rather than a generic home."
+      },
+      "drafted_at": "2026-12-10T18:31:22.589150+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1210e-photo.jpg",
+      "photo_credit": "Photo: The Star, Kenya",
+      "photo_kind": "posted",
+      "photo_outlet": "The Star, Kenya",
+      "photo_source": "https://www.the-star.co.ke/news/2026-12-10-gachagua-visits-uhuru-at-ichaweri-home",
+      "shot_info": [
+        {
+          "credit": "Photo: The Star, Kenya",
+          "title": "Gachagua visits Uhuru at Ichaweri home amid 2027 political realignments"
+        }
+      ],
+      "tv_clip": {
+        "channel": "NTV Kenya",
+        "title": "Ruto invokes Uhuru’s unity legacy, takes swipe at Gachagua during Mt Kenya charm offensive",
+        "url": "https://www.youtube.com/watch?v=5w7v6XGDNaI"
+      },
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 2898,
+      "auto": true,
+      "decided_at": "2026-12-10T18:33:52.850197+03:00"
     }
   ],
   "scripts": {
-    "radio": "Habari zenu na karibuni kwa Kenya on Record. I am your host, and today we are talking about your rights as a tenant.\n\nWith the cost of living hitting hard, every single shilling counts. Lately, we have received complaints from tenants whose landlords suddenly demand higher rent, claiming their units are bigger than initially agreed or larger than neighboring apartments in the same plot.\n\nHere is the legal reality: a landlord cannot legally demand higher rent based on property size unless they provide official, certified proof of that measurement. You cannot be forced to pay more based on a landlord's verbal claim or informal measurements taken on the spot. If property size is the justification for a rent increase, the onus is on the landlord to produce verifiable documentation, such as approved building plans or an official surveyor’s report.\n\nWithout this proof, any rent hike based on claimed square footage is improper. Before you stretch your budget to pay extra, politely ask for legal documentation. Protecting your wallet starts with knowing the law.\n\nKwa ufupi: Kama mwenye nyumba anataka kuongeza kodi kwa kudai nyumba yako ni kubwa, sheria inamtaka atoe thibitisho rasmi wa kisheria kuhusu vipimo vya hiyo nyumba kwanza. Usilipe pesa za ziada bila stakabadhi halisi. Usikubali kudhulumika.\n\nThis is Kenya on Record. Stay informed, stay empowered.",
-    "voice_note": "Hapo kwa Group! Quick accountability check from Kenya on Record. Many tenants across Kenya are facing arbitrary rent hikes. You know the story—the landlord comes and says, 'Ah, your unit is larger, so rent goes up next month.' Here is what you need to know: legally, a landlord cannot use property size as a reason to demand higher rent without providing verifiable, official proof of that square footage. If they claim your unit is bigger, ask them for the official survey or approved architectural plans proving it. Do not accept verbal claims or informal measurements done with a tape measure on the spot. Know your rights as a tenant and protect your hard-earned money. Share this with someone paying rent today!",
-    "sms": "Landlord increasing rent because your house is 'bigger'? The law requires them to legally prove property size first. Know your rights. Usiibiwe!",
-    "reels": "Has your landlord ever raised your rent claiming your house is suddenly bigger than others in the plot? Don’t just pay up. Under Kenyan law, a landlord cannot demand higher rent based on property size without providing official, legal proof of the actual square footage. Demand the documentation before you sign or pay an extra shilling. Stand your ground. Stay informed with Kenya on Record."
+    "radio": "Sasa, wananchi. Welcome to Kenya on Record. Let’s talk about the boardroom games shaping up for 2027. This week, heavy whispers became heavy pictures as former President Uhuru Kenyatta and former Deputy President Rigathi Gachagua held a closed-door meeting at the Ichaweri home in Gatundu. \n\nNow, let's break this down without the noise. Elections are still months away, but the political chess pieces are moving fast. When you see figures who were once on opposite sides of a bitter fallout sitting down for tea, just know one thing: political survival is a game of interests, not permanent friendships. Gachagua is building a mountain base, and Uhuru still commands significant political gravity in Central and beyond. \n\nAs citizens, we need to watch these realignments with our eyes wide open. Don't be carried away by tribal arithmetic or emotional rallies. Ask yourself: what do these alliances mean for service delivery, the cost of living, and accountability? Politics of regrouping should never distract us from demanding better governance. Tuko macho.\n\n*Kwa kifupi: Rais mstaafu Uhuru Kenyatta na aliyekuwa Naibu Rais Rigathi Gachagua wamekutana Ichaweri kupanga mikakati ya kisiasa kuelekea 2027. Wananchi, tusizame kwenye siasa za miangano bali tuzingatie maendeleo na uwajibikaji.*",
+    "voice_note": "Sasa mabeste, ni Kenya on Record. Habari ya mjini ni ile meeting ya Ichaweri. Former President Uhuru na ex-DP Rigathi Gachagua walikutana huko nyumbani Gatundu kupanga siasa za 2027. Sasa, hapa ground, hii ina maana gani? Ni kwamba mchezo wa 2027 umeanza mapema sana na miangano inaundwa. Lakini wacha nikushauri kama rafiki: wasanii wa siasa wakikutana kupanga viti vyao, wewe panga maisha yako. Usikubali kutumiwa kuchochea mtu yeyote. Siasa ni ya muda mfupi, lakini maisha yako ni ya kudumu. Sikiza siasa na akili, si na moyo.",
+    "sms": "Usiibiwe na siasa za miangano! Viongozi wakikutana kupanga 2027 Ichaweri, kumbuka maisha yako hayaboreshwi na viti vyao. Pima sera, sio makabila. Tuko macho!",
+    "reels": "Mchezo wa 2027 umeanza kupangwa mapema! Habari kubwa wiki hii ni mkutano wa siri kati ya former President Uhuru Kenyatta na ex-DP Rigathi Gachagua kule Ichaweri. Wakati wakubwa wanajipanga na miangano mipya ya kisiasa, swali ni moja kwako: je, hii inasaidia mwananchi wa kawaida anayeteseka na bei ya unga na ushuru? Usidanganywe na siasa za maslahi binafsi. Kaa macho, fuatilia ukweli na Kenya on Record."
   },
   "spend_usd": 0.0
 }

@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-10T15:11:17.708277+00:00",
+  "fetched": "2026-12-10T15:27:53.742634+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -12,21 +12,43 @@
           "source": "Kenyans.co.ke"
         },
         {
-          "title": "TSC Issues Update on Teachers’ Promotion Applications",
-          "url": "https://nairobileo.co.ke/news/article/31976/tsc-issues-update-on-teachers-promotion-applications",
-          "source": "Nairobi Leo"
-        },
-        {
           "title": "TSC releases list of successful candidates for 2026/2027 promotions",
           "url": "https://educationnews.co.ke/news/tsc-releases-list-of-successful-candidates-for-2026-2027-promotions",
           "source": "Education News"
+        },
+        {
+          "title": "TSC Issues Update on Teachers’ Promotion Applications",
+          "url": "https://nairobileo.co.ke/news/article/31976/tsc-issues-update-on-teachers-promotion-applications",
+          "source": "Nairobi Leo"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "school",
+      "traffic": "1000+",
+      "news": [
+        {
+          "title": "School unrest: KNCHR reports 330 incidents, 18 learner deaths in 2026",
+          "url": "https://www.standardmedia.co.ke/education/article/2001564022/school-unrest-knchr-reports-330-incidents-18-learner-deaths-in-2026",
+          "source": "The Standard"
+        },
+        {
+          "title": "Devil worship or student rebellion? Who is behind Kenya's burning schools?",
+          "url": "https://www.standardmedia.co.ke/opinion/article/2001563628/devil-worship-or-student-rebellion-who-is-behind-kenyas-burning-schools",
+          "source": "The Standard"
+        },
+        {
+          "title": "This Week in High School Sports History: Six Seconds to Make High School Sports History",
+          "url": "https://www.si.com/high-school/national/this-week-in-high-school-sports-history-six-seconds-to-make-high-school-sports-history-01m9fdcfdqqv",
+          "source": "Sports Illustrated"
         }
       ]
     },
     {
       "geo": "KE",
       "title": "maize",
-      "traffic": "500+",
+      "traffic": "1000+",
       "news": [
         {
           "title": "Maize millers turn to aggressive marketing to cope with falling prices",
@@ -139,11 +161,6 @@
       "traffic": "100+",
       "news": [
         {
-          "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
-          "url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk",
-          "source": "CNN"
-        },
-        {
           "title": "Multiple state unemployment sites unavailable amid 'cybersecurity incidents'",
           "url": "https://abcnews.com/US/multiple-state-unemployment-sites-unavailable-amid-cybersecurity-incidents/story?id=138813621",
           "source": "ABC News - Breaking News, Latest News and Videos"
@@ -152,6 +169,11 @@
           "title": "Unemployment sites in more than a dozen states hit by major cyberattacks",
           "url": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/",
           "source": "The Washington Post"
+        },
+        {
+          "title": "Unemployment insurance websites down in several U.S. states after suspected cyberattack",
+          "url": "https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html",
+          "source": "CNBC"
         }
       ]
     },
@@ -182,10 +204,6 @@
     {
       "title": "milk",
       "why": "unsafe: 'bet'"
-    },
-    {
-      "title": "nvidia",
-      "why": "unsafe: 'scandal'"
     }
   ],
   "errors": {}
