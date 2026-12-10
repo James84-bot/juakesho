@@ -256,7 +256,7 @@
         "link": "https://capitalfm.africa/landlord-must-prove-property-size-before-raising-rent-court-rules/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
         "published": "2026-12-10"
       },
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [],
         "warnings": [
@@ -302,7 +302,8 @@
       ],
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2895
+      "tg_msg": 2895,
+      "closed_why": "every version failed a check (the editor's score is missing or under the bar)"
     },
     {
       "id": "2026-w50-d5-straight-r2",
