@@ -6326,6 +6326,81 @@
       "decided_at": "2026-12-10T18:33:52.850197+03:00",
       "photo_checked": "2026-12-10T19:22:48.356039+03:00",
       "photo_fit": "2026-12-10T19:22:48.356049+03:00"
+    },
+    {
+      "id": "2026-w50-searching-1210",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Thursday 10 December",
+      "rows": [
+        {
+          "query": "tsc online",
+          "label": "2K+",
+          "title": "TSC Releases List of Teachers Selected for Promotion; How to Check",
+          "source": "Kenyans.co.ke",
+          "url": "https://www.kenyans.co.ke/news/130176-tsc-releases-list-teachers-selected-promotion"
+        },
+        {
+          "query": "milk",
+          "label": "500+",
+          "title": "Licensable picture: Café Charges Extra for Cow's Milk",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/cafe-charges-extra-for-cows-milk/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0RQQUFQSVMyNjEyMTBYOTlYNTQwMTcx"
+        },
+        {
+          "query": "passport",
+          "label": "200+",
+          "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+          "source": "WIRED",
+          "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
+        },
+        {
+          "query": "reece james",
+          "label": "100+",
+          "title": "James issues injury update as Chelsea captain closes in on comeback",
+          "source": "London Evening Standard",
+          "url": "https://www.standard.co.uk/sport/football/james-chelsea-fc-injury-update-latest-b1308470.html"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "link": "https://www.kenyans.co.ke/news/130176-tsc-releases-list-teachers-selected-promotion",
+          "title": "TSC Releases List of Teachers Selected for Promotion; How to Check"
+        },
+        {
+          "outlet": "Reuters Connect",
+          "link": "https://www.reutersconnect.com/item/cafe-charges-extra-for-cows-milk/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0RQQUFQSVMyNjEyMTBYOTlYNTQwMTcx",
+          "title": "Licensable picture: Café Charges Extra for Cow's Milk"
+        },
+        {
+          "outlet": "WIRED",
+          "link": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+          "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems"
+        },
+        {
+          "outlet": "London Evening Standard",
+          "link": "https://www.standard.co.uk/sport/football/james-chelsea-fc-injury-update-latest-b1308470.html",
+          "title": "James issues injury update as Chelsea captain closes in on comeback"
+        }
+      ],
+      "publish_at": "2026-12-10T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-10T20:03:23+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 2903,
+      "auto": true,
+      "decided_at": "2026-12-10T20:03:27.240523+03:00"
     }
   ],
   "scripts": {
