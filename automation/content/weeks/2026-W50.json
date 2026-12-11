@@ -8209,6 +8209,93 @@
       "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
       "tg_msg": 2981
+    },
+    {
+      "id": "2026-w50-searching-1211",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Friday 11 December",
+      "rows": [
+        {
+          "query": "manchester city f.c.",
+          "label": "2K+",
+          "title": "Premier League predictions & Jones Knows' best bets: Manchester City vs Chelsea, Arsenal vs Bournemouth and mo",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13621754/premier-league-predictions-and-jones-knows-best-bets-manchester-city-vs-chelsea-arsenal-vs-bournemouth-and-more"
+        },
+        {
+          "query": "absa",
+          "label": "200+",
+          "title": "NBC to become Tanzania's third largest bank after acquiring Absa",
+          "source": "The Citizen",
+          "url": "https://www.thecitizen.co.tz/tanzania/news/national/nbc-to-become-tanzania-s-third-largest-bank-after-acquiring-absa-11246678"
+        },
+        {
+          "query": "afcon 2027 opening ceremonies",
+          "label": "200+",
+          "title": "CAF to unveil the TotalEnergies CAF Africa Cup of Nations 2027 Opening Ceremony Details on Friday at 14h00 Eas",
+          "source": "CAFOnline.com",
+          "url": "https://www.cafonline.com/afcon/news/caf-to-unveil-the-totalenergies-caf-africa-cup-of-nations-2027-opening-ceremony-details-on-friday-at-14h00-east-african-time/"
+        },
+        {
+          "query": "kobbie mainoo",
+          "label": "200+",
+          "title": "Kobbie Mainoo concern at Man Utd as Chelsea open talks over €70m deal",
+          "source": "LiveScore",
+          "url": "https://www.livescore.com/en/news/football/club-world-cup/kobbie-mainoo-concern-at-man-utd-as-chelsea-open-talks-over-70m-deal-footballtransfers/"
+        },
+        {
+          "query": "tyson fury vs anthony joshua",
+          "label": "100+",
+          "title": "Tyson Fury vs Anthony Joshua - big fight predictions: Who will win all-British heavyweight mega-fight in Cardi",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/boxing/news/13622641/tyson-fury-vs-anthony-joshua-big-fight-predictions-who-will-win-all-british-heavyweight-mega-fight-in-cardiff"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "Sky Sports",
+          "link": "https://www.skysports.com/football/news/13621754/premier-league-predictions-and-jones-knows-best-bets-manchester-city-vs-chelsea-arsenal-vs-bournemouth-and-more",
+          "title": "Premier League predictions & Jones Knows' best bets: Manchester City vs Chelsea, Arsenal vs Bournemouth and mo"
+        },
+        {
+          "outlet": "The Citizen",
+          "link": "https://www.thecitizen.co.tz/tanzania/news/national/nbc-to-become-tanzania-s-third-largest-bank-after-acquiring-absa-11246678",
+          "title": "NBC to become Tanzania's third largest bank after acquiring Absa"
+        },
+        {
+          "outlet": "CAFOnline.com",
+          "link": "https://www.cafonline.com/afcon/news/caf-to-unveil-the-totalenergies-caf-africa-cup-of-nations-2027-opening-ceremony-details-on-friday-at-14h00-east-african-time/",
+          "title": "CAF to unveil the TotalEnergies CAF Africa Cup of Nations 2027 Opening Ceremony Details on Friday at 14h00 Eas"
+        },
+        {
+          "outlet": "LiveScore",
+          "link": "https://www.livescore.com/en/news/football/club-world-cup/kobbie-mainoo-concern-at-man-utd-as-chelsea-open-talks-over-70m-deal-footballtransfers/",
+          "title": "Kobbie Mainoo concern at Man Utd as Chelsea open talks over €70m deal"
+        },
+        {
+          "outlet": "Sky Sports",
+          "link": "https://www.skysports.com/boxing/news/13622641/tyson-fury-vs-anthony-joshua-big-fight-predictions-who-will-win-all-british-heavyweight-mega-fight-in-cardiff",
+          "title": "Tyson Fury vs Anthony Joshua - big fight predictions: Who will win all-British heavyweight mega-fight in Cardi"
+        }
+      ],
+      "publish_at": "2026-12-11T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-11T20:02:18+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 2988,
+      "auto": true,
+      "decided_at": "2026-12-11T20:02:22.172944+03:00"
     }
   ],
   "scripts": {
