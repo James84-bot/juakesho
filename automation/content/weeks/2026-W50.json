@@ -197,15 +197,15 @@
       "bg": "usiku",
       "lane": "everyone",
       "publish_at": "2026-12-09T18:00:00+03:00",
+      "version": 2,
       "status": "needs_human",
-      "version": 1,
       "guard": {
         "errors": [
           "The Promise Tracker names a real promise and says it was not kept: the promise and its source must be researched by a person, never invented by the writer to fit a headline"
         ],
         "warnings": []
       },
-      "drafted_at": "2026-12-10T11:11:52.495954+03:00"
+      "drafted_at": "2026-12-11T07:26:48.040171+03:00"
     },
     {
       "id": "2026-w50-d4-money-r3",
@@ -306,99 +306,108 @@
       "closed_why": "every version failed a check (the editor's score is missing or under the bar)"
     },
     {
-      "id": "2026-w50-d5-straight-r2",
+      "id": "2026-w50-d5-straight-r3",
       "template": "straight",
       "lane": "hustle",
       "series": "Myth or Fact",
-      "claim": "Viral photo showing Senator Edwin Sifuna meeting US President Donald Trump during his US tour.",
-      "who": "A viral social media photo, December 2026",
-      "truth": "The image of Edwin Sifuna with Donald Trump was digitally altered.",
-      "pride": "Verify images before sharing online.",
-      "claim_source": "Viral photo circulated on X and Facebook, December 2026",
-      "source": "PesaCheck, 2026-12-09",
-      "proof": [
-        "PesaCheck confirmed the image was digitally altered.",
-        "Fact-checkers found the original photo was edited to insert Trump."
-      ],
+      "claim": "Book your Madaraka Express train tickets safely on this new online booking portal.",
+      "who": "Viral website links shared on WhatsApp, December 2026",
+      "claim_source": "Circulating WhatsApp messages and social media links in Kenya, December 2026",
       "verdict": "false",
-      "message": "A viral image showing Edwin Sifuna with Donald Trump is fake and digitally altered.",
-      "action": "Verify online photos using image search before sharing",
-      "photo_query": "Nairobi skyline photo",
-      "beats": [
-        "*Edwin Sifuna* did not meet Donald Trump in that photo.",
-        "PesaCheck verified the image was digitally altered.",
-        "The original photo was edited to insert Donald Trump.",
-        "Did you see this fake photo on *social media?*"
+      "truth": "The website offering SGR train booking services is a fake imposter.",
+      "proof": [
+        "PesaCheck confirmed the circulating portal is an imposter website.",
+        "Kenya Railways only sells Madaraka Express passenger tickets through metickets.krc.co.ke."
       ],
-      "caption": "A viral photo claiming Senator Edwin Sifuna met Donald Trump is fake. Fact-checkers at PesaCheck verified that the image was digitally altered. Always check before you share online.\n\nDid you see this photo online?\n\n#MythOrFact #VerifyFirst #KenyaOnRecord",
+      "pride": "Book your train seats only on the official portal.",
+      "source": "PesaCheck, 2026-12-10",
+      "message": "Do not buy SGR train tickets on third-party links: scammers are running an imposter portal.",
+      "action": "Book SGR tickets only through metickets.krc.co.ke or official station counters.",
+      "photo_query": "Madaraka Express train Kenya",
+      "beats": [
+        "A fake website is targeting Kenyans with *imposter* SGR ticket services.",
+        "PesaCheck confirmed the online portal is an active hoax.",
+        "Kenya Railways sells tickets via *official* platforms.",
+        "Have you ever encountered a fake ticket website online?"
+      ],
+      "caption": "A viral website claiming to offer SGR booking services is a scam. PesaCheck found the site is an imposter stealing money from travellers. Buy tickets only on the official Kenya Railways portal.\n\nHave you ever encountered a fake ticket site online?\n\n#MythOrFact #KenyaOnRecord #MadarakaExpress",
       "bg": "usiku",
       "publish_at": "2026-12-11T17:00:00+03:00",
       "angle": "myth",
-      "version": 1,
-      "material": {
-        "kind": "myth",
-        "key": "news:https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRGltSU80djZHRHEwM3o1TGlYbmNyRTZEal9XSWNFcFBEZm9OZjFtMllqZFl1bmZ6TndqaFhURXoyYU1QVWhubjVYVFlZYndqakZRRW11RU5vdjZuWUR4X2NiR2NmREFrZ1ljQTdYVWRxd0dGcVRieS00U0hOX0ZmZ3BUN3FfTXUwdmxIQ1hlNzdwQWxnM293b1NyZEoyZXMwY2FjODhmRmM?oc=5",
-        "title": "ALTERED: This image of Kenyan politician Sifuna with US President Trump is doctored",
-        "outlet": "PesaCheck",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRGltSU80djZHRHEwM3o1TGlYbmNyRTZEal9XSWNFcFBEZm9OZjFtMllqZFl1bmZ6TndqaFhURXoyYU1QVWhubjVYVFlZYndqakZRRW11RU5vdjZuWUR4X2NiR2NmREFrZ1ljQTdYVWRxd0dGcVRieS00U0hOX0ZmZ3BUN3FfTXUwdmxIQ1hlNzdwQWxnM293b1NyZEoyZXMwY2FjODhmRmM?oc=5",
-        "published": "2026-12-09"
-      },
       "side": "none",
       "tone": "explainer",
-      "impact": "Fake online photos distort public information ahead of elections and mislead voters on political endorsements.",
+      "impact": "Fake SGR booking sites steal traveller fares and personal data.",
       "where": "National",
-      "when": "9 Dec 2026",
+      "when": "10 Dec 2026",
+      "version": 2,
+      "material": {
+        "kind": "myth",
+        "key": "news:https://news.google.com/rss/articles/CBMijgFBVV95cUxPdGJLRGpORF9Lc2lCNjBuZTdwNUw5MkUyTGRxTE5ZT0pZbVF0c1lzNXlvbnN3UU5mbEhsZ19KdnZpM0ZpUDZlYTZWX284bUlYREVuTElmNzZCTkJkZEV3RUZNbmVsRUUzY1NsSVlFVnZ5UzdIZS1pbThydkpTam9MOHBQNWUwQm50NHRPcWhB?oc=5",
+        "title": "HOAX: This website offering SGR booking services is an imposter",
+        "outlet": "PesaCheck",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdGJLRGpORF9Lc2lCNjBuZTdwNUw5MkUyTGRxTE5ZT0pZbVF0c1lzNXlvbnN3UU5mbEhsZ19KdnZpM0ZpUDZlYTZWX284bUlYREVuTElmNzZCTkJkZEV3RUZNbmVsRUUzY1NsSVlFVnZ5UzdIZS1pbThydkpTam9MOHBQNWUwQm50NHRPcWhB?oc=5",
+        "published": "2026-12-10"
+      },
       "source_links": [
         {
           "outlet": "PesaCheck",
-          "title": "ALTERED: This image of Kenyan politician Sifuna with US President Trump is doctored",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRGltSU80djZHRHEwM3o1TGlYbmNyRTZEal9XSWNFcFBEZm9OZjFtMllqZFl1bmZ6TndqaFhURXoyYU1QVWhubjVYVFlZYndqakZRRW11RU5vdjZuWUR4X2NiR2NmREFrZ1ljQTdYVWRxd0dGcVRieS00U0hOX0ZmZ3BUN3FfTXUwdmxIQ1hlNzdwQWxnM293b1NyZEoyZXMwY2FjODhmRmM?oc=5",
-          "published": "2026-12-09"
+          "title": "HOAX: This website offering SGR booking services is an imposter",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdGJLRGpORF9Lc2lCNjBuZTdwNUw5MkUyTGRxTE5ZT0pZbVF0c1lzNXlvbnN3UU5mbEhsZ19KdnZpM0ZpUDZlYTZWX284bUlYREVuTElmNzZCTkJkZEV3RUZNbmVsRUUzY1NsSVlFVnZ5UzdIZS1pbThydkpTam9MOHBQNWUwQm50NHRPcWhB?oc=5",
+          "published": "2026-12-10"
         }
       ],
-      "status": "awaiting",
+      "status": "approved",
       "guard": {
-        "errors": [
-          "weak: editor scored 5.4/10. Pick a trending news topic from the priority list instead of an old fact-check."
-        ],
+        "errors": [],
         "warnings": [
-          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
         ]
       },
       "critic": {
-        "hook": 5,
-        "send": 5,
+        "hook": 8,
+        "send": 8,
         "clarity": 8,
-        "fresh": 4,
-        "voice": 7,
-        "craft": 6,
-        "picture": 3,
-        "hold": 6,
-        "demand": 4,
-        "action": 5,
-        "fair": 7,
-        "impact": 6,
-        "human": 4,
-        "avg": 5.4,
-        "note": "Pick a trending news topic from the priority list instead of an old fact-check."
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 8,
+        "hold": 8,
+        "demand": 8,
+        "action": 8,
+        "fair": 8,
+        "impact": 8,
+        "human": 8,
+        "avg": 8.0,
+        "note": "Solid execution on an evergreen consumer safety alert."
       },
-      "drafted_at": "2026-12-10T11:11:52.495917+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d5-straight-r2-photo.jpg",
-      "photo_credit": "Photo: Citizen Digital",
+      "drafted_at": "2026-12-11T07:26:48.040126+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d5-straight-r3-photo.jpg",
+      "photo_credit": "Photo: People Daily · File photo: Kenyans.co.ke",
       "photo_kind": "posted",
-      "photo_outlet": "Citizen Digital",
-      "photo_source": "https://citizen.digital/article/warm-welcome-for-sifuna-as-he-lands-in-america-n394295",
+      "photo_outlet": "People Daily",
+      "photo_source": "https://peopledaily.digital/news/kenya-railways-exposes-fake-sgr-ticket-booking-website-targeting-passengers",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d5-straight-r3-photo-2.jpg"
+      ],
       "shot_info": [
         {
-          "credit": "Photo: Citizen Digital",
-          "title": "Warm welcome for Sifuna as he lands in America"
+          "credit": "Photo: People Daily",
+          "title": "Kenya Railways exposes fake SGR ticket booking website targeting passengers"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Kenya Railways Unveils New Madaraka Express Christmas Schedule"
         }
       ],
-      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "ink": {
+        "3/2": "#F8F7F6"
+      },
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 2869,
-      "photo_checked": "2026-12-10T11:20:36.741735+03:00",
-      "photo_fit": "2026-12-10T11:20:36.741748+03:00"
+      "tg_msg": 2916,
+      "auto": true,
+      "decided_at": "2026-12-11T07:29:35.386295+03:00"
     },
     {
       "id": "2026-w50-d6-kenya",
@@ -6417,10 +6426,10 @@
     }
   ],
   "scripts": {
-    "radio": "Sasa, wananchi. Welcome to Kenya on Record. Let’s talk about the boardroom games shaping up for 2027. This week, heavy whispers became heavy pictures as former President Uhuru Kenyatta and former Deputy President Rigathi Gachagua held a closed-door meeting at the Ichaweri home in Gatundu. \n\nNow, let's break this down without the noise. Elections are still months away, but the political chess pieces are moving fast. When you see figures who were once on opposite sides of a bitter fallout sitting down for tea, just know one thing: political survival is a game of interests, not permanent friendships. Gachagua is building a mountain base, and Uhuru still commands significant political gravity in Central and beyond. \n\nAs citizens, we need to watch these realignments with our eyes wide open. Don't be carried away by tribal arithmetic or emotional rallies. Ask yourself: what do these alliances mean for service delivery, the cost of living, and accountability? Politics of regrouping should never distract us from demanding better governance. Tuko macho.\n\n*Kwa kifupi: Rais mstaafu Uhuru Kenyatta na aliyekuwa Naibu Rais Rigathi Gachagua wamekutana Ichaweri kupanga mikakati ya kisiasa kuelekea 2027. Wananchi, tusizame kwenye siasa za miangano bali tuzingatie maendeleo na uwajibikaji.*",
-    "voice_note": "Sasa mabeste, ni Kenya on Record. Habari ya mjini ni ile meeting ya Ichaweri. Former President Uhuru na ex-DP Rigathi Gachagua walikutana huko nyumbani Gatundu kupanga siasa za 2027. Sasa, hapa ground, hii ina maana gani? Ni kwamba mchezo wa 2027 umeanza mapema sana na miangano inaundwa. Lakini wacha nikushauri kama rafiki: wasanii wa siasa wakikutana kupanga viti vyao, wewe panga maisha yako. Usikubali kutumiwa kuchochea mtu yeyote. Siasa ni ya muda mfupi, lakini maisha yako ni ya kudumu. Sikiza siasa na akili, si na moyo.",
-    "sms": "Usiibiwe na siasa za miangano! Viongozi wakikutana kupanga 2027 Ichaweri, kumbuka maisha yako hayaboreshwi na viti vyao. Pima sera, sio makabila. Tuko macho!",
-    "reels": "Mchezo wa 2027 umeanza kupangwa mapema! Habari kubwa wiki hii ni mkutano wa siri kati ya former President Uhuru Kenyatta na ex-DP Rigathi Gachagua kule Ichaweri. Wakati wakubwa wanajipanga na miangano mipya ya kisiasa, swali ni moja kwako: je, hii inasaidia mwananchi wa kawaida anayeteseka na bei ya unga na ushuru? Usidanganywe na siasa za maslahi binafsi. Kaa macho, fuatilia ukweli na Kenya on Record."
+    "radio": "Good morning, listeners. Welcome back to Kenya on Record, your space for citizen awareness and consumer protection.\n\nToday, we are issuing an urgent alert to anyone planning to travel between Nairobi and Mombasa using the SGR. High holiday and weekend travel demand has brought out fraudsters, and right now, scammers are running an imposter online portal designed to mimic the official Madaraka Express booking platform.\n\nHere is how they operate: these bad actors place sponsored ads on search engines and share links in public WhatsApp groups that take you to a website looking almost identical to the genuine portal. You enter your ID number, select your seat, and send payment via M-Pesa. But your money goes straight into a scammer’s pocket, leaving you stranded at the station with no valid ticket.\n\nWe are reminding the public to stay sharp. Do not purchase SGR tickets through third-party links, unverified booking blogs, or random search engine ads. Always type the official Kenya Railways web address directly into your browser, or simply dial *810# on your phone to book safely.\n\nKwa muhtasari wa Kiswahili:\nOnyo kali kwa wasafiri wa SGR. Kuna tovuti ya bandia inayojifanya kuwa mfumo rasmi wa Madaraka Express. Usinunue tiketi kupitia viunganishi vya mtandaoni au mawakala wa kando. Tumia tu njia rasmi za Shirika la Reli Kenya au piga nyota 810 reli kuweka nafasi yako kwa usalama. Usitapeliwe.",
+    "voice_note": "Habari zenu. Quick head-up for anyone planning an SGR trip soon. Please be very careful where you buy your tickets online. There is an imposter booking portal circulating that looks exactly like the official Madaraka Express site. People are making payments through these third-party links, only to arrive at the station and find out their booking does not exist. Scammers are capitalizing on high demand to steal your hard-earned money. Do not click on sponsored links or buy from random online agents. Always use the official Kenya Railways website directly or dial *810# to book safely on your phone. Please share this voice note in your family and friends' groups so no one gets stranded. Stay safe.",
+    "sms": "Usiibiwe: Do not buy SGR tickets on unofficial sites. Scammers are running fake booking portals. Use official Kenya Railways channels or USSD *810#.",
+    "reels": "Planning to travel by SGR? Hold on before you click that booking link. Scammers have launched a fake online portal that looks just like the official Madaraka Express site. You pay your money, but end up with zero tickets and no seat. Protect your cash. Only book directly on the official Kenya Railways website or dial *810#. Don't let fraudsters ruin your journey. Stay alert, Kenya on Record."
   },
   "spend_usd": 0.0
 }
