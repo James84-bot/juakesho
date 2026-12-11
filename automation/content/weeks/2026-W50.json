@@ -6700,7 +6700,7 @@
           "link": "https://www.kenyans.co.ke/news/130202-eacc-arrests-homa-bay-ocs-over-alleged-ksh5-million-recruitment-bribery-scheme"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": [
@@ -6753,7 +6753,14 @@
       "reel": true,
       "tg_msg": 2936,
       "auto": true,
-      "decided_at": "2026-12-11T11:45:10.224439+03:00"
+      "decided_at": "2026-12-11T11:45:10.224439+03:00",
+      "published_at": "2026-12-11T12:03:58.104331+03:00",
+      "ig_id": "18238034905327888",
+      "fb_id": "1847779336472378",
+      "story_id": "17960386671296581",
+      "fb_story_id": "2337515663491385",
+      "yt_id": "hvdxR5QqBXM",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
