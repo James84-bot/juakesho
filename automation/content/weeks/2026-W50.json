@@ -854,7 +854,7 @@
           "published": "2026-09-08"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "no `where`: say where (county, town or national)",
@@ -898,7 +898,8 @@
       "reel": true,
       "tg_msg": 3020,
       "photo_checked": "2026-12-12T12:54:02.238233+03:00",
-      "photo_fit": "2026-12-12T12:54:02.238245+03:00"
+      "photo_fit": "2026-12-12T12:54:02.238245+03:00",
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w50-hot-1207m",
