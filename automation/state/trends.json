@@ -1,16 +1,11 @@
 {
-  "fetched": "2026-12-12T05:28:53.423080+00:00",
+  "fetched": "2026-12-12T05:42:28.636778+00:00",
   "safe": [
     {
       "geo": "KE",
       "title": "kenya independence day",
       "traffic": "10000+",
       "news": [
-        {
-          "title": "63rd Jamhuri Day: Kenyans still live in fear as abductions and rights violations persist",
-          "url": "https://www.standardmedia.co.ke/national/article/2001564104/fresh-abductions-raise-questions-over-rutos-promise-to-end-the-vice",
-          "source": "The Standard"
-        },
         {
           "title": "Jamhuri Day: Motorists to face four-hour Nairobi Expressway diversions",
           "url": "https://www.the-star.co.ke/news/2026-12-12-jamhuri-day-nairobi-expressway-announces-temporary-closures",
@@ -20,6 +15,11 @@
           "title": "Motorists Face Diversions as Govt Announces Jamhuri Day Road Closures",
           "url": "https://www.kenyans.co.ke/news/130217-nairobi-commissioner-issues-traffic-advisory-affecting-motorists-during-jamhuri-day",
           "source": "Kenyans.co.ke"
+        },
+        {
+          "title": "63rd Jamhuri Day: Kenyans still live in fear as abductions and rights violations persist",
+          "url": "https://www.standardmedia.co.ke/national/article/2001564104/fresh-abductions-raise-questions-over-rutos-promise-to-end-the-vice",
+          "source": "The Standard"
         }
       ]
     },
@@ -117,9 +117,9 @@
       "traffic": "200+",
       "news": [
         {
-          "title": "Castrín: «No ha sido el mejor partido que hemos hecho y, aun así, hemos podido puntuar y dejar la portería a cero»",
-          "url": "https://www.abc.es/deportes/orgullodenervion/noticias-sevilla-fc/castrin-mejor-partido-podido-puntuar-dejar-porteria-20261212001154-nts.html",
-          "source": "ABC"
+          "title": "Luis García: “Ha sido un partido igualado”",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/11/luis-garcia-ha-sido-un-partido-igualado/",
+          "source": "Infobae"
         },
         {
           "title": "Un soso Sevilla rasca un puntito",
@@ -163,29 +163,6 @@
     },
     {
       "geo": "KE",
-      "title": "andy burnham",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-          "url": "https://www.bbc.com/news/articles/ckreglqz01e2o",
-          "source": "BBC"
-        },
-        {
-          "title": "Andy Burnham: No 10 releases details of 54 events where Prime Minister met with Man City officials while mayor of Greater Manchester",
-          "url": "https://www.skysports.com/football/news/13622299/andy-burnham-no-10-releases-details-of-54-events-where-prime-minister-met-with-man-city-officials-while-mayor-of-manchester",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Andy Burnham had 54 meetings with Manchester City officials, records show",
-          "url": "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
-          "source": "The Guardian"
-        }
-      ],
-      "civic": true
-    },
-    {
-      "geo": "KE",
       "title": "tottenham vs charlton",
       "traffic": "100+",
       "news": [
@@ -207,6 +184,11 @@
       ]
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "title": "everest ransomware kenya airways",
+      "why": "unsafe: 'Attack'"
+    }
+  ],
   "errors": {}
 }
