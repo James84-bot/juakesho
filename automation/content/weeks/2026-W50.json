@@ -9495,6 +9495,93 @@
       "reel": true,
       "tg_msg": 3064,
       "closed_why": "2026-w50-hot-1212e-r3 went out for this slot"
+    },
+    {
+      "id": "2026-w50-searching-1212",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Saturday 12 December",
+      "rows": [
+        {
+          "query": "al-nassr vs al-shabab",
+          "label": "2K+",
+          "title": "Historic milestone awaits Cristiano Ronaldo against Al-Shabab",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/historic-milestone-awaits-cristiano-ronaldo-against-al-shabab/blt9b64793c57be4bb7"
+        },
+        {
+          "query": "villarreal vs rayo",
+          "label": "500+",
+          "title": "Villarreal - Rayo en directo | Última hora de LALIGA EA Sports en vivo hoy",
+          "source": "MARCA",
+          "url": "https://www.marca.com/futbol/laliga-ea-sports/villarreal-rayo/2026/12/12/01_0101_20261212_449_184-directo.html"
+        },
+        {
+          "query": "borussia dortmund vs fc augsburg standings",
+          "label": "200+",
+          "title": "Dortmund win and stay top of Bundesliga 26/27; watch highlights",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/dortmund-win-stay-top-bundesliga-163900335.html"
+        },
+        {
+          "query": "málaga vs barcelona",
+          "label": "200+",
+          "title": "La posible alineación titular del Barcelona para enfrentar al Málaga",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/es-us/la-posible-alineacion-titular-del-barcelona-para-enfrentar-al-malaga-12-12-2026"
+        },
+        {
+          "query": "valencia vs barcelona",
+          "label": "200+",
+          "title": "Patri y Aitana entran en la lista del Barça para visitar al colista Valencia",
+          "source": "Mundo Deportivo",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261211/1004261880/patri-aitana-entran-lista-barca-visitar-colista-valencia.html"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "Goal.com",
+          "link": "https://www.goal.com/en/news/historic-milestone-awaits-cristiano-ronaldo-against-al-shabab/blt9b64793c57be4bb7",
+          "title": "Historic milestone awaits Cristiano Ronaldo against Al-Shabab"
+        },
+        {
+          "outlet": "MARCA",
+          "link": "https://www.marca.com/futbol/laliga-ea-sports/villarreal-rayo/2026/12/12/01_0101_20261212_449_184-directo.html",
+          "title": "Villarreal - Rayo en directo | Última hora de LALIGA EA Sports en vivo hoy"
+        },
+        {
+          "outlet": "Yahoo Sports",
+          "link": "https://sports.yahoo.com/soccer/articles/dortmund-win-stay-top-bundesliga-163900335.html",
+          "title": "Dortmund win and stay top of Bundesliga 26/27; watch highlights"
+        },
+        {
+          "outlet": "Sports Illustrated",
+          "link": "https://www.si.com/es-us/la-posible-alineacion-titular-del-barcelona-para-enfrentar-al-malaga-12-12-2026",
+          "title": "La posible alineación titular del Barcelona para enfrentar al Málaga"
+        },
+        {
+          "outlet": "Mundo Deportivo",
+          "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261211/1004261880/patri-aitana-entran-lista-barca-visitar-colista-valencia.html",
+          "title": "Patri y Aitana entran en la lista del Barça para visitar al colista Valencia"
+        }
+      ],
+      "publish_at": "2026-12-12T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-12T20:02:20+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 3073,
+      "auto": true,
+      "decided_at": "2026-12-12T20:02:23.394023+03:00"
     }
   ],
   "scripts": {
