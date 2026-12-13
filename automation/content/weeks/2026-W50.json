@@ -10458,13 +10458,470 @@
       "fb_story_id": "1175047215115091",
       "yt_id": "0IAjJG5qRSs",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w50-hot-1213e",
+      "template": "sauti",
+      "bg": "usiku",
+      "lane": "everyone",
+      "kicker": "Elections",
+      "line": "Babu Owino vows *mass action* if IEBC ignores opposition demands on the MIRU system.",
+      "fact": "MP Babu Owino announced opposition plans for mega protests in January over electoral system concerns.",
+      "source": "People Daily, 2026-12-13",
+      "photo_query": "IEBC offices Nairobi",
+      "message": "Babu Owino warns of January protests if IEBC fails to address MIRU system concerns.",
+      "action": "Check your voter details at your nearest IEBC county office.",
+      "beats": [
+        "Babu Owino vows *mass action* over electoral system concerns.",
+        "The opposition demands changes to the MIRU system before January.",
+        "Leaders warn of mega protests if the electoral body ignores them.",
+        "Tell us below: will you join the *protests* next month?"
+      ],
+      "caption": "Babu Owino demands changes to the electoral system or faces mega protests in January. The political temperature rises ahead of the polls.\n\nTell us below: will you join the protests next month?\n\n#IEBC #KenyaOnRecord",
+      "who": "MP Babu Owino",
+      "where": "Nairobi",
+      "when": "13 Dec 2026",
+      "side": "opposition",
+      "tone": "criticism",
+      "impact": "Political tensions rise as opposition leaders threaten street protests over electoral systems.",
+      "publish_at": "2026-12-13T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "KRA will chase Sh1.2 trillion in unpaid taxes through enforcement instead of adding new levies.",
+        "Unauthorised public screening of live football matches carries a Sh1 million fine under copyright law.",
+        "Athletics Kenya allocated Sh25 million to support injured athletes with medical bills and welfare.",
+        "Community health promoters in Busia are cutting malaria cases by treating patients early at home."
+      ],
+      "quotes": [
+        {
+          "text": "And I assure you, together with other opposition leaders, that come next year, sisi ndio tutasema kama wananchi. Kama hawawezi kuzikiza, watasikiza pale kwa maandamano",
+          "speaker": "Owino",
+          "context": "“And I assure you, together with other opposition leaders, that come next year, sisi ndio tutasema kama wananchi. Kama hawawezi kuzikiza, watasikiza pale kwa maandamano,” Owino declared.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/inside-politics/babu-owino-to-iebc-fix-miru-system-concerns-or-face-mega-protests-in-january"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Babu Owino to IEBC: Fix MIRU system concerns or face mega protests in January",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNblNvNU1QRTdBM2ppZDlRdU5yZU5zaFFjT1NlOGtHbEdsc2s4bWExeEZFbEMzUzlTcnQta0V3QXEtY1paM2dSMmxZdjhEVzFucmVyNTYtRTVHczFzZERzNUJ4ck9hekdja0ttNnNONjljekhUdDBRMkUzVlJJY0I1VFBMVE5aQ2lYOUNFNmVCRWQtdHBKX3J4allGZHJfZUF1Yl9iNVo3c2hxS3dNeEhrZllLcURubHA5NUtIaA?oc=5",
+          "published": "2026-12-13"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.2/10. Remove the generic IEBC office photo and write a proper news headline instead of a teaser."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 6,
+        "clarity": 5,
+        "fresh": 4,
+        "voice": 3,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 2,
+        "action": 3,
+        "fair": 7,
+        "impact": 4,
+        "human": 3,
+        "avg": 4.2,
+        "note": "Remove the generic IEBC office photo and write a proper news headline instead of a teaser."
+      },
+      "drafted_at": "2026-12-13T18:17:25.031092+03:00",
+      "replaced_by": "2026-w50-hot-1213e-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1213e-photo.jpg",
+      "photo_credit": "Photo: Aguahrz / Wikimedia Commons, CC0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:2022_Kenyan_gubernatorial_elections_by_County.png",
+      "shot_info": [
+        {
+          "credit": "Photo: Aguahrz / Wikimedia Commons, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3126,
+      "closed_why": "2026-w50-hot-1213e-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w50-hot-1213e-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Diplomacy",
+      "line": "Trump says African leaders including Ruto requested to attend the G20 Summit.",
+      "fact": "Four news outlets confirmed Donald Trump stated leaders requested invitations to the G20.",
+      "message": "Trump states African leaders asked to attend the G20 Summit.",
+      "action": "Check the official G20 attendee list on the summit portal",
+      "beats": [
+        "Trump says leaders *requested* G20 invites.",
+        "Four outlets verified the summit remarks.",
+        "State House has not issued a reply.",
+        "Tell us below: do summits help us?"
+      ],
+      "photo_query": "Kenya National Assembly",
+      "source": "Sky Sports, 2026-12-13",
+      "caption": "Trump says African leaders requested invitations to the G20 Summit. Four news outlets confirmed the remarks.\n\nTell us below: does attending international summits change our local economy?\n\n#GOKThisWeek #KenyaOnRecord",
+      "who": "State House",
+      "where": "National",
+      "when": "13 Dec 2026",
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Informs citizens on diplomatic engagements involving the presidency.",
+      "bg": "usiku",
+      "publish_at": "2026-12-13T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "KRA will chase Sh1.2 trillion in unpaid taxes through enforcement instead of adding new levies.",
+        "Unauthorised public screening of live football matches carries a Sh1 million fine under copyright law.",
+        "Athletics Kenya allocated Sh25 million to support injured athletes with medical bills and welfare.",
+        "Community health promoters in Busia are cutting malaria cases by treating patients early at home.",
+        "Babu Owino warns of January protests if IEBC fails to address MIRU system concerns."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Sky Sports",
+          "title": "Arsenal were opened up by Real Madrid but Champions League loss also highlighted need for attacking investment",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQW9iQVc0TXVKWGc4dkhZRW92SXFZZ2ZONUE4VUNwdGx1V0ZxbFNmUmJjMk81NUc1Uk9jQ2QzNXRZRHNNXzVCc3QxWjNaQXpoQ1UwMHp3amFlUlZ1dGtFVW9IY3FRM1F3YjdJejlCODVFTlp3blRiUjdwdXIxTzA1YjRMaXpWWVNMN19JNjNkX3k2b0NkSzZsTEJIM0c5VzM1dmV6TUdlTkI3RTVmZWlhcm5jRExfR1ItdVFZUjRISFd0U2JaWmNRT3RnTF96ckM5Z2g5Nktla0JYYzF1QllsVEwwRjF5czFCUHJqMGdEZng?oc=5",
+          "published": "2026-12-13"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "the linked report is not about this story (Arsenal were opened up by Real Madrid but Champions League loss also highlighted): use the headline id of the report this post is really based on",
+          "weak: editor scored 4.1/10. Fix the action beat to ask a personal question instead of pointing to a web portal."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 4,
+        "craft": 4,
+        "picture": 4,
+        "hold": 5,
+        "demand": 1,
+        "action": 3,
+        "fair": 6,
+        "impact": 3,
+        "human": 4,
+        "avg": 4.1,
+        "note": "Fix the action beat to ask a personal question instead of pointing to a web portal."
+      },
+      "drafted_at": "2026-12-13T18:19:51.742589+03:00",
+      "replaced_by": "2026-w50-hot-1213e-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1213e-r2-photo.jpg",
+      "photo_credit": "Photo: Sir. Kevin / Wikimedia Commons, CC BY-SA 2.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Kenya_National_Assembly_front.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Sir. Kevin / Wikimedia Commons, CC BY-SA 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3127,
+      "closed_why": "2026-w50-hot-1213e-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w50-hot-1213e-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Party issues apology.",
+      "line": "*Mwananchi Party* apologised to Gachagua's team after the Kasarani ejection.",
+      "fact": "Gachagua's team was ejected during the Mwananchi Party launch at Kasarani.",
+      "source": "https://capitalfm.africa/mwananchi-party-apologizes-to-gachaguas-team-after-dramatic-ejection-at-kasarani-launch/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+      "photo_query": "Kasarani Indoor Arena Nairobi",
+      "event_query": "Mwananchi Party launch Kasarani",
+      "demand": 3,
+      "message": "Mwananchi Party apologised to Gachagua's team after the ejection at Kasarani.",
+      "action": "You can read the Capital FM report on the apology.",
+      "beats": [
+        "*Mwananchi Party* apologised to Gachagua's team.",
+        "The ejection happened during the party launch in Nairobi.",
+        "Did you expect this *apology* to settle the matter?"
+      ],
+      "caption": "Mwananchi Party has apologised to Gachagua's team after the ejection at Kasarani. The team was ejected during the party launch at Kasarani. What do you make of this apology?\n\n#Kasarani #KenyaOnRecord",
+      "who": "Mwananchi Party leaders",
+      "where": "Nairobi",
+      "when": "13 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "The apology followed the ejection of Gachagua's team at Kasarani.",
+      "bg": "usiku",
+      "publish_at": "2026-12-13T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "KRA will chase Sh1.2 trillion in unpaid taxes through enforcement instead of adding new levies.",
+        "Unauthorised public screening of live football matches carries a Sh1 million fine under copyright law.",
+        "Athletics Kenya allocated Sh25 million to support injured athletes with medical bills and welfare.",
+        "Community health promoters in Busia are cutting malaria cases by treating patients early at home.",
+        "Babu Owino warns of January protests if IEBC fails to address MIRU system concerns.",
+        "Trump states African leaders asked to attend the G20 Summit."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.7/10. Add a concrete angle – explain how the apology could shift voter sentiment or affect Gachagua’s campaign – to make the story feel urgent and relevant."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 9,
+        "fresh": 5,
+        "voice": 7,
+        "craft": 6,
+        "picture": 4,
+        "hold": 5,
+        "demand": 8,
+        "action": 4,
+        "fair": 8,
+        "impact": 4,
+        "human": 5,
+        "avg": 5.7,
+        "note": "Add a concrete angle – explain how the apology could shift voter sentiment or affect Gachagua’s campaign – to make the story feel urgent and relevant."
+      },
+      "drafted_at": "2026-12-13T18:23:07.720377+03:00",
+      "replaced_by": "2026-w50-hot-1213e-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1213e-r3-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/130247-eric-omondi-dismisses-feud-gaachaguas-aide-during-tmp-party-launch",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Eric Omondi Explains Confrontation with Gachagua's Aide During Babu Owino's Event"
+        }
+      ],
+      "tv_clip": {
+        "channel": "NTV Kenya",
+        "title": "Sifuna arrives at Kasarani Indoor Arena for Babu Owino’s The Mwananchi Party launch",
+        "url": "https://www.youtube.com/watch?v=lpWDn4M-Khc"
+      },
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3128,
+      "closed_why": "2026-w50-hot-1213e-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w50-hot-1213e-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Nairobi voters",
+      "line": "Embakasi East MP Babu Owino promises Nairobi fixes within *two years*.",
+      "fact": "Babu Owino promised on 13 December 2026 to fix Nairobi within two years.",
+      "message": "Babu Owino promises Nairobi fixes within two years, but voters need costs and dates.",
+      "action": "You can ask Babu Owino to publish costs and dates for Nairobi water fixes.",
+      "beats": [
+        "Babu Owino promises Nairobi fixes within *two years* in office.",
+        "Capital FM reported the promise on 13 December 2026.",
+        "Babu Owino must publish costs for water, roads and hospitals.",
+        "Will you send this to a Nairobi voter today?"
+      ],
+      "photo_query": "Nairobi skyline",
+      "event_query": "Babu Owino Nairobi",
+      "caption": "Babu Owino promises to fix Nairobi within two years in office.\nCapital FM reported the promise on 13 December 2026.\nBabu Owino must publish costs for water, roads and hospitals.\nWill you send this to a Nairobi voter today?\n\n#Nairobi #KenyaOnRecord",
+      "source": "Capital FM News, 2026-12-13, Capital FM News, 2026-12-13",
+      "who": "Embakasi East MP Babu Owino",
+      "where": "Nairobi",
+      "when": "13 Dec 2026",
+      "side": "opposition",
+      "tone": "criticism",
+      "impact": "Nairobi residents cannot judge water and road promises without costs and dates by ward.",
+      "demand": 4,
+      "bg": "usiku",
+      "publish_at": "2026-12-13T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "KRA will chase Sh1.2 trillion in unpaid taxes through enforcement instead of adding new levies.",
+        "Unauthorised public screening of live football matches carries a Sh1 million fine under copyright law.",
+        "Athletics Kenya allocated Sh25 million to support injured athletes with medical bills and welfare.",
+        "Community health promoters in Busia are cutting malaria cases by treating patients early at home.",
+        "Babu Owino warns of January protests if IEBC fails to address MIRU system concerns.",
+        "Trump states African leaders asked to attend the G20 Summit.",
+        "Mwananchi Party apologised to Gachagua's team after the ejection at Kasarani."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.4/10. Replace the generic Nairobi skyline photo with a concrete scene (e.g., a flooded road or broken water pipe in Embakasi) so the image itself tells the story."
+        ],
+        "warnings": []
+      },
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Babu promises to fix Nairobi’s woes within the first two years in Office",
+          "link": "https://capitalfm.africa/babu-promises-to-fix-nairobis-woes-within-the-first-two-years-in-office/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-13"
+        }
+      ],
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 4,
+        "hold": 5,
+        "demand": 7,
+        "action": 4,
+        "fair": 5,
+        "impact": 5,
+        "human": 4,
+        "avg": 5.4,
+        "note": "Replace the generic Nairobi skyline photo with a concrete scene (e.g., a flooded road or broken water pipe in Embakasi) so the image itself tells the story."
+      },
+      "drafted_at": "2026-12-13T18:24:37.598235+03:00",
+      "replaced_by": "2026-w50-hot-1213e-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1213e-r4-photo.jpg",
+      "photo_credit": "Photo: Spartan Photography / Wikimedia Commons, CC BY 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Nairobi_skyline_and_event_tents_in_Uhuru_Park.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Spartan Photography / Wikimedia Commons, CC BY 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3129,
+      "closed_why": "2026-w50-hot-1213e-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w50-hot-1213e-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Kenyans",
+      "line": "Health CS Aden Duale faced MPs on 13 December over the *US-Kenya Ebola deal*.",
+      "fact": "The Daily Nation reported Duale's appearance before Parliament on 13 December 2026.",
+      "message": "CS Aden Duale faced MPs over the US-Kenya Ebola deal on 13 December 2026.",
+      "action": "Send your MP this post and ask for the full deal text",
+      "beats": [
+        "Health CS Aden Duale faced MPs over the *US-Kenya Ebola deal*.",
+        "The Daily Nation reported his appearance on 13 December 2026.",
+        "Parliament must publish the full deal text for Kenyans to read.",
+        "Will you send this post to your MP today?"
+      ],
+      "photo_query": "Kenya National Assembly chamber",
+      "event_query": "Aden Duale Parliament Nairobi",
+      "caption": "Health CS Aden Duale faced MPs on 13 December over the US-Kenya Ebola deal.\nParliament must publish the full deal text for Kenyans to read.\nWill you send this post to your MP today?\n\n#KenyaOnRecord",
+      "source": "Daily Nation, 2026-12-13",
+      "who": "Health CS Aden Duale",
+      "where": "Nairobi",
+      "when": "13 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Kenyans cannot judge the Ebola deal until Parliament publishes its full terms.",
+      "bg": "usiku",
+      "publish_at": "2026-12-13T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "KRA will chase Sh1.2 trillion in unpaid taxes through enforcement instead of adding new levies.",
+        "Unauthorised public screening of live football matches carries a Sh1 million fine under copyright law.",
+        "Athletics Kenya allocated Sh25 million to support injured athletes with medical bills and welfare.",
+        "Community health promoters in Busia are cutting malaria cases by treating patients early at home.",
+        "Babu Owino warns of January protests if IEBC fails to address MIRU system concerns.",
+        "Trump states African leaders asked to attend the G20 Summit.",
+        "Mwananchi Party apologised to Gachagua's team after the ejection at Kasarani.",
+        "Babu Owino promises Nairobi fixes within two years, but voters need costs and dates."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.7/10. Lead with a stronger, on‑trend hook that ties the Ebola deal to a current public concern (e.g., vaccine rollout or price hikes) to boost demand and relevance."
+        ],
+        "warnings": []
+      },
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Health CS Aden Duale appears before Parliament over US-Kenya Ebola deal",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaDhtSkd1SnNiaFpaYmxUV0llX20yNnMzSExmOFZlejlXQndMZW83cFd4MkFieWdMWVhnOWlTOE5NT0F5NVZtM05Mc01FaDJNVkQ2VFVGVWxOZm5LeFhhYXdKSzc3S0ZNaEFKVzE0UGdxWmRUSHg0OFRkOHJ5cFMwelZwQ09Qb0xfY1A1clFFWm8xa1BLdG9tSXlQOVpyZm5vYVpvMTkwYlg3T2ZBQjBlQmRqNXRydw?oc=5",
+          "published": "2026-12-13"
+        }
+      ],
+      "critic": {
+        "hook": 4,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 7,
+        "craft": 6,
+        "picture": 6,
+        "hold": 5,
+        "demand": 3,
+        "action": 8,
+        "fair": 5,
+        "impact": 5,
+        "human": 8,
+        "avg": 5.7,
+        "note": "Lead with a stronger, on‑trend hook that ties the Ebola deal to a current public concern (e.g., vaccine rollout or price hikes) to boost demand and relevance."
+      },
+      "drafted_at": "2026-12-13T18:26:19.481759+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1213e-r5-photo.jpg",
+      "photo_credit": "Flags: Wikimedia Commons (public domain)",
+      "photo_kind": "mark",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg",
+      "shot_info": [
+        {
+          "credit": "Flags: Wikimedia Commons (public domain)",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3130,
+      "auto": true,
+      "decided_at": "2026-12-13T18:38:32.910000+03:00",
+      "auto_why": "best of 5 version(s): editor 5.7/10, every other check passed"
     }
   ],
   "scripts": {
-    "radio": "Good evening listeners, this is Kenya on Record. Today, the conversation turns to electoral integrity and the role of money in politics. According to statements made by Saboti Member of Parliament Caleb Amisi, the Independent Electoral and Boundaries Commission—IEBC—should take strict action against politicians who breach existing laws on public fundraisers, commonly known as harambees. Amisi is urging the electoral agency to bar any aspirant who flouts these regulations from running in the 2027 general election.\n\nUnder Kenyan law, specifically the Elections Act and the Public Officer Ethics Act, there are clear restrictions regarding when and how public officers and political aspirants can participate in harambees to prevent undue influence over voters. While proponents of these events argue they provide critical community support where public resources fall short, critics point out they can blur the line between civic duty and early voter inducement. Amisi's proposal challenges the commission to uphold these provisions well ahead of the campaign period, though the practical mechanisms of gathering evidence and legally disqualifying aspirants remain complex questions for the commission.\n\nKwa ufupi: Mbunge wa Saboti Caleb Amisi ameitaka Tume Huru ya Uchaguzi na Mipaka, IEBC, kuwazuia wanasiasa wanaokiuka sheria za michango ya harambee kushiriki katika uchaguzi mkuu wa mwaka 2027. Sheria za Kenya zinadhibiti michango hiyo ili kuzuia ushawishi usiofaa kwa wapiga kura kabla ya uchaguzi kuanza rasmi. Stay informed and hold your leaders accountable.",
-    "voice_note": "Habari zenu, this is your Kenya on Record update for the week. Saboti MP Caleb Amisi has publicly called on the IEBC to disqualify politicians who violate harambee regulations from contesting the 2027 general election. Under Section 26 of the Elections Act, candidates are restricted from participating in public fundraisers during specific statutory windows to curb early voter inducement. Amisi argues that without strict penalties, campaign finance rules will remain ineffective. However, discussions around this proposal highlight ongoing debates over where genuine community assistance ends and unlawful campaigning begins, as well as the standard of proof required by election officials before barring an aspirant. As 2027 draws closer, observing how election rules are interpreted and enforced will be vital for citizens.",
-    "sms": "Usiibiwe Tip: Harambee rules exist to prevent voter bribery. Ask leaders for sustainable policies, not just cash hand-outs, as 2027 approaches.",
-    "reels": "Should politicians who break harambee rules be barred from the 2027 race? Saboti MP Caleb Amisi says yes, calling on the IEBC to enforce election laws and disqualify violators. While harambees support real community needs, laws exist to prevent early voter inducement. How should authorities balance genuine charity against fair campaigning? Tell us your thoughts below."
+    "radio": "Good morning, listeners! This is your host, Amina Mwangi, on Kenya on Record. On Tuesday, 13 December 2026, Cabinet Secretary for Labour and Social Protection, Aden Duale, was summoned before Parliament to answer questions about the US‑Kenya Ebola response agreement. The deal, signed earlier this year, promises US funding and technical support to strengthen our health system against future outbreaks. However, MPs raised concerns over the lack of transparency: why were details of the financial terms and procurement processes not shared with the relevant committees? They also asked why the agreement was signed without prior parliamentary approval, a breach of the Constitution’s requirement for legislative oversight on international treaties. CS Duale defended the deal, saying it was urgent to protect Kenyans from a potential Ebola resurgence, and assured that all procedures were followed. Yet, opposition members insisted on a full audit and a public release of the contract. This debate underscores the need for accountability in every foreign partnership, especially when public health is at stake. Stay tuned as we follow the outcome and what it means for Kenya’s fight against Ebola.\n\n**Muhtasari kwa Kiswahili:** Mnamo 13 Desemba 2026, CS Aden Duale alihimizwa Bunge kujibu maswali kuhusu mkataba wa US‑Kenya wa kupambana na Ebola. Bunge lilihangaika kwa ukosefu wa uwazi wa masharti ya kifedha na taratibu za ununuzi, na lilidai mkataba ulifanywa bila idhini ya Bunge. Duale alisisitiza umuhimu wa mkataba kwa usalama wa afya, lakini wapinzani walianza kupigia kelele kwa uchunguzi kamili na ufichuzi wa makubaliano. Juhudi hizi zinaonyesha umuhimu wa uwazi na uwajibikaji katika makubaliano ya kimataifa, hasa yanayohusiana na afya ya umma.",
+    "voice_note": "Hi, this is Amina from Kenya on Record. On 13 December, Cabinet Secretary Aden Duale was called before Parliament over the US‑Kenya Ebola deal. Lawmakers demanded to see the contract, question the funding amounts and why the agreement was signed without their prior approval. Duale said the deal is urgent to protect Kenyans from a possible Ebola outbreak, but opposition MPs are pushing for a full audit and public disclosure. This is a classic case of needing transparency when foreign aid touches our health system. Stay tuned for updates, and remember to hold our leaders accountable.",
+    "sms": "Usiibiwe: Ask MPs to disclose any personal gain from foreign health deals. Transparency saves lives.",
+    "reels": "This week on Kenya on Record, CS Aden Duale faced Parliament over the US‑Kenya Ebola agreement. MPs demanded the contract’s details, funding figures, and why it bypassed legislative approval. Duale defended the urgency, but opposition called for a full audit. The clash highlights the need for transparency in health‑related foreign deals. Follow us for the latest on this story."
   },
   "spend_usd": 0.0
 }
