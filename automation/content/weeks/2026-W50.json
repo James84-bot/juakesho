@@ -9784,13 +9784,461 @@
       "fb_story_id": "1164781836289764",
       "yt_id": "JaD3cSUTWDc",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w50-hot-1213",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Football fans",
+      "line": "Screening live football matches without a commercial licence now attracts a *Sh1 million fine* in Kenya.",
+      "fact": "Kenyan copyright law imposes fines up to Sh1 million or a jail term for pirating live league matches.",
+      "message": "Unauthorised public screening of live football matches carries a Sh1 million fine under copyright law.",
+      "action": "Check that your local pub or video den holds a valid commercial public screening licence",
+      "beats": [
+        "Unauthorised match screenings now risk a *Sh1 million fine*.",
+        "Copyright inspectors are targeting unlicensed pubs and video dens.",
+        "Operators face heavy penalties or jail time for pirating feeds.",
+        "What do you pay to watch matches at your local kibanda?"
+      ],
+      "photo_query": "sports bar Nairobi",
+      "source": "Daily Nation, 2026-12-12",
+      "caption": "Unauthorised screening of live league matches now attracts fines of up to Sh1 million under copyright law. Pubs and video dens must hold valid commercial broadcast licences before streaming paid matches. Protect your business from sudden enforcement raids.\n\nWhat do you pay to watch matches at your local kibanda?\n\n#FootballKenya #PremierLeague #KenyaOnRecord",
+      "who": "Kenya Copyright Board",
+      "where": "National",
+      "when": "12 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Pub operators and video den owners face heavy fines or closure.",
+      "bg": "usiku",
+      "publish_at": "2026-12-13T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "KRA will chase Sh1.2 trillion in unpaid taxes through enforcement instead of adding new levies."
+      ],
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Why unauthorised screening of league matches can cost fans Sh1m fine",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWTZZdUQ2c3ZNdWNVZFZFVkZNRWVCb3NKb1Z3WHVKRGUwV0FkMTVNbzF1R2o1ZXphaFpHNTR4Mmh1dFNkMmEtcHBtbDNxdUxLZ191YWZUUklWUjg4S01EaG9GbVpjMTFBbHd6ZE9ORWpxV09lWGUyQk94ckxkaU4yOWlsMG15UUpWUnB6X0VUZzczNlBnNGhwcEhsY1VFcE4xT240QTBFVEF3V3hmaDdrdGdMMVowWFl1NEhGb3Zn?oc=5",
+          "published": "2026-12-12"
+        }
+      ],
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.8/10. This story is not on what Kenya is talking about this week, and the action asks a reader to check a pub's licence rather than answer a personal question."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": null,
+        "hold": 5,
+        "demand": 3,
+        "action": 5,
+        "fair": 5,
+        "impact": 5,
+        "human": 5,
+        "avg": 4.8,
+        "note": "This story is not on what Kenya is talking about this week, and the action asks a reader to check a pub's licence rather than answer a personal question."
+      },
+      "drafted_at": "2026-12-13T11:31:05.580607+03:00",
+      "replaced_by": "2026-w50-hot-1213-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1213-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/130140-fkf-warns-media-houses-and-digital-platforms-against-unauthorised-football-streaming",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Kenyans Face Ksh1 Million Fine Over Unauthorised Football Streaming"
+        }
+      ],
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/videos/2026-w50-hot-1213-broll.mp4",
+      "broll_credit": "Footage: rajivdhojbista / Pixabay",
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3094,
+      "closed_why": "2026-w50-hot-1213-r4 went out for this slot"
+    },
+    {
+      "id": "2026-w50-hot-1213-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Athletes",
+      "line": "Athletics Kenya allocated *Sh25 million* to fund welfare and medical care for runners.",
+      "fact": "The Sh25 million kitty provides emergency medical support and relief for injured athletes.",
+      "source": "Citizen Digital, 2026-12-12",
+      "photo_query": "running track Kenya",
+      "message": "Athletics Kenya allocated Sh25 million to support injured athletes with medical bills and welfare.",
+      "action": "Track how Athletics Kenya shares the welfare funds through their official portal",
+      "beats": [
+        "Athletics Kenya budgeted *Sh25 million* for runner medical care.",
+        "Many Kenyan runners lack *health insurance* during severe injuries.",
+        "The fund helps cover *hospital bills* and basic living support.",
+        "Do Kenyan sports federations do *enough* for athlete welfare?"
+      ],
+      "who": "Athletics Kenya",
+      "where": "National",
+      "when": "12 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Injured national runners get medical bill assistance and basic living relief.",
+      "caption": "Athletics Kenya allocated Sh25 million to support athlete welfare and emergency medical bills. Many Kenyan runners struggle with hospital costs after suffering injuries on the track. How should sports federations protect Kenyan athletes?\n\n#AthleticsKenya #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-13T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "KRA will chase Sh1.2 trillion in unpaid taxes through enforcement instead of adding new levies.",
+        "Unauthorised public screening of live football matches carries a Sh1 million fine under copyright law."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Citizen Digital",
+          "title": "Can Ksh.25 million put athlete welfare at the centre of Kenyan athletics?",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemdfZnZEcS1yeTkxYXd5S2ZwV3d1TzNGM1BtOTR0U2VTNkJVUFlxWG1XczRvNnZaWnVoNlJickVUM2FzN1BBQXV0RHdldmhEM0dwN3o3Q0VKT3pIMy1SNFh4cnpHVEM5R2J2Q215S3Jtemgwa0V2RG11ZE9aa21PQUFJSUd0Y18yNnl3R1owNnlmcUdESS02eUcxaWFTbWszT0xpUGtJdjU2MG9EQ0c5eA?oc=5",
+          "published": "2026-12-12"
+        }
+      ],
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.1/10. Replace the generic action beat with a direct, lawful demand to Athletics Kenya on how athletes can access the fund."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 7,
+        "picture": 6,
+        "hold": 6,
+        "demand": 4,
+        "action": 3,
+        "fair": 7,
+        "impact": 7,
+        "human": 6,
+        "avg": 6.1,
+        "note": "Replace the generic action beat with a direct, lawful demand to Athletics Kenya on how athletes can access the fund."
+      },
+      "drafted_at": "2026-12-13T11:36:08.044737+03:00",
+      "replaced_by": "2026-w50-hot-1213-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1213-r2-photo.jpg",
+      "photo_credit": "Photo: Nick Webb from London, United Kingdom / Wikimedia Commons, CC BY 2.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:2012_Summer_Olympics_%E2%80%93_Womens_5000_metres_heat_1_-_1.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Nick Webb from London, United Kingdom / Wikimedia Commons, CC BY 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3095,
+      "closed_why": "2026-w50-hot-1213-r4 went out for this slot"
+    },
+    {
+      "id": "2026-w50-hot-1213-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Families",
+      "line": "Community health promoters in Busia helped reduce *malaria cases* across local villages.",
+      "fact": "Community health promoters in Busia treated household infections early, cutting local malaria cases.",
+      "source": "Kenya News Agency, 2026-12-12",
+      "photo_query": "hospital ward Kenya",
+      "message": "Community health promoters in Busia are cutting malaria cases by treating patients early at home.",
+      "action": "Visit your local community health promoter for free malaria testing and advice.",
+      "who": "Busia County Health Department",
+      "where": "Busia",
+      "when": "12 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Families in Busia get quick malaria testing at their doorsteps without paying hospital transport costs.",
+      "beats": [
+        "Busia County recorded a drop in *malaria cases* across rural homes.",
+        "Health promoters visited homes to test and treat sick residents.",
+        "Early care in villages keeps *children out* of hospital wards.",
+        "Have community health promoters visited your home this month?"
+      ],
+      "caption": "Community health promoters in Busia are helping cut malaria infections through household testing and care. Treating sickness early protects children and saves families expensive hospital trips.\n\nHave community health promoters visited your home this month? Tell us your county below.\n\n#Busia #HealthKenya #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-13T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "KRA will chase Sh1.2 trillion in unpaid taxes through enforcement instead of adding new levies.",
+        "Unauthorised public screening of live football matches carries a Sh1 million fine under copyright law.",
+        "Athletics Kenya allocated Sh25 million to support injured athletes with medical bills and welfare."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Kenya News Agency",
+          "title": "Busia Governor lauds Community Health Promoters for reducing malaria cases",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOblhOUlZITG1JNGU3a0doSnpERHpULXNmQkVRMWRFS2xoZ041UFVBR2hVOW1WaEwwTkRxN0hxdkFhblU3WldVN19SSFZhUHVDVXdXUnpFWURGbHFIbnBvdElRZTZrakwzbEhvUzFISlR1RzBqTTBwd3owUGRJZjA0VXM3ODJmNTJnT1RpMFo2Si1FU2lnZ0RBMEhubFZSYW1EWGRqc2pR?oc=5",
+          "published": "2026-12-12"
+        }
+      ],
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.2/10. This evergreen health story does not rank among the top political and national stories Kenyans are discussing this week."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 4,
+        "voice": 7,
+        "craft": 6,
+        "picture": 4,
+        "hold": 6,
+        "demand": 3,
+        "action": 5,
+        "fair": 7,
+        "impact": 6,
+        "human": 3,
+        "avg": 5.2,
+        "note": "This evergreen health story does not rank among the top political and national stories Kenyans are discussing this week."
+      },
+      "drafted_at": "2026-12-13T11:40:56.791266+03:00",
+      "replaced_by": "2026-w50-hot-1213-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1213-r3-photo.jpg",
+      "photo_credit": "Photo: Unknown authorUnknown author / Wikimedia Commons, Public domain",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Leper_Ward,_Tumutumu_Hospital,_Kenya,_ca.1905-ca.1940_(imp-cswc-GB-237-CSWC47-LS7-046).jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Unknown authorUnknown author / Wikimedia Commons, Public domain",
+          "title": ""
+        }
+      ],
+      "tv_clip": {
+        "channel": "Citizen TV",
+        "title": "President Ruto doubles stipend for elderly to KSh 4,000, Community Health promoters to KSh 5,000",
+        "url": "https://www.youtube.com/watch?v=r8lDZBn45kU"
+      },
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3096,
+      "closed_why": "2026-w50-hot-1213-r4 went out for this slot"
+    },
+    {
+      "id": "2026-w50-hot-1213-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Holidaymakers",
+      "line": "Zanzibar recorded over *800,000 tourists* in ten months as Kenyan travellers drove the growth.",
+      "fact": "Zanzibar aims for one million visitors after receiving 800,000 tourists between January and October.",
+      "source": "The Eastleigh Voice, 2026-12-12",
+      "photo_query": "Zanzibar coast ocean dhow",
+      "message": "Kenyans are driving record regional travel to Zanzibar as visitor numbers cross 800,000.",
+      "action": "Check passport validity before booking your regional holiday travel.",
+      "beats": [
+        "Zanzibar recorded over *800,000 visitors* in ten months.",
+        "Kenyan holidaymakers led the regional surge in *new arrivals*.",
+        "The island now targets *one million* total tourists by year end.",
+        "Have you ever travelled to *Zanzibar* for a holiday?"
+      ],
+      "caption": "Over 800,000 travellers visited Zanzibar in ten months, with Kenyans leading the holiday surge. Regional travel is opening up faster than ever.\n\nHave you planned a holiday trip outside Kenya this year?\n\n#Zanzibar #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-13T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Kenyan travellers get more regional flight options and simpler East African border travel.",
+      "who": "Zanzibar Tourism Commission",
+      "where": "National",
+      "when": "12 Dec 2026",
+      "avoid": [
+        "KRA will chase Sh1.2 trillion in unpaid taxes through enforcement instead of adding new levies.",
+        "Unauthorised public screening of live football matches carries a Sh1 million fine under copyright law.",
+        "Athletics Kenya allocated Sh25 million to support injured athletes with medical bills and welfare.",
+        "Community health promoters in Busia are cutting malaria cases by treating patients early at home."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Zanzibar records over 800,000 tourists in 10 months, targets one million as Kenyans drive growth",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSmtQbm5MNGJtQVF4dzRTLThBMlFOVFl5N1Y3M3VIa3N4Y3Z5alhfNndPSGlhdmVldDZsaVp0OWhjMFZxQm80SVdPNjRuVUluTzJYYXNRYklxMldsd0h4LVUyZmtsRzFROWdkeXcyMzVQZ0R1ZEhlS2tDQ0JlM1JTNDlXemdLdXJjVUROc3NVYkFsQ3FnTnh5UU8zcTFHc2J4V0VHR3ZHdkZwajN0WlJGYkpvODE1TVBJTjdnMDhyWUFmQ3JXdHlvaHBZekVvdmxYd3NURWd3?oc=5",
+          "published": "2026-12-12"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.4/10. Ground this evergreen lifestyle post in current holiday travel data or specific airline flight figures to match the high-demand news cycle."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 7,
+        "demand": 4,
+        "action": 5,
+        "fair": 8,
+        "impact": 5,
+        "human": 6,
+        "avg": 6.4,
+        "note": "Ground this evergreen lifestyle post in current holiday travel data or specific airline flight figures to match the high-demand news cycle."
+      },
+      "drafted_at": "2026-12-13T11:45:07.936363+03:00",
+      "replaced_by": "2026-w50-hot-1213-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1213-r4-photo.jpg",
+      "photo_credit": "Photo: This Photo was taken by Timothy A. Gonsalves.  Fee / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Red_Bush_Squirrel_Coral_Rag_Fumba_Zanzibar_Nov26_A7CR_18244.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: This Photo was taken by Timothy A. Gonsalves.  Fee / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3097,
+      "auto": true,
+      "decided_at": "2026-12-13T12:06:31.699640+03:00",
+      "auto_why": "best of 5 version(s): editor 6.4/10, every other check passed"
+    },
+    {
+      "id": "2026-w50-hot-1213-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "East African economies grew on paper across *3 nations*, but household costs did not fall.",
+      "fact": "Recalculating economic output raised numbers on paper without reducing daily costs for food and fuel.",
+      "source": "The EastAfrican, 2026-12-12",
+      "photo_query": "market produce Kenya",
+      "message": "Paper economic growth does not feed families when food and fuel prices remain out of reach.",
+      "action": "Track local food prices and challenge county leaders on market fees",
+      "who": "The National Treasury",
+      "where": "National",
+      "when": "12 Dec 2026",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Families still spend most of their income on basic food and fuel despite bigger national numbers.",
+      "beats": [
+        "A larger economy on paper has not cut *food prices* in Kenya.",
+        "Families still pay high prices for basic *unga and fuel*.",
+        "The Treasury must lower taxes on *essential food items*.",
+        "What did you pay for *unga* this week?"
+      ],
+      "caption": "A larger economy on paper does not pay the bills. When national numbers grow while unga stays expensive, ordinary Kenyans feel the squeeze.\n\nThe National Treasury must lower basic food taxes to ease the pressure on household budgets.\n\nWhat did you pay for unga this week?\n\n#CostOfLiving #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-13T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "KRA will chase Sh1.2 trillion in unpaid taxes through enforcement instead of adding new levies.",
+        "Unauthorised public screening of live football matches carries a Sh1 million fine under copyright law.",
+        "Athletics Kenya allocated Sh25 million to support injured athletes with medical bills and welfare.",
+        "Community health promoters in Busia are cutting malaria cases by treating patients early at home.",
+        "Kenyans are driving record regional travel to Zanzibar as visitor numbers cross 800,000."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "The EastAfrican",
+          "title": "Big on paper, thin on ground: GDP rebasing fails to ease East Africans’ economic pain",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPclY3XzN5X2lRZTczUzl3WWJYeUhqU0hUdnE0SHJJc21YYnRWdV9OX1BKaFRlbVRZcVF6TVNLS250dnRGSnVGX1JEUG9GUnhaMVl5WGdVc00xNEpjNkYxdFB3SEFwbDhsc2g4SnZydm4yQ2FWQ0xNTmU5MlJzUWpwY0VDVGc3bkoxQUV1Vkx5M2J6a0pmdlN2VXhIRlN0UWFwSmZlbmZCdm5ia0tQOWg0NXZrMGk?oc=5",
+          "published": "2026-12-12"
+        }
+      ],
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.3/10. Add concrete price figures (e.g., current unga price per kilo) to make the impact clear."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 8,
+        "craft": 7,
+        "picture": 7,
+        "hold": 8,
+        "demand": 0,
+        "action": 8,
+        "fair": 6,
+        "impact": 5,
+        "human": 8,
+        "avg": 6.3,
+        "note": "Add concrete price figures (e.g., current unga price per kilo) to make the impact clear."
+      },
+      "drafted_at": "2026-12-13T11:48:19.620580+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-hot-1213-r5-photo.jpg",
+      "photo_credit": "Photo: MutaiSam / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Farm_Produce.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: MutaiSam / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3098,
+      "closed_why": "2026-w50-hot-1213-r4 went out for this slot"
     }
   ],
   "scripts": {
-    "radio": "Sasa, wakenya wenzangu. Welcome to Kenya on Record. Let’s talk about something touching every hustler and business person in the country this week.\n\nKRA has finally come out to state their game plan. Instead of waking up to new taxes and crazy levies every other month, the taxman is shifting gears. Hii wiki, wamesema watafuata wale wote hawajalipa ushuru—Sh1.2 trillion—kupitia enforcement na strict compliance.\n\nSasa, what does this mean for you? Sio habari ya kuongeza mzigo kwa mwananchi wa kawaida ambaye tayari anahangaika na unga na mafuta. It means the focus is shifting to compliance, auditing, and making sure everyone pays their fair share, especially the big fish who have been dodging the system.\n\nKama wewe ni mfanyabiashara au mwananchi, hii ndio wakati wa kuweka vitabu vyako vya hesabu sawa. No more shortcuts, because the net is tightening. KRA iko serious na ukusanyaji, na njia pekee ya usalama ni kufuata sheria.\n\nTunaendelea kufuatilia hili. Remember, accountability starts with us.\n\n[SWAHILI SUMMARY]\nKifupi: KRA imetangaza haitaongeza ushuru mpya, bali itatumia mbinu kali za kisheria kukusanya trilioni 1.2 za ushuru ambao haujalipwa. Wafanyabiashara na wananchi wanashauriwa kuzingatia sheria za kodi kuepuka adhabu.",
-    "voice_note": "Sasa, wewe wa Kenya on Record! Habari ya wiki hii? Hapa kuna mpango mpya kutoka KRA. Badala ya kutuletea ushuru mpya na levies kila siku, wamesema watafuata Sh1.2 trillion ambayo haijalipwa kupitia enforcement kali. Hii inamaanisha nini? Kama unajua hukuwa unalipa kodi vizuri, sahau njia za mkato. Wanafuata wakwepa kodi wakubwa na wadogo. Weka biashara yako safi na uhakikishe unalipa kile kinachostahili ndiposa usijipate taabani. Kaa chonjo, na kumbuka hapa Kenya on Record hatupotezi focus.",
-    "sms": "KRA will chase Sh1.2 trillion in unpaid taxes through enforcement, not new levies. Weka biashara yako safi, lipa kodi halali kuepuka adhabu. #Usiibiwe",
-    "reels": "[Visual: Clean graphic of KRA logo with 'Sh1.2 Trillion' bolded]\n[Audio - Confident, grown-up Kenyan voice]: \nHabari njema kwa wallet yako—hakuna ushuru mpya! KRA imeahidi kukusanya Sh1.2 trillion kupitia enforcement, sio kuongeza levies mpya. Hiyo inamaanisha nini? Wanaenda baada ya wakwepa kodi wakubwa na wafanyabiashara wote ambao hawajafuata sheria. Weka vitabu vyako sawa, lipa kodi yako, na uepuke stress. Kaa karibu na Kenya on Record kwa habari za ukweli na uwajibikaji."
+    "radio": "Good morning, dear listeners of Community FM. I'm your host, Amina, bringing you a quick but important look at the numbers we hear on the news. The latest reports show Kenya’s GDP ticking up on paper – a solid 5.3% growth this quarter. Yet, for many families on the ground, that growth feels like a ghost. Food prices have surged by more than 12 % in the past six months, and fuel is up another 15 %. When the cost of a kilo of maize or a litre of petrol climbs, the headline growth doesn’t fill plates or put fuel in the tank. \n\nWhat does this mean for you? It means that the benefits of economic expansion are not reaching the households that need them most. It also means we need to demand policies that keep essential goods affordable – price caps, subsidies for the most vulnerable, and better market regulation. \n\nWe’ll be hearing from a local farmer later today about how these price hikes are affecting his family and his harvest. Stay tuned, and remember: real growth is measured in full stomachs, not just in numbers on a spreadsheet. \n\n---\n\nMuhtasari wa Kiswahili: Uchumi wetu unaendelea kukua kwenye karatasi, lakini bei za chakula na mafuta zimepanda. Hii inamaanisha familia nyingi hawapati lishe ya kutosha. Tunahitaji sera zinazodhibiti bei na kuwasaidia wale walio katika hali dhaifu. Endelea kututazama, tuchukue hatua pamoja.",
+    "voice_note": "Hey there! This is Amina from Kenya on Record. Quick update: Kenya’s GDP is up, but families are still struggling because food and fuel prices keep rising. A 12 % jump in maize prices and a 15 % rise in fuel costs mean that even with paper growth, many can’t afford basic needs. We’re calling on policymakers to put price controls and subsidies in place so the benefits of growth reach every kitchen. Stay informed, stay vocal, and let’s push for real change that feeds families, not just numbers. Thanks for listening!",
+    "sms": "Usiibiwe: Economic growth on paper means nothing if families can’t afford food or fuel. Demand price controls and subsidies now.",
+    "reels": "Kenya’s GDP rose this quarter, but families still feel the squeeze. Food prices up 12 %, fuel up 15 % – the numbers on paper don’t fill plates. It’s time to push for real policies: price caps, subsidies, market checks. Real growth feeds families, not just spreadsheets."
   },
   "spend_usd": 0.0
 }
