@@ -1,28 +1,6 @@
 {
-  "fetched": "2026-12-13T20:13:47.012327+00:00",
+  "fetched": "2026-12-13T20:23:22.978214+00:00",
   "safe": [
-    {
-      "geo": "KE",
-      "title": "palace vs man utd",
-      "traffic": "100000+",
-      "news": [
-        {
-          "title": "Premier League LIVE: Crystal Palace vs Man Utd after Nicolas Jackson scores hat-trick as Aston Villa beat Coventry",
-          "url": "https://www.bbc.com/sport/football/live/c6vg29dnv97rt",
-          "source": "BBC"
-        },
-        {
-          "title": "Crystal Palace v Manchester United: Premier League – live",
-          "url": "https://www.theguardian.com/football/live/2026/dec/13/crystal-palace-v-manchester-united-premier-league-live",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Crystal Palace vs Manchester United LIVE! Premier League match updates, news and score",
-          "url": "https://www.skysports.com/football/live-blog/13610618/crystal-palace-vs-manchester-united-live-premier-league-match-updates-news-and-score",
-          "source": "Sky Sports"
-        }
-      ]
-    },
     {
       "geo": "KE",
       "title": "werder vs leverkusen",
@@ -47,6 +25,28 @@
     },
     {
       "geo": "KE",
+      "title": "jean-philippe mateta",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "Crystal Palace January transfer news 2027: Mateta stance, reported targets and latest deals",
+          "url": "https://dave.sport/news/crystal-palace-january-transfer-news-2027/",
+          "source": "Dave.Sport"
+        },
+        {
+          "title": "Jean-Philippe Mateta: Thomas Frank makes his stance clear on striker amid Man United interest",
+          "url": "https://sports.yahoo.com/soccer/articles/jean-philippe-mateta-thomas-frank-150000719.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Manchester United Target Jean-Philippe Mateta 'Not For Sale'",
+          "url": "https://roundtable.io/sports/soccer/transfers/lP20MuMDAzbtNN9f87ov",
+          "source": "roundtable.io"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
       "title": "manu",
       "traffic": "200+",
       "news": [
@@ -61,9 +61,9 @@
           "source": "The Standard"
         },
         {
-          "title": "Kenyan billionaire Manu Chandaria, 97, joins Kenya's highest order of honor",
-          "url": "https://www.billionaires.africa/2026/12/13/kenyan-billionaire-manu-chandaria-97-joins-kenyas-highest-order-of-honor/",
-          "source": "Billionaires.Africa"
+          "title": "Ndegwa Njiru sends message to Ruto after 90-year-old lawyer Khaminwa receives state honour",
+          "url": "https://peopledaily.digital/news/ndegwa-njiru-sends-message-to-ruto-after-90-year-old-lawyer-khaminwa-receives-state-honour",
+          "source": "People Daily"
         }
       ]
     },
@@ -105,9 +105,9 @@
           "source": "BBC"
         },
         {
-          "title": "Man City vs Leeds United: Match Preview, Latest Team News and Score Prediction",
-          "url": "https://sports.yahoo.com/soccer/articles/man-city-vs-leeds-united-125000143.html",
-          "source": "Yahoo Sports"
+          "title": "Man City vs. Leeds Predicted Lineups: Cherki Inclusion the Big Call to Make",
+          "url": "https://www.si.com/soccer/man-city-vs-leeds-predicted-lineups-12-2-26",
+          "source": "Sports Illustrated"
         }
       ]
     },
@@ -132,32 +132,13 @@
           "source": "NH Nieuws"
         }
       ]
-    },
-    {
-      "geo": "KE",
-      "title": "bodo glimt",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "Emil Kornvig transfer: Bodø/Glimt bid for Widzew midfielder",
-          "url": "https://karlobag.eu/en/sports/emil-kornvig-set-to-leave-widzew-as-bodo-glimt-make-offer-worth-around-2-million-vogaz/",
-          "source": "KarloBag.eu"
-        },
-        {
-          "title": "Bodo Glimt: two-million-euro bid for Emil Kornvig",
-          "url": "https://twaslnews1.twaslnews.com/9477398/",
-          "source": "شبكة تواصل الإخبارية"
-        },
-        {
-          "title": "Bodo Glimt Offers €2 Million for Widzew Midfielder Kornvig",
-          "url": "https://demokratis.co.id/en/bodo-glimt-kornvig-transfer",
-          "source": "Demokratis.co.id"
-        }
-      ],
-      "civic": true
     }
   ],
   "dropped": [
+    {
+      "title": "porto vs estrela amadora",
+      "why": "unsafe: 'odds'"
+    },
     {
       "title": "hoffenheim vs bayern munich standings",
       "why": "unsafe: 'Odds'"
