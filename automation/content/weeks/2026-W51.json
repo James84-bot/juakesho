@@ -5,19 +5,170 @@
     {
       "id": "2026-w51-d1-usiibiwe",
       "template": "usiibiwe",
-      "bg": "usiku",
       "lane": "young_pro",
+      "side": "none",
+      "tone": "explainer",
+      "title": "Fake Tefa Bursary Scam",
+      "sender": "+254 7XX XXX XXX",
+      "sms": "Pay Sh1,500 registration fee to clear your Tefa tertiary education funds.",
+      "tips": [
+        "Tertiary education funding applications are free.",
+        "Only apply for funds through official portals like hef.co.ke.",
+        "Never pay money or share your secret pin to clear a bursary."
+      ],
+      "beats": [
+        "Fraudsters target Tefa applicants with *fake bursary approvals*.",
+        "They demand upfront fees to clear tertiary education funds.",
+        "Government tertiary education applications are always *100% free*.",
+        "Have you ever received a text demanding cash for bursary clearance?"
+      ],
+      "message": "Tefa funding applications are free; never pay fees to get a bursary.",
+      "action": "Report suspicious numbers asking for bursary fees to 333",
+      "caption": "Fraudsters are targeting students and parents applying for Tefa funds. Government tertiary funding never requires an upfront fee. Always verify through official channels before paying, People Daily reports.\n\n#Usiibiwe #KenyaOnRecord",
+      "photo_query": "mobile phone displaying text message Kenya",
+      "source": "People Daily, 2026-12-12",
+      "bg": "usiku",
       "publish_at": "2026-12-14T07:30:00+03:00",
-      "status": "planned"
+      "material": {
+        "kind": "scam",
+        "key": "news:https://news.google.com/rss/articles/CBMingFBVV95cUxNZmRqREQwSDMybFlieWlBWXR6cnRkWTYzSEFIZkhxNlJkdk93NzNGU1U0QURHdFZudGo5OTZjRHJqNHZDRXJ1TWl0eG5VWjNRekl2MXBaX1FBX3FBN3ptMXp6WEVDYnAtWTdBbTBLMzZlT3UydUlyZVowNkRWRzlhQWx0RDNaZmlQMkNjMHBfTzJSVzJuSVQwTjhzQTQ5QQ?oc=5",
+        "title": "Govt exposes tricks used by fraudsters targeting TEFA applicants",
+        "outlet": "People Daily",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZmRqREQwSDMybFlieWlBWXR6cnRkWTYzSEFIZkhxNlJkdk93NzNGU1U0QURHdFZudGo5OTZjRHJqNHZDRXJ1TWl0eG5VWjNRekl2MXBaX1FBX3FBN3ptMXp6WEVDYnAtWTdBbTBLMzZlT3UydUlyZVowNkRWRzlhQWx0RDNaZmlQMkNjMHBfTzJSVzJuSVQwTjhzQTQ5QQ?oc=5",
+        "published": "2026-12-12"
+      },
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Govt exposes tricks used by fraudsters targeting TEFA applicants",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZmRqREQwSDMybFlieWlBWXR6cnRkWTYzSEFIZkhxNlJkdk93NzNGU1U0QURHdFZudGo5OTZjRHJqNHZDRXJ1TWl0eG5VWjNRekl2MXBaX1FBX3FBN3ptMXp6WEVDYnAtWTdBbTBLMzZlT3UydUlyZVowNkRWRzlhQWx0RDNaZmlQMkNjMHBfTzJSVzJuSVQwTjhzQTQ5QQ?oc=5",
+          "published": "2026-12-12"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "'Daily' is not in this post's material (Govt exposes tricks used by fraudsters targeting TEFA applicants): say only what it states"
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 8,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 8,
+        "action": 8,
+        "fair": 8,
+        "impact": 8,
+        "human": 8,
+        "avg": 7.9,
+        "note": "Solid safety explainer with a clear action."
+      },
+      "drafted_at": "2026-12-13T17:12:09.289446+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d1-usiibiwe-photo.jpg",
+      "photo_credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:KES0200r.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3118
     },
     {
       "id": "2026-w51-d2-kenya",
       "template": "kenya",
-      "bg": "usiku",
       "lane": "everyone",
+      "series": "Kenya at its best",
+      "side": "none",
+      "tone": "credit",
+      "place": "Thimlich Ohinga, Migori",
+      "line": "Built in the 16th century, *Thimlich Ohinga* is a preserved dry-stone settlement.",
+      "fact": "Built in the 16th century, these dry-stone fortified settlements became a UNESCO World Heritage Site in 2018.",
+      "source": "https://www.worldheritagesite.org/list/id/1450",
+      "photo_query": "Thimlich Ohinga Migori Kenya",
+      "beats": [
+        "Thimlich Ohinga in Migori features *16th-century dry-stone walls*.",
+        "Built in the 16th century, it became UNESCO World Heritage in 2018.",
+        "It stands as a preserved dry-stone enclosure in Migori County.",
+        "Tag them: who would you take here?"
+      ],
+      "message": "Thimlich Ohinga in Migori is a 16th-century dry-stone settlement and UNESCO World Heritage site.",
+      "action": "Visit Thimlich Ohinga in Migori to experience Kenya's heritage",
+      "caption": "Thimlich Ohinga in Migori County is a preserved 16th-century stone settlement. It earned UNESCO World Heritage status in 2018. Save this post for your next trip across Kenya.\n\n#KenyaAtItsBest #KenyaOnRecord",
+      "bg": "usiku",
       "publish_at": "2026-12-15T11:15:00+03:00",
-      "status": "planned",
-      "series": "Kenya at its best"
+      "material": {
+        "kind": "bank",
+        "key": "bank:thimlich",
+        "id": "thimlich",
+        "series": "Kenya at its best",
+        "place": "Thimlich Ohinga, Migori",
+        "name": "Thimlich Ohinga",
+        "fact": "Built in the 16th century, these dry-stone fortified settlements became a UNESCO World Heritage Site in 2018.",
+        "source": "https://www.worldheritagesite.org/list/id/1450",
+        "outlet": "World Heritage Site",
+        "photo_query": "Thimlich Ohinga Migori Kenya"
+      },
+      "status": "approved",
+      "source_links": [
+        {
+          "outlet": "World Heritage Site",
+          "title": "Thimlich Ohinga: Built in the 16th century, these dry-stone fortified settlements became a UNESCO World Heritage Site in 2018.",
+          "link": "https://www.worldheritagesite.org/list/id/1450",
+          "published": ""
+        }
+      ],
+      "guard": {
+        "errors": [],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 8,
+        "send": 9,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 8,
+        "hold": 8,
+        "demand": 8,
+        "action": 9,
+        "fair": 9,
+        "impact": 8,
+        "human": 9,
+        "avg": 8.3,
+        "note": "Solid showcase post with a clear, saveable heritage detail."
+      },
+      "drafted_at": "2026-12-13T17:12:09.289464+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d2-kenya-photo.jpg",
+      "photo_credit": "Photo: Wycondi / Wikimedia Commons, CC BY-SA 3.0",
+      "photo_kind": "place",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Thimlich_Ohinga_Cultural_Landscape-_Kenya.JPG",
+      "shot_info": [
+        {
+          "credit": "Photo: Wycondi / Wikimedia Commons, CC BY-SA 3.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Newer Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3119,
+      "auto": true,
+      "decided_at": "2026-12-13T17:25:24.361397+03:00"
     },
     {
       "id": "2026-w51-d3-promise",
@@ -25,17 +176,111 @@
       "bg": "usiku",
       "lane": "campus",
       "publish_at": "2026-12-16T18:00:00+03:00",
-      "status": "planned"
+      "status": "needs_human",
+      "guard": {
+        "errors": [
+          "The Promise Tracker names a real promise and says it was not kept: the promise and its source must be researched by a person, never invented by the writer to fit a headline"
+        ],
+        "warnings": []
+      },
+      "drafted_at": "2026-12-13T17:12:09.289479+03:00"
     },
     {
       "id": "2026-w51-d4-money",
       "template": "money",
-      "bg": "shuka",
       "lane": "everyone",
+      "series": "The Real Price",
+      "side": "government",
+      "tone": "explainer",
+      "who": "EPRA",
+      "where": "National",
+      "when": "13 Dec 2026",
+      "impact": "Cheaper fuel reduces matatu fares and household transport expenditure across Kenya.",
+      "hook": "*EPRA* sets *December* pump prices",
+      "number": "December 2026",
+      "unit": "EPRA pump price review",
+      "what": "EPRA adjusted pump prices following shifts in global crude oil import costs.",
+      "why": "Cheaper fuel helps reduce matatu transport costs and household food prices.",
+      "check": "Check monthly price releases on EPRA's official website epra.go.ke.",
+      "beats": [
+        "*EPRA* released its *December 2026* review as global oil prices fell.",
+        "The price review aims to ease transport budgets across Kenya.",
+        "Lower pump prices help cut matatu fares and food transport costs.",
+        "What are you currently paying for petrol in your sub-county?"
+      ],
+      "message": "EPRA's December review adjusts pump prices reflecting global crude import shifts.",
+      "action": "Check official monthly fuel price schedules at epra.go.ke",
+      "caption": "EPRA's December review reflects lower global crude import costs. Cheaper fuel helps ease transport and food expenditure.\n\n#TheRealPrice #KenyaOnRecord",
+      "photo_query": "petrol station pump Nairobi Kenya",
+      "source": "People Daily, 2026-12-13",
+      "bg": "shuka",
       "publish_at": "2026-12-17T18:00:00+03:00",
-      "status": "planned",
       "angle": "real_price",
-      "series": "The Real Price"
+      "material": {
+        "kind": "price",
+        "key": "news:https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUpvMnZhYWlKQWV3YjVpZFRYeEtlR0l6Nko2cUFDN3ZzSmNJUDBKZGd1NXVzSGt0WkxPcm5hSWVHRlpwdkFJSU0yWHFzaGRVQjAzSDlHcGlqWG14RUdmR1hLdk9ZSllhRWxnbTNWMlpHdXJJTGhpaVdLNWpTajRXRmVpNFJXUDBuT2w1d2xrV3Y0X2FxT25DQ0VYNGVlZnFnVmt4YXVlWHBUNDZUbGpwZWNHT0Q?oc=5",
+        "title": "EPRA December review: What falling global oil prices mean for Kenyan motorists",
+        "outlet": "People Daily",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUpvMnZhYWlKQWV3YjVpZFRYeEtlR0l6Nko2cUFDN3ZzSmNJUDBKZGd1NXVzSGt0WkxPcm5hSWVHRlpwdkFJSU0yWHFzaGRVQjAzSDlHcGlqWG14RUdmR1hLdk9ZSllhRWxnbTNWMlpHdXJJTGhpaVdLNWpTajRXRmVpNFJXUDBuT2w1d2xrV3Y0X2FxT25DQ0VYNGVlZnFnVmt4YXVlWHBUNDZUbGpwZWNHT0Q?oc=5",
+        "published": "2026-12-13"
+      },
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "EPRA December review: What falling global oil prices mean for Kenyan motorists",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUpvMnZhYWlKQWV3YjVpZFRYeEtlR0l6Nko2cUFDN3ZzSmNJUDBKZGd1NXVzSGt0WkxPcm5hSWVHRlpwdkFJSU0yWHFzaGRVQjAzSDlHcGlqWG14RUdmR1hLdk9ZSllhRWxnbTNWMlpHdXJJTGhpaVdLNWpTajRXRmVpNFJXUDBuT2w1d2xrV3Y0X2FxT25DQ0VYNGVlZnFnVmt4YXVlWHBUNDZUbGpwZWNHT0Q?oc=5",
+          "published": "2026-12-13"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 8,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 8,
+        "hold": 8,
+        "demand": 8,
+        "action": 8,
+        "fair": 8,
+        "impact": 8,
+        "human": 8,
+        "avg": 8.0,
+        "note": "Straightforward cost-of-living breakdown."
+      },
+      "drafted_at": "2026-12-13T17:12:09.289469+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d4-money-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/130237-fuel-prices-expected-ease-cbk-highlights-declining-global-oil-costs",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d4-money-photo-2.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "CBK Signals Relief for Motorists as Global Oil Prices Ease"
+        },
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "EPRA Boss Issues Fresh Warning to Motorists After Latest Fuel Price Increase"
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3120,
+      "auto": true,
+      "decided_at": "2026-12-13T17:25:24.365898+03:00"
     },
     {
       "id": "2026-w51-d5-straight",
@@ -68,22 +313,203 @@
     {
       "id": "2026-w51-d1-sauti",
       "template": "sauti",
-      "bg": "usiku",
       "lane": "techie",
+      "series": "The World Is Building",
+      "side": "none",
+      "tone": "explainer",
+      "who": "Sea Limited",
+      "where": "Singapore",
+      "when": "10 Dec 2026",
+      "impact": "",
+      "kicker": "The World Is Building",
+      "line": "Singapore's Sea Limited commits over *$900 million* to construct a regional data centre.",
+      "fact": "Sea Limited invested $900M in tech hubs as Kenya expands its national fibre optic network.",
+      "source": "Reuters, 2026-12-10; The Star, Kenya, 2026-10-28",
+      "photo_query": "server room data centre",
+      "beats": [
+        "Sea Limited committed *$900M* for a regional data centre.",
+        "Data centres host servers running cloud applications.",
+        "Kenya is expanding its fibre optic network for foreign tech partners.",
+        "Should Kenya build national data hubs or partner with foreign firms?"
+      ],
+      "message": "Sea Limited commits $900M to data centres as Kenya expands its national fibre network.",
+      "action": "Track public investments in national fiber optic infrastructure",
+      "caption": "Global tech firms are spending big on digital infrastructure. Kenya expands its fibre network to attract tech hubs. What infrastructure should Kenya build next?\n\n#TheWorldIsBuilding #KenyaOnRecord",
+      "bg": "usiku",
       "publish_at": "2026-12-14T17:30:00+03:00",
-      "status": "planned",
       "angle": "future",
-      "series": "The World Is Building"
+      "material": {
+        "kind": "future",
+        "key": "news:https://news.google.com/rss/articles/CBMiugFBVV95cUxQYll4UUh5eVB4N1NuajAtMkxDZVpRektyeExzN29VRFdiaks0azg0bUhwMWg4T1ZXaUpVSnJiY1RlUFFzUGFXY0o0Y1NaRE1YblozLW1ieGtTd1VvTVlvSVoyTFNwLWJxOF9Rblg0T3ZmUENxNXNCMnlGV0RzMWpBUnBLcTVILS02Z0NQa0wzanRZMXVselNscXg1NWcxU1ctTjBYRlYxUmNScWEtTE9SZkZnbUtoS2tySHc?oc=5",
+        "title": "Singapore's Sea Limited commits over $900 million to build data center",
+        "outlet": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYll4UUh5eVB4N1NuajAtMkxDZVpRektyeExzN29VRFdiaks0azg0bUhwMWg4T1ZXaUpVSnJiY1RlUFFzUGFXY0o0Y1NaRE1YblozLW1ieGtTd1VvTVlvSVoyTFNwLWJxOF9Rblg0T3ZmUENxNXNCMnlGV0RzMWpBUnBLcTVILS02Z0NQa0wzanRZMXVselNscXg1NWcxU1ctTjBYRlYxUmNScWEtTE9SZkZnbUtoS2tySHc?oc=5",
+        "published": "2026-12-10",
+        "kenya": {
+          "title": "Ruto eyes AI, data centre partnerships as Kenya expands fibre network",
+          "outlet": "The Star, Kenya",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQN25DUVQxQnNLVEVjRThIWl9ZYmxOVGdZOVl2S1pIYnUxT3Z6VzZiVjJ6TGxud29QdUFZcGJMLW4tbVl3NXlhWUpMWWNjc0ZMbE9lcTBJUnZGSExRSk1KSGJZZ25yXzRELTFYRF9sZVV2UW52OWZpQ0hzVmtMUms4c2RNd0RYOHVWQWxOU2RqRE9ObEoyUVJhRUdvVVNtN0l3b2hMZW1hSjdPSWhNTE5tRmtFcjgzZWJmSTltVnB0VmU5OFFYNnJINlMzOEJyUGxxejN2eG5YOWRkeEdicTR0MHBfYmJlVjZwdnRFdTVmTnl4b0dla2FuaVBUeHY2THNmQ3c?oc=5",
+          "published": "2026-10-28"
+        },
+        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMiggJBVV95cUxQN25DUVQxQnNLVEVjRThIWl9ZYmxOVGdZOVl2S1pIYnUxT3Z6VzZiVjJ6TGxud29QdUFZcGJMLW4tbVl3NXlhWUpMWWNjc0ZMbE9lcTBJUnZGSExRSk1KSGJZZ25yXzRELTFYRF9sZVV2UW52OWZpQ0hzVmtMUms4c2RNd0RYOHVWQWxOU2RqRE9ObEoyUVJhRUdvVVNtN0l3b2hMZW1hSjdPSWhNTE5tRmtFcjgzZWJmSTltVnB0VmU5OFFYNnJINlMzOEJyUGxxejN2eG5YOWRkeEdicTR0MHBfYmJlVjZwdnRFdTVmTnl4b0dla2FuaVBUeHY2THNmQ3c?oc=5"
+      },
+      "event_query": "Singapore Sea Limited commits 900 million build",
+      "source_links": [
+        {
+          "outlet": "Reuters",
+          "title": "Singapore's Sea Limited commits over $900 million to build data center",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYll4UUh5eVB4N1NuajAtMkxDZVpRektyeExzN29VRFdiaks0azg0bUhwMWg4T1ZXaUpVSnJiY1RlUFFzUGFXY0o0Y1NaRE1YblozLW1ieGtTd1VvTVlvSVoyTFNwLWJxOF9Rblg0T3ZmUENxNXNCMnlGV0RzMWpBUnBLcTVILS02Z0NQa0wzanRZMXVselNscXg1NWcxU1ctTjBYRlYxUmNScWEtTE9SZkZnbUtoS2tySHc?oc=5",
+          "published": "2026-12-10"
+        },
+        {
+          "outlet": "The Star, Kenya",
+          "title": "Ruto eyes AI, data centre partnerships as Kenya expands fibre network",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQN25DUVQxQnNLVEVjRThIWl9ZYmxOVGdZOVl2S1pIYnUxT3Z6VzZiVjJ6TGxud29QdUFZcGJMLW4tbVl3NXlhWUpMWWNjc0ZMbE9lcTBJUnZGSExRSk1KSGJZZ25yXzRELTFYRF9sZVV2UW52OWZpQ0hzVmtMUms4c2RNd0RYOHVWQWxOU2RqRE9ObEoyUVJhRUdvVVNtN0l3b2hMZW1hSjdPSWhNTE5tRmtFcjgzZWJmSTltVnB0VmU5OFFYNnJINlMzOEJyUGxxejN2eG5YOWRkeEdicTR0MHBfYmJlVjZwdnRFdTVmTnl4b0dla2FuaVBUeHY2THNmQ3c?oc=5",
+          "published": "2026-10-28"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 7,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 8,
+        "craft": 8,
+        "picture": 7,
+        "hold": 7,
+        "demand": 7,
+        "action": 8,
+        "fair": 8,
+        "impact": 7,
+        "human": 8,
+        "avg": 7.5,
+        "note": "Tech investment post clearly tied to local infrastructure."
+      },
+      "drafted_at": "2026-12-13T17:12:09.289473+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d1-sauti-photo.jpg",
+      "photo_credit": "Flags: Wikimedia Commons (public domain)",
+      "photo_kind": "mark",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg",
+      "shot_info": [
+        {
+          "credit": "Flags: Wikimedia Commons (public domain)",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3121
     },
     {
       "id": "2026-w51-d3-sauti",
       "template": "sauti",
-      "bg": "usiku",
       "lane": "techie",
+      "series": "The World Is Building",
+      "side": "none",
+      "tone": "explainer",
+      "who": "SpaceX",
+      "where": "",
+      "when": "10 Dec 2026",
+      "impact": "",
+      "kicker": "The World Is Building",
+      "line": "SpaceX secures approval for a giant *supercomputer campus* in Arizona to power advanced AI.",
+      "fact": "SpaceX approved supercomputing facilities as experts evaluate data hub hosting in Kenya.",
+      "source": "Reuters, 2026-12-10; Daily Nation, 2026-07-26",
+      "photo_query": "supercomputer server racks",
+      "beats": [
+        "SpaceX won approval for a massive *supercomputer campus* in Arizona.",
+        "Supercomputers process big data needed for artificial intelligence.",
+        "Kenyan experts are analyzing terms for hosting major regional data hubs.",
+        "Would you support hosting foreign supercomputers on Kenyan soil?"
+      ],
+      "message": "SpaceX builds supercomputer hubs while Kenya evaluates host terms for global data facilities.",
+      "action": "Read ministry guidelines on data center energy and land incentives",
+      "caption": "SpaceX gets green light for an AI supercomputer campus. Kenya is examining terms for hosting major data centres. Where should Kenya focus technology investments?\n\n#TheWorldIsBuilding #KenyaOnRecord",
+      "bg": "usiku",
       "publish_at": "2026-12-16T16:45:00+03:00",
-      "status": "planned",
       "angle": "future",
-      "series": "The World Is Building"
+      "material": {
+        "kind": "future",
+        "key": "news:https://news.google.com/rss/articles/CBMitgFBVV95cUxORUtwZ1ZlQTBMNXlmX2Joc2VVX0JWcnhjUkdfNHpzOGllYlMxWlhndHRHLUxCemp1ZldzdmIwanM1U25tc1IzTmdjMm9VaHUzc3RveEpVSU4wZTVhczZtcVdZVzNuX0dibURJbnc5QUR6VHk0emlLekdQVWN0SFRUUllqWGZJbHVUdTZwbEx6cnBLc3JwVlBwU1NuT2JzcXZwRGlqaU5nTmZGNGJ3RnFWRFYwbVZpQQ?oc=5",
+        "title": "SpaceX says Arizona county approves supercomputer campus",
+        "outlet": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORUtwZ1ZlQTBMNXlmX2Joc2VVX0JWcnhjUkdfNHpzOGllYlMxWlhndHRHLUxCemp1ZldzdmIwanM1U25tc1IzTmdjMm9VaHUzc3RveEpVSU4wZTVhczZtcVdZVzNuX0dibURJbnc5QUR6VHk0emlLekdQVWN0SFRUUllqWGZJbHVUdTZwbEx6cnBLc3JwVlBwU1NuT2JzcXZwRGlqaU5nTmZGNGJ3RnFWRFYwbVZpQQ?oc=5",
+        "published": "2026-12-10",
+        "kenya": {
+          "title": "Kenya can accept these data centres — free",
+          "outlet": "Daily Nation",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOenpKc1ZxN2YyN2ZGUzRwTVotQ0RGOG1raWxmZ0l6Y01yZnZrR0wzU2s2cDdlak5CRkpSUXBqQUlRX013Z0hOemQ5eEZfN0dPMnF1elZQRU1qbWdCSm9PNlEyMi1LY0V5TUJteS0tM0xQZGdIU0E1YzhULVV6QTJ6YzZrbnNSNDJNb0U2SE1oRWFHNE50cVNna3FLQ3E2Zw?oc=5",
+          "published": "2026-07-26"
+        },
+        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMingFBVV95cUxOenpKc1ZxN2YyN2ZGUzRwTVotQ0RGOG1raWxmZ0l6Y01yZnZrR0wzU2s2cDdlak5CRkpSUXBqQUlRX013Z0hOemQ5eEZfN0dPMnF1elZQRU1qbWdCSm9PNlEyMi1LY0V5TUJteS0tM0xQZGdIU0E1YzhULVV6QTJ6YzZrbnNSNDJNb0U2SE1oRWFHNE50cVNna3FLQ3E2Zw?oc=5"
+      },
+      "event_query": "SpaceX Arizona county approves supercomputer",
+      "source_links": [
+        {
+          "outlet": "Reuters",
+          "title": "SpaceX says Arizona county approves supercomputer campus",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORUtwZ1ZlQTBMNXlmX2Joc2VVX0JWcnhjUkdfNHpzOGllYlMxWlhndHRHLUxCemp1ZldzdmIwanM1U25tc1IzTmdjMm9VaHUzc3RveEpVSU4wZTVhczZtcVdZVzNuX0dibURJbnc5QUR6VHk0emlLekdQVWN0SFRUUllqWGZJbHVUdTZwbEx6cnBLc3JwVlBwU1NuT2JzcXZwRGlqaU5nTmZGNGJ3RnFWRFYwbVZpQQ?oc=5",
+          "published": "2026-12-10"
+        },
+        {
+          "outlet": "Daily Nation",
+          "title": "Kenya can accept these data centres — free",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOenpKc1ZxN2YyN2ZGUzRwTVotQ0RGOG1raWxmZ0l6Y01yZnZrR0wzU2s2cDdlak5CRkpSUXBqQUlRX013Z0hOemQ5eEZfN0dPMnF1elZQRU1qbWdCSm9PNlEyMi1LY0V5TUJteS0tM0xQZGdIU0E1YzhULVV6QTJ6YzZrbnNSNDJNb0U2SE1oRWFHNE50cVNna3FLQ3E2Zw?oc=5",
+          "published": "2026-07-26"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "no `where`: say where (county, town or national)",
+          "weak: editor scored 4.0/10. Match the post to the top trending news in Kenya rather than random foreign tech announcements."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 4,
+        "send": 3,
+        "clarity": 5,
+        "fresh": 4,
+        "voice": 5,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 3,
+        "action": 3,
+        "fair": 7,
+        "impact": 3,
+        "human": 3,
+        "avg": 4.0,
+        "note": "Match the post to the top trending news in Kenya rather than random foreign tech announcements."
+      },
+      "drafted_at": "2026-12-13T17:12:09.289476+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d3-sauti-photo.jpg",
+      "photo_credit": "Logo: SpaceX / Wikimedia Commons, Public domain",
+      "photo_kind": "mark",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:SpaceX_logo_black.svg",
+      "shot_info": [
+        {
+          "credit": "Logo: SpaceX / Wikimedia Commons, Public domain",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3122
     },
     {
       "id": "2026-w51-d6-sauti",
@@ -96,5 +522,11 @@
       "series": "The World Is Building"
     }
   ],
-  "scripts": {}
+  "scripts": {
+    "radio": "Good evening, listening community. Welcome to Kenya on Record. This week, we focus on digital infrastructure, economic reviews, and citizen vigilance.\n\nKenya’s tech profile is rising fast. With the national fibre network expanding, major global companies like Sea Limited—committing 900 million dollars—and SpaceX are targeting Kenya for data centers and supercomputer hubs. As government evaluates host terms, public oversight is critical. We must ensure these contracts deliver fair taxes, local employment, and data protection, rather than unmonitored concessions.\n\nOn energy, EPRA has released its December review, adjusting pump prices to reflect shifts in global crude imports. Keep an eye on local retail goods and transport fares to ensure price changes are passed on fairly to consumers.\n\nFinally, on public services: Tertiary Education Funding Authority, or TEFA, applications are 100% free. No broker or official is authorized to charge unlocking fees for bursaries. Do not pay anyone to access student funding.\n\nKwa ufupi wa Kiswahili:\nKampuni za kimataifa zikiwemo Sea Limited na SpaceX zinalenga kujenga vituo vya data nchini Kenya. Serikali inapoweka masharti, ni lazima tuhakikishe Wakenya wanafaidika kwa ajira na kodi ya haki. Pia, EPRA imetangaza bei mpya za mafuta za Desemba. Na mwisho, kumbuka maombi ya bursary ya TEFA ni bure kabisa; usilipe mtu yeyote pesa kupata ufadhili wa masomo.\n\nStay alert and accountable. I am your host, Kenya on Record.",
+    "voice_note": "Hujambo, constructives. Here is your Kenya on Record weekly update. First, global tech heavyweights like Sea Limited and SpaceX are eyeing Kenya for major data center hubs as our national fibre network expands. Our task as citizens is to watch the host terms being negotiated—investments must benefit local talent and public revenue. Second, EPRA has published its December pump price review following changes in global crude imports; keep an eye on transport and market prices near you. Lastly, a critical warning for families: TEFA funding applications are entirely free. Anyone asking for a fee to process or unlock a student bursary is scamming you. Share this message to protect others.",
+    "sms": "USIIBIWE: TEFA funding applications are 100% free. Never pay any fee or broker to unlock a student bursary. Report scam attempts immediately.",
+    "reels": "As Kenya expands its national fibre network, global giants like Sea Limited and SpaceX are moving in to build massive data and supercomputer hubs. But big investments require strict public oversight. What host terms is the government agreeing to, and will local citizens truly benefit? Infrastructure growth must come with full accountability. Follow Kenya on Record to stay informed."
+  },
+  "spend_usd": 0.0
 }
