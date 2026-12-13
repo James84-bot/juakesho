@@ -547,7 +547,7 @@
           "published": "2026-12-13"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 5.7/10. Remove hashtags and replace the textbook phrasing with a specific date and venue to beat the machine-like tone."
@@ -599,7 +599,8 @@
       "reel": true,
       "tg_msg": 3115,
       "photo_checked": "2026-12-13T17:32:36.370306+03:00",
-      "photo_fit": "2026-12-13T17:32:36.370316+03:00"
+      "photo_fit": "2026-12-13T17:32:36.370316+03:00",
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w50-d1-sauti-r3",
