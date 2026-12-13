@@ -511,79 +511,93 @@
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
-      "id": "2026-w50-d7-glasspoll-r2",
+      "id": "2026-w50-d7-glasspoll-r3",
       "template": "glasspoll",
       "lane": "everyone",
-      "hook": "Uhuru on campaign handouts",
-      "question": "Should voters take campaign cash?",
-      "cta": "Vote A or B in comments",
-      "options": [
-        "Take and vote freely",
-        "Reject it completely"
-      ],
-      "message": "Uhuru told voters to take campaign cash but vote their conscience, sparking debate on political handouts.",
-      "action": "Vet every candidate on their integrity record, not the cash they distribute.",
-      "beats": [
-        "Uhuru Kenyatta urged voters to take campaign cash and vote freely.",
-        "He told Kenyans politicians distribute money stolen from public funds.",
-        "Critics say accepting handouts lets corrupt leaders buy power.",
-        "Would you take campaign money from politicians?"
-      ],
-      "photo_query": "ballot box Kenya",
-      "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTHgzMTlWOEt2SjFqWjVHY3hHeGU0YXJHQzlFZVQ5bWxxYzdEMGR4OXgzVW84OHoyS1NGdlhBU2d3WXVrc1dfcXh1LWprLWRhS2dUWFpLb1p5NGRGVDdLQ0VRcDE3QmhKU25ITExLVWZHMF96aDRhY3NxWFVvemdWZmhqVGNITkQ1RVBQZE9kM3hhd21DMUI5SHRJLVJ5aXBKOVRWcWR6aThuY20wMExqLQ?oc=5",
-      "who": "Uhuru Kenyatta",
-      "where": "Kiambu",
-      "when": "11 Dec 2026",
       "side": "none",
       "tone": "explainer",
-      "caption": "Uhuru Kenyatta told voters to take politicians' cash and vote freely. Should voters take campaign cash?\n\nA: Take and vote freely\nB: Reject it completely\n\nVote A or B in the comments.\n\n#JamhuriDay #KenyaOnRecord",
+      "hook": "2027 campaign fundraisers",
+      "question": "Should IEBC bar harambee donors?",
+      "cta": "Vote A or B in the comments",
+      "options": [
+        "Yes, enforce the ban",
+        "No, let voters decide"
+      ],
+      "message": "Saboti MP Caleb Amisi asks IEBC to bar politicians who flout harambee rules from the 2027 election race.",
+      "action": "Demand that IEBC publishes clear guidelines on the campaign harambee ban",
+      "beats": [
+        "Saboti MP Caleb Amisi wants IEBC to bar harambee donors.",
+        "Kenyan law bans aspirants from running public harambees.",
+        "Leaders still pour millions into weekly fundraisers.",
+        "Should IEBC disqualify politicians who flout the ban?"
+      ],
+      "photo_query": "ballot box Kenya",
+      "source": "The Eastleigh Voice, 2026-12-13",
+      "caption": "Saboti MP Caleb Amisi urged IEBC to enforce election laws against public fundraisers.\n\nShould IEBC bar harambee donors?\n\nA: Yes, enforce the ban\nB: No, let voters decide\n\nVote A or B in the comments.\n\n#KenyaOnRecord #IEBC",
       "bg": "usiku",
       "publish_at": "2026-12-13T18:00:00+03:00",
       "size": "story",
-      "version": 1,
-      "demand": 6,
+      "version": 2,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Saboti MP Caleb Amisi challenges IEBC to bar politicians who flout fundraising ban from 2027 race",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUm1OZTE3LUg5a2ZlTTItWmFLb1pXX2JuTzVIcUVER0ljNTRjYTQ0UVk2U0V4Z0M2UWJoZThHczNvMmhWUDZjSFlJYzdBNWdQTXhTX0pJTTV1OEd2WnJIMGM0dS03LWJiSmNRaUFKTXQ5WTNZbF82ZFZKa1BYckRHSDBTeVlTZmhlZnNwQ21DYVI5TG5wMWJVSXRhNWdSNE9BczRqNWlReHQzT0k1cGE5SGlxZEhOLUlCaVV4Zl9jVzU4Q25FbW4ya0pOX1pZczFKSmw0ZXpBYVpoUQ?oc=5",
+          "published": "2026-12-13"
+        }
+      ],
       "status": "awaiting",
       "guard": {
         "errors": [
-          "weak: editor scored 5.7/10. Remove textbook framing and hashtags to write with direct, human voice."
+          "weak: editor scored 5.7/10. Remove hashtags and replace the textbook phrasing with a specific date and venue to beat the machine-like tone."
         ],
-        "warnings": [
-          "serious allegation words: attribute them to the record ('the Auditor-General found', 'charged with', 'the court ruled') and keep the source in `source`"
-        ]
+        "warnings": []
       },
       "critic": {
         "hook": 6,
         "send": 6,
-        "clarity": 5,
-        "fresh": 5,
-        "voice": 7,
+        "clarity": 7,
+        "fresh": 6,
+        "voice": 5,
         "craft": 6,
-        "picture": 7,
+        "picture": 6,
         "hold": 6,
-        "demand": 6,
-        "action": 5,
-        "fair": 6,
-        "impact": 5,
+        "demand": 3,
+        "action": 6,
+        "fair": 7,
+        "impact": 6,
         "human": 4,
         "avg": 5.7,
-        "note": "Remove textbook framing and hashtags to write with direct, human voice."
+        "note": "Remove hashtags and replace the textbook phrasing with a specific date and venue to beat the machine-like tone."
       },
-      "drafted_at": "2026-12-12T13:02:44.113655+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d7-glasspoll-r2-photo.jpg",
-      "photo_credit": "Photo: Aguahrz / Wikimedia Commons, CC0",
-      "photo_kind": "symbolic",
-      "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:2022_Kenyan_Presidential_Election_in_Embu_County.png",
+      "drafted_at": "2026-12-13T16:47:58.062004+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d7-glasspoll-r3-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127835-iebc-directs-political-parties-submit-names-authorised-persons-signatures-october-15",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d7-glasspoll-r3-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W50/photos/2026-w50-d7-glasspoll-r3-photo-3.jpg"
+      ],
       "shot_info": [
         {
-          "credit": "Photo: Aguahrz / Wikimedia Commons, CC0",
-          "title": ""
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "IEBC Announces Requirement for Political Parties Ahead of 2027 Polls, Sets Deadline"
+        },
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "UDA Issues Notice to Candidates, Sets 24-Hour Deadline"
+        },
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Political Parties Could Face New Nomination Rules Under Proposed Law"
         }
       ],
-      "track_credit": "Music: \"Space Jazz\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "track_credit": "Music: \"Aerosol of my Love\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3028,
-      "fresh_checked": "2026-12-13T09:22:36.599092+03:00"
+      "tg_msg": 3115
     },
     {
       "id": "2026-w50-d1-sauti-r3",
@@ -10445,10 +10459,10 @@
     }
   ],
   "scripts": {
-    "radio": "Jambo listeners, welcome back to Kenya on Record. Today we look at the weekend’s sports action over at the Etihad Stadium, where Chelsea held Manchester City to a dramatic 3-3 draw in an intense, end-to-end match.\n\nNow, why does a game like this matter to our conversation? Because it was a clear demonstration of resilience, tactical discipline, and accountability on the pitch. Playing away at City's home ground is never easy, and many expected Chelsea to fold under the pressure. Instead, they matched the champions goal for goal, refusing to yield until the final whistle.\n\nWhether on the pitch or in our daily lives, holding your ground when the odds seem stacked against you requires focus, organization, and a refusal to give up easily. Chelsea proved that with proper coordination and grit, you can challenge even the strongest opponent and secure a valuable result.\n\nKwa ufupi kwa Kiswahili: Wiki hii katika mchezo wa soka, Chelsea ilionyesha udhabiti mkubwa kwa kuilazimisha Manchester City sare ya 3-3 katika uwanja wa Etihad. Mechi hii ilikuwa na ushindani mkali, na ilionyesha jinsi nidhamu na bidii zinavyoweza kuleta matokeo bora hata dhidi ya mpinzani mkali. Hii ni kielelezo kwamba ukimsimamia ukweli na kujitahidi, matokeo mazuri yanawezekana.\n\nThank you for tuning in to Kenya on Record. Stay safe and stay accountable.",
-    "voice_note": "Habari zenu waungwana. Quick update from Kenya on Record on the weekend action: Chelsea held Manchester City to a thrilling 3-3 draw at the Etihad Stadium. It was an intense battle from start to finish. For Chelsea, going into City’s turf and matching them goal for goal took real tactical discipline and pure resilience. It is a good reminder for us all that when you stay grounded, organized, and focused, you can stand your ground no matter how tough the opposition or situation is. Let us carry that spirit of discipline and endurance into our week. Have a productive week ahead, and stay sharp.",
-    "sms": "Usiibiwe Tip: Always verify sports betting and streaming promos before paying. Scammers exploit big matches like City vs Chelsea. Stay alert and stay safe!",
-    "reels": "What a showdown at the Etihad! Chelsea held Manchester City to a thrilling 3-3 draw in an intense weekend clash. Going toe-to-toe with City on their home ground took tactical discipline and relentless grit. It is a powerful reminder that staying focused and resilient brings results, even against heavy odds. Keep following Kenya on Record."
+    "radio": "Good evening listeners, this is Kenya on Record. Today, the conversation turns to electoral integrity and the role of money in politics. According to statements made by Saboti Member of Parliament Caleb Amisi, the Independent Electoral and Boundaries Commission—IEBC—should take strict action against politicians who breach existing laws on public fundraisers, commonly known as harambees. Amisi is urging the electoral agency to bar any aspirant who flouts these regulations from running in the 2027 general election.\n\nUnder Kenyan law, specifically the Elections Act and the Public Officer Ethics Act, there are clear restrictions regarding when and how public officers and political aspirants can participate in harambees to prevent undue influence over voters. While proponents of these events argue they provide critical community support where public resources fall short, critics point out they can blur the line between civic duty and early voter inducement. Amisi's proposal challenges the commission to uphold these provisions well ahead of the campaign period, though the practical mechanisms of gathering evidence and legally disqualifying aspirants remain complex questions for the commission.\n\nKwa ufupi: Mbunge wa Saboti Caleb Amisi ameitaka Tume Huru ya Uchaguzi na Mipaka, IEBC, kuwazuia wanasiasa wanaokiuka sheria za michango ya harambee kushiriki katika uchaguzi mkuu wa mwaka 2027. Sheria za Kenya zinadhibiti michango hiyo ili kuzuia ushawishi usiofaa kwa wapiga kura kabla ya uchaguzi kuanza rasmi. Stay informed and hold your leaders accountable.",
+    "voice_note": "Habari zenu, this is your Kenya on Record update for the week. Saboti MP Caleb Amisi has publicly called on the IEBC to disqualify politicians who violate harambee regulations from contesting the 2027 general election. Under Section 26 of the Elections Act, candidates are restricted from participating in public fundraisers during specific statutory windows to curb early voter inducement. Amisi argues that without strict penalties, campaign finance rules will remain ineffective. However, discussions around this proposal highlight ongoing debates over where genuine community assistance ends and unlawful campaigning begins, as well as the standard of proof required by election officials before barring an aspirant. As 2027 draws closer, observing how election rules are interpreted and enforced will be vital for citizens.",
+    "sms": "Usiibiwe Tip: Harambee rules exist to prevent voter bribery. Ask leaders for sustainable policies, not just cash hand-outs, as 2027 approaches.",
+    "reels": "Should politicians who break harambee rules be barred from the 2027 race? Saboti MP Caleb Amisi says yes, calling on the IEBC to enforce election laws and disqualify violators. While harambees support real community needs, laws exist to prevent early voter inducement. How should authorities balance genuine charity against fair campaigning? Tell us your thoughts below."
   },
   "spend_usd": 0.0
 }
