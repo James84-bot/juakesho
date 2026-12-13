@@ -10923,6 +10923,93 @@
       "fb_story_id": "1194954566317932",
       "yt_id": "3oyXj2-D6nA",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w50-searching-1213",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Sunday 13 December",
+      "rows": [
+        {
+          "query": "kenya power",
+          "label": "500+",
+          "title": "2 Counties Face Power Disruptions After Collapse of 4 Transmission Towers",
+          "source": "Kenyans.co.ke",
+          "url": "https://www.kenyans.co.ke/news/130248-kenya-power-moves-reconnect-customers-after-vandalism-disrupts-electricity-supply"
+        },
+        {
+          "query": "fenerbahçe vs trabzonspor",
+          "label": "500+",
+          "title": "Trabzonspor taraftarı 15 yıl sonra Kadıköy'de!",
+          "source": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/sporarena/trabzonspor-taraftari-15-yil-sonra-kadikoyde-43413073"
+        },
+        {
+          "query": "fpl",
+          "label": "200+",
+          "title": "FPL tips: Too late to bring in Bruno Fernandes? FPL gameweek 15 dilemmas",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/articles/cr868ey95edeo"
+        },
+        {
+          "query": "real sociedad vs getafe",
+          "label": "100+",
+          "title": "🚨 Los ONCES del Real Sociedad-Getafe: ¡Ochieng titular; ofensivo el Geta!",
+          "source": "Yahoo",
+          "url": "https://es-us.noticias.yahoo.com/deportes/onces-real-sociedad-getafe-ochieng-163500604.html"
+        },
+        {
+          "query": "arsenal today",
+          "label": "100+",
+          "title": "Arsenal transfer news: Gunners hold further talks over move for Vasco da Gama starlet Breno Sales - Paper Talk",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13622873/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "link": "https://www.kenyans.co.ke/news/130248-kenya-power-moves-reconnect-customers-after-vandalism-disrupts-electricity-supply",
+          "title": "2 Counties Face Power Disruptions After Collapse of 4 Transmission Towers"
+        },
+        {
+          "outlet": "Hürriyet",
+          "link": "https://www.hurriyet.com.tr/sporarena/trabzonspor-taraftari-15-yil-sonra-kadikoyde-43413073",
+          "title": "Trabzonspor taraftarı 15 yıl sonra Kadıköy'de!"
+        },
+        {
+          "outlet": "BBC",
+          "link": "https://www.bbc.com/sport/football/articles/cr868ey95edeo",
+          "title": "FPL tips: Too late to bring in Bruno Fernandes? FPL gameweek 15 dilemmas"
+        },
+        {
+          "outlet": "Yahoo",
+          "link": "https://es-us.noticias.yahoo.com/deportes/onces-real-sociedad-getafe-ochieng-163500604.html",
+          "title": "🚨 Los ONCES del Real Sociedad-Getafe: ¡Ochieng titular; ofensivo el Geta!"
+        },
+        {
+          "outlet": "Sky Sports",
+          "link": "https://www.skysports.com/football/news/13622873/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk",
+          "title": "Arsenal transfer news: Gunners hold further talks over move for Vasco da Gama starlet Breno Sales - Paper Talk"
+        }
+      ],
+      "publish_at": "2026-12-13T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-13T20:03:13+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 3138,
+      "auto": true,
+      "decided_at": "2026-12-13T20:03:16.836950+03:00"
     }
   ],
   "scripts": {
