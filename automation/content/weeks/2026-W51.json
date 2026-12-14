@@ -2116,7 +2116,7 @@
           "published": "2026-12-14"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [
           "weak: editor scored 5.8/10. Start with a punchier hook that shows why live results matter now, e.g., “Kenyan voters risk a blackout on 2027 results – MP Caleb Amisi warns IEBC.”"
@@ -2168,7 +2168,14 @@
       "decided_at": "2026-12-14T19:11:40.814436+03:00",
       "auto_why": "best of 5 version(s): editor 5.8/10, every other check passed",
       "photo_checked": "2026-12-14T19:23:56.836632+03:00",
-      "photo_fit": "2026-12-14T19:23:56.836648+03:00"
+      "photo_fit": "2026-12-14T19:23:56.836648+03:00",
+      "published_at": "2026-12-14T19:34:37.561999+03:00",
+      "ig_id": "18122780210011402",
+      "fb_id": "2651273832020223",
+      "story_id": "18124779815061625",
+      "fb_story_id": "1159808310012946",
+      "yt_id": "U4zZMNX1IyY",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w51-hot-1214e-r4",
