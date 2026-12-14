@@ -1387,13 +1387,460 @@
       "reel": true,
       "tg_msg": 3172,
       "closed_why": "2026-w51-hot-1214-r2 went out for this slot"
+    },
+    {
+      "id": "2026-w51-hot-1214a",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Small businesses",
+      "line": "Meta restored *WhatsApp* services after a global outage hit communication for millions of users.",
+      "fact": "Meta confirmed full restoration after connection errors hit WhatsApp, Facebook and Instagram globally.",
+      "source": "https://metastatus.com",
+      "message": "Meta restored WhatsApp and Instagram services after an outage disrupted communication for Kenyan traders.",
+      "action": "Update your WhatsApp app from official app stores to clear lingering connection errors.",
+      "beats": [
+        "Meta fixed *WhatsApp* after thousands of global outage reports.",
+        "The fault hit Instagram, Facebook and *WhatsApp Business* accounts.",
+        "Kenyan traders lost *hours* of customer chats and orders.",
+        "Did the WhatsApp outage stall your work today?"
+      ],
+      "photo_query": "mobile phone Kenya",
+      "caption": "Meta confirmed that services across WhatsApp, Facebook and Instagram are back online. Kenyan traders rely on WhatsApp Business for daily customer orders.\n\nDid the outage disrupt your business today?\n\n#WhatsApp #TechKenya #KenyaOnRecord",
+      "who": "Meta Platforms",
+      "where": "National",
+      "when": "14 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Small business owners lost orders and instant customer communication during the outage.",
+      "trend": "whatsapp business",
+      "bg": "usiku",
+      "publish_at": "2026-12-14T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "DCI upgrades reduce police clearance processing time to 5 minutes for job seekers across Kenya.",
+        "Kenya Power must finish scheduled maintenance on time to avoid shutting down businesses for an entire day.",
+        "A Kisumu court jailed a motorcycle theft syndicate leader for 7 years.",
+        "Kenya expects an Ebola-free declaration on December 23 after zero confirmed cases."
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.0/10. Remove the generic hashtag block and tie the prompt to a real active Kenyan news item from the briefing."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 4,
+        "hold": 6,
+        "demand": 4,
+        "action": 5,
+        "fair": 6,
+        "impact": 5,
+        "human": 4,
+        "avg": 5.0,
+        "note": "Remove the generic hashtag block and tie the prompt to a real active Kenyan news item from the briefing."
+      },
+      "drafted_at": "2026-12-14T14:22:57.681176+03:00",
+      "replaced_by": "2026-w51-hot-1214a-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1214a-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/130254-facebook-whatsapp-and-instagram-users-report-outage-across-meta-apps",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Meta Apps Experience Disruptions as Facebook, WhatsApp Users Report Problems"
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3180,
+      "closed_why": "2026-w51-hot-1214a-r4 went out for this slot"
+    },
+    {
+      "id": "2026-w51-hot-1214a-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "demand": 4,
+      "kicker": "Digital security",
+      "line": "Kenya pledged action against *foreign disinformation* targeting British military training in Laikipia.",
+      "fact": "An expose uncovered a foreign disinformation campaign aimed at British military operations in Kenya.",
+      "source": "Capital FM News, 2026-12-14",
+      "photo_query": "British Army Training Unit Kenya",
+      "message": "Kenya pledged to counter foreign disinformation networks targeting military operations.",
+      "action": "Verify suspicious news online before sharing it on WhatsApp groups.",
+      "who": "Ministry of Interior",
+      "where": "National",
+      "when": "14 Dec 2026",
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Foreign influence campaigns pollute public debate and mislead citizens online.",
+      "beats": [
+        "*Covert* propaganda targeted BATUK in Laikipia.",
+        "Kenya pledged action against *foreign* influence networks.",
+        "Foreign campaigns distort debate and mislead *citizens* online.",
+        "Have you spotted obvious *propaganda* on your feed?"
+      ],
+      "caption": "Kenya pledged action against foreign disinformation after an expose revealed covert campaigns targeting British military operations in Laikipia.\n\nHave you spotted obvious propaganda on your feed?\n\n#Disinformation #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-14T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "DCI upgrades reduce police clearance processing time to 5 minutes for job seekers across Kenya.",
+        "Kenya Power must finish scheduled maintenance on time to avoid shutting down businesses for an entire day.",
+        "A Kisumu court jailed a motorcycle theft syndicate leader for 7 years.",
+        "Kenya expects an Ebola-free declaration on December 23 after zero confirmed cases.",
+        "Meta restored WhatsApp and Instagram services after an outage disrupted communication for Kenyan traders."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Kenya vows action against foreign disinformation after Russian campaign expose against BATUK",
+          "link": "https://capitalfm.africa/kenya-vows-action-against-foreign-disinformation-after-russian-campaign-expose-against-batuk/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-14"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.6/10. Fix the action beat to be a concrete demand instead of generic advice."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 7,
+        "fresh": 6,
+        "voice": 5,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 4,
+        "action": 4,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.6,
+        "note": "Fix the action beat to be a concrete demand instead of generic advice."
+      },
+      "drafted_at": "2026-12-14T14:29:45.133770+03:00",
+      "replaced_by": "2026-w51-hot-1214a-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1214a-r2-photo.jpg",
+      "photo_credit": "Photo: Bahnfrend / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Afya_Centre_(Nairobi),_2025_(01).jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Bahnfrend / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3181,
+      "closed_why": "2026-w51-hot-1214a-r4 went out for this slot"
+    },
+    {
+      "id": "2026-w51-hot-1214a-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Mwananchi",
+      "line": "Somalia relaunched its national airline after *35 years* as three aircraft landed in Mogadishu.",
+      "fact": "Somalia relaunched its national airline after 35 years as three aircraft landed in Mogadishu.",
+      "source": "Capital FM News, 2026-12-14",
+      "photo_query": "aircraft at airport runway Nairobi",
+      "message": "Somalia successfully relaunched its national carrier after thirty-five years.",
+      "action": "Check the new flight schedules online before booking your next trip",
+      "beats": [
+        "Somalia relaunched its national airline after *35 years*.",
+        "Three aircraft touched down safely in Mogadishu.",
+        "The relaunch marks a major milestone for regional aviation.",
+        "Tell us below: will you fly with the relaunched airline?"
+      ],
+      "caption": "Somalia brings back its national airline after thirty-five years. A major step for regional travel. Check the routes before your next trip.\n\nTell us below: will you fly with the relaunched airline?\n\n#KenyaOnRecord",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Regional aviation links expand across East Africa.",
+      "bg": "usiku",
+      "publish_at": "2026-12-14T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "who": "Somalia Civil Aviation Authority",
+      "where": "Mogadishu",
+      "when": "14 Dec 2026",
+      "avoid": [
+        "DCI upgrades reduce police clearance processing time to 5 minutes for job seekers across Kenya.",
+        "Kenya Power must finish scheduled maintenance on time to avoid shutting down businesses for an entire day.",
+        "A Kisumu court jailed a motorcycle theft syndicate leader for 7 years.",
+        "Kenya expects an Ebola-free declaration on December 23 after zero confirmed cases.",
+        "Meta restored WhatsApp and Instagram services after an outage disrupted communication for Kenyan traders.",
+        "Kenya pledged to counter foreign disinformation networks targeting military operations."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Somalia Relaunches National Airline After 35 Years as Three Aircraft Land in Mogadishu",
+          "link": "https://capitalfm.africa/somalia-relaunches-national-airline-after-35-years-as-three-aircraft-land-in-mogadishu/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-14"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.8/10. Fix the action beat to ask a direct question about regional travel instead of telling readers to check flight schedules."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 6,
+        "fresh": 6,
+        "voice": 5,
+        "craft": 5,
+        "picture": 4,
+        "hold": 5,
+        "demand": 3,
+        "action": 3,
+        "fair": 7,
+        "impact": 5,
+        "human": 4,
+        "avg": 4.8,
+        "note": "Fix the action beat to ask a direct question about regional travel instead of telling readers to check flight schedules."
+      },
+      "drafted_at": "2026-12-14T14:31:09.594937+03:00",
+      "replaced_by": "2026-w51-hot-1214a-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1214a-r3-photo.jpg",
+      "photo_credit": "Flags: Wikimedia Commons (public domain)",
+      "photo_kind": "mark",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_Somalia.svg",
+      "shot_info": [
+        {
+          "credit": "Flags: Wikimedia Commons (public domain)",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3182,
+      "closed_why": "2026-w51-hot-1214a-r4 went out for this slot"
+    },
+    {
+      "id": "2026-w51-hot-1214a-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Kenyans",
+      "line": "Somalia relaunched its national *airline* after 35 years as 3 aircraft landed in Mogadishu.",
+      "fact": "3 aircraft landed in Mogadishu as Somalia relaunched its national airline after 35 years.",
+      "source": "Capital FM News, 2026-12-14",
+      "photo_query": "Mogadishu airport",
+      "message": "Somalia relaunched its national airline after 35 years as 3 aircraft landed in Mogadishu.",
+      "action": "You can check flight routes and destinations on the airline website.",
+      "beats": [
+        "Somalia relaunched its national *airline* after 35 years.",
+        "3 aircraft landed in Mogadishu at the launch.",
+        "Travellers in Somalia can use a national airline again.",
+        "Would you fly on a Somali airline to Mogadishu?"
+      ],
+      "caption": "Somalia relaunched its national airline after 35 years.\n\n3 aircraft landed in Mogadishu on 14 December 2026.\n\nWould you fly on a Somali airline to Mogadishu?\n\n#KenyaOnRecord",
+      "who": "Somali Civil Aviation Authority",
+      "where": "Mogadishu",
+      "when": "14 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Travellers in Somalia can use a national airline again after 35 years.",
+      "bg": "usiku",
+      "publish_at": "2026-12-14T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "DCI upgrades reduce police clearance processing time to 5 minutes for job seekers across Kenya.",
+        "Kenya Power must finish scheduled maintenance on time to avoid shutting down businesses for an entire day.",
+        "A Kisumu court jailed a motorcycle theft syndicate leader for 7 years.",
+        "Kenya expects an Ebola-free declaration on December 23 after zero confirmed cases.",
+        "Meta restored WhatsApp and Instagram services after an outage disrupted communication for Kenyan traders.",
+        "Kenya pledged to counter foreign disinformation networks targeting military operations.",
+        "Somalia successfully relaunched its national carrier after thirty-five years."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Somalia Relaunches National Airline After 35 Years as Three Aircraft Land in Mogadishu",
+          "link": "https://capitalfm.africa/somalia-relaunches-national-airline-after-35-years-as-three-aircraft-land-in-mogadishu/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-14"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.7/10. Add a clear Kenyan angle – how the relaunched Somali airline affects Kenyan travellers, tourism or business – to boost relevance and impact."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 8,
+        "craft": 7,
+        "picture": 7,
+        "hold": 7,
+        "demand": 5,
+        "action": 5,
+        "fair": 9,
+        "impact": 6,
+        "human": 8,
+        "avg": 6.7,
+        "note": "Add a clear Kenyan angle – how the relaunched Somali airline affects Kenyan travellers, tourism or business – to boost relevance and impact."
+      },
+      "drafted_at": "2026-12-14T14:34:31.250597+03:00",
+      "replaced_by": "2026-w51-hot-1214a-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1214a-r4-photo.jpg",
+      "photo_credit": "Flags: Wikimedia Commons (public domain)",
+      "photo_kind": "mark",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_Somalia.svg",
+      "shot_info": [
+        {
+          "credit": "Flags: Wikimedia Commons (public domain)",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3183,
+      "auto": true,
+      "decided_at": "2026-12-14T14:52:14.780575+03:00",
+      "auto_why": "best of 5 version(s): editor 6.7/10, every other check passed"
+    },
+    {
+      "id": "2026-w51-hot-1214a-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Diplomacy",
+      "line": "China urges Kenya to lead Global South unity after *63 years* of ties.",
+      "fact": "China and Kenya marked 63 years of diplomatic ties in 2026.",
+      "message": "China wants Kenya to lead Global South unity, and import prices may change.",
+      "action": "You can send this post to a trader who imports goods from China.",
+      "beats": [
+        "After *63 years*, our shop prices may change.",
+        "China now asks Kenya to lead Global South unity.",
+        "Traders who import goods may gain from stronger ties.",
+        "What did you pay last for a phone from China?"
+      ],
+      "photo_query": "State House Nairobi",
+      "source": "Capital FM News, 2026-12-14, Capital FM News, 2026-12-14",
+      "caption": "China and Kenya marked 63 years of diplomatic ties in 2026.\nChina now urges Kenya to lead Global South unity, and import prices may change.\nYou can send this to a trader who imports goods from China.\nWhat did you pay last for a phone from China?\n\n#KenyaOnRecord",
+      "who": "Government of China",
+      "where": "Kenya",
+      "when": "14 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Kenyan buyers may pay different prices for goods imported from China.",
+      "bg": "usiku",
+      "publish_at": "2026-12-14T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "DCI upgrades reduce police clearance processing time to 5 minutes for job seekers across Kenya.",
+        "Kenya Power must finish scheduled maintenance on time to avoid shutting down businesses for an entire day.",
+        "A Kisumu court jailed a motorcycle theft syndicate leader for 7 years.",
+        "Kenya expects an Ebola-free declaration on December 23 after zero confirmed cases.",
+        "Meta restored WhatsApp and Instagram services after an outage disrupted communication for Kenyan traders.",
+        "Kenya pledged to counter foreign disinformation networks targeting military operations.",
+        "Somalia successfully relaunched its national carrier after thirty-five years.",
+        "Somalia relaunched its national airline after 35 years as 3 aircraft landed in Mogadishu."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.8/10. Start with a punchier hook that shows how the diplomatic event could immediately affect Kenyan wallets, and add concrete price data or examples."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "China urges Kenya to lead Global South unity as diplomatic ties mark 63 years",
+          "link": "https://capitalfm.africa/china-urges-kenya-to-lead-global-south-unity-as-diplomatic-ties-mark-63-years/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-14"
+        }
+      ],
+      "critic": {
+        "hook": 4,
+        "send": 6,
+        "clarity": 7,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 4,
+        "picture": 3,
+        "hold": 4,
+        "demand": 4,
+        "action": 5,
+        "fair": 7,
+        "impact": 4,
+        "human": 5,
+        "avg": 4.8,
+        "note": "Start with a punchier hook that shows how the diplomatic event could immediately affect Kenyan wallets, and add concrete price data or examples."
+      },
+      "drafted_at": "2026-12-14T14:41:11.830318+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1214a-r5-photo.jpg",
+      "photo_credit": "Flags: Wikimedia Commons (public domain)",
+      "photo_kind": "mark",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg",
+      "shot_info": [
+        {
+          "credit": "Flags: Wikimedia Commons (public domain)",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3184,
+      "closed_why": "2026-w51-hot-1214a-r4 went out for this slot"
     }
   ],
   "scripts": {
-    "radio": "Good morning, listeners! This is your host, Amina, on Kenya on Record. Today we’re looking at a sharp rise in fuel prices – up almost fifty percent in the last month. Petrol has jumped from about Ksh 110 per litre to nearly Ksh 165, while diesel is now hovering around Ksh 150 per litre. The increase is driven by higher global crude prices, a weaker shilling and new taxes announced by the government.\n\nWhat does this mean for you? Transport costs are set to climb – bus fares, boda‑boda rates and the price of goods that rely on road transport will all feel the pinch. Small traders may see higher costs for fresh produce, and households could see a rise in the price of everyday items.\n\nWhat can you do? First, keep your fuel receipts and compare prices at different stations – competition can keep some pumps cheaper. Second, consider car‑pooling or using public transport where possible to cut your fuel spend. Third, stay informed – follow Kenya on Record for updates on any government interventions or subsidies.\n\nWe’ll keep monitoring the situation and bring you any relief measures that may be announced. Remember, an informed citizen is a powerful citizen.\n\n---\n\nMuhtasari wa Kiswahili: Bei ya petroli imepanda karibu 50% kwa mwezi mmoja, ikisababisha gharama za usafiri kupanda. Hakikisha una stakabadhi za malighafi, kulinganisha bei, na fuata taarifa za serikali kwa usaidizi wowote wa kifedha. Endelea kusikiliza Kenya on Record kwa taarifa za hivi karibuni.",
-    "voice_note": "Hey there, it’s Amina from Kenya on Record. Quick update: fuel prices have surged almost fifty percent in just a few weeks – petrol is now about Ksh 165 per litre, diesel around Ksh 150. This spike will push up transport costs, from bus fares to the price of groceries. To protect your wallet, keep receipts, compare pump prices, and consider car‑pooling or using public transport where you can. Stay tuned to Kenya on Record for any relief measures or subsidies the government may roll out. That’s all for now – stay safe and stay informed!",
-    "sms": "Usiibiwe: Save fuel receipts, compare pump prices, and report overcharges to KEPA. Stay alert, stay saved.",
-    "reels": "Fuel prices have jumped almost 50% – petrol at Ksh 165, diesel at Ksh 150 per litre. That means higher transport costs for everyone, from buses to boda‑bodas. Keep your receipts, shop around for cheaper pumps, and consider car‑pooling. Follow Kenya on Record for updates on any relief measures. Stay informed, stay ahead."
+    "radio": "Good morning, listeners! This is your host, Amina, on KLR Community Radio. Today we turn the spotlight on a story that’s buzzing across X Kenya – the world’s biggest football club, Manchester United, has dominated the conversation with a staggering 155,000 mentions this week. That’s more than the entire population of many Kenyan towns talking about the Red Devils in a single week.\n\nWhat does this mean for us? First, it shows the power of social media to amplify global sports narratives right here at home. Kenyan fans are not just passive observers; they’re actively joining the chatter, sharing memes, debating line‑ups, and even influencing trending topics. It also highlights how local brands and media can ride this wave – think of sponsorships, local commentary shows, and community gatherings that can tap into this excitement.\n\nBut there’s a flip side. With so much noise, misinformation spreads fast. Rumours about player transfers, match fixing, or ticket scams can quickly go viral. That’s why we at Kenya on Record keep a close eye, verifying facts before they reach you.\n\nSo, next time you see a trending hashtag about Manchester United, ask yourself: is this from an official source? Are there credible links? Let’s keep our football conversations fun, informed, and accountable.\n\nSasa, muhtasari wa Kiswahili: Manchester United imepata mentioni 155,000 kwenye X Kenya wiki hii. Hii inaonyesha nguvu ya mtandao, lakini pia tahadhari dhidi ya uvumi wa habari. Hakikisha chanzo cha taarifa kabla ya kusambaza.",
+    "voice_note": "Hey team, it’s Amina from Kenya on Record. This week, Manchester United topped the football talk on X Kenya with 155,000 mentions. That’s a massive buzz, showing how Kenyan fans are plugged into global football. But with that buzz comes the risk of fake news – unverified transfer rumours, ticket scams, and more. So before you share a post, check if it comes from the club’s official account or a trusted sports outlet. Keep the conversation alive, keep it accurate, and let’s enjoy the game together. Thanks for listening!",
+    "sms": "Usiibiwe: Hakikisha chanzo cha taarifa kabla ya kusambaza habari za mpira kwenye X – thibitisha kutoka kwa akaunti rasmi.",
+    "reels": "Manchester United dominated X Kenya this week with 155,000 mentions, making it the hottest football talk in the country. Kenyan fans are driving the conversation, but beware of fake rumours. Stay sharp, verify sources, and enjoy the game responsibly. Follow Kenya on Record for the facts behind the buzz."
   },
   "spend_usd": 0.0
 }
