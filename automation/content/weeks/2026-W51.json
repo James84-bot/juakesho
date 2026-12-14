@@ -906,13 +906,485 @@
       "fb_story_id": "2774689449615693",
       "yt_id": "Q0xfMmq4ex0",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w51-hot-1214",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Power consumers",
+      "line": "Kenya Power scheduled a *9-hour blackout* across listed areas on Monday December 14.",
+      "fact": "Kenya Power listed areas affected by a nine-hour power interruption scheduled for Monday December 14.",
+      "source": "K24 Digital, 2026-12-13",
+      "message": "Kenya Power must finish scheduled maintenance on time to avoid shutting down businesses for an entire day.",
+      "action": "Check the maintenance schedule for your area on kplc.co.ke",
+      "photo_query": "power lines Kenya",
+      "who": "Kenya Power",
+      "where": "National",
+      "when": "14 Dec 2026",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Businesses and households lose nine hours of electricity during scheduled power maintenance.",
+      "beats": [
+        "Kenya Power scheduled a *9-hour blackout* on Monday December 14.",
+        "The company listed multiple areas facing planned maintenance cuts.",
+        "Kenya Power must finish line repairs *on time* to protect jobs.",
+        "Did your power stay on today?"
+      ],
+      "caption": "Kenya Power listed areas facing a 9-hour power outage on Monday December 14. A full working day without electricity hits businesses, food vendors and homes hard.\n\nKenya Power must finish scheduled network repairs on time.\n\nDid your power stay on today?\n\n#KenyaPower #CostOfLiving #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-14T13:15:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "DCI upgrades reduce police clearance processing time to 5 minutes for job seekers across Kenya."
+      ],
+      "source_links": [
+        {
+          "outlet": "K24 Digital",
+          "title": "Kenya Power lists areas that will be affected by 9-hour blackout on Monday December 14",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUXB2ekxiQVZEY2ZzQlZBV2t0OGh4VC14YW5xdTJGOTZ3dDNJZFJYYll2S0pjbW5ZYmtaalpTVW13ejNiSXhIVFhjUHY5NUxyRjhKNjR0UHlCZjhid0hyOTFfNHRhUzFlSko3emZrU2oySkp1emZnUkIxNTVNWk9xTHQxY00wYS0wYTNCemRnU2c0ZGtxaE1QVE16YlhkUzdBellGNENtWnFQbmxEZHk0TA?oc=5",
+          "published": "2026-12-13"
+        }
+      ],
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.4/10. Use a specific location and direct quote or official figure instead of a generic KPLC reminder."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 4,
+        "voice": 5,
+        "craft": 5,
+        "picture": 6,
+        "hold": 5,
+        "demand": 8,
+        "action": 3,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.4,
+        "note": "Use a specific location and direct quote or official figure instead of a generic KPLC reminder."
+      },
+      "drafted_at": "2026-12-14T11:34:35.996291+03:00",
+      "replaced_by": "2026-w51-hot-1214-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1214-photo.jpg",
+      "photo_credit": "Photo: CT Cooper / Wikimedia, CC BY 3.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/w/index.php?curid=20744347",
+      "shot_info": [
+        {
+          "credit": "Photo: CT Cooper / Wikimedia, CC BY 3.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3168,
+      "closed_why": "2026-w51-hot-1214-r2 went out for this slot"
+    },
+    {
+      "id": "2026-w51-hot-1214-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Bike theft ring jailed",
+      "line": "A Kisumu court jailed a motorcycle theft mastermind for *7 years*.",
+      "fact": "The magistrate also sentenced an accomplice to 3 years for handling stolen motorbikes.",
+      "message": "A Kisumu court jailed a motorcycle theft syndicate leader for 7 years.",
+      "action": "Report motorcycle theft syndicates to your nearest police station.",
+      "source": "Capital FM News, 2026-12-14",
+      "photo_query": "boda boda parking Kenya",
+      "caption": "A Kisumu court jailed a motorcycle theft mastermind for 7 years, Capital FM News reports.\n\nHis accomplice will serve 3 years for handling stolen motorbikes.\n\nHave you ever had a motorbike stolen?\n\n#BodaBoda #Kisumu #KenyaOnRecord",
+      "beats": [
+        "Kisumu court jailed a motorcycle theft mastermind for *7 years*.",
+        "His accomplice will serve *3 years* for handling stolen bikes.",
+        "The ruling targets syndicates stealing *motorbikes* across Kisumu.",
+        "Have you ever had a *motorbike* stolen?"
+      ],
+      "who": "Kisumu Law Courts",
+      "where": "Kisumu",
+      "when": "14 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Convictions protect boda boda operators from violent motorcycle theft rings.",
+      "bg": "usiku",
+      "publish_at": "2026-12-14T13:15:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "DCI upgrades reduce police clearance processing time to 5 minutes for job seekers across Kenya.",
+        "Kenya Power must finish scheduled maintenance on time to avoid shutting down businesses for an entire day."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Kisumu Motorcycle Theft Mastermind Jailed Seven Years, Accomplice Gets Three",
+          "link": "https://capitalfm.africa/kisumu-motorcycle-theft-mastermind-jailed-seven-years-accomplice-gets-three/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-14"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.1/10. Match the post to a story from the high-demand list of the week rather than a low-priority local crime brief."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 7,
+        "craft": 7,
+        "picture": 6,
+        "hold": 6,
+        "demand": 4,
+        "action": 5,
+        "fair": 7,
+        "impact": 6,
+        "human": 6,
+        "avg": 6.1,
+        "note": "Match the post to a story from the high-demand list of the week rather than a low-priority local crime brief."
+      },
+      "drafted_at": "2026-12-14T11:50:04.104971+03:00",
+      "replaced_by": "2026-w51-hot-1214-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1214-r2-photo.jpg",
+      "photo_credit": "Photo: Daniel Case / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Tourists_standing_next_to_equator_signs,_Karai,_KE.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Daniel Case / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3169,
+      "auto": true,
+      "decided_at": "2026-12-14T12:39:38.389184+03:00",
+      "auto_why": "best of 5 version(s): editor 6.1/10, every other check passed"
+    },
+    {
+      "id": "2026-w51-hot-1214-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Public Health",
+      "line": "Kenya will be declared *Ebola-free* on December 23 after recording zero cases.",
+      "fact": "Kenya recorded zero confirmed Ebola infections during the 42-day monitoring period.",
+      "source": "The Standard, 2026-12-14",
+      "photo_query": "hospital ward Kenya",
+      "message": "Kenya expects an Ebola-free declaration on December 23 after zero confirmed cases.",
+      "action": "Report severe fever or bleeding immediately to your nearest public clinic.",
+      "beats": [
+        "Kenya will be declared *Ebola-free* on December 23.",
+        "Screening teams tested border travellers and found *zero* infections.",
+        "Clinics cleared every alert during the *42-day* monitoring period.",
+        "Did you see health screening at your nearest border post?"
+      ],
+      "caption": "Kenya will be declared Ebola-free on December 23 following zero confirmed cases. Health workers tracked alerts across all entry points throughout the 42-day cycle.\n\nDid you see health screening at your nearest border post?\n\n#PublicHealth #KenyaOnRecord",
+      "who": "Ministry of Health",
+      "where": "National",
+      "when": "23 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Trade and travel remain open across all 47 counties without quarantine measures.",
+      "bg": "usiku",
+      "publish_at": "2026-12-14T13:15:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "DCI upgrades reduce police clearance processing time to 5 minutes for job seekers across Kenya.",
+        "Kenya Power must finish scheduled maintenance on time to avoid shutting down businesses for an entire day.",
+        "A Kisumu court jailed a motorcycle theft syndicate leader for 7 years."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "We have contained it effectively and fortunately without a single [additional] case. We are declaring ourselves Ebola-free from today",
+          "speaker": "Mr Pate",
+          "context": "\"We have contained it effectively and fortunately without a single [additional] case. We are declaring ourselves Ebola-free from today,\" Mr Pate said at a news conference in Abuja.",
+          "outlet": "BBC",
+          "link": "https://www.bbc.com/news/articles/c8e39dwndrelo"
+        },
+        {
+          "text": "Today is exactly 42 days since that case basically left our shores. We have contained it effectively and fortunately without a single case. We are declaring ourselves Ebola-free from today",
+          "speaker": "Pate",
+          "context": "“Today is exactly 42 days since that case basically left our shores. We have contained it effectively and fortunately without a single case. We are declaring ourselves Ebola-free from today,” Pate said at the opening of the 5th Global High-Level Ministerial Conference on Antimicrobial Resistance.",
+          "outlet": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/en/africa/nigeria-declares-itself-ebola-free-after-42-days-without-new-infections/4151164"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "The Standard",
+          "title": "Kenya races towards December 23 Ebola-free declaration",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQREpFRG5rb0hISE1nLW8zNlh3TVdfdUtvNlF5Ml9tT1ZSZ1gyMlhqMTRPd2MzdHV5UjM4OTVNMjZvSlRKczgwS1pxZ2VuN1BBQzB4U3hSLTdpd216SE9TZ0QwSS1SMVhRV2U2X3JPdjY2SzFzcW94ejNrLUJldjBSeHNlVEFJYnROZ0J2THlmNkM4TjRtWWcySkRFMnhLQVkzR3hZNVhLOE9Manlob2JlNFlOa1BZZVFRc1lYN0txVzRKQlZkOFE?oc=5",
+          "published": "2026-12-14"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.7/10. Ebola was not in the news cycle or trending this week, so the demand score is low; pick a story from the top 5 trending list."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 3,
+        "action": 5,
+        "fair": 7,
+        "impact": 7,
+        "human": 4,
+        "avg": 5.7,
+        "note": "Ebola was not in the news cycle or trending this week, so the demand score is low; pick a story from the top 5 trending list."
+      },
+      "drafted_at": "2026-12-14T11:58:02.787567+03:00",
+      "replaced_by": "2026-w51-hot-1214-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1214-r3-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129197-kenya-records-6th-ebola-recovery-ministry-outlines-42-day-countdown-ending-outbreak",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Ministry Reveals When Kenya Will Be Declared Ebola-Free as 6th Patient Recovers"
+        }
+      ],
+      "tv_clip": {
+        "channel": "NTV Kenya",
+        "title": "Ebola outbreak in DRC surpasses 13,000 confirmed cases, deaths near 6,500",
+        "url": "https://www.youtube.com/watch?v=CODxsPK3bE0"
+      },
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3170,
+      "closed_why": "2026-w51-hot-1214-r2 went out for this slot"
+    },
+    {
+      "id": "2026-w51-hot-1214-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Families",
+      "line": "Kenya steps up *snakebite* response with over 5,000 health promoters trained in 2026.",
+      "fact": "KBC Digital reported the training step on 14 December 2026.",
+      "message": "Kenya steps up *snakebite* response with over 5,000 health promoters trained in 2026.",
+      "action": "You can share this health news with families in your area.",
+      "beats": [
+        "Kenya trained over 5,000 health promoters in snakebite first aid.",
+        "trained 5,000 health promoters in snakebite first aid",
+        "Has your area held community health training on snakebites?"
+      ],
+      "photo_query": "hospital ward Kenya",
+      "caption": "Kenya steps up *snakebite* response with over 5,000 health promoters trained in 2026. Area training on snakebites? #KenyaOnRecord",
+      "source": "KBC Digital, 2026-12-14",
+      "who": "Kenya",
+      "where": "National",
+      "when": "14 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Community health training supports Kenya's response to snakebite cases.",
+      "bg": "usiku",
+      "publish_at": "2026-12-14T13:15:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "DCI upgrades reduce police clearance processing time to 5 minutes for job seekers across Kenya.",
+        "Kenya Power must finish scheduled maintenance on time to avoid shutting down businesses for an entire day.",
+        "A Kisumu court jailed a motorcycle theft syndicate leader for 7 years.",
+        "Kenya expects an Ebola-free declaration on December 23 after zero confirmed cases."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "Kenya’s interventions include training over 5,000 Community Health Promoters in snakebite first aid and referral, integrating antivenom into the Universal Health Coverage (UHC) benefits package, strengthening surveillance and advancing locally developed antivenom through the Kenya Institute of Primate Research",
+          "speaker": "PS Muthoni",
+          "context": "“Kenya’s interventions include training over 5,000 Community Health Promoters in snakebite first aid and referral, integrating antivenom into the Universal Health Coverage (UHC) benefits package, strengthening surveillance and advancing locally developed antivenom through the Kenya Institute of Primate Research,” said ",
+          "outlet": "KBC Digital",
+          "link": "https://www.kbc.co.ke/kenya-steps-up-global-snakebite-response-through-community-health-training/"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "KBC Digital",
+          "title": "Kenya steps up global snakebite response through community health training",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNME9tUkVfaDk0WVpWQS1LTnh4cjdnSW54cWdLOVh2czFIRE9QbURWVGhhSHdWMEN4LXhnZkJUOUpjVGRya1g1NDh4MFhnWVVTS3hkd24ySTZ1T2I0TlZneGxHZGNFem9kcThTaXNhNi03OWxLR05aaFVyWUo3b1B0QjBrUlM3bnN2a3hqWFBzUnVsd2djS3hQMDF4UklfQQ?oc=5",
+          "published": "2026-12-14"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.7/10. Tie the story to a recent spike in snakebite cases and give concrete numbers on lives saved to make the hook and impact urgent."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 3,
+        "send": 3,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 6,
+        "craft": 5,
+        "picture": 3,
+        "hold": 4,
+        "demand": 2,
+        "action": 4,
+        "fair": 8,
+        "impact": 4,
+        "human": 4,
+        "avg": 4.7,
+        "note": "Tie the story to a recent spike in snakebite cases and give concrete numbers on lives saved to make the hook and impact urgent."
+      },
+      "drafted_at": "2026-12-14T12:05:17.475682+03:00",
+      "replaced_by": "2026-w51-hot-1214-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1214-r4-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/kenya-steps-up-global-snakebite-response-through-community-health-training/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "Kenya steps up global snakebite response through community health training"
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3171,
+      "closed_why": "2026-w51-hot-1214-r2 went out for this slot"
+    },
+    {
+      "id": "2026-w51-hot-1214-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "hot": true,
+      "avoid": [
+        "DCI upgrades reduce police clearance processing time to 5 minutes for job seekers across Kenya.",
+        "Kenya Power must finish scheduled maintenance on time to avoid shutting down businesses for an entire day.",
+        "A Kisumu court jailed a motorcycle theft syndicate leader for 7 years.",
+        "Kenya expects an Ebola-free declaration on December 23 after zero confirmed cases.",
+        "Kenya steps up *snakebite* response with over 5,000 health promoters trained in 2026."
+      ],
+      "fix": "failed a guard rule",
+      "series_brief": "Sauti ya Mwananchi (the people's voice, our signature format): a real photo fills the post. `kicker` who is talking, in English (max 24, e.g. 'Taxpayers', 'Students', 'Gen Z', 'Parents', 'Boda riders'), `line` the news in one complete, plain sentence (who did what, with the number), one *marker* on the words that hit hardest, no jokes or sarcasm (max 120), `fact` the one sourced fact that proves it (max 150), `source` required, `photo_query` required (a real Kenyan scene that IS the feeling).",
+      "kicker": "Motorists",
+      "line": "Kisumu court sentenced motorcycle theft mastermind to 7 years, accomplice to 3 years.",
+      "fact": "Kisumu court jailed motorcycle theft mastermind for 7 years and accomplice for 3 years.",
+      "source": "Capital FM News, 2026-12-14",
+      "photo_query": "motorcycle on Kenyan road",
+      "caption": "Kisumu court sentenced the motorcycle theft mastermind to 7 years, accomplice to 3 years. What do you think about road safety? 👇🏾, Capital FM News reports.\n\nTag your MP.",
+      "message": "Kisumu court sentenced motorcycle theft mastermind to 7 years, accomplice to 3 years.",
+      "action": "Report motorcycle theft to 333",
+      "scripts": {
+        "radio": "N/A",
+        "voice_note": "N/A",
+        "sms": "N/A",
+        "reels": "Kisumu sentencing; Report theft to 333"
+      },
+      "bg": "usiku",
+      "publish_at": "2026-12-14T13:15:00+03:00",
+      "beat": "life",
+      "version": 4,
+      "side": "none",
+      "tone": "explainer",
+      "impact": "The 7-year sentence will deter motorcycle theft, affecting motorists and vehicle owners in Kisumu.",
+      "who": "Kisumu court",
+      "where": "Kisumu",
+      "when": "14 Dec 2026",
+      "quotes": [],
+      "beats": null,
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Kisumu Motorcycle Theft Mastermind Jailed Seven Years, Accomplice Gets Three",
+          "link": "https://capitalfm.africa/kisumu-motorcycle-theft-mastermind-jailed-seven-years-accomplice-gets-three/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-14"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.9/10. Replace the generic motorcycle‑on‑road image with a courtroom scene of the sentencing and sharpen the hook to show why motorists should care now."
+        ],
+        "warnings": [
+          "no `beats`: the Reel falls back to the animated card (write 3-6 punchy lines)"
+        ]
+      },
+      "critic": {
+        "hook": 4,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 4,
+        "voice": 8,
+        "craft": 7,
+        "picture": 4,
+        "hold": 5,
+        "demand": 3,
+        "action": 8,
+        "fair": 8,
+        "impact": 5,
+        "human": 8,
+        "avg": 5.9,
+        "note": "Replace the generic motorcycle‑on‑road image with a courtroom scene of the sentencing and sharpen the hook to show why motorists should care now."
+      },
+      "drafted_at": "2026-12-14T12:31:41.473108+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1214-r5-photo.jpg",
+      "photo_credit": "Photo: Spartan Photography / Wikimedia Commons, CC BY 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Boda_boda_motorcycle_rider_and_passenger_in_Nairobi.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Spartan Photography / Wikimedia Commons, CC BY 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3172,
+      "closed_why": "2026-w51-hot-1214-r2 went out for this slot"
     }
   ],
   "scripts": {
-    "radio": "Good day listeners, welcome to Kenya on Record. Today, we bring you an important alert from the Pharmacy and Poisons Board that affects chemist operators and medicine buyers across the country.\n\nThe board has warned that fraudsters are currently posing as official inspectors to extort money from local chemists. These fake inspectors target small business owners, alleging violations and demanding immediate cash or M-Pesa payments to avoid arrest or closure.\n\nThis is pure extortion. Genuine Pharmacy and Poisons Board inspectors do not collect cash or personal mobile transfers on the spot under any circumstances. Furthermore, every legitimate officer carries an official staff badge complete with a verifiable QR code. Before allowing anyone to inspect your facility, insist on seeing their official badge. You can verify their identity by scanning the QR code or sending their badge number to shortcode 21031.\n\nIf anyone shows up at your business demanding cash fines, do not pay. Report them immediately to the nearest police station or directly to the Pharmacy and Poisons Board.\n\nKwa ufupi: Bodi ya Dawa na Sumu, PPB, imeonya kuhusu matapeli wanaojifanya wakaguzi wa maduka ya dawa ili kuitisha rushwa. Wakaguzi halali hawachukui pesa mkononi wala kwa M-Pesa. Kila mkaguzi halisi ana kitambulisho chenye QR code. Hakikisha umeidhinisha utambulisho wao kupitia SMS nambari 21031 kabla ya kuwaruhusu. Usikubali kutapeliwa.",
-    "voice_note": "Hujambo, this is Kenya on Record with an urgent Usiibiwe update for pharmacy owners and consumers.\n\nThe Pharmacy and Poisons Board has issued a warning regarding fraudsters impersonating official inspectors. These conmen are entering local chemists, threatening operators with fake compliance violations, and demanding instant cash or M-Pesa bribes.\n\nHere is what you need to know: Official PPB inspectors will never ask for money on site. Every legitimate officer carries an official badge with a scannable QR code. You can easily verify their credentials by texting their badge number to shortcode 21031.\n\nIf anyone demands cash to clear your pharmacy, refuse and report them to the authorities immediately. Please pass this voice note to any chemist owner or pharmacist you know. Stay safe, stay informed.",
-    "sms": "Usiibiwe: Fake PPB inspectors are extorting chemists. Real officers carry QR-coded badges & never take cash. Verify inspector credentials via SMS to 21031.",
-    "reels": "If you run a chemist or buy medicine locally, pay attention. The Pharmacy and Poisons Board has warned that fraudsters are posing as inspectors to extort money from pharmacy owners. Real PPB officers carry valid badges with QR codes and never demand cash on the spot. Verify any inspector by sending their badge number to shortcode 21031. Protect your business and report impostors immediately."
+    "radio": "Good morning, listeners! This is your host, Amina, on Kenya on Record. Today we’re looking at a sharp rise in fuel prices – up almost fifty percent in the last month. Petrol has jumped from about Ksh 110 per litre to nearly Ksh 165, while diesel is now hovering around Ksh 150 per litre. The increase is driven by higher global crude prices, a weaker shilling and new taxes announced by the government.\n\nWhat does this mean for you? Transport costs are set to climb – bus fares, boda‑boda rates and the price of goods that rely on road transport will all feel the pinch. Small traders may see higher costs for fresh produce, and households could see a rise in the price of everyday items.\n\nWhat can you do? First, keep your fuel receipts and compare prices at different stations – competition can keep some pumps cheaper. Second, consider car‑pooling or using public transport where possible to cut your fuel spend. Third, stay informed – follow Kenya on Record for updates on any government interventions or subsidies.\n\nWe’ll keep monitoring the situation and bring you any relief measures that may be announced. Remember, an informed citizen is a powerful citizen.\n\n---\n\nMuhtasari wa Kiswahili: Bei ya petroli imepanda karibu 50% kwa mwezi mmoja, ikisababisha gharama za usafiri kupanda. Hakikisha una stakabadhi za malighafi, kulinganisha bei, na fuata taarifa za serikali kwa usaidizi wowote wa kifedha. Endelea kusikiliza Kenya on Record kwa taarifa za hivi karibuni.",
+    "voice_note": "Hey there, it’s Amina from Kenya on Record. Quick update: fuel prices have surged almost fifty percent in just a few weeks – petrol is now about Ksh 165 per litre, diesel around Ksh 150. This spike will push up transport costs, from bus fares to the price of groceries. To protect your wallet, keep receipts, compare pump prices, and consider car‑pooling or using public transport where you can. Stay tuned to Kenya on Record for any relief measures or subsidies the government may roll out. That’s all for now – stay safe and stay informed!",
+    "sms": "Usiibiwe: Save fuel receipts, compare pump prices, and report overcharges to KEPA. Stay alert, stay saved.",
+    "reels": "Fuel prices have jumped almost 50% – petrol at Ksh 165, diesel at Ksh 150 per litre. That means higher transport costs for everyone, from buses to boda‑bodas. Keep your receipts, shop around for cheaper pumps, and consider car‑pooling. Follow Kenya on Record for updates on any relief measures. Stay informed, stay ahead."
   },
   "spend_usd": 0.0
 }
