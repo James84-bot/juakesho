@@ -519,104 +519,108 @@
       "tg_msg": 3154
     },
     {
-      "id": "2026-w51-d1-sauti",
+      "id": "2026-w51-d1-sauti-r2",
       "template": "sauti",
       "lane": "techie",
       "series": "The World Is Building",
-      "side": "none",
-      "tone": "explainer",
-      "who": "Sea Limited",
-      "where": "Singapore",
-      "when": "10 Dec 2026",
-      "impact": "",
       "kicker": "The World Is Building",
-      "line": "Singapore's Sea Limited commits over *$900 million* to construct a regional data centre.",
-      "fact": "Sea Limited invested $900M in tech hubs as Kenya expands its national fibre optic network.",
-      "source": "Reuters, 2026-12-10; The Star, Kenya, 2026-10-28",
-      "photo_query": "server room data centre",
+      "line": "An Omantel-led consortium is building a *$1.5 billion* AI data centre for advanced chips.",
+      "fact": "Greek firm Amaco partnered with an American company for a planned Kenyan data centre.",
+      "source": "Reuters, 2026-12-14; The Standard, 2026-09-15",
+      "photo_query": "data centre server room",
+      "message": "Big tech computing is expanding globally while Kenya prepares its own data hubs.",
+      "action": "Track tech infrastructure news and ask your leaders about local digital hubs",
+      "caption": "The world is pouring billions into AI infrastructure. Oman is putting $1.5 billion into a massive data centre, while Kenya plans local facilities with global partners. Should Kenya build its own AI infrastructure or rent server space abroad?\n\n#TheWorldIsBuilding #TechKenya #KenyaOnRecord",
       "beats": [
-        "Sea Limited committed *$900M* for a regional data centre.",
-        "Data centres host servers running cloud applications.",
-        "Kenya is expanding its fibre optic network for foreign tech partners.",
-        "Should Kenya build national data hubs or partner with foreign firms?"
+        "An Omantel consortium is building a *$1.5 billion* AI data centre.",
+        "Data centres house computers that power apps and *fast services*.",
+        "In Kenya, Amaco partnered with a *US firm* for planned centres.",
+        "Should Kenya build its own AI hubs or *rent* from abroad?"
       ],
-      "message": "Sea Limited commits $900M to data centres as Kenya expands its national fibre network.",
-      "action": "Track public investments in national fiber optic infrastructure",
-      "caption": "Global tech firms are spending big on digital infrastructure. Kenya expands its fibre network to attract tech hubs. What infrastructure should Kenya build next?\n\n#TheWorldIsBuilding #KenyaOnRecord",
       "bg": "usiku",
       "publish_at": "2026-12-14T17:30:00+03:00",
       "angle": "future",
-      "material": {
-        "kind": "future",
-        "key": "news:https://news.google.com/rss/articles/CBMiugFBVV95cUxQYll4UUh5eVB4N1NuajAtMkxDZVpRektyeExzN29VRFdiaks0azg0bUhwMWg4T1ZXaUpVSnJiY1RlUFFzUGFXY0o0Y1NaRE1YblozLW1ieGtTd1VvTVlvSVoyTFNwLWJxOF9Rblg0T3ZmUENxNXNCMnlGV0RzMWpBUnBLcTVILS02Z0NQa0wzanRZMXVselNscXg1NWcxU1ctTjBYRlYxUmNScWEtTE9SZkZnbUtoS2tySHc?oc=5",
-        "title": "Singapore's Sea Limited commits over $900 million to build data center",
-        "outlet": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYll4UUh5eVB4N1NuajAtMkxDZVpRektyeExzN29VRFdiaks0azg0bUhwMWg4T1ZXaUpVSnJiY1RlUFFzUGFXY0o0Y1NaRE1YblozLW1ieGtTd1VvTVlvSVoyTFNwLWJxOF9Rblg0T3ZmUENxNXNCMnlGV0RzMWpBUnBLcTVILS02Z0NQa0wzanRZMXVselNscXg1NWcxU1ctTjBYRlYxUmNScWEtTE9SZkZnbUtoS2tySHc?oc=5",
-        "published": "2026-12-10",
-        "kenya": {
-          "title": "Ruto eyes AI, data centre partnerships as Kenya expands fibre network",
-          "outlet": "The Star, Kenya",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQN25DUVQxQnNLVEVjRThIWl9ZYmxOVGdZOVl2S1pIYnUxT3Z6VzZiVjJ6TGxud29QdUFZcGJMLW4tbVl3NXlhWUpMWWNjc0ZMbE9lcTBJUnZGSExRSk1KSGJZZ25yXzRELTFYRF9sZVV2UW52OWZpQ0hzVmtMUms4c2RNd0RYOHVWQWxOU2RqRE9ObEoyUVJhRUdvVVNtN0l3b2hMZW1hSjdPSWhNTE5tRmtFcjgzZWJmSTltVnB0VmU5OFFYNnJINlMzOEJyUGxxejN2eG5YOWRkeEdicTR0MHBfYmJlVjZwdnRFdTVmTnl4b0dla2FuaVBUeHY2THNmQ3c?oc=5",
-          "published": "2026-10-28"
-        },
-        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMiggJBVV95cUxQN25DUVQxQnNLVEVjRThIWl9ZYmxOVGdZOVl2S1pIYnUxT3Z6VzZiVjJ6TGxud29QdUFZcGJMLW4tbVl3NXlhWUpMWWNjc0ZMbE9lcTBJUnZGSExRSk1KSGJZZ25yXzRELTFYRF9sZVV2UW52OWZpQ0hzVmtMUms4c2RNd0RYOHVWQWxOU2RqRE9ObEoyUVJhRUdvVVNtN0l3b2hMZW1hSjdPSWhNTE5tRmtFcjgzZWJmSTltVnB0VmU5OFFYNnJINlMzOEJyUGxxejN2eG5YOWRkeEdicTR0MHBfYmJlVjZwdnRFdTVmTnl4b0dla2FuaVBUeHY2THNmQ3c?oc=5"
-      },
-      "event_query": "Singapore Sea Limited commits 900 million build",
+      "version": 1,
+      "who": "Ministry of ICT",
+      "where": "",
+      "when": "14 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "",
       "source_links": [
         {
           "outlet": "Reuters",
-          "title": "Singapore's Sea Limited commits over $900 million to build data center",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYll4UUh5eVB4N1NuajAtMkxDZVpRektyeExzN29VRFdiaks0azg0bUhwMWg4T1ZXaUpVSnJiY1RlUFFzUGFXY0o0Y1NaRE1YblozLW1ieGtTd1VvTVlvSVoyTFNwLWJxOF9Rblg0T3ZmUENxNXNCMnlGV0RzMWpBUnBLcTVILS02Z0NQa0wzanRZMXVselNscXg1NWcxU1ctTjBYRlYxUmNScWEtTE9SZkZnbUtoS2tySHc?oc=5",
-          "published": "2026-12-10"
+          "title": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEQ4djFZaG1wbTE1YkxFT0NiWVVnMVpaZ0YtOXp5UkozZXB2NkJCTXA5bjZ5b1BZbzhlSTFZZ2x6VVVYRE93X3Q1Wl9Sdl9DZ1FrZkFoQVYwN3JCb2NQTVZVMVR2UzlNajNUX3RWVzBBa2ltQzFiOEtXU1lOSG5OZEhMc0Q0Sms1N0JWa0thMDE4V1hTNXpqVlBDYWxzRnE1NkVUT182alpmMUdjZXRkbHl4enh5R1BrWDdXWjJyQjh2bjJMRzlN?oc=5",
+          "published": "2026-12-14"
         },
         {
-          "outlet": "The Star, Kenya",
-          "title": "Ruto eyes AI, data centre partnerships as Kenya expands fibre network",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQN25DUVQxQnNLVEVjRThIWl9ZYmxOVGdZOVl2S1pIYnUxT3Z6VzZiVjJ6TGxud29QdUFZcGJMLW4tbVl3NXlhWUpMWWNjc0ZMbE9lcTBJUnZGSExRSk1KSGJZZ25yXzRELTFYRF9sZVV2UW52OWZpQ0hzVmtMUms4c2RNd0RYOHVWQWxOU2RqRE9ObEoyUVJhRUdvVVNtN0l3b2hMZW1hSjdPSWhNTE5tRmtFcjgzZWJmSTltVnB0VmU5OFFYNnJINlMzOEJyUGxxejN2eG5YOWRkeEdicTR0MHBfYmJlVjZwdnRFdTVmTnl4b0dla2FuaVBUeHY2THNmQ3c?oc=5",
-          "published": "2026-10-28"
+          "outlet": "The Standard",
+          "title": "Greek's Amaco partners with US firm for planned Kenya data centre",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN2t3VU41SEtFTmNDNXhZZHlwcE04ZV80QjZrTzNqdmtuaFpabGRvOUJscHN3NGpUSWpwdVNrV3lReU5qblo5Z2dkNUVsNHA2NHZOMXk4bUN4TXYwb1hwVkdMcFdSV214b3BLMkR3UEI2V0dFb3doZnV5VnhmY3JYaUVnRUduVXpocGhTR1JiY1NDN0lYUTNFd0gzZXQzbjIzY0VSbDhfSFJFMVJUd0Q0R3hrRnRrMUt1bTFUTGdJQzlfVkpkYXhwdmlmajJqQQ?oc=5",
+          "published": "2026-09-15"
         }
       ],
+      "fix": "the editor's score is missing or under the bar",
+      "material": {
+        "kind": "future",
+        "key": "news:https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEQ4djFZaG1wbTE1YkxFT0NiWVVnMVpaZ0YtOXp5UkozZXB2NkJCTXA5bjZ5b1BZbzhlSTFZZ2x6VVVYRE93X3Q1Wl9Sdl9DZ1FrZkFoQVYwN3JCb2NQTVZVMVR2UzlNajNUX3RWVzBBa2ltQzFiOEtXU1lOSG5OZEhMc0Q0Sms1N0JWa0thMDE4V1hTNXpqVlBDYWxzRnE1NkVUT182alpmMUdjZXRkbHl4enh5R1BrWDdXWjJyQjh2bjJMRzlN?oc=5",
+        "title": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips",
+        "outlet": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEQ4djFZaG1wbTE1YkxFT0NiWVVnMVpaZ0YtOXp5UkozZXB2NkJCTXA5bjZ5b1BZbzhlSTFZZ2x6VVVYRE93X3Q1Wl9Sdl9DZ1FrZkFoQVYwN3JCb2NQTVZVMVR2UzlNajNUX3RWVzBBa2ltQzFiOEtXU1lOSG5OZEhMc0Q0Sms1N0JWa0thMDE4V1hTNXpqVlBDYWxzRnE1NkVUT182alpmMUdjZXRkbHl4enh5R1BrWDdXWjJyQjh2bjJMRzlN?oc=5",
+        "published": "2026-12-14",
+        "kenya": {
+          "title": "Greek's Amaco partners with US firm for planned Kenya data centre",
+          "outlet": "The Standard",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN2t3VU41SEtFTmNDNXhZZHlwcE04ZV80QjZrTzNqdmtuaFpabGRvOUJscHN3NGpUSWpwdVNrV3lReU5qblo5Z2dkNUVsNHA2NHZOMXk4bUN4TXYwb1hwVkdMcFdSV214b3BLMkR3UEI2V0dFb3doZnV5VnhmY3JYaUVnRUduVXpocGhTR1JiY1NDN0lYUTNFd0gzZXQzbjIzY0VSbDhfSFJFMVJUd0Q0R3hrRnRrMUt1bTFUTGdJQzlfVkpkYXhwdmlmajJqQQ?oc=5",
+          "published": "2026-09-15"
+        },
+        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMizgFBVV95cUxQN2t3VU41SEtFTmNDNXhZZHlwcE04ZV80QjZrTzNqdmtuaFpabGRvOUJscHN3NGpUSWpwdVNrV3lReU5qblo5Z2dkNUVsNHA2NHZOMXk4bUN4TXYwb1hwVkdMcFdSV214b3BLMkR3UEI2V0dFb3doZnV5VnhmY3JYaUVnRUduVXpocGhTR1JiY1NDN0lYUTNFd0gzZXQzbjIzY0VSbDhfSFJFMVJUd0Q0R3hrRnRrMUt1bTFUTGdJQzlfVkpkYXhwdmlmajJqQQ?oc=5"
+      },
+      "event_query": "Omantel-led consortium build 1 5 billion AI data",
       "status": "awaiting",
       "guard": {
-        "errors": [],
+        "errors": [
+          "no `where`: say where (county, town or national)",
+          "weak: editor scored 3.5/10. Pick a story from WHAT KENYA IS ON that people are actually arguing about today."
+        ],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
           "caption has no send/share/save call: sends and saves drive reach"
         ]
       },
       "critic": {
-        "hook": 7,
-        "send": 7,
-        "clarity": 8,
-        "fresh": 7,
-        "voice": 8,
-        "craft": 8,
-        "picture": 7,
-        "hold": 7,
-        "demand": 7,
-        "action": 8,
-        "fair": 8,
-        "impact": 7,
-        "human": 8,
-        "avg": 7.5,
-        "note": "Tech investment post clearly tied to local infrastructure."
+        "hook": 3,
+        "send": 3,
+        "clarity": 4,
+        "fresh": 3,
+        "voice": 4,
+        "craft": 3,
+        "picture": 4,
+        "hold": 4,
+        "demand": 2,
+        "action": 3,
+        "fair": 7,
+        "impact": 3,
+        "human": 3,
+        "avg": 3.5,
+        "note": "Pick a story from WHAT KENYA IS ON that people are actually arguing about today."
       },
-      "drafted_at": "2026-12-13T17:12:09.289473+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d1-sauti-photo.jpg",
-      "photo_credit": "Flags: Wikimedia Commons (public domain)",
-      "photo_kind": "mark",
+      "drafted_at": "2026-12-14T16:52:29.140393+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d1-sauti-r2-photo.jpg",
+      "photo_credit": "Photo: Javier Salinas / Wordpress, CC0",
+      "photo_kind": "symbolic",
       "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg",
+      "photo_source": "https://wordpress.org/photos/photo/61563ef3d9/",
       "shot_info": [
         {
-          "credit": "Flags: Wikimedia Commons (public domain)",
+          "credit": "Photo: Javier Salinas / Wordpress, CC0",
           "title": ""
         }
       ],
-      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3121,
-      "fresh_checked": "2026-12-14T13:21:19.374232+03:00"
+      "tg_msg": 3193
     },
     {
       "id": "2026-w51-d3-sauti",
@@ -1845,10 +1849,10 @@
     }
   ],
   "scripts": {
-    "radio": "Good morning, listeners! This is your host, Amina, on KLR Community Radio. Today we turn the spotlight on a story that’s buzzing across X Kenya – the world’s biggest football club, Manchester United, has dominated the conversation with a staggering 155,000 mentions this week. That’s more than the entire population of many Kenyan towns talking about the Red Devils in a single week.\n\nWhat does this mean for us? First, it shows the power of social media to amplify global sports narratives right here at home. Kenyan fans are not just passive observers; they’re actively joining the chatter, sharing memes, debating line‑ups, and even influencing trending topics. It also highlights how local brands and media can ride this wave – think of sponsorships, local commentary shows, and community gatherings that can tap into this excitement.\n\nBut there’s a flip side. With so much noise, misinformation spreads fast. Rumours about player transfers, match fixing, or ticket scams can quickly go viral. That’s why we at Kenya on Record keep a close eye, verifying facts before they reach you.\n\nSo, next time you see a trending hashtag about Manchester United, ask yourself: is this from an official source? Are there credible links? Let’s keep our football conversations fun, informed, and accountable.\n\nSasa, muhtasari wa Kiswahili: Manchester United imepata mentioni 155,000 kwenye X Kenya wiki hii. Hii inaonyesha nguvu ya mtandao, lakini pia tahadhari dhidi ya uvumi wa habari. Hakikisha chanzo cha taarifa kabla ya kusambaza.",
-    "voice_note": "Hey team, it’s Amina from Kenya on Record. This week, Manchester United topped the football talk on X Kenya with 155,000 mentions. That’s a massive buzz, showing how Kenyan fans are plugged into global football. But with that buzz comes the risk of fake news – unverified transfer rumours, ticket scams, and more. So before you share a post, check if it comes from the club’s official account or a trusted sports outlet. Keep the conversation alive, keep it accurate, and let’s enjoy the game together. Thanks for listening!",
-    "sms": "Usiibiwe: Hakikisha chanzo cha taarifa kabla ya kusambaza habari za mpira kwenye X – thibitisha kutoka kwa akaunti rasmi.",
-    "reels": "Manchester United dominated X Kenya this week with 155,000 mentions, making it the hottest football talk in the country. Kenyan fans are driving the conversation, but beware of fake rumours. Stay sharp, verify sources, and enjoy the game responsibly. Follow Kenya on Record for the facts behind the buzz."
+    "radio": "Habari zenu, and welcome back to Kenya on Record. Across the world, artificial intelligence and cloud computing are driving a massive race for data centres. Global tech giants need two vital things: vast amounts of reliable energy and land. Here at home, Kenya is aggressively positioning itself as a primary African hub, marketing our geothermal power and green grid to host multinational server farms.\n\nOn paper, this sounds like modern progress. Foreign investment, digital transformation, and Kenya claiming its place in the global digital economy. But accountability demands that we look beyond the ribbon-cutting.\n\nData hubs consume enormous amounts of electricity and water for cooling. What guarantees exist that our national grid will not prioritize foreign server farms over local manufacturing and ordinary households? Furthermore, what does Kenya truly gain? Server infrastructure creates remarkably few permanent jobs once construction ends. If we offer generous tax holidays, subsidized power, and sovereign data storage to foreign corporations without strict technology transfer and enforceable local value, we risk digital extractivism—giving away our national resources while remaining tenants on our own soil.\n\nPublic resources committed to data infrastructure must serve the public interest through open contracts and clear economic returns.\n\nKwa ufupi: Wakati Kenya inajitayarisha kuwa kitovu cha vituo vya data, lazima tujiulize nani anayefaidika hasa. Raslimali zetu kama umeme wa jotoardhi zisilinde maslahi ya mashirika ya kigeni pekee ilhali mwananchi hapati ajira wala umeme nafuu. Uwazi katika mikataba hii ni lazima.",
+    "voice_note": "Hey everyone, Kenya on Record here with a quick note on the tech deals happening right now. You’ve probably seen reports about foreign tech giants lining up to build mega data hubs in Kenya, especially around our geothermal fields. The official pitch is always foreign investment and modern jobs. But let’s be practical: data centres are essentially massive, power-hungry warehouses of computers. Once built, they employ very few people. Meanwhile, they lock down megawatts of our clean, reliable electricity. The accountability question is simple: what power tariffs are they paying, what tax exemptions were granted, and who actually controls the infrastructure? If our green grid powers foreign algorithms while local businesses struggle with high electricity bills, that is not a partnership—it is extraction. Contract details must be made public. Share this with your circles.",
+    "sms": "Usiibiwe: Mega data hubs use our public power grid and tax breaks. Demand transparency on energy subsidies and local jobs before deals are finalized.",
+    "reels": "Global tech giants want Kenya’s green energy to power their data hubs. But before we celebrate these multi-billion-shilling announcements, let's ask the hard questions: How many permanent jobs will they create? Will they pay fair commercial power tariffs, or are taxpayers subsidizing foreign server racks? Digital infrastructure without public accountability isn't progress—it's resource extraction in a shiny new suit. Keep Kenya on record."
   },
   "spend_usd": 0.0
 }
