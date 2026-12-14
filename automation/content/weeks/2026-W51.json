@@ -519,70 +519,70 @@
       "tg_msg": 3154
     },
     {
-      "id": "2026-w51-d1-sauti-r2",
+      "id": "2026-w51-d1-sauti-r3",
       "template": "sauti",
       "lane": "techie",
       "series": "The World Is Building",
       "kicker": "The World Is Building",
-      "line": "An Omantel-led consortium is building a *$1.5 billion* AI data centre for advanced chips.",
-      "fact": "Greek firm Amaco partnered with an American company for a planned Kenyan data centre.",
-      "source": "Reuters, 2026-12-14; The Standard, 2026-09-15",
-      "photo_query": "data centre server room",
-      "message": "Big tech computing is expanding globally while Kenya prepares its own data hubs.",
-      "action": "Track tech infrastructure news and ask your leaders about local digital hubs",
-      "caption": "The world is pouring billions into AI infrastructure. Oman is putting $1.5 billion into a massive data centre, while Kenya plans local facilities with global partners. Should Kenya build its own AI infrastructure or rent server space abroad?\n\n#TheWorldIsBuilding #TechKenya #KenyaOnRecord",
+      "line": "An I Squared-backed firm received *$2.9 billion* for a Google data centre power plant.",
+      "fact": "Bloomberg reported $2.9 billion funding on 9 December 2026 for Google data centre needs.",
+      "source": "Bloomberg, 2026-12-09; The Standard, 2026-08-03",
+      "message": "Google data centres need power while Airtel Kenya plans a regional mega data centre.",
+      "action": "Read both reports in the source and answer the final question in the comments.",
       "beats": [
-        "An Omantel consortium is building a *$1.5 billion* AI data centre.",
-        "Data centres house computers that power apps and *fast services*.",
-        "In Kenya, Amaco partnered with a *US firm* for planned centres.",
-        "Should Kenya build its own AI hubs or *rent* from abroad?"
+        "I Squared-backed firm got *$2.9 billion* for Google data centre power.",
+        "Data centres are computer buildings that run apps, AI and create jobs.",
+        "Airtel Kenya plans to build a regional mega data centre.",
+        "Should Kenya build more data centres or rent space abroad?"
       ],
-      "bg": "usiku",
-      "publish_at": "2026-12-14T17:30:00+03:00",
-      "angle": "future",
-      "version": 1,
-      "who": "Ministry of ICT",
-      "where": "",
-      "when": "14 Dec 2026",
+      "photo_query": "data centre construction",
+      "caption": "An I Squared-backed firm got $2.9 billion for Google data centre power plant. Data centres are buildings full of computers that run apps and AI. Airtel Kenya plans to build a regional mega data centre. Should Kenya build more data centres or rent space abroad?\n\n#KenyaOnRecord",
+      "impact": "",
       "side": "none",
       "tone": "explainer",
-      "impact": "",
-      "source_links": [
-        {
-          "outlet": "Reuters",
-          "title": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEQ4djFZaG1wbTE1YkxFT0NiWVVnMVpaZ0YtOXp5UkozZXB2NkJCTXA5bjZ5b1BZbzhlSTFZZ2x6VVVYRE93X3Q1Wl9Sdl9DZ1FrZkFoQVYwN3JCb2NQTVZVMVR2UzlNajNUX3RWVzBBa2ltQzFiOEtXU1lOSG5OZEhMc0Q0Sms1N0JWa0thMDE4V1hTNXpqVlBDYWxzRnE1NkVUT182alpmMUdjZXRkbHl4enh5R1BrWDdXWjJyQjh2bjJMRzlN?oc=5",
-          "published": "2026-12-14"
-        },
-        {
-          "outlet": "The Standard",
-          "title": "Greek's Amaco partners with US firm for planned Kenya data centre",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN2t3VU41SEtFTmNDNXhZZHlwcE04ZV80QjZrTzNqdmtuaFpabGRvOUJscHN3NGpUSWpwdVNrV3lReU5qblo5Z2dkNUVsNHA2NHZOMXk4bUN4TXYwb1hwVkdMcFdSV214b3BLMkR3UEI2V0dFb3doZnV5VnhmY3JYaUVnRUduVXpocGhTR1JiY1NDN0lYUTNFd0gzZXQzbjIzY0VSbDhfSFJFMVJUd0Q0R3hrRnRrMUt1bTFUTGdJQzlfVkpkYXhwdmlmajJqQQ?oc=5",
-          "published": "2026-09-15"
-        }
-      ],
-      "fix": "the editor's score is missing or under the bar",
+      "bg": "usiku",
+      "publish_at": "2026-12-14T19:39:00+03:00",
+      "angle": "future",
+      "version": 2,
+      "fix": "failed a guard rule",
       "material": {
         "kind": "future",
-        "key": "news:https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEQ4djFZaG1wbTE1YkxFT0NiWVVnMVpaZ0YtOXp5UkozZXB2NkJCTXA5bjZ5b1BZbzhlSTFZZ2x6VVVYRE93X3Q1Wl9Sdl9DZ1FrZkFoQVYwN3JCb2NQTVZVMVR2UzlNajNUX3RWVzBBa2ltQzFiOEtXU1lOSG5OZEhMc0Q0Sms1N0JWa0thMDE4V1hTNXpqVlBDYWxzRnE1NkVUT182alpmMUdjZXRkbHl4enh5R1BrWDdXWjJyQjh2bjJMRzlN?oc=5",
-        "title": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips",
-        "outlet": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEQ4djFZaG1wbTE1YkxFT0NiWVVnMVpaZ0YtOXp5UkozZXB2NkJCTXA5bjZ5b1BZbzhlSTFZZ2x6VVVYRE93X3Q1Wl9Sdl9DZ1FrZkFoQVYwN3JCb2NQTVZVMVR2UzlNajNUX3RWVzBBa2ltQzFiOEtXU1lOSG5OZEhMc0Q0Sms1N0JWa0thMDE4V1hTNXpqVlBDYWxzRnE1NkVUT182alpmMUdjZXRkbHl4enh5R1BrWDdXWjJyQjh2bjJMRzlN?oc=5",
-        "published": "2026-12-14",
+        "key": "news:https://news.google.com/rss/articles/CBMixwFBVV95cUxOV0g1aGNKSE5yN3c4OFpkY3otalZMTV96VUx1eHVQTEZ4MmZFdmc4UGpfY01USERZc1d1azFvdGJrM3JUTG9VRzVTQXV3ZVRUcEVTN2tiU2tzMG0xNmlLVll5bk1ra2FSV2pDS2F5Y1VYVURfaV9hcEFlMk5fNlVNS2wxd3FIQlJLNFhnVm5nazI3YzB5bVFHTkZZNE1KWGh5YjRrRUJhdGRYcXV4REUyQlpsOUhQWnJfbHRYOHY0cUJkejhlVGdV?oc=5",
+        "title": "I Squared-Backed Firm Gets $2.9 Billion for Power Plant Serving Google’s Data Center Needs",
+        "outlet": "Bloomberg",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV0g1aGNKSE5yN3c4OFpkY3otalZMTV96VUx1eHVQTEZ4MmZFdmc4UGpfY01USERZc1d1azFvdGJrM3JUTG9VRzVTQXV3ZVRUcEVTN2tiU2tzMG0xNmlLVll5bk1ra2FSV2pDS2F5Y1VYVURfaV9hcEFlMk5fNlVNS2wxd3FIQlJLNFhnVm5nazI3YzB5bVFHTkZZNE1KWGh5YjRrRUJhdGRYcXV4REUyQlpsOUhQWnJfbHRYOHY0cUJkejhlVGdV?oc=5",
+        "published": "2026-12-09",
         "kenya": {
-          "title": "Greek's Amaco partners with US firm for planned Kenya data centre",
+          "title": "Airtel Kenya to build regional mega data centre",
           "outlet": "The Standard",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN2t3VU41SEtFTmNDNXhZZHlwcE04ZV80QjZrTzNqdmtuaFpabGRvOUJscHN3NGpUSWpwdVNrV3lReU5qblo5Z2dkNUVsNHA2NHZOMXk4bUN4TXYwb1hwVkdMcFdSV214b3BLMkR3UEI2V0dFb3doZnV5VnhmY3JYaUVnRUduVXpocGhTR1JiY1NDN0lYUTNFd0gzZXQzbjIzY0VSbDhfSFJFMVJUd0Q0R3hrRnRrMUt1bTFUTGdJQzlfVkpkYXhwdmlmajJqQQ?oc=5",
-          "published": "2026-09-15"
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOE1EOTlUTDF1RXdOVS1GTk1USTYxYlZIbUQyVXQ2Q01JYXNramNaVVE5NVBxQW1mQV9oSnFqWDRNdEc1ZF9ldWFrX08yTy0tTmpRVGRWOWMwVTNoekoyNVVCWWhyZEt1R01odktCekZlSlZubWd2ZFp5eks5NjU5UDlkdUU3WGVYQ0pCQVVkN0xZeTE4dTdTZEstcG5BQXBqY2hPNGlDUzlnVE9iaXVTblhRUjdSMzQ?oc=5",
+          "published": "2026-08-03"
         },
-        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMizgFBVV95cUxQN2t3VU41SEtFTmNDNXhZZHlwcE04ZV80QjZrTzNqdmtuaFpabGRvOUJscHN3NGpUSWpwdVNrV3lReU5qblo5Z2dkNUVsNHA2NHZOMXk4bUN4TXYwb1hwVkdMcFdSV214b3BLMkR3UEI2V0dFb3doZnV5VnhmY3JYaUVnRUduVXpocGhTR1JiY1NDN0lYUTNFd0gzZXQzbjIzY0VSbDhfSFJFMVJUd0Q0R3hrRnRrMUt1bTFUTGdJQzlfVkpkYXhwdmlmajJqQQ?oc=5"
+        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMitwFBVV95cUxQOE1EOTlUTDF1RXdOVS1GTk1USTYxYlZIbUQyVXQ2Q01JYXNramNaVVE5NVBxQW1mQV9oSnFqWDRNdEc1ZF9ldWFrX08yTy0tTmpRVGRWOWMwVTNoekoyNVVCWWhyZEt1R01odktCekZlSlZubWd2ZFp5eks5NjU5UDlkdUU3WGVYQ0pCQVVkN0xZeTE4dTdTZEstcG5BQXBqY2hPNGlDUzlnVE9iaXVTblhRUjdSMzQ?oc=5"
       },
-      "event_query": "Omantel-led consortium build 1 5 billion AI data",
+      "event_query": "I Squared-Backed Firm Gets 2 9 Billion Power Plant",
+      "who": "I Squared-backed firm and Airtel Kenya",
+      "where": "",
+      "when": "9 Dec 2026",
+      "source_links": [
+        {
+          "outlet": "Bloomberg",
+          "title": "I Squared-Backed Firm Gets $2.9 Billion for Power Plant Serving Google’s Data Center Needs",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV0g1aGNKSE5yN3c4OFpkY3otalZMTV96VUx1eHVQTEZ4MmZFdmc4UGpfY01USERZc1d1azFvdGJrM3JUTG9VRzVTQXV3ZVRUcEVTN2tiU2tzMG0xNmlLVll5bk1ra2FSV2pDS2F5Y1VYVURfaV9hcEFlMk5fNlVNS2wxd3FIQlJLNFhnVm5nazI3YzB5bVFHTkZZNE1KWGh5YjRrRUJhdGRYcXV4REUyQlpsOUhQWnJfbHRYOHY0cUJkejhlVGdV?oc=5",
+          "published": "2026-12-09"
+        },
+        {
+          "outlet": "The Standard",
+          "title": "Airtel Kenya to build regional mega data centre",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOE1EOTlUTDF1RXdOVS1GTk1USTYxYlZIbUQyVXQ2Q01JYXNramNaVVE5NVBxQW1mQV9oSnFqWDRNdEc1ZF9ldWFrX08yTy0tTmpRVGRWOWMwVTNoekoyNVVCWWhyZEt1R01odktCekZlSlZubWd2ZFp5eks5NjU5UDlkdUU3WGVYQ0pCQVVkN0xZeTE4dTdTZEstcG5BQXBqY2hPNGlDUzlnVE9iaXVTblhRUjdSMzQ?oc=5",
+          "published": "2026-08-03"
+        }
+      ],
       "status": "awaiting",
       "guard": {
         "errors": [
           "no `where`: say where (county, town or national)",
-          "weak: editor scored 3.5/10. Pick a story from WHAT KENYA IS ON that people are actually arguing about today."
+          "weak: editor scored 5.8/10. Remove the generic ‘what data centres are’ line and replace it with concrete Kenyan impact to tighten the story."
         ],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
@@ -590,37 +590,37 @@
         ]
       },
       "critic": {
-        "hook": 3,
-        "send": 3,
-        "clarity": 4,
-        "fresh": 3,
-        "voice": 4,
-        "craft": 3,
-        "picture": 4,
-        "hold": 4,
-        "demand": 2,
-        "action": 3,
-        "fair": 7,
-        "impact": 3,
-        "human": 3,
-        "avg": 3.5,
-        "note": "Pick a story from WHAT KENYA IS ON that people are actually arguing about today."
+        "hook": 5,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 8,
+        "craft": 5,
+        "picture": 7,
+        "hold": 5,
+        "demand": 3,
+        "action": 4,
+        "fair": 8,
+        "impact": 4,
+        "human": 8,
+        "avg": 5.8,
+        "note": "Remove the generic ‘what data centres are’ line and replace it with concrete Kenyan impact to tighten the story."
       },
-      "drafted_at": "2026-12-14T16:52:29.140393+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d1-sauti-r2-photo.jpg",
-      "photo_credit": "Photo: Javier Salinas / Wordpress, CC0",
-      "photo_kind": "symbolic",
+      "drafted_at": "2026-12-14T19:00:11.354652+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d1-sauti-r3-photo.jpg",
+      "photo_credit": "Logo: Google / Wikimedia Commons, Public domain",
+      "photo_kind": "mark",
       "photo_outlet": "",
-      "photo_source": "https://wordpress.org/photos/photo/61563ef3d9/",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Google_2026_logo.svg",
       "shot_info": [
         {
-          "credit": "Photo: Javier Salinas / Wordpress, CC0",
+          "credit": "Logo: Google / Wikimedia Commons, Public domain",
           "title": ""
         }
       ],
-      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3193
+      "tg_msg": 3196
     },
     {
       "id": "2026-w51-d3-sauti",
@@ -1846,13 +1846,554 @@
       "reel": true,
       "tg_msg": 3184,
       "closed_why": "2026-w51-hot-1214a-r4 went out for this slot"
+    },
+    {
+      "id": "2026-w51-hot-1214e",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Wananchi",
+      "line": "A court cancelled private title deeds for *Sh45 million* public land inside the Kisii State Lodge.",
+      "fact": "The court revoked private titles on public land worth Sh45 million following an EACC suit.",
+      "message": "The court revoked private title deeds for Sh45 million public land inside the Kisii State Lodge.",
+      "action": "Report grabbed public land to the EACC via report@integrity.go.ke",
+      "photo_query": "title deed Kenya",
+      "event_query": "Kisii Law Courts",
+      "source": "Capital FM News, 2026-12-14, Kenyans.co.ke, 2026-12-14",
+      "demand": 9,
+      "who": "Environment and Land Court",
+      "where": "Kisii",
+      "when": "14 Dec 2026",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Public property remains safe from private grabbing when courts cancel irregular title deeds.",
+      "caption": "A court just cancelled title deeds for Sh45 million public land inside the Kisii State Lodge.\nPublic property cannot become private wealth while citizens look on.\nThe Ministry of Lands must secure boundaries on all public property across the country.\nHas public land been grabbed near your home?\n\n#Kisii #KenyaOnRecord",
+      "beats": [
+        "A court revoked titles to *Sh45 million* public land in Kisii.",
+        "EACC proved private individuals grabbed the protected parcel.",
+        "The Ministry of Lands must fence and protect every public plot.",
+        "Has public land been grabbed near your home?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-14T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "DCI upgrades reduce police clearance processing time to 5 minutes for job seekers across Kenya.",
+        "Kenya Power must finish scheduled maintenance on time to avoid shutting down businesses for an entire day.",
+        "A Kisumu court jailed a motorcycle theft syndicate leader for 7 years.",
+        "Kenya expects an Ebola-free declaration on December 23 after zero confirmed cases."
+      ],
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Court orders cancellation of titles to KSh45M public land in Kisii",
+          "link": "https://capitalfm.africa/court-orders-cancellation-of-titles-to-ksh45m-public-land-in-kisii/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-14"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "EACC Secures Court Orders to Recover Ksh45 Million Public Land Within State Lodge",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdUtLZzhHcERORS1vYW5IWkR2VVFzeU4zX0N1aHkzTm9yNDR6U0xiYnlkTWRzOE5zZ1ZJUDhkcmZVdGZWY19BbDFQNDdnUG1tZE91Z2xfY0wxR2RITS1fU0xiWTJ4Vjl4UG1uakdOVEhlQkhjNWhpZ29wRUZoR1BYS2IxLWdaUnJOS2VXdDNvTmhtc2lUSF9hei0ybVcwRWR4?oc=5",
+          "published": "2026-12-14"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "ties a crime to a community ('kisii state lodge. report grabbed'): name the person and the charge, never a whole people"
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 9,
+        "action": 7,
+        "fair": 8,
+        "impact": 8,
+        "human": 8,
+        "avg": 7.8,
+        "note": "Use an actual photo of the Kisii State Lodge entrance or land registry files rather than a generic title deed image."
+      },
+      "drafted_at": "2026-12-14T18:26:10.131385+03:00",
+      "replaced_by": "2026-w51-hot-1214e-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1214e-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/128896-eacc-recovers-ksh40-million-public-land-three-govt-houses-kakamega",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "EACC Recovers Ksh40 Million Grabbed Public Land Adjacent to State Lodge"
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3197,
+      "closed_why": "2026-w51-hot-1214e-r3 went out for this slot"
+    },
+    {
+      "id": "2026-w51-hot-1214e-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Kenyans",
+      "line": "KUPPET *demands* immediate management reforms in all junior secondary schools across the country.",
+      "fact": "Junior schools face funding delays and staff shortages.",
+      "message": "KUPPET demands junior school reforms as schools struggle with mounting debts and shortages.",
+      "action": "Ask your MP about junior school funding before the new term begins",
+      "who": "KUPPET and Ministry of Education",
+      "where": "National",
+      "when": "14 Dec 2026",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Parents and students face severe learning delays and unfunded classrooms.",
+      "photo_query": "Kenyan secondary school classroom",
+      "source": "Capital FM News, 2026-12-14",
+      "caption": "Junior secondary schools run on empty promises while teachers carry the burden. KUPPET wants reforms before the new term starts.\n\nTell us below: is your child's school ready for next term?\n\n#Education #KenyaOnRecord",
+      "beats": [
+        "KUPPET *demands* management reforms across 12,000 junior secondary schools.",
+        "Mr Misori: “Making a primary school headteacher the person administering a secondary-level curriculum is in itself a terrible mistake.”",
+        "KUPPET demands reforms from the Ministry.",
+        "Tell us below: how is your local school coping with the *shortages*?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-14T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "DCI upgrades reduce police clearance processing time to 5 minutes for job seekers across Kenya.",
+        "Kenya Power must finish scheduled maintenance on time to avoid shutting down businesses for an entire day.",
+        "A Kisumu court jailed a motorcycle theft syndicate leader for 7 years.",
+        "Kenya expects an Ebola-free declaration on December 23 after zero confirmed cases.",
+        "The court revoked private title deeds for Sh45 million public land inside the Kisii State Lodge."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "Making a primary school headteacher the person administering a secondary-level curriculum is in itself a terrible mistake. A primary school head has the orientation of managing a primary school, whereas junior school is implementing a secondary school curriculum",
+          "speaker": "Mr Misori",
+          "context": "“Making a primary school headteacher the person administering a secondary-level curriculum is in itself a terrible mistake. A primary school head has the orientation of managing a primary school, whereas junior school is implementing a secondary school curriculum,” Mr Misori stated.",
+          "outlet": "Daily Nation",
+          "link": "https://nation.africa/kenya/news/education/why-kuppet-has-rejected-ruto-s-comprehensive-school-plan-11223180"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "KUPPET calls for reforms in junior schools management",
+          "link": "https://capitalfm.africa/kuppet-calls-for-reforms-in-junior-schools-management/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-14"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "beats[0] is too long: max 12 words / 72 characters",
+          "weak: editor scored 4.9/10. Fix the human and voice scores by removing textbook phrasing, forced italic markdown, and generic hashtags."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 4,
+        "craft": 5,
+        "picture": 6,
+        "hold": 5,
+        "demand": 3,
+        "action": 5,
+        "fair": 6,
+        "impact": 6,
+        "human": 4,
+        "avg": 4.9,
+        "note": "Fix the human and voice scores by removing textbook phrasing, forced italic markdown, and generic hashtags."
+      },
+      "drafted_at": "2026-12-14T18:31:12.806321+03:00",
+      "replaced_by": "2026-w51-hot-1214e-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1214e-r2-photo.jpg",
+      "photo_credit": "Photo: Stephen wanjau / Wikimedia Commons, CC BY-SA 3.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Teachers_at_shimo_la_Tewa_Secondary_being_taken_through_Wikimedia_Foundation_Projects.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Stephen wanjau / Wikimedia Commons, CC BY-SA 3.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3198,
+      "closed_why": "2026-w51-hot-1214e-r3 went out for this slot"
+    },
+    {
+      "id": "2026-w51-hot-1214e-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "Saboti MP Caleb Amisi warns the *IEBC* against banning live 2027 election results.",
+      "fact": "The IEBC is revising election guidelines ahead of the 2027 general election.",
+      "source": "People Daily, 2026-12-14, Kenyans.co.ke, 2026-12-14",
+      "who": "IEBC",
+      "where": "National",
+      "when": "14 Dec 2026",
+      "side": "both",
+      "tone": "criticism",
+      "impact": "Live election results protect public trust in voting outcomes.",
+      "demand": "The IEBC must publish all proposed election rules for public participation by January 2027.",
+      "message": "The IEBC must guarantee transparent livestreaming of all 2027 election results.",
+      "action": "Submit your views on electoral rules during IEBC public participation forums",
+      "photo_query": "ballot box Kenya",
+      "beats": [
+        "MP Caleb Amisi warned the IEBC against banning live results.",
+        "“Nobody will cause violence,” Amisi said of live results.",
+        "The IEBC must publish proposed election rules by January 2027.",
+        "Should the IEBC broadcast all 2027 election results live?"
+      ],
+      "caption": "Live results guarantee election transparency. MP Caleb Amisi has warned against changing result broadcasting rules. The IEBC must publish all proposed election rules for public participation by January 2027. Should election results be streamed live from every polling station?\n\n#IEBC #KenyaOnRecord #Election2027",
+      "bg": "usiku",
+      "publish_at": "2026-12-14T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "DCI upgrades reduce police clearance processing time to 5 minutes for job seekers across Kenya.",
+        "Kenya Power must finish scheduled maintenance on time to avoid shutting down businesses for an entire day.",
+        "A Kisumu court jailed a motorcycle theft syndicate leader for 7 years.",
+        "Kenya expects an Ebola-free declaration on December 23 after zero confirmed cases.",
+        "The court revoked private title deeds for Sh45 million public land inside the Kisii State Lodge.",
+        "KUPPET demands junior school reforms as schools struggle with mounting debts and shortages."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "Nobody will cause violence over what he or she followed from the beginning to the end",
+          "speaker": "Amisi",
+          "context": "“Nobody will cause violence over what he or she followed from the beginning to the end,” Amisi said.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/inside-politics/caleb-amisi-warns-iebc-against-banning-election-livestreaming"
+        },
+        {
+          "text": "Hawajitumi. Have you sent them where opportunities and money is and they have refused to locomote there?",
+          "speaker": "Amisi",
+          "context": "“Hawajitumi. Have you sent them where opportunities and money is and they have refused to locomote there?” Amisi posed.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/inside-politics/caleb-amisi-pressures-osoro-to-apologise-over-go-to-hell-remark-to-poor-kenyans"
+        },
+        {
+          "text": "This needs an apology just in case you have any iota of humanity remaining in you. Otherwise enjoy the largesse while it lasts",
+          "speaker": "Amisi",
+          "context": "“This needs an apology just in case you have any iota of humanity remaining in you. Otherwise enjoy the largesse while it lasts,” Amisi added.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/inside-politics/caleb-amisi-pressures-osoro-to-apologise-over-go-to-hell-remark-to-poor-kenyans"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Caleb Amisi warns IEBC against banning election livestreaming",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa3BtSVU2QV9HQ2Zxb01XZk1DbUpzSnhfWHE4SzJYQzdKUFdHeE9SenNFMjhnc01JX2dBRklCdUNoemtHMG5GRmlvV1BYZDZxQ1lJdWFyWDhTcFdlN3Nha3ZwLUFTSENuR1hXcEJGcDVqc2NOd3pIbFAzNEtrZXdtUzY5bS1sOVhhWVV1aXpZZG1nLUxwZnJocHEybkVGaDFBUHBLamllcjc?oc=5",
+          "published": "2026-12-14"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "IEBC Moves to Update Election Guidelines Ahead of 2027 Polls",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMFUzRS1KRFJnWUFncENMeTc1N0xtNzN0SXdUa085eEhpcGt6d2NkejBGemVDS1BCUTlxZ1FCbkRKMklTX0J1SlVCaXY5T21wUkNJUHFFSGJNMHhYUHFNYXJOeXpybUt4QWs4bm4xeFlEc3hfZnhTTG1nVFY1TnlxbklXWVJUSDdJWmptTV9LQ095UDh0TnVMaG41MndvTHYwR3pXYw?oc=5",
+          "published": "2026-12-14"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.8/10. Start with a punchier hook that shows why live results matter now, e.g., “Kenyan voters risk a blackout on 2027 results – MP Caleb Amisi warns IEBC.”"
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 8,
+        "craft": 6,
+        "picture": 4,
+        "hold": 5,
+        "demand": 3,
+        "action": 5,
+        "fair": 7,
+        "impact": 5,
+        "human": 8,
+        "avg": 5.8,
+        "note": "Start with a punchier hook that shows why live results matter now, e.g., “Kenyan voters risk a blackout on 2027 results – MP Caleb Amisi warns IEBC.”"
+      },
+      "drafted_at": "2026-12-14T18:45:08.745200+03:00",
+      "replaced_by": "2026-w51-hot-1214e-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1214e-r3-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127835-iebc-directs-political-parties-submit-names-authorised-persons-signatures-october-15",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "IEBC Announces Requirement for Political Parties Ahead of 2027 Polls, Sets Deadline"
+        }
+      ],
+      "tv_clip": {
+        "channel": "KTN News",
+        "title": "Caleb Amisi Amkosoa Ruto kwa Kumlaumu Uhuru Kenyatta",
+        "url": "https://www.youtube.com/watch?v=rG6fy-8C3I8"
+      },
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3199,
+      "auto": true,
+      "decided_at": "2026-12-14T19:11:40.814436+03:00",
+      "auto_why": "best of 5 version(s): editor 5.8/10, every other check passed"
+    },
+    {
+      "id": "2026-w51-hot-1214e-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Patients",
+      "line": "Patients remain stranded in national referral hospitals carrying *mounting debts* in December 2026.",
+      "fact": "The Daily Nation reported mounting debts and broken promises in national referral hospitals.",
+      "message": "Patients remain stranded as national referral hospitals carry mounting debts and broken promises.",
+      "action": "Ask the Ministry of Health for each referral hospital debt list.",
+      "photo_query": "hospital ward Kenya",
+      "caption": "Patients remain stranded in national referral hospitals as mounting debts grow.\nThe Ministry of Health must publish each hospital debt list.\nWhich hospital delayed your treatment this year?\n\n#KenyaOnRecord",
+      "source": "Daily Nation, 2026-12-14",
+      "beats": [
+        "*Patients remain stranded* as hospital debts mount in December 2026.",
+        "The Daily Nation reported the debts on 14 December 2026.",
+        "The Ministry of Health must publish each hospital debt list.",
+        "Which hospital delayed your treatment this year?"
+      ],
+      "who": "National referral hospitals",
+      "where": "National",
+      "when": "14 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Patients remain stranded when national referral hospitals carry mounting debts.",
+      "bg": "usiku",
+      "publish_at": "2026-12-14T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "DCI upgrades reduce police clearance processing time to 5 minutes for job seekers across Kenya.",
+        "Kenya Power must finish scheduled maintenance on time to avoid shutting down businesses for an entire day.",
+        "A Kisumu court jailed a motorcycle theft syndicate leader for 7 years.",
+        "Kenya expects an Ebola-free declaration on December 23 after zero confirmed cases.",
+        "The court revoked private title deeds for Sh45 million public land inside the Kisii State Lodge.",
+        "KUPPET demands junior school reforms as schools struggle with mounting debts and shortages.",
+        "The IEBC must guarantee transparent livestreaming of all 2027 election results."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Inside national referral hospitals where mounting debts and broken promises leave patients stranded",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUXUxQTNxZDluUTJvcEV6dTZ5a0lzNi0wRmF6OXNiWmxVeXFuQWRXcEhSUmczNFdVekZobV85XzlYdE5LSlVOOXZ0WWotaWh4NnlQalVxUFhDbW1aMDV0dmJDSVg3X1VrMzhFbV9rVk9jOE1Vd0t3YjBkaE5wUWJMTVE5WkppbUdGRFVIa184STZhbTR4SWRaLTdacUdMSWNDYlJTSmNQSTZDZVk5cjhSc2g1Y1ltY1pLSG0tRkNaaFJuSHpJXzFyS2NUdnBYTV9NaVlrNnI2dDhxUEIx?oc=5",
+          "published": "2026-12-14"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "KNH is exploring a potential partnership with GiveWell to develop sustainable and cost-effective solutions for medical oxygen production, supply and delivery. The discussions, held on Monday, 30th November 2026, brought together KNH representatives and Mr Dilhan Perera, Senior Programme Officer at GiveWell",
+          "speaker": "KNH",
+          "context": "“KNH is exploring a potential partnership with GiveWell to develop sustainable and cost-effective solutions for medical oxygen production, supply and delivery. The discussions, held on Monday, 30th November 2026, brought together KNH representatives and Mr Dilhan Perera, Senior Programme Officer at GiveWell,” KNH state",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/news/700-patients-daily-kenyatta-hospital-eyes-oxygen-generation-plant-amid-supply-challenges"
+        },
+        {
+          "text": "So, 600,000 of them receive some level of care, but it is not as good as the global standard. That is why we want to implement access programmes to make medications more affordable",
+          "speaker": "Ouma Oluga",
+          "context": "“So, 600,000 of them receive some level of care, but it is not as good as the global standard. That is why we want to implement access programmes to make medications more affordable,” said Ouma Oluga, the Principal Secretary for Medical Services.",
+          "outlet": "Business Daily",
+          "link": "https://www.businessdailyafrica.com/bd/corporate/health/costly-treatment-leave-diabetes-patients-struggling-for-care-11249012"
+        },
+        {
+          "text": "We want to reduce the cost of medication by around 50 percent. We are working on an access programme in which the Ministry of Health will engage with manufacturers of diabetic products and medicines",
+          "speaker": "Dr Oluga",
+          "context": "“We want to reduce the cost of medication by around 50 percent. We are working on an access programme in which the Ministry of Health will engage with manufacturers of diabetic products and medicines,” said Dr Oluga.",
+          "outlet": "Business Daily",
+          "link": "https://www.businessdailyafrica.com/bd/corporate/health/costly-treatment-leave-diabetes-patients-struggling-for-care-11249012"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.1/10. Add the exact debt figures per hospital to make the impact concrete."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 7,
+        "fresh": 5,
+        "voice": 8,
+        "craft": 6,
+        "picture": 4,
+        "hold": 4,
+        "demand": 0,
+        "action": 7,
+        "fair": 5,
+        "impact": 5,
+        "human": 6,
+        "avg": 5.1,
+        "note": "Add the exact debt figures per hospital to make the impact concrete."
+      },
+      "drafted_at": "2026-12-14T18:50:53.594615+03:00",
+      "replaced_by": "2026-w51-hot-1214e-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1214e-r4-photo.jpg",
+      "photo_credit": "Photo: Unknown authorUnknown author / Wikimedia Commons, Public domain",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Leper_Ward,_Tumutumu_Hospital,_Kenya,_ca.1905-ca.1940_(imp-cswc-GB-237-CSWC47-LS7-046).jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Unknown authorUnknown author / Wikimedia Commons, Public domain",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3200,
+      "closed_why": "2026-w51-hot-1214e-r3 went out for this slot"
+    },
+    {
+      "id": "2026-w51-hot-1214e-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "IEBC is updating *election guidelines* ahead of the 2027 polls.",
+      "fact": "IEBC announced the update on 14 December 2026 ahead of the 2027 general election.",
+      "message": "IEBC is updating election rules for 2027 before voters vote.",
+      "action": "You should submit your views to IEBC during public participation.",
+      "photo_query": "ballot box Kenya",
+      "source": "Kenyans.co.ke, 2026-12-14",
+      "caption": "IEBC is updating election guidelines ahead of the 2027 polls.\nIEBC must publish the draft guidelines for public participation.\nWill you read the new guidelines before you register to vote?\n\n#KenyaOnRecord",
+      "beats": [
+        "IEBC is updating *election guidelines* for the 2027 polls.",
+        "IEBC announced the plan on 14 December 2026.",
+        "IEBC must publish the draft guidelines for *public participation*.",
+        "Will you read the new guidelines before you register to vote?"
+      ],
+      "who": "IEBC",
+      "where": "National",
+      "when": "14 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Voters will follow new rules at polling stations in the 2027 general election.",
+      "bg": "usiku",
+      "publish_at": "2026-12-14T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "DCI upgrades reduce police clearance processing time to 5 minutes for job seekers across Kenya.",
+        "Kenya Power must finish scheduled maintenance on time to avoid shutting down businesses for an entire day.",
+        "A Kisumu court jailed a motorcycle theft syndicate leader for 7 years.",
+        "Kenya expects an Ebola-free declaration on December 23 after zero confirmed cases.",
+        "The court revoked private title deeds for Sh45 million public land inside the Kisii State Lodge.",
+        "KUPPET demands junior school reforms as schools struggle with mounting debts and shortages.",
+        "The IEBC must guarantee transparent livestreaming of all 2027 election results.",
+        "Patients remain stranded as national referral hospitals carry mounting debts and broken promises."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "IEBC Moves to Update Election Guidelines Ahead of 2027 Polls",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMFUzRS1KRFJnWUFncENMeTc1N0xtNzN0SXdUa085eEhpcGt6d2NkejBGemVDS1BCUTlxZ1FCbkRKMklTX0J1SlVCaXY5T21wUkNJUHFFSGJNMHhYUHFNYXJOeXpybUt4QWs4bm4xeFlEc3hfZnhTTG1nVFY1TnlxbklXWVJUSDdJWmptTV9LQ095UDh0TnVMaG41MndvTHYwR3pXYw?oc=5",
+          "published": "2026-12-14"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "KIEMS kits and voting papers are considered strategic. We started the process of procuring them in July. We have gone through several processes. We have had eight cases on the procurement, but we are at the stage of giving an award letter",
+          "speaker": "Ethekon",
+          "context": "“KIEMS kits and voting papers are considered strategic. We started the process of procuring them in July. We have gone through several processes. We have had eight cases on the procurement, but we are at the stage of giving an award letter,\" Ethekon stated.",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/iebc-confirms-award-of-election-technology-tender-to-miru-systems-after-8-court-cases-n395034"
+        },
+        {
+          "text": "I wouldn't want to talk about that, but we also undertake that commissioners are not involved in those issues. We must allow the law to be followed. Those with complaints can always appeal, and when everything is finished, we will publish how the process was",
+          "speaker": "Ethekon",
+          "context": "“I wouldn't want to talk about that, but we also undertake that commissioners are not involved in those issues. We must allow the law to be followed. Those with complaints can always appeal, and when everything is finished, we will publish how the process was,” Ethekon said.",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/iebc-confirms-award-of-election-technology-tender-to-miru-systems-after-8-court-cases-n395034"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.8/10. Give the story a sharper hook and a uniquely Kenyan angle (e.g., a specific promise IEBC made last year or a controversial clause) and replace the generic ballot‑box image with a concrete scene of the public consultation."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 3,
+        "send": 3,
+        "clarity": 8,
+        "fresh": 3,
+        "voice": 7,
+        "craft": 6,
+        "picture": 3,
+        "hold": 4,
+        "demand": 4,
+        "action": 5,
+        "fair": 8,
+        "impact": 4,
+        "human": 5,
+        "avg": 4.8,
+        "note": "Give the story a sharper hook and a uniquely Kenyan angle (e.g., a specific promise IEBC made last year or a controversial clause) and replace the generic ballot‑box image with a concrete scene of the public consultation."
+      },
+      "drafted_at": "2026-12-14T18:54:12.814040+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1214e-r5-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/130272-iebc-begins-review-electoral-manuals-ahead-2027-general-election",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "IEBC Moves to Update Election Guidelines Ahead of 2027 Polls"
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3201,
+      "closed_why": "2026-w51-hot-1214e-r3 went out for this slot"
     }
   ],
   "scripts": {
-    "radio": "Habari zenu, and welcome back to Kenya on Record. Across the world, artificial intelligence and cloud computing are driving a massive race for data centres. Global tech giants need two vital things: vast amounts of reliable energy and land. Here at home, Kenya is aggressively positioning itself as a primary African hub, marketing our geothermal power and green grid to host multinational server farms.\n\nOn paper, this sounds like modern progress. Foreign investment, digital transformation, and Kenya claiming its place in the global digital economy. But accountability demands that we look beyond the ribbon-cutting.\n\nData hubs consume enormous amounts of electricity and water for cooling. What guarantees exist that our national grid will not prioritize foreign server farms over local manufacturing and ordinary households? Furthermore, what does Kenya truly gain? Server infrastructure creates remarkably few permanent jobs once construction ends. If we offer generous tax holidays, subsidized power, and sovereign data storage to foreign corporations without strict technology transfer and enforceable local value, we risk digital extractivism—giving away our national resources while remaining tenants on our own soil.\n\nPublic resources committed to data infrastructure must serve the public interest through open contracts and clear economic returns.\n\nKwa ufupi: Wakati Kenya inajitayarisha kuwa kitovu cha vituo vya data, lazima tujiulize nani anayefaidika hasa. Raslimali zetu kama umeme wa jotoardhi zisilinde maslahi ya mashirika ya kigeni pekee ilhali mwananchi hapati ajira wala umeme nafuu. Uwazi katika mikataba hii ni lazima.",
-    "voice_note": "Hey everyone, Kenya on Record here with a quick note on the tech deals happening right now. You’ve probably seen reports about foreign tech giants lining up to build mega data hubs in Kenya, especially around our geothermal fields. The official pitch is always foreign investment and modern jobs. But let’s be practical: data centres are essentially massive, power-hungry warehouses of computers. Once built, they employ very few people. Meanwhile, they lock down megawatts of our clean, reliable electricity. The accountability question is simple: what power tariffs are they paying, what tax exemptions were granted, and who actually controls the infrastructure? If our green grid powers foreign algorithms while local businesses struggle with high electricity bills, that is not a partnership—it is extraction. Contract details must be made public. Share this with your circles.",
-    "sms": "Usiibiwe: Mega data hubs use our public power grid and tax breaks. Demand transparency on energy subsidies and local jobs before deals are finalized.",
-    "reels": "Global tech giants want Kenya’s green energy to power their data hubs. But before we celebrate these multi-billion-shilling announcements, let's ask the hard questions: How many permanent jobs will they create? Will they pay fair commercial power tariffs, or are taxpayers subsidizing foreign server racks? Digital infrastructure without public accountability isn't progress—it's resource extraction in a shiny new suit. Keep Kenya on record."
+    "radio": "Good morning, listeners! This is your community voice on Kenya on Record. Today we dive into two big tech stories shaping our digital future. First, Google’s data centres here in Kenya are humming, but they’re hitting a power snag. The tech giant says its growing cloud services need reliable electricity, and the current grid can’t keep up with the demand. Google is urging the government and power producers to fast‑track new power plants and explore renewable options, from solar farms to geothermal, to keep the servers running round the clock.\n\nOn the other side, Airtel Kenya has announced plans for a regional mega data centre, a massive investment that could position East Africa as a digital hub. The project promises to bring thousands of jobs, boost internet speeds, and attract more foreign tech firms. Yet, it also raises questions about energy consumption and environmental impact. Will Airtel follow Google’s call for greener power? Can Kenya’s energy sector rise to the challenge?\n\nBoth stories underline a simple truth: as our data needs explode, power becomes the new bottleneck. It’s a call for policymakers, investors, and citizens to push for sustainable, reliable electricity that can power our digital dreams.\n\n**Muhtasari wa Kiswahili:** Google inahitaji umeme wa kutosha kwa vituo vyake vya data, huku Airtel ikipanga kituo kikubwa cha data cha kimikoa. Hii inaonyesha umuhimu wa uwekezaji katika umeme wa kisasa, usafi na endelevu, ili Kenya iendelee kuwa kitovu cha teknolojia. Stay tuned, stay informed.",
+    "voice_note": "Hey there, it's your Kenya on Record update. In the past week, Google told us its Kenyan data centres are scrambling for more power, warning that the current grid can’t meet the soaring demand of cloud services. They’re urging the government and power firms to speed up new, greener energy projects—think solar and geothermal—to keep the servers humming. Meanwhile, Airtel Kenya has unveiled plans for a regional mega data centre, a massive investment that could create thousands of jobs and boost internet speeds across East Africa. But with great data comes great power needs, and the question is whether the new centre will run on clean energy. Both stories highlight a key issue: our digital growth is now tied to reliable, sustainable electricity. Let’s keep the conversation going and push for a greener power future for Kenya. Thanks for listening!",
+    "sms": "Usiibiwe: Demand for power in data centres is rising. Ask providers to prioritize renewable energy for a greener, reliable digital Kenya.",
+    "reels": "This week, Google’s Kenyan data centres are sounding the alarm: they need more power to keep the cloud afloat. The tech giant is urging the government to fast‑track renewable energy projects—solar, geothermal, you name it—to avoid a digital blackout. As Kenya’s internet traffic soars, reliable, green electricity isn’t just a luxury; it’s a necessity. Stay informed, stay powered."
   },
   "spend_usd": 0.0
 }
