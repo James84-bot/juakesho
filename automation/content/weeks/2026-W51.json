@@ -578,7 +578,7 @@
           "published": "2026-08-03"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "no `where`: say where (county, town or national)",
@@ -620,7 +620,8 @@
       ],
       "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3196
+      "tg_msg": 3196,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w51-d3-sauti",
