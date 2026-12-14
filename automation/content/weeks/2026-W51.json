@@ -51,7 +51,7 @@
         }
       ],
       "fix": "failed a guard rule",
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "'Daily' is not in this post's material (PPB warns Kenyans over fraudsters posing as inspectors): say only what it states"
@@ -91,7 +91,8 @@
       ],
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3165
+      "tg_msg": 3165,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w51-d2-kenya",
@@ -1697,7 +1698,7 @@
           "published": "2026-12-14"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [
           "weak: editor scored 6.7/10. Add a clear Kenyan angle – how the relaunched Somali airline affects Kenyan travellers, tourism or business – to boost relevance and impact."
@@ -1742,7 +1743,14 @@
       "tg_msg": 3183,
       "auto": true,
       "decided_at": "2026-12-14T14:52:14.780575+03:00",
-      "auto_why": "best of 5 version(s): editor 6.7/10, every other check passed"
+      "auto_why": "best of 5 version(s): editor 6.7/10, every other check passed",
+      "published_at": "2026-12-14T15:34:42.977152+03:00",
+      "ig_id": "18158060647550414",
+      "fb_id": "1220111203911776",
+      "story_id": "17920212399518146",
+      "fb_story_id": "1589398736286809",
+      "yt_id": "c4c6eGUBvhU",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w51-hot-1214a-r5",
