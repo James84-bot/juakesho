@@ -3,92 +3,95 @@
   "created": "2026-12-07T00:43:49.432516+03:00",
   "posts": [
     {
-      "id": "2026-w51-d1-usiibiwe-r2",
+      "id": "2026-w51-d1-usiibiwe-r3",
       "template": "usiibiwe",
       "lane": "young_pro",
+      "title": "Fake *PPB inspectors* target local chemists",
+      "sender": "+254 7XX XXX XXX",
+      "sms": "Your chemist licence has expired. Send an inspection fee of Sh5,000 immediately to avoid closure.",
+      "tips": [
+        "Always verify inspector credentials through the official PPB portal.",
+        "Official PPB inspectors do not collect cash or M-Pesa on site.",
+        "Report suspicious inspectors immediately to the police or PPB."
+      ],
+      "beats": [
+        "PPB warned Kenyans about *fake inspectors* targeting local chemists.",
+        "Scammers demand instant *M-Pesa cash* to clear fake violations.",
+        "Legitimate PPB officers never collect *direct cash* on site.",
+        "Has an inspector ever asked you for a direct *cash payment*?"
+      ],
+      "message": "The Pharmacy and Poisons Board warned Kenyans about fraudsters posing as inspectors to extort chemists.",
+      "action": "Verify any Pharmacy and Poisons Board inspector before paying inspection fees.",
+      "photo_query": "pharmacy shelves Kenya",
+      "source": "People Daily, 2026-12-09",
+      "caption": "The Pharmacy and Poisons Board has issued an alert over fraudsters posing as inspectors to extort chemists. Always verify credentials through official PPB channels, People Daily reports.\n\nHas an inspector ever asked for cash at your business?\n\n#Usiibiwe #KenyaOnRecord",
+      "who": "Pharmacy and Poisons Board",
+      "where": "National",
+      "when": "9 Dec 2026",
       "side": "none",
       "tone": "explainer",
-      "title": "Fake Equity Bank links during system outages",
-      "sender": "+254 7XX XXX XXX",
-      "sms": "Dear customer, Equity app is down. Click bit.ly/eq-reset to update your pin and restore services immediately.",
-      "tips": [
-        "Equity will never ask for your pin or otp to fix app downtime.",
-        "Ignore unsolicited SMS links offering to restore your bank account.",
-        "Call Equity Bank directly on official helpline numbers to verify."
-      ],
-      "message": "Equity Bank warned customers not to click fake links or share pins during bank downtime.",
-      "action": "Call Equity Bank customer care on official lines to report fake messages",
-      "photo_query": "Equity Bank branch Kenya",
-      "source": "Tuko News, 2026-12-11",
-      "caption": "Equity Bank warned customers against fraudsters targeting users during service downtime. Scammers send fake text links to trick people into giving away pins and account details. Never share your bank pin with anyone online, Tuko News reports.\n\nReport suspicious messages directly to Equity Bank on official helplines. #EquityBank #UrgentCallToPrepare #KenyaOnRecord",
-      "beats": [
-        "Equity Bank warned customers against *fraudsters* during service downtime.",
-        "Scammers send fake text links claiming to restore your mobile app.",
-        "Never share your banking *pin* with anyone offering help.",
-        "Did you receive a suspicious text when banking apps went down?"
-      ],
+      "impact": "Chemists risk losing money to extortion schemes run by fake regulators.",
       "bg": "usiku",
-      "publish_at": "2026-12-14T09:23:00+03:00",
-      "version": 1,
-      "fix": "failed a guard rule",
+      "publish_at": "2026-12-14T11:28:00+03:00",
+      "version": 2,
       "material": {
         "kind": "scam",
-        "key": "news:https://news.google.com/rss/articles/CBMisgFBVV95cUxON2R6SmNoVFRpSWM5RGN5a19jY3lyRG5hbWstNlFUUDdnQl9CeWVXTnpxU2hfSDY4NDZJRWtGTnZlOXRaZnBaUXc1ajF2Qm1fbHVucmhISWVGTWN4cmtkbXhmUnZVMDVHa0ZSVUN2MVF0NThHV1l6S1l2eEM2b0lHa2hHVGZmWFI2dExrVEsyTXdnU1RuMkZjdjltM1NVa0dSazQ4cUtVUGphUE1wM0hGNG9R?oc=5",
-        "title": "\"Do not engage\": Equity Bank Kenya services down, bank warns against fraudsters",
-        "outlet": "Tuko News",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2R6SmNoVFRpSWM5RGN5a19jY3lyRG5hbWstNlFUUDdnQl9CeWVXTnpxU2hfSDY4NDZJRWtGTnZlOXRaZnBaUXc1ajF2Qm1fbHVucmhISWVGTWN4cmtkbXhmUnZVMDVHa0ZSVUN2MVF0NThHV1l6S1l2eEM2b0lHa2hHVGZmWFI2dExrVEsyTXdnU1RuMkZjdjltM1NVa0dSazQ4cUtVUGphUE1wM0hGNG9R?oc=5",
-        "published": "2026-12-11"
-      },
-      "status": "awaiting",
-      "guard": {
-        "errors": [
-          "shouting reads as clickbait: words in capitals (PIIGS, SMS, XXX) (let the numbers carry the urgency)"
-        ],
-        "warnings": [
-          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
-        ]
+        "key": "news:https://news.google.com/rss/articles/CBMikAFBVV95cUxOT2I1emh0QlRTYTI2SGhHRWZtR2FEVUFtMFRDNE95SlY5RG1DMlBSY3kyYTN3NEIzamtxbFN3cy1DUEtpek1WUnV4YXpoV0QzOWcxYjRWU1Z4bkdPWWNIdjJRM3I4V1E4T1Jnb2NLNEt0bk9xZkozZ1N3NFEwZzQyUU9zUmhITGhjZGZ3UXk1WVA?oc=5",
+        "title": "PPB warns Kenyans over fraudsters posing as inspectors",
+        "outlet": "People Daily",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT2I1emh0QlRTYTI2SGhHRWZtR2FEVUFtMFRDNE95SlY5RG1DMlBSY3kyYTN3NEIzamtxbFN3cy1DUEtpek1WUnV4YXpoV0QzOWcxYjRWU1Z4bkdPWWNIdjJRM3I4V1E4T1Jnb2NLNEt0bk9xZkozZ1N3NFEwZzQyUU9zUmhITGhjZGZ3UXk1WVA?oc=5",
+        "published": "2026-12-09"
       },
       "source_links": [
         {
-          "outlet": "Tuko News",
-          "title": "\"Do not engage\": Equity Bank Kenya services down, bank warns against fraudsters",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2R6SmNoVFRpSWM5RGN5a19jY3lyRG5hbWstNlFUUDdnQl9CeWVXTnpxU2hfSDY4NDZJRWtGTnZlOXRaZnBaUXc1ajF2Qm1fbHVucmhISWVGTWN4cmtkbXhmUnZVMDVHa0ZSVUN2MVF0NThHV1l6S1l2eEM2b0lHa2hHVGZmWFI2dExrVEsyTXdnU1RuMkZjdjltM1NVa0dSazQ4cUtVUGphUE1wM0hGNG9R?oc=5",
-          "published": "2026-12-11"
+          "outlet": "People Daily",
+          "title": "PPB warns Kenyans over fraudsters posing as inspectors",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT2I1emh0QlRTYTI2SGhHRWZtR2FEVUFtMFRDNE95SlY5RG1DMlBSY3kyYTN3NEIzamtxbFN3cy1DUEtpek1WUnV4YXpoV0QzOWcxYjRWU1Z4bkdPWWNIdjJRM3I4V1E4T1Jnb2NLNEt0bk9xZkozZ1N3NFEwZzQyUU9zUmhITGhjZGZ3UXk1WVA?oc=5",
+          "published": "2026-12-09"
         }
       ],
+      "fix": "failed a guard rule",
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "'Daily' is not in this post's material (PPB warns Kenyans over fraudsters posing as inspectors): say only what it states"
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
       "critic": {
         "hook": 8,
         "send": 7,
         "clarity": 8,
-        "fresh": 7,
+        "fresh": 8,
         "voice": 8,
         "craft": 8,
         "picture": 7,
         "hold": 8,
         "demand": 8,
         "action": 8,
-        "fair": 8,
+        "fair": 9,
         "impact": 8,
-        "human": 8,
-        "avg": 7.8,
-        "note": "Sharp scam alert that speaks directly to mobile banking users without preaching."
+        "human": 9,
+        "avg": 8.0,
+        "note": "Make the final action a concrete command to a named office instead of a general instruction."
       },
-      "trend": "#UrgentCallToPrepare",
-      "drafted_at": "2026-12-14T08:41:31.135532+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d1-usiibiwe-r2-photo.jpg",
-      "photo_credit": "Photo: The original uploader was Snow storm in Eastern As / Wikimedia Commons, CC BY 3.0",
+      "drafted_at": "2026-12-14T10:46:26.203639+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d1-usiibiwe-r3-photo.jpg",
+      "photo_credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
       "photo_kind": "symbolic",
       "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:PIIGS_Mk_4_map.png",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:KES0200r.jpg",
       "shot_info": [
         {
-          "credit": "Photo: The original uploader was Snow storm in Eastern As / Wikimedia Commons, CC BY 3.0",
+          "credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
           "title": ""
         }
       ],
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3151
+      "tg_msg": 3165
     },
     {
       "id": "2026-w51-d2-kenya",
@@ -906,10 +909,10 @@
     }
   ],
   "scripts": {
-    "radio": "Jambo and welcome to Kenya on Record, your trusted voice for accountability and consumer protection. I’m your host.\n\nThis week, we are looking at financial safety and how cybercriminals target unsuspecting Kenyans during bank maintenance windows. Equity Bank recently notified customers about system downtime, but along with that came a critical warning: fraudsters are actively capitalizing on these service disruptions to steal your money.\n\nHere is how the scam works. When your mobile banking app isn't working, panic sets in. That is precisely when a scammer sends a text message claiming your account is locked, complete with a malicious link to 'reactivate' it. Or, someone calls posing as a customer care agent asking for your PIN to resolve a failed transaction.\n\nWe must remember one golden rule: Equity Bank—or any reputable financial institution—will never ask for your confidential PIN, password, or send you links to fix app access. If your transactions stall during downtime, do not panic. Simply wait it out and verify updates via official bank channels.\n\nKwa mukhtasari wa Kiswahili: Banki ya Equity imewaonya wateja kuwa waangalifu wakati wa ukarabati wa mitambo. Wezi wa mtandaoni wanatumia fursa hii kutuma jumbe za uongo zenye link au kupiga simu wakiomba PIN yako. Kumbuka, benki haitawahi kukuomba nambari ya siri wala kukutumia link kurekebisha akaunti. Linda pesa zako.\n\nStay alert and keep following Kenya on Record.",
-    "voice_note": "Habari za leo. This is a quick head-up from Kenya on Record regarding your hard-earned money. Equity Bank recently issued a scam warning during their system downtime, and every Kenyan needs to hear this.\n\nScammers love banking disruptions. The moment your app goes offline, fraudsters send fake SMS messages with links asking you to 'verify' your details or reset your PIN. Please, do not fall for it.\n\nEquity Bank will never ask for your PIN, OTP, or send you random links to restore service. If you get a suspicious message or call, ignore it. Wait for official updates on their verified channels.\n\nForward this voice note to your family and WhatsApp groups so nobody loses their savings. Stay safe!",
-    "sms": "USIIBIWE: Equity Bank downtime is scammer peak hour. Equity will NEVER ask for your PIN or send SMS links to fix access. Keep your details safe.",
-    "reels": "Notice how every time a bank system goes down, suspicious SMS messages flood your phone? During Equity Bank's recent downtime, fraudsters targeted customers with fake links to reset access. Let’s be clear: Equity will never ask for your PIN or send links to fix your app. Don't let panic cost you your money. Stay alert and keep your PIN private."
+    "radio": "Good day listeners, welcome to Kenya on Record. Today, we bring you an important alert from the Pharmacy and Poisons Board that affects chemist operators and medicine buyers across the country.\n\nThe board has warned that fraudsters are currently posing as official inspectors to extort money from local chemists. These fake inspectors target small business owners, alleging violations and demanding immediate cash or M-Pesa payments to avoid arrest or closure.\n\nThis is pure extortion. Genuine Pharmacy and Poisons Board inspectors do not collect cash or personal mobile transfers on the spot under any circumstances. Furthermore, every legitimate officer carries an official staff badge complete with a verifiable QR code. Before allowing anyone to inspect your facility, insist on seeing their official badge. You can verify their identity by scanning the QR code or sending their badge number to shortcode 21031.\n\nIf anyone shows up at your business demanding cash fines, do not pay. Report them immediately to the nearest police station or directly to the Pharmacy and Poisons Board.\n\nKwa ufupi: Bodi ya Dawa na Sumu, PPB, imeonya kuhusu matapeli wanaojifanya wakaguzi wa maduka ya dawa ili kuitisha rushwa. Wakaguzi halali hawachukui pesa mkononi wala kwa M-Pesa. Kila mkaguzi halisi ana kitambulisho chenye QR code. Hakikisha umeidhinisha utambulisho wao kupitia SMS nambari 21031 kabla ya kuwaruhusu. Usikubali kutapeliwa.",
+    "voice_note": "Hujambo, this is Kenya on Record with an urgent Usiibiwe update for pharmacy owners and consumers.\n\nThe Pharmacy and Poisons Board has issued a warning regarding fraudsters impersonating official inspectors. These conmen are entering local chemists, threatening operators with fake compliance violations, and demanding instant cash or M-Pesa bribes.\n\nHere is what you need to know: Official PPB inspectors will never ask for money on site. Every legitimate officer carries an official badge with a scannable QR code. You can easily verify their credentials by texting their badge number to shortcode 21031.\n\nIf anyone demands cash to clear your pharmacy, refuse and report them to the authorities immediately. Please pass this voice note to any chemist owner or pharmacist you know. Stay safe, stay informed.",
+    "sms": "Usiibiwe: Fake PPB inspectors are extorting chemists. Real officers carry QR-coded badges & never take cash. Verify inspector credentials via SMS to 21031.",
+    "reels": "If you run a chemist or buy medicine locally, pay attention. The Pharmacy and Poisons Board has warned that fraudsters are posing as inspectors to extort money from pharmacy owners. Real PPB officers carry valid badges with QR codes and never demand cash on the spot. Verify any inspector by sending their badge number to shortcode 21031. Protect your business and report impostors immediately."
   },
   "spend_usd": 0.0
 }
