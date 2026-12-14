@@ -2396,6 +2396,93 @@
       "reel": true,
       "tg_msg": 3201,
       "closed_why": "2026-w51-hot-1214e-r3 went out for this slot"
+    },
+    {
+      "id": "2026-w51-searching-1214",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Monday 14 December",
+      "rows": [
+        {
+          "query": "kenya power",
+          "label": "2K+",
+          "title": "Plan ahead: KPLC announces power outages in 11 counties tomorrow",
+          "source": "Tuko News",
+          "url": "https://www.tuko.co.ke/kenya/649837-kenya-power-lists-areas-11-counties-face-electricity-interruptions-tuesday-december-15/"
+        },
+        {
+          "query": "zamalek",
+          "label": "200+",
+          "title": "Live score: Smouha vs. Zamalek (Egyptian Premier League – Matchday 11) - Egyptian Football - Sports",
+          "source": "Ahram Online",
+          "url": "https://english.ahram.org.eg/NewsContent/6/51/585848/Sports/Egyptian-Football/Live-score-Smouha-vs-Zamalek-Egyptian-Premier-Leag.aspx"
+        },
+        {
+          "query": "google pixel 11 pro xl",
+          "label": "200+",
+          "title": "Google's most questionable Pixel 11 Pro feature is finally getting useful",
+          "source": "MakeUseOf",
+          "url": "https://www.makeuseof.com/google-pixel-hilight-finally-getting-useful/"
+        },
+        {
+          "query": "boxing",
+          "label": "200+",
+          "title": "KDF retain national boxing league crown in Nanyuki",
+          "source": "Citizen Digital",
+          "url": "https://citizen.digital/article/kdf-retainational-boxing-league-crown-inanyuki-n395579"
+        },
+        {
+          "query": "samsung",
+          "label": "200+",
+          "title": "Samsung and Watu bring Mini LED TVs to Kenyans on daily instalments",
+          "source": "TechTrendsKE",
+          "url": "https://techtrendske.co.ke/2026/12/14/samsung-and-watu-bring-mini-led-tvs-to-kenyans-on-daily-instalments/"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "Tuko News",
+          "link": "https://www.tuko.co.ke/kenya/649837-kenya-power-lists-areas-11-counties-face-electricity-interruptions-tuesday-december-15/",
+          "title": "Plan ahead: KPLC announces power outages in 11 counties tomorrow"
+        },
+        {
+          "outlet": "Ahram Online",
+          "link": "https://english.ahram.org.eg/NewsContent/6/51/585848/Sports/Egyptian-Football/Live-score-Smouha-vs-Zamalek-Egyptian-Premier-Leag.aspx",
+          "title": "Live score: Smouha vs. Zamalek (Egyptian Premier League – Matchday 11) - Egyptian Football - Sports"
+        },
+        {
+          "outlet": "MakeUseOf",
+          "link": "https://www.makeuseof.com/google-pixel-hilight-finally-getting-useful/",
+          "title": "Google's most questionable Pixel 11 Pro feature is finally getting useful"
+        },
+        {
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/kdf-retainational-boxing-league-crown-inanyuki-n395579",
+          "title": "KDF retain national boxing league crown in Nanyuki"
+        },
+        {
+          "outlet": "TechTrendsKE",
+          "link": "https://techtrendske.co.ke/2026/12/14/samsung-and-watu-bring-mini-led-tvs-to-kenyans-on-daily-instalments/",
+          "title": "Samsung and Watu bring Mini LED TVs to Kenyans on daily instalments"
+        }
+      ],
+      "publish_at": "2026-12-14T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-14T20:04:59+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 3209,
+      "auto": true,
+      "decided_at": "2026-12-14T20:05:02.959772+03:00"
     }
   ],
   "scripts": {
