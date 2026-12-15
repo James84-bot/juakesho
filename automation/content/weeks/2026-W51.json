@@ -4262,6 +4262,93 @@
       "fb_story_id": "1159257083363033",
       "yt_id": "oF3MVjMmMsI",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w51-searching-1215",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Tuesday 15 December",
+      "rows": [
+        {
+          "query": "al-hazem vs al qadsiah",
+          "label": "500+",
+          "title": "Al Hazem vs Al Qadsiah: Saudi Pro League stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cwzr5x03d8n7t"
+        },
+        {
+          "query": "levi colwill",
+          "label": "200+",
+          "title": "Chelsea reach decision on selling Levi Colwill to Liverpool",
+          "source": "TEAMtalk",
+          "url": "https://www.teamtalk.com/liverpool/levi-colwill-liverpool-chelsea-january-transfer-latest"
+        },
+        {
+          "query": "ollie watkins",
+          "label": "200+",
+          "title": "Arsenal reach Ollie Watkins transfer verdict as they decide to listen to offers for Gyokeres",
+          "source": "Football365",
+          "url": "https://www.football365.com/news/arsenal-ollie-watkins-transfer-verdict-gyokeres-decision"
+        },
+        {
+          "query": "matthijs de ligt",
+          "label": "200+",
+          "title": "Man Utd set one condition for Matthijs de Ligt's £29m January sale as Mauricio Pochettino plans to keep Dutch ",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en-ke/news/man-utd-matthijs-de-ligt-january-sale-mauricio-pochettino-plans-keep-defender/blt232fbc1788ee5de9"
+        },
+        {
+          "query": "bayern ajax talanta stadium skyboxes",
+          "label": "200+",
+          "title": "Details of Talanta Stadium Skyboxes Going for Up to Ksh12.5 Million",
+          "source": "Kenyans.co.ke",
+          "url": "https://www.kenyans.co.ke/news/130288-fans-pay-ksh125-million-luxury-skyboxes-talanta-stadium-bayern-vs-ajax-game"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "BBC",
+          "link": "https://www.bbc.com/sport/football/live/cwzr5x03d8n7t",
+          "title": "Al Hazem vs Al Qadsiah: Saudi Pro League stats & head-to-head"
+        },
+        {
+          "outlet": "TEAMtalk",
+          "link": "https://www.teamtalk.com/liverpool/levi-colwill-liverpool-chelsea-january-transfer-latest",
+          "title": "Chelsea reach decision on selling Levi Colwill to Liverpool"
+        },
+        {
+          "outlet": "Football365",
+          "link": "https://www.football365.com/news/arsenal-ollie-watkins-transfer-verdict-gyokeres-decision",
+          "title": "Arsenal reach Ollie Watkins transfer verdict as they decide to listen to offers for Gyokeres"
+        },
+        {
+          "outlet": "Goal.com",
+          "link": "https://www.goal.com/en-ke/news/man-utd-matthijs-de-ligt-january-sale-mauricio-pochettino-plans-keep-defender/blt232fbc1788ee5de9",
+          "title": "Man Utd set one condition for Matthijs de Ligt's £29m January sale as Mauricio Pochettino plans to keep Dutch "
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "link": "https://www.kenyans.co.ke/news/130288-fans-pay-ksh125-million-luxury-skyboxes-talanta-stadium-bayern-vs-ajax-game",
+          "title": "Details of Talanta Stadium Skyboxes Going for Up to Ksh12.5 Million"
+        }
+      ],
+      "publish_at": "2026-12-15T20:50:40.827231+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-15T20:30:40+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 3276,
+      "auto": true,
+      "decided_at": "2026-12-15T20:30:45.600096+03:00"
     }
   ],
   "scripts": {
