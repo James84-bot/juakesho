@@ -4126,13 +4126,139 @@
       "reel": true,
       "tg_msg": 3264,
       "closed_why": "2026-w51-hot-1215e-r2 went out for this slot"
+    },
+    {
+      "id": "2026-w51-hot-1215b1846",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "IEBC has *25.4 million* voters and wants 2.9 million more by 2027.",
+      "fact": "IEBC targets 2.9 million new voters before the next general election.",
+      "source": "Kenyans.co.ke, 2026-12-15, Tuko News, 2026-12-15, Capital FM News, 2026-12-15",
+      "photo_query": "IEBC voter registration Nairobi",
+      "message": "IEBC has 25.4 million voters and wants 2.9 million more by 2027.",
+      "action": "Check your status on the IEBC portal before January 11.",
+      "beats": [
+        "IEBC starts the next voter registration drive on January 11.",
+        "They want 2.9 million new voters before the 2027 polls.",
+        "Our national roll currently sits at 25.4 million people.",
+        "Have you checked your polling station details yet?"
+      ],
+      "caption": "IEBC starts the next registration drive on January 11. They are chasing 2.9 million new voters to add to the 25.4 million already on the roll.\n\nHave you checked your polling station details yet?",
+      "who": "IEBC",
+      "where": "National",
+      "when": "January 2027",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "2.9 million more Kenyans could be eligible to vote in the 2027 general election.",
+      "bg": "usiku",
+      "publish_at": "2026-12-15T19:06:00+03:00",
+      "hot": true,
+      "avoid": [
+        "Governors warned of a healthcare shutdown unless national health funds are released by December 18.",
+        "SHA has invited Kenyan suppliers to bid for six new supply contracts.",
+        "Murang’a County trained 100 youths to work as certified football referees across local leagues.",
+        "Hundreds of young Kenyans turned up for military recruitment in West Pokot seeking stable jobs."
+      ],
+      "breaking": {
+        "title": "IEBC registers over 25.4 million voters, targets 2.9 million more ahead of 2027 polls",
+        "outlets": [
+          "Capital FM News",
+          "Citizen Digital",
+          "People Daily",
+          "The Standard",
+          "The Star, Kenya"
+        ]
+      },
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "IEBC sets January 11 date for second phase of voter registration",
+          "link": "https://capitalfm.africa/iebc-sets-january-11-date-for-second-phase-of-voter-registration/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-15"
+        },
+        {
+          "outlet": "People Daily",
+          "title": "IEBC sets February date for audit of voters’ register amid dead voter claims",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQjIwM2xBLWpiSWMxSDJvYlBhQkk3am5STlpwMEJ1QUNLVWJBUVo2ckJoQU5CZDRmT3dROFBxT3JxX0NBYjVJR1RzTXFQbC1kay0yZW5JRXJWN1dUenl2NmZzbTNqbGFzN2c0MDBZUnNDMXY0T2MzSWJ5U29Bc3NydXRRLWRfeGhIOXk0My1pa2NOcDJITnNUcjJadVJpbXR0dGk1QTdEbWRyekRt?oc=5",
+          "published": "2026-12-15"
+        },
+        {
+          "outlet": "The Standard",
+          "title": "IEBC: Registered voters hit 25.4 million ahead of 2027 polls",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcXdCYV9kV3piSlhTdDEzVVBSZlFYWVBmX3BEMVg4ZFl1bkRHZFhHblRZUS1kYVVVb0FCMnZDaURRSGNxaF90ejhXVkpNVk5oSWVkdzg3RVFMbUx0MndQaUhfbjBzZzJVNVZqMEY5UkpoTzhXNi1PLU90TGxmR09qV2dyc3hNXzZTRHk1VFpPbk5CS2I2dU9FZnRoUVVORjVaS2xKYmtqd05BRjZ2eXB2M2wxQ2RJOHFwd1E?oc=5",
+          "published": "2026-12-15"
+        },
+        {
+          "outlet": "The Star, Kenya",
+          "title": "IEBC begins procurement of firm to audit 2027 voters' register",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQb3NGQUxDRVRvbHg3T2U2TER6RWZZNjExZll4UFVUblhBNjhRRldQREJxS2ZXUXRwbGZ6YS01aDdhVG1Kc1BqUE9zRWlEaDdPYUN5Y3VJUkJsTXl4QWtCNDVab19ZLXRqek1sWHlxaENVUi1URF8zR2loLXRQUHJxQkU0WW8wQjB6Vm5SS29FcUxwNVNvY0c0M1ZuT3J1T09EM0REQTBQdw?oc=5",
+          "published": "2026-12-15"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "IEBC Announces Changes to Voter Registration Ahead of 2027 Elections",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWmJ2cGVVV0JXVVFtVWFDS0NKZDVqc2d6c2JKUHVieEJBd0l0MFhmYWoxS0FFZi1vbmVGcHBFRl9vUlhBZUFXVUtzT2IxY1J5X0VvQndZajJQM1JGNWpiTG1MZ294RXN3REpUQWtFS2o1OGxicTA4YVJXMnNvUXZRMVljcjY0ODNUVGx3MWZVcm9MM1AyWUVwend5NjM5U2lt?oc=5",
+          "published": "2026-12-15"
+        },
+        {
+          "outlet": "Tuko News",
+          "title": "Coming soon: IEBC announces dates for second wave of mass voter registration",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSzhPUTdRQmNDSFZ4bmwxMXlnZi1GRVNWa0ktS3Y5YlYxY19XMzREdGRPTWxyR1VLYjZiUDVseVowQmVnSElhR0FmS2gwdS0wZDNpeUxpNFEyNGdoR0RXV01qbzFpOTV3V2R1cmNYaUU4VEVJMFJKTFF4WldjTVJ5T0hqemxNb0FwRXVFRlhEYnh3SEZLZHV3MQ?oc=5",
+          "published": "2026-12-15"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.5/10. The post is informative but lacks a 'so what' factor; it should explain why the 2.9 million target is ambitious or controversial given past voter apathy or registration hurdles."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 4,
+        "voice": 7,
+        "craft": 6,
+        "picture": 5,
+        "hold": 6,
+        "demand": 9,
+        "action": 6,
+        "fair": 8,
+        "impact": 7,
+        "human": 6,
+        "avg": 6.5,
+        "note": "The post is informative but lacks a 'so what' factor; it should explain why the 2.9 million target is ambitious or controversial given past voter apathy or registration hurdles."
+      },
+      "drafted_at": "2026-12-15T18:55:45.356373+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1215b1846-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/iebc-seeks-2-9m-more-voters-in-second-phase-of-enhanced-voter-registration/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "IEBC seeks 2.9M more voters in second phase of enhanced registration"
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3268,
+      "auto": true,
+      "decided_at": "2026-12-15T18:57:33.786810+03:00",
+      "auto_why": "best of 1 version(s): editor 6.5/10, every other check passed"
     }
   ],
   "scripts": {
-    "radio": "Good morning, listeners! You’re tuned into Community Voice FM with your host, Aisha. Today we’re talking about a major change in the Kenya Defence Forces recruitment process for 2026. The KDF has announced that all job seekers will now undergo biometric verification – fingerprint and facial scans – before any appointment is confirmed. In addition, the army will stop sending out traditional calling letters to shortlisted candidates. What does this mean for you?\n\nFirst, the biometric checks are meant to curb impersonation and ensure that the person who applied is the one who gets the job. You’ll be required to visit a designated KDF recruitment centre, present your national ID, and have your biometrics captured. It’s a one‑time process, and the data will be stored securely for future reference.\n\nSecond, the absence of calling letters means you won’t get a paper invitation telling you to report for an interview. Instead, the KDF will notify successful applicants via SMS and email. Make sure the contact details you provide are accurate and up‑to‑date. If you haven’t received any communication within two weeks of the advertised deadline, assume you were not shortlisted – the KDF won’t follow up with a phone call.\n\nWhat can you do? Double‑check your application details, keep your phone and email active, and be ready to attend the biometric centre promptly. If you’re unsure about the process, visit the official KDF recruitment website or call the helpline.\n\nThat’s all for today’s briefing. Stay informed, stay prepared, and keep your ambitions alive. This is Aisha, signing off.\n\n---\n\nMuhtasari wa Kiswahili: KDF itafanya ukaguzi wa biometrics kwa waombaji kazi mwaka 2026, na haitatuma barua za mwito. Hakikisha maelezo yako sahihi, angalia SMS na barua pepe kwa taarifa, na jiandikishe kwenye kituo cha biometrics haraka. Endelea kuwa macho na usikose nafasi yako.",
-    "voice_note": "Hey there, it’s Aisha from Kenya on Record. Quick update: the KDF recruitment for 2026 now requires biometric checks – fingerprints and facial scans – and they’ve stopped sending calling letters. So, if you applied, make sure your phone number and email are correct because you’ll get an SMS or email if you’re shortlisted. No letter means no surprise visits – you’ll know instantly. Head to the nearest KDF recruitment centre for the biometric capture as soon as you’re notified. Keep your ID handy, and double‑check all your contact details. Stay sharp, stay ready, and good luck!",
-    "sms": "Usiibiwe: KDF 2026 itahitaji biometrics na haitatumia barua za mwito. Hakikisha maelezo yako sahihi, jifunze jinsi ya kupokea SMS na barua pepe.",
-    "reels": "This week’s top story: KDF recruitment is changing. No more calling letters – you’ll get SMS or email alerts. And every applicant must now complete biometric verification – fingerprints and facial scans – at a designated centre. Make sure your contact details are spot on, and be ready to act fast. Stay ahead, stay informed."
+    "radio": "Habari zenu, this is Kenya on Record. As we look toward the 2027 General Elections, the IEBC has set an ambitious target: registering 2.9 million new voters. This push aims to bring our total voter register to 28.3 million Kenyans. Now, why does this matter to you? Your vote is your voice, and a register of this size is a massive undertaking that requires transparency. We are watching the process closely to ensure that the registration centers are accessible, the kits are functional, and the process remains free from manipulation. We’ve seen in the past how administrative hurdles can disenfranchise eligible voters. Whether you are turning 18 or have never registered before, keep an eye on official IEBC communication regarding registration drives in your ward. We’ll be tracking the progress of these kits and the mobilization efforts to ensure every eligible Kenyan gets a fair chance to be on the roll. Remember, accountability starts with your participation, but it continues with your vigilance. Stay informed, stay involved, and let’s keep the commission on its toes. This is Kenya on Record, your watchdog for a better nation.\n\nKiswahili Summary: IEBC imelenga kusajili wapiga kura milioni 2.9 wapya ili kufikisha jumla ya milioni 28.3 kabla ya uchaguzi wa 2027. Kenya on Record itafuatilia mchakato huu ili kuhakikisha haki na uwazi.",
+    "voice_note": "Hey everyone, it’s Kenya on Record. Big news from the IEBC—they’re aiming to register 2.9 million new voters ahead of the 2027 polls, targeting a total of 28.3 million registered voters. If you aren't registered yet, or if you’ve moved and need to transfer your station, now is the time to start paying attention to their rollout plan. We’ll be monitoring the registration centers to ensure they’re actually working and that no one is being locked out. Don’t wait until the last minute—your vote is your power. Keep it locked here for updates on where to go and what you need. Let’s stay alert.",
+    "sms": "Usiibiwe: IEBC targets 2.9M new voters for 2027. Ensure you are registered correctly. Verify your details early to avoid last-minute glitches. Stay vigilant!",
+    "reels": "The IEBC is targeting 2.9 million new voters, aiming for a record 28.3 million total ahead of 2027. But are the kits ready? Is the process transparent? We’re watching. Don’t just register—verify. Your vote is your power. Stay informed with Kenya on Record."
   },
   "spend_usd": 0.0
 }
