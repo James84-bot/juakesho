@@ -3069,13 +3069,119 @@
       "reel": true,
       "tg_msg": 3237,
       "closed_why": "2026-w51-hot-1215-r2 went out for this slot"
+    },
+    {
+      "id": "2026-w51-hot-1215b1345",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Security",
+      "line": "DCI officers seized a *loaded pistol* and arrested six suspects in Meru.",
+      "fact": "Officers recovered a loaded pistol and detained six suspects carrying illegal arms in Meru.",
+      "source": "People Daily, 2026-12-15",
+      "message": "Police in Meru seized an illegal loaded pistol and detained six suspects.",
+      "action": "Report suspicious activity or unregistered firearms to the police on 999 or 112.",
+      "photo_query": "Kenya police vehicle",
+      "event_query": "DCI officers Meru Kenya",
+      "beats": [
+        "DCI officers in Meru seized a *loaded pistol* during a road operation.",
+        "Detectives booked six suspects at the station.",
+        "Police are investigating the source of the weapon.",
+        "Have you seen increased police checks in your area?"
+      ],
+      "caption": "DCI officers in Meru have recovered an illegal loaded pistol and detained six suspects during a security check. Police are investigating the source and destination of the weapon. Have you seen increased police checks in your area?\n\n#Security #Meru #KenyaOnRecord",
+      "who": "National Police Service",
+      "where": "Meru",
+      "when": "15 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Unregistered firearms moving through transit routes put community safety at risk.",
+      "bg": "usiku",
+      "publish_at": "2026-12-15T14:05:00+03:00",
+      "hot": true,
+      "avoid": [
+        "Governors warned of a healthcare shutdown unless national health funds are released by December 18.",
+        "SHA has invited Kenyan suppliers to bid for six new supply contracts.",
+        "Murang’a County trained 100 youths to work as certified football referees across local leagues.",
+        "Hundreds of young Kenyans turned up for military recruitment in West Pokot seeking stable jobs."
+      ],
+      "breaking": {
+        "title": "5 Ethiopians arrested in Meru after police recover loaded pistol",
+        "outlets": [
+          "Capital FM News",
+          "KBC Digital",
+          "People Daily"
+        ]
+      },
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "KBC Digital",
+          "title": "Five Ethiopians, Kenyan driver arrested as police recover loaded pistol in Meru",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOVpCcC1VODhrZG0wd2szMWVHYU1ZeEZ1dXdYaHZXNFBEeW05eDlOVHpZWUx6TmZjRjlxbGRXMXNWcFVoR0ctMkdRdzJ0a0ZvN29jYm9CLVdxZjFqWmdkTFkteU0xZUNwSTFwUHM5aUhRdS1LaGpzTjU0VDNuMmVON1p3OGtlWlU3UE9OY3BmQXlmNG1TSzBheE1yRC0tUi0yUUpr?oc=5",
+          "published": "2026-12-15"
+        },
+        {
+          "outlet": "Capital FM News",
+          "title": "DCI Arrests Five Ethiopians, Kenyan Driver After Recovering Loaded Pistol in Meru",
+          "link": "https://capitalfm.africa/dci-arrests-five-ethiopians-kenyan-driver-after-recovering-loaded-pistol-in-meru/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-15"
+        },
+        {
+          "outlet": "People Daily",
+          "title": "5 Ethiopians arrested in Meru after police recover loaded pistol",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOFQ4bC1nZUZXV2NWd1RRRWlneFlVSVc1ZmltRGdqcTRpUENfQk5WbEtVWnlZNmxjRWhJcHVNV09XVDRRMUktLWtwMFBPemItOWl1N09oUUtNNXF1SVcyTmJDWjNJek8zRkZKcU1CNlZwdFVJU1hUQmJNakxlMFBKQWxHME1wbFpRdFphZi1oamRKUHU3Q0ZhYjlEZ1VidVMxMk9r?oc=5",
+          "published": "2026-12-15"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "ties a crime to a community ('arrested six suspects in meru'): name the person and the charge, never a whole people",
+          "weak: editor scored 6.2/10. Remove the generic police vehicle photo query and textbook human tells to sound like a local newsroom."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 5,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 8,
+        "action": 6,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 6.2,
+        "note": "Remove the generic police vehicle photo query and textbook human tells to sound like a local newsroom."
+      },
+      "drafted_at": "2026-12-15T13:56:54.592727+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1215b1345-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129147-five-suspects-overpower-limuru-police-officers-escape-cells",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Five Suspects Overpower Police Officers, Escape From Cells in Kiambu"
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3245
     }
   ],
   "scripts": {
-    "radio": "Habari zenu na karibu kwa Kenya on Record. I’m your host, bringing you the plain truth about your hard-earned salary.\n\nRemember when the Social Health Authority—SHA—promised that the new health levy would be fixed at 2.75% of your gross pay? Well, hold onto your payslips, because the goalposts are moving. Fresh details reveal plans to push deductions even higher beyond that 2.75% mark, coming at a time when Kenyan workers are already suffocating under rising taxes and mandatory cuts.\n\nLet’s be straightforward. If SHA was delivering flawless healthcare—if dispensaries had drugs, if referral hospitals had working equipment, and if facilities weren’t turning patients away due to unpaid claims—perhaps citizens would understand. But asking Kenyan workers to dig deeper into empty pockets for a system that is still struggling to provide basic care is not accountability. It is an unfair burden on honest citizens.\n\nWe must demand transparency now. Before any public authority talks about increasing deductions, they must account for every single shilling collected so far. Healthcare is a constitutional right, not an excuse to milk workers dry.\n\nKwa ufupi: SHA inapanga kuongeza makato ya afya zaidi ya ile asilimia 2.75 ya awali. Huku wafanyakazi wakiteseka na makato mengi ya mshahara, huduma hospitalini bado ni duni. Lazima tuulize: Pesa zetu zilizochukuliwa zimetumika vipi kabla hawajaongeza makato mengine?\n\nStay sharp, stay informed, and keep your leaders on record.",
-    "voice_note": "Bwana asifiwe ama habari zenu family. Quick update from Kenya on Record that you should share in your office WhatsApp group right now. Remember SHA promised to cap health deductions at 2.75% of your gross pay? Well, plans are now underway to push those health deductions even higher. Meanwhile, hospitals are still complaining about unpaid claims, medicine is out of stock, and workers are taking home peanuts after endless statutory cuts. You cannot keep raising deductions on a service that isn't delivering. Ask your local MP today: where is the accountability for the SHA money already deducted? Share this voice note and let's keep them on record.",
-    "sms": "Usiibiwe: SHA plans to raise health deductions beyond 2.75%. Check your payslip monthly & demand your MP accounts for your SHA contributions.",
-    "reels": "Your payslip is under attack again. SHA promised a 2.75% cap on health deductions, but now plans are underway to push that rate even higher. Kenyan workers are paying more, yet public hospitals still lack basic supplies and turn patients away. Higher deductions for a failing service? Absolutely not. Demand full accountability for your money. This is Kenya on Record."
+    "radio": "Hamjambo Meru, na karibuni kwa Kenya on Record. This week, police in Meru arrested five foreign nationals alongside a local driver after recovering an illegal firearm during a security operation.\n\nWhile we commend our officers for taking a dangerous weapon off our streets, this incident raises serious security questions that demand straight answers. Meru is not a transit corridor for illicit arms, nor should our local drivers be leasing their vehicles to facilitate illegal activities without due diligence. How did an unlicensed gun make its way into the hands of foreign nationals deep inside our county? Are our border checks and highway patrols working effectively, or are there blind spots being exploited?\n\nSecurity is a shared civic responsibility. When unregistered visitors or suspicious movements happen in our neighborhoods, local intelligence and public vigilance are our first line of defense. But accountability must also extend to the transport sector. Drivers and operators, knowing who you are carrying and what is in your vehicle isn't just business—it’s a matter of national safety.\n\nKwa muhtasari wa Swahili: Maafisa wa polisi eneo la Meru wamewakamata raia watano wa kigeni pamoja na dereva mmoja baada ya kupata bunduki haramu. Tunawapongeza polisi kwa kazi nzuri, lakini tunapaswa kujiuliza: silaha hii iliingiaje nchini? Wananchi wote na madereva wanashauriwa kuwa waangalifu na kutoa taarifa kwa polisi wanapoona shughuli za kutilia shaka.\n\nStay vigilant, demand transparency, and keep Kenya on record.",
+    "voice_note": "Habari yenu. This is Kenya on Record with your weekly security update. Down in Meru, police have arrested five foreign nationals alongside a local driver after intercepting an illegal firearm. First off, good job to the officers on the ground for getting that gun off the road. But let’s talk about the bigger picture. How are illegal weapons moving through our towns undetected until a chance stop? And for our transport guys—boda bodas, taxi drivers, hire-car owners—you must be careful about who you transport and what they are carrying. Carelessness costs lives. If you see unusual movements in your hood, report it. Security starts with public accountability. Pass this note to your groups.",
+    "sms": "Usiibiwe Tip: Drivers & car hires, verify client IDs and luggage. Don't risk your life facilitating illegal transit. Report suspicious activity to police.",
+    "reels": "Five foreign nationals and a driver arrested in Meru with an illegal firearm. We salute the police for taking this weapon off our roads, but serious questions remain: how did an unlicensed gun bypass checks into Meru? To our transport operators—know your passengers. Community safety requires vigilance and zero tolerance for illegal arms. Kenya on Record."
   },
   "spend_usd": 0.0
 }
