@@ -1,75 +1,146 @@
-feed KBC failed: <urlopen error _ssl.c:1001: The handshake operation timed out>
-feed Capital FM failed: HTTP Error 500: Internal Server Error
-feed Capital FM Politics failed: HTTP Error 500: Internal Server Error
+event 'IEBC voter registration Nairobi' for 2026-w51-hot-1215e (11 Dec-16 Dec): 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'date': 0, 'subject': 0}
+event 'IEBC voter' for 2026-w51-hot-1215e (11 Dec-16 Dec): 1 found, 0 usable, dropped {'size': 0, 'licence': 0, 'date': 1, 'subject': 0}
+feed KBC: 60 items, 60 with an image
+feed Capital FM: 60 items, 60 with an image
+feed Capital FM Politics: 60 items, 60 with an image
 feed Kenyans.co.ke: 20 items, 0 with an image
 feed The Standard: 30 items, 30 with an image
 feed Nation: 25 items, 0 with an image
-posted for 2026-w51-hot-1215a: 0 matching reports (person '', names ['fkf'], words ['deaf', 'football', 'team', 'demands', 'inclusion'])
-news search: left out 2 about another story (懂球帝: Ghana Black Wonders beat Kenya 2-1 to top Group C ; Citizen Digital: South Africa confirms 21 cases of Perijove COVID-1)
-not Citizen Digital: not looked at (Deaf football team call for inclusion in FKF programs)
-skipped Football Kenya Federation: image too small or not a photo (227x200, https://storage.googleapis.com/gpt-engineer-file-uploads/4VNceBfBZ2Ocw)
-topic photos for 2026-w51-hot-1215a: 0 recent reports on ['football', 'stadium']
-commons 'football stadium Kenya' for 2026-w51-hot-1215a: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-commons 'football stadium' for 2026-w51-hot-1215a: 25 found, 0 usable, dropped {'size': 5, 'licence': 2, 'place': 18, 'subject': 0}
-commons 'football stadium Kenya' for 2026-w51-hot-1215a: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-commons 'football stadium' for 2026-w51-hot-1215a: 25 found, 0 usable, dropped {'size': 6, 'licence': 1, 'place': 18, 'subject': 0}
-openverse 'football stadium Kenya' for 2026-w51-hot-1215a: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-openverse 'football stadium' for 2026-w51-hot-1215a: 20 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 20, 'subject': 0}
-commons 'Parliament Buildings Nairobi' for 2026-w51-hot-1215a: 21 found, 5 usable, dropped {'size': 8, 'licence': 0, 'place': 2, 'subject': 6}
-photo for 2026-w51-hot-1215a: nothing for 'football stadium Kenya', used 'Parliament Buildings Nairobi'
-posted for 2026-w51-hot-1215a-r2: 0 matching reports (person '', names ['emmanuel', 'wafula'], words ['runner', 'emmanuel', 'wafula', 'gets', 'testosterone'])
-news search: left out 1 about another story (Facebook: President William Samoei Ruto has the password of )
-The Eastleigh Voice page not read: HTTP Error 403: Forbidden
-not Mozzart Sport Kenya: not looked at (Kenyan distance runner Emmanuel Wafula's hefty 8-year doping)
-not DNE Africa: not looked at (Kenyan runner Emmanuel Wafula banned eight years for doping)
-The Eastleigh Voice page not read: HTTP Error 403: Forbidden
-topic photos for 2026-w51-hot-1215a-r2: 0 recent reports on ['athletics', 'stadium', 'running', 'track']
-commons 'athletics stadium running track Kenya' for 2026-w51-hot-1215a-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-commons 'athletics stadium running Kenya' for 2026-w51-hot-1215a-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-commons 'athletics stadium' for 2026-w51-hot-1215a-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-commons 'athletics stadium running track Kenya' for 2026-w51-hot-1215a-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-commons 'athletics stadium running Kenya' for 2026-w51-hot-1215a-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-commons 'athletics stadium' for 2026-w51-hot-1215a-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-openverse 'athletics stadium running track Kenya' for 2026-w51-hot-1215a-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-openverse 'athletics stadium running Kenya' for 2026-w51-hot-1215a-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-openverse 'athletics stadium' for 2026-w51-hot-1215a-r2: 20 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 20, 'subject': 0}
-commons 'Parliament Buildings Nairobi' for 2026-w51-hot-1215a-r2: 21 found, 5 usable, dropped {'size': 8, 'licence': 0, 'place': 2, 'subject': 6}
-photo for 2026-w51-hot-1215a-r2: nothing for 'athletics stadium running track Kenya', used 'Parliament Buildings Nairobi'
-posted for 2026-w51-hot-1215a-r3: 0 matching reports (person '', names ['emmanuel', 'wafula', 'eastleigh', 'voice'], words ['runner', 'emmanuel', 'wafula', 'eight-year', 'testosterone'])
-news search: left out 1 about another story (Facebook: President William Samoei Ruto has the password of )
-The Eastleigh Voice page not read: HTTP Error 403: Forbidden
-not Mozzart Sport Kenya: not looked at (Kenyan distance runner Emmanuel Wafula's hefty 8-year doping)
-not DNE Africa: not looked at (Kenyan runner Emmanuel Wafula banned eight years for doping)
-The Eastleigh Voice page not read: HTTP Error 403: Forbidden
-topic photos for 2026-w51-hot-1215a-r3: 0 recent reports on ['athletics', 'track']
-commons 'athletics track Kenya' for 2026-w51-hot-1215a-r3: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-commons 'athletics track' for 2026-w51-hot-1215a-r3: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-commons 'athletics track Kenya' for 2026-w51-hot-1215a-r3: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-commons 'athletics track' for 2026-w51-hot-1215a-r3: 25 found, 0 usable, dropped {'size': 2, 'licence': 0, 'place': 23, 'subject': 0}
-photo source openverse failed for 2026-w51-hot-1215a-r3: HTTP Error 504: Gateway Timeout
-commons 'Parliament Buildings Nairobi' for 2026-w51-hot-1215a-r3: 21 found, 5 usable, dropped {'size': 8, 'licence': 0, 'place': 2, 'subject': 6}
-photo for 2026-w51-hot-1215a-r3: nothing for 'athletics track Kenya', used 'Parliament Buildings Nairobi'
-posted for 2026-w51-hot-1215a-r4: 0 matching reports (person 'wafula', names ['emmanuel', 'wafula', 'eastleigh', 'voice'], words ['runner', 'emmanuel', 'faces', 'eight-year', 'doping'])
-news search 'wafula eastleigh voice' for 2026-w51-hot-1215a-r4: 5 reports
-news search: left out 3 about another story (The Eastleigh Voice: Revealed: Why more Kenyans are being denied US vis; The Eastleigh Voice: Ruto announces higher monthly payments for 1.7 mil; The Eastleigh Voice: Kenyan athletes face mandatory doping tests ahead )
-The Eastleigh Voice page not read: HTTP Error 403: Forbidden
-The Eastleigh Voice page not read: HTTP Error 403: Forbidden
-file photo for 2026-w51-hot-1215a-r4: 0 recent reports name 'wafula'
-news search: left out 3 about another story (The Eastleigh Voice: Revealed: Why more Kenyans are being denied US vis; The Eastleigh Voice: Ruto announces higher monthly payments for 1.7 mil; The Eastleigh Voice: Kenyan athletes face mandatory doping tests ahead )
-own posts for 2026-w51-hot-1215a-r4: a report not read (HTTP Error 403: Forbidden)
-own posts for 2026-w51-hot-1215a-r4: a report not read (HTTP Error 403: Forbidden)
-portrait "Emmanuel Wafula" for 2026-w51-hot-1215a-r4: 0 found, 0 usable so far, dropped {'title': 0, 'size': 0, 'licence': 0}
-portrait Runner Emmanuel Wafula for 2026-w51-hot-1215a-r4: 0 found, 0 usable so far, dropped {'title': 0, 'size': 0, 'licence': 0}
-topic photos for 2026-w51-hot-1215a-r4: 0 recent reports on ['athletics', 'track']
-commons 'athletics track Kenya' for 2026-w51-hot-1215a-r4: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-commons 'athletics track' for 2026-w51-hot-1215a-r4: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-commons 'athletics track Kenya' for 2026-w51-hot-1215a-r4: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-commons 'athletics track' for 2026-w51-hot-1215a-r4: 25 found, 0 usable, dropped {'size': 2, 'licence': 0, 'place': 23, 'subject': 0}
-photo source openverse failed for 2026-w51-hot-1215a-r4: HTTP Error 504: Gateway Timeout
-commons 'Parliament Buildings Nairobi' for 2026-w51-hot-1215a-r4: 21 found, 5 usable, dropped {'size': 8, 'licence': 0, 'place': 2, 'subject': 6}
-photo for 2026-w51-hot-1215a-r4: nothing for 'athletics track Kenya', used 'Parliament Buildings Nairobi'
-event 'Lasoi Kolkata 25k' for 2026-w51-hot-1215a-r5 (11 Dec-16 Dec): 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'date': 0, 'subject': 0}
-event 'Lasoi Kolkata' for 2026-w51-hot-1215a-r5 (11 Dec-16 Dec): 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'date': 0, 'subject': 0}
-posted for 2026-w51-hot-1215a-r5: 0 matching reports (person '', names ['india', 'kolkata', 'digital'], words ['lasoi', 'kolkata'])
-news search: left out 5 about another story (France 24: About 40 Indian miners trapped after explosion in ; Olympics: East Bengal vs Mohun Bagan, ISL 2026-27: Kolkata D; Reuters: India's bottled-water crackdown widens as new Bisl; NDTV: Author Says Pilot Was "Not In Full Senses" During ; Reuters Connect: Licensable picture: Army Drill Ahead of Vijay Diwa)
-flags for 2026-w51-hot-1215a-r5: Kenya, India
+posted for 2026-w51-hot-1215e: 4 matching reports (person '', names ['iebc'], words ['iebc', 'voter', 'registration'])
+picked KBC (4, detail 0.376, 2560x1707): IEBC seeks 2.9M more voters in second phase of enhanced registration
+Capital FM page not read: HTTP Error 403: Forbidden
+skipped Capital FM image: HTTP Error 403: Forbidden
+Capital FM Politics page not read: HTTP Error 403: Forbidden
+skipped Capital FM Politics image: HTTP Error 403: Forbidden
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+skipped Kenyans.co.ke: an edited graphic, not a photo (IEBC logo overlay) (https://www.kenyans.co.ke/files/styles/article_style/public/)
+topic photos for 2026-w51-hot-1215e: 10 recent reports on ['voter', 'registration', 'iebc']
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+skipped Kenyans.co.ke: an edited graphic, not a photo (IEBC logo overlay) (https://www.kenyans.co.ke/files/styles/article_style/public/)
+Capital FM page not read: HTTP Error 403: Forbidden
+skipped Capital FM image: HTTP Error 403: Forbidden
+Capital FM Politics page not read: HTTP Error 403: Forbidden
+skipped Capital FM Politics image: HTTP Error 403: Forbidden
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: soft or a face fills it (IEBC Summons Senior UDA Official)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: soft or a face fills it (IEBC Announces Requirement for Political Parties Ahead of 20)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (IEBC Suspends By-Election)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (Former EACC Boss, NACADA Chief Among 9 Shortlisted for IEBC )
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: soft or a face fills it (IEBC Explains Foreign Applicants for CEO Position After Upro)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: soft or a face fills it (IEBC Suffers Fresh Setback as Court Blocks Interviews for Ne)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: soft or a face fills it (105 Political Parties Meet Key IEBC Deadline Ahead of 2027 E)
+posted for 2026-w51-hot-1215e-r2: 5 matching reports (person '', names ['iebc'], words ['iebc', 'scheduled', 'second', 'phase', 'mass'])
+picked KBC (7, detail 0.376, 2560x1707): IEBC seeks 2.9M more voters in second phase of enhanced registration
+Capital FM page not read: HTTP Error 403: Forbidden
+skipped Capital FM image: HTTP Error 403: Forbidden
+Capital FM Politics page not read: HTTP Error 403: Forbidden
+skipped Capital FM Politics image: HTTP Error 403: Forbidden
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+skipped Kenyans.co.ke: an edited graphic, not a photo (IEBC logo overlay) (https://www.kenyans.co.ke/files/styles/article_style/public/)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+skipped Kenyans.co.ke: an edited graphic, not a photo (IEBC logo overlay) (https://www.kenyans.co.ke/files/styles/article_style/public/)
+topic photos for 2026-w51-hot-1215e-r2: 3 recent reports on ['iebc', 'voter', 'registration']
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+skipped Kenyans.co.ke: an edited graphic, not a photo (IEBC logo overlay) (https://www.kenyans.co.ke/files/styles/article_style/public/)
+Capital FM page not read: HTTP Error 403: Forbidden
+skipped Capital FM image: HTTP Error 403: Forbidden
+Capital FM Politics page not read: HTTP Error 403: Forbidden
+skipped Capital FM Politics image: HTTP Error 403: Forbidden
+posted for 2026-w51-hot-1215e-r3: 0 matching reports (person '', names ['kra'], words ['check', 'status', 'ensure', 'compliance', 'certificate'])
+news search: left out 4 about another story (Amnesty International: Nigeria: Authorities must protect communities and ; Radio Tamazuj: Ateny urges state media to ensure equal election c; Government of Bermuda: Ministry of Health Urges Residents to Ensure Measl; National Governors Association: Governors Call for AI Action)
+fundsforNGOs - Grants and Resources for Sustainability page not read: HTTP Error 403: Forbidden
+file photo for 2026-w51-hot-1215e-r3: 27 recent reports name 'kra'
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (KRA Surpasses September Revenue Target as Imports Surge)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (KRA Explains Invoice Rules for Businesses Seeking Government)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (Ruto Signs Law Introducing Changes to KRA Board)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (KRA Staff to Get Additional Bonuses Under New Law)
+logo: Wikidata's Q6392690 (Kenya Revenue Authority) lists no free logo
+logo for 2026-w51-hot-1215e-r3: Wikidata has no free logo of Kenya Revenue Authority
+topic photos for 2026-w51-hot-1215e-r3: 27 recent reports on ['kra']
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (KRA Surpasses September Revenue Target as Imports Surge)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (KRA Explains Invoice Rules for Businesses Seeking Government)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (Ruto Signs Law Introducing Changes to KRA Board)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (KRA Staff to Get Additional Bonuses Under New Law)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (KRA Issues Notice to Importers and Traders Over New Cargo Ru)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (KRA Issues Warning on Drone Imports After JKIA Interception)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (KRA Reveals Category of Landlords Exempted from Rental Tax)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (KRA Announces Tax Changes Affecting Businesses & Employee Lo)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (KRA to Block Some Imports as New Rules Take Effect From Nove)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (KRA Announces New Requirement for Kenyans Importing Goods in)
+commons 'KRA tax office Nairobi' for 2026-w51-hot-1215e-r3: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+commons 'KRA tax Nairobi' for 2026-w51-hot-1215e-r3: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+commons 'KRA tax' for 2026-w51-hot-1215e-r3: 25 found, 0 usable, dropped {'size': 4, 'licence': 2, 'place': 19, 'subject': 0}
+commons 'KRA tax office Nairobi' for 2026-w51-hot-1215e-r3: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+commons 'KRA tax Nairobi' for 2026-w51-hot-1215e-r3: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+commons 'KRA tax' for 2026-w51-hot-1215e-r3: 25 found, 0 usable, dropped {'size': 4, 'licence': 0, 'place': 21, 'subject': 0}
+openverse 'KRA tax office Nairobi' for 2026-w51-hot-1215e-r3: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+openverse 'KRA tax Nairobi' for 2026-w51-hot-1215e-r3: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+openverse 'KRA tax' for 2026-w51-hot-1215e-r3: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+commons 'Kenyan shilling banknotes' for 2026-w51-hot-1215e-r3: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+commons 'shilling banknotes Kenyan' for 2026-w51-hot-1215e-r3: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+commons 'shilling banknotes' for 2026-w51-hot-1215e-r3: 25 found, 1 usable, dropped {'size': 6, 'licence': 0, 'place': 18, 'subject': 0}
+photo for 2026-w51-hot-1215e-r3: nothing for 'KRA tax office Nairobi', used 'Kenyan shilling banknotes'
+posted for 2026-w51-hot-1215e-r4: 0 matching reports (person '', names ['ruku', 'mount'], words ['mount', 'large', 'share', 'jobs', 'ruku'])
+news search: left out 5 about another story (Britannica: Mount Kenya; Mount Sinai: Largest Genetic Study of Suicidal Thoughts and Beh; Tech Explorist: Scientists discover what really created Australia’; The New York Times: His Giant Collages Now Adorn the Hospital Where He; Yahoo Sports: Nebraska continues dominating start with big win o)
+topic photos for 2026-w51-hot-1215e-r4: 0 recent reports on ['government', 'offices']
+commons 'government offices Nairobi' for 2026-w51-hot-1215e-r4: 9 found, 0 usable, dropped {'size': 2, 'licence': 1, 'place': 0, 'subject': 0, 'unfit': 6}
+commons 'government offices' for 2026-w51-hot-1215e-r4: 25 found, 0 usable, dropped {'size': 1, 'licence': 1, 'place': 23, 'subject': 0}
+commons 'government offices Nairobi' for 2026-w51-hot-1215e-r4: 9 found, 0 usable, dropped {'size': 2, 'licence': 1, 'place': 0, 'subject': 0, 'unfit': 6}
+commons 'government offices' for 2026-w51-hot-1215e-r4: 25 found, 0 usable, dropped {'size': 7, 'licence': 0, 'place': 18, 'subject': 0}
+openverse 'government offices Nairobi' for 2026-w51-hot-1215e-r4: 2 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 2}
+openverse 'government offices' for 2026-w51-hot-1215e-r4: 20 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 20, 'subject': 0}
+commons 'Kenya National Assembly' for 2026-w51-hot-1215e-r4: 25 found, 5 usable, dropped {'size': 2, 'licence': 0, 'place': 0, 'subject': 0, 'unfit': 18}
+photo for 2026-w51-hot-1215e-r4: nothing for 'government offices Nairobi', used 'Kenya National Assembly'
+event 'KDF recruitment biometric checks Kenya' for 2026-w51-hot-1215e-r5 (11 Dec-16 Dec): 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'date': 0, 'subject': 0}
+event 'KDF recruitment biometric Kenya' for 2026-w51-hot-1215e-r5 (11 Dec-16 Dec): 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'date': 0, 'subject': 0}
+event 'KDF recruitment' for 2026-w51-hot-1215e-r5 (11 Dec-16 Dec): 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'date': 0, 'subject': 0}
+posted for 2026-w51-hot-1215e-r5: 2 matching reports (person '', names ['defence', 'forces', 'news', 'kdf'], words ['recruitment', 'biometric', 'checks'])
+Capital FM page not read: HTTP Error 403: Forbidden
+skipped Capital FM image: HTTP Error 403: Forbidden
+skipped Capital FM image: HTTP Error 403: Forbidden
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+picked Kenyans.co.ke (3, detail 0.408, 700x350): KDF Explains to 2026/2027 Mass Recruitment Notices
+Capital FM page not read: HTTP Error 403: Forbidden
+skipped Capital FM image: HTTP Error 403: Forbidden
+skipped Capital FM image: HTTP Error 403: Forbidden
+topic photos for 2026-w51-hot-1215e-r5: 10 recent reports on ['defence', 'forces', 'headquarters', 'kdf']
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (KDF Intensifies Security Operations in Lamu as Dangote Refin)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (KDF Chief Issues Warning to Soldiers Over Shylocking)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (KDF Eyes New Military Training Opportunities as Drone Warfar)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+skipped Kenyans.co.ke: an edited graphic, not a photo (Inset picture inside a red circle) (https://www.kenyans.co.ke/files/styles/article_style/public/)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: soft or a face fills it (KDF Announces Nationwide Recruitment Exercise, Sets Deadline)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (Fake KDF Recruiter Arrested After Allegedly Collecting Ksh1.)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (Inside Changes to KDF Recruitment Requirements Ahead of Dece)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (Fake KDF Recruiter Charged Over Ksh1.1 Million Jobs Scheme)
+Capital FM page not read: HTTP Error 403: Forbidden
+skipped Capital FM image: HTTP Error 403: Forbidden
+skipped Capital FM image: HTTP Error 403: Forbidden
+not KBC: not looked at (EACC steps up oversight to safeguard integrity of KDF recrui)

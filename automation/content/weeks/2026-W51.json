@@ -3651,13 +3651,488 @@
       "reel": true,
       "tg_msg": 3252,
       "closed_why": "2026-w51-hot-1215a-r3 went out for this slot"
+    },
+    {
+      "id": "2026-w51-hot-1215e",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "IEBC sets January *11* for the second phase of mass voter registration across the country.",
+      "fact": "The electoral commission announced the second phase of voter registration ahead of the 2027 polls.",
+      "source": "Capital FM News, 2026-12-15",
+      "photo_query": "voter registration Kenya",
+      "event_query": "IEBC voter registration Nairobi",
+      "message": "IEBC announced January 11 as the start date for the second wave of mass voter registration.",
+      "action": "Check your registration status by visiting the IEBC portal before January",
+      "beats": [
+        "IEBC will start voter registration on January *11*.",
+        "The drive prepares the country for the 2027 polls.",
+        "Verify your voting details early.",
+        "Tell us below: are your voter details ready for 2027?"
+      ],
+      "caption": "IEBC sets January 11 for the second phase of mass voter registration ahead of the 2027 elections. Check your details early.\n\nTell us below: are your voter details ready for 2027?\n\n#IEBC #KenyaOnRecord",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Millons of young Kenyans get a chance to enlist for the 2027 polls.",
+      "bg": "usiku",
+      "publish_at": "2026-12-15T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "who": "IEBC Chairperson",
+      "where": "National",
+      "when": "15 Dec 2026",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "IEBC sets January 11 date for second phase of voter registration",
+          "link": "https://capitalfm.africa/iebc-sets-january-11-date-for-second-phase-of-voter-registration/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-15"
+        }
+      ],
+      "avoid": [
+        "Governors warned of a healthcare shutdown unless national health funds are released by December 18.",
+        "SHA has invited Kenyan suppliers to bid for six new supply contracts.",
+        "Murang’a County trained 100 youths to work as certified football referees across local leagues.",
+        "Hundreds of young Kenyans turned up for military recruitment in West Pokot seeking stable jobs."
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.6/10. Remove the generic hashtags and make the hook speak directly to first-time voters instead of sounding like a press release."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 6,
+        "clarity": 7,
+        "fresh": 4,
+        "voice": 6,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 4,
+        "action": 6,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.6,
+        "note": "Remove the generic hashtags and make the hook speak directly to first-time voters instead of sounding like a press release."
+      },
+      "drafted_at": "2026-12-15T18:18:58.951739+03:00",
+      "replaced_by": "2026-w51-hot-1215e-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1215e-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/iebc-seeks-2-9m-more-voters-in-second-phase-of-enhanced-voter-registration/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "IEBC seeks 2.9M more voters in second phase of enhanced registration"
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3260,
+      "closed_why": "2026-w51-hot-1215e-r2 went out for this slot"
+    },
+    {
+      "id": "2026-w51-hot-1215e-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "IEBC announces the second wave of mass voter registration starts on January *11*.",
+      "fact": "The electoral commission announced dates for the next national voter listing before the 2027 elections.",
+      "message": "IEBC has scheduled the second phase of mass voter registration to start on January 11.",
+      "action": "Check your voter status on the IEBC portal before January 11.",
+      "beats": [
+        "Voter registration restarts on January 11 across the country.",
+        "IEBC Chairperson Erastus Ethekon: “The ECVR phase 2 will decentralize registration from constituency IEBC offices to the ward levels”",
+        "New voters and those moving wards must verify their polling stations.",
+        "Will you update your voter details this January?"
+      ],
+      "photo_query": "IEBC voter registration Nairobi",
+      "source": "Kenyans.co.ke, 2026-12-15",
+      "caption": "The IEBC has set January 11 for the second phase of mass voter registration ahead of 2027. Check your details early.\n\nWill you update your voter details this January?\n\n#IEBC #KenyaOnRecord",
+      "who": "IEBC",
+      "where": "National",
+      "when": "15 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Widespread registration shapes who qualifies to vote in the 2027 General Election.",
+      "bg": "usiku",
+      "publish_at": "2026-12-15T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Governors warned of a healthcare shutdown unless national health funds are released by December 18.",
+        "SHA has invited Kenyan suppliers to bid for six new supply contracts.",
+        "Murang’a County trained 100 youths to work as certified football referees across local leagues.",
+        "Hundreds of young Kenyans turned up for military recruitment in West Pokot seeking stable jobs.",
+        "IEBC announced January 11 as the start date for the second wave of mass voter registration."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "IEBC Announces Changes to Voter Registration Ahead of 2027 Elections",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWmJ2cGVVV0JXVVFtVWFDS0NKZDVqc2d6c2JKUHVieEJBd0l0MFhmYWoxS0FFZi1vbmVGcHBFRl9vUlhBZUFXVUtzT2IxY1J5X0VvQndZajJQM1JGNWpiTG1MZ294RXN3REpUQWtFS2o1OGxicTA4YVJXMnNvUXZRMVljcjY0ODNUVGx3MWZVcm9MM1AyWUVwend5NjM5U2lt?oc=5",
+          "published": "2026-12-15"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "The ECVR phase 2 will decentralize registration from constituency IEBC offices to the ward levels to reduce travel distances for citizens in remote and rural areas",
+          "speaker": "IEBC Chairperson Erastus Ethekon",
+          "context": "“The ECVR phase 2 will decentralize registration from constituency IEBC offices to the ward levels to reduce travel distances for citizens in remote and rural areas,” IEBC Chairperson Erastus Ethekon said.",
+          "outlet": "KBC Digital",
+          "link": "https://www.kbc.co.ke/iebc-seeks-2-9m-more-voters-in-second-phase-of-enhanced-voter-registration/"
+        },
+        {
+          "text": "Attempts to unduly influence or undermine the commission's independence threaten the very stability of our democracy",
+          "speaker": "Ethekon",
+          "context": "\"Attempts to unduly influence or undermine the commission's independence threaten the very stability of our democracy,\" Ethekon stated.",
+          "outlet": "Uzalendo News",
+          "link": "https://uzalendonews.co.ke/kenya-voter-register-hits-254-million-as-iebc-sets-ward-level-drive"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.1/10. Remove the generic hashtags and the 'What it means for you' style framing; speak directly to the voter about the ward-level change as the primary value proposition."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 4,
+        "voice": 5,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 9,
+        "action": 5,
+        "fair": 8,
+        "impact": 7,
+        "human": 4,
+        "avg": 6.1,
+        "note": "Remove the generic hashtags and the 'What it means for you' style framing; speak directly to the voter about the ward-level change as the primary value proposition."
+      },
+      "drafted_at": "2026-12-15T18:23:41.858735+03:00",
+      "replaced_by": "2026-w51-hot-1215e-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1215e-r2-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/iebc-seeks-2-9m-more-voters-in-second-phase-of-enhanced-voter-registration/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "IEBC seeks 2.9M more voters in second phase of enhanced registration"
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3261,
+      "auto": true,
+      "decided_at": "2026-12-15T18:43:04.375692+03:00",
+      "auto_why": "best of 5 version(s): editor 6.1/10, every other check passed"
+    },
+    {
+      "id": "2026-w51-hot-1215e-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "KRA will *cancel* your tax compliance certificate if you have unpaid tax debts.",
+      "fact": "The KRA has issued a notice that taxpayers must clear all outstanding debts to maintain valid compliance certificates.",
+      "message": "Check your KRA status today to ensure your compliance certificate remains active.",
+      "action": "Log in to your iTax portal today to check your current tax status.",
+      "photo_query": "KRA tax office Nairobi",
+      "source": "People Daily, 2026-12-15",
+      "caption": "The KRA is flagging unpaid debts. If your tax compliance certificate is cancelled, you cannot bid for government contracts or renew your business licences. Log in to iTax now.\n\nHave you checked your iTax status this month? Reply with Yes or No.\n\n#KRA #KenyaOnRecord",
+      "beats": [
+        "The KRA will *cancel* certificates for unpaid debts.",
+        "You need a valid certificate to bid for contracts.",
+        "Unpaid balances lock your business out of tenders.",
+        "Have you checked your iTax status on the portal?"
+      ],
+      "who": "Commissioner General, KRA",
+      "where": "National",
+      "when": "15 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Traders cannot conduct business or bid for tenders without a valid certificate.",
+      "bg": "usiku",
+      "publish_at": "2026-12-15T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Governors warned of a healthcare shutdown unless national health funds are released by December 18.",
+        "SHA has invited Kenyan suppliers to bid for six new supply contracts.",
+        "Murang’a County trained 100 youths to work as certified football referees across local leagues.",
+        "Hundreds of young Kenyans turned up for military recruitment in West Pokot seeking stable jobs.",
+        "IEBC announced January 11 as the start date for the second wave of mass voter registration.",
+        "IEBC has scheduled the second phase of mass voter registration to start on January 11."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "KRA reveals important detail taxpayers should check before paying tax debts",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMWtOSzNCcDhYUnZ2VXUtcDhIOXZTWGRFcVAzczdjWG82OFQwdUdnU0pMdUlJWGhpLTRVVmVIV0dBZ2cxeDlDc1FhbzlJWi1VWEJaRDIyX3d5UXpIZDl4VEF6cVNvMk43ZjdQSzRQaWM5anpSZkxwTHhXc3RaTkRMZkpSY1E5VEEwX3g4MjViR2M1TF9iN045LW42SzlFQk9JblQzS0VINWJtcWc2?oc=5",
+          "published": "2026-12-15"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "'fact' is 118 chars (max 110)",
+          "weak: editor scored 5.8/10. Remove the generic hashtag, stop using 'What it means for you' style framing, and fix the machine-like tone by writing as a person who knows how KRA operates in the streets."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 4,
+        "voice": 4,
+        "craft": 6,
+        "picture": 5,
+        "hold": 5,
+        "demand": 8,
+        "action": 6,
+        "fair": 7,
+        "impact": 7,
+        "human": 3,
+        "avg": 5.8,
+        "note": "Remove the generic hashtag, stop using 'What it means for you' style framing, and fix the machine-like tone by writing as a person who knows how KRA operates in the streets."
+      },
+      "drafted_at": "2026-12-15T18:26:18.297097+03:00",
+      "replaced_by": "2026-w51-hot-1215e-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1215e-r3-photo.jpg",
+      "photo_credit": "Photo: Jlewistexas / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Kenya_50_Shilling_banknote,_reverse.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Jlewistexas / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3262,
+      "closed_why": "2026-w51-hot-1215e-r2 went out for this slot"
+    },
+    {
+      "id": "2026-w51-hot-1215e-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Job seekers",
+      "line": "CS Ruku says Mount Kenya has a *large share* of government jobs.",
+      "fact": "Ruku dismissed claims that Mount Kenya is excluded from government jobs.",
+      "message": "Mount Kenya has a large share of government jobs, Ruku says.",
+      "action": "Ask your MP for the official county jobs list.",
+      "beats": [
+        "CS Ruku says Mount Kenya holds many government jobs.",
+        "Ruku: “If anyone is deceived, many of those employed by the Kenyan government are from Mount Kenya”",
+        "Has your county received a fair share of jobs?"
+      ],
+      "photo_query": "government offices Nairobi",
+      "caption": "CS Ruku says Mount Kenya has a large share of government jobs.\nHe dismissed claims that the region is excluded from those jobs.\nHas your county received a fair share of jobs?\n\n#KenyaOnRecord",
+      "source": "People Daily, 2026-12-15",
+      "who": "CS Ruku",
+      "where": "National",
+      "when": "15 Dec 2026",
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Young people in every county are seeking fair access to government jobs.",
+      "bg": "usiku",
+      "publish_at": "2026-12-15T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Governors warned of a healthcare shutdown unless national health funds are released by December 18.",
+        "SHA has invited Kenyan suppliers to bid for six new supply contracts.",
+        "Murang’a County trained 100 youths to work as certified football referees across local leagues.",
+        "Hundreds of young Kenyans turned up for military recruitment in West Pokot seeking stable jobs.",
+        "IEBC announced January 11 as the start date for the second wave of mass voter registration.",
+        "IEBC has scheduled the second phase of mass voter registration to start on January 11.",
+        "Check your KRA status today to ensure your compliance certificate remains active."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Ruku says Mount Kenya has large share of govt jobs, dismisses exclusion claims",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQjBHU1RLVUVzNUpUQTE1WTczSHU2V2RxR1dHYlFWc0dNQ1V5a0lGTDJNSHhQSllmZkwxaTA4dkRSTHlsbDdLOGtoelBvdkVycjJQWmFSV3dNWlFNM0o0MkU3aFFfY3k0Ymhzckw0YlY1RzFNdjNKVXBlQXU1UnE2QlA3REk1NzYyMVVtZE44dzlNZktLVGJpeGQ2VUctNTJyWDc5Smk3NExsTHkxZmkxMEVQeVQ0dVpueklaMk5B?oc=5",
+          "published": "2026-12-15"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "If anyone is deceived, many of those employed by the Kenyan government are from Mount Kenya",
+          "speaker": "Ruku",
+          "context": "“If anyone is deceived, many of those employed by the Kenyan government are from Mount Kenya,” Ruku said on Tuesday, December 15, 2026.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/inside-politics/ruku-says-mount-kenya-has-large-share-of-govt-jobs-dismisses-exclusion-claims"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.2/10. Add a concrete figure or document that proves the share of Mount Kenya jobs to make the story newsworthy."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 3,
+        "send": 3,
+        "clarity": 7,
+        "fresh": 3,
+        "voice": 7,
+        "craft": 5,
+        "picture": 3,
+        "hold": 4,
+        "demand": 0,
+        "action": 5,
+        "fair": 6,
+        "impact": 4,
+        "human": 5,
+        "avg": 4.2,
+        "note": "Add a concrete figure or document that proves the share of Mount Kenya jobs to make the story newsworthy."
+      },
+      "drafted_at": "2026-12-15T18:28:23.696991+03:00",
+      "replaced_by": "2026-w51-hot-1215e-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1215e-r4-photo.jpg",
+      "photo_credit": "Photo: Sir. Kevin Macharia / Wikimedia Commons, CC BY-SA 2.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Kenya_National_Assembly_speaker_chair.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Sir. Kevin Macharia / Wikimedia Commons, CC BY-SA 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3263,
+      "closed_why": "2026-w51-hot-1215e-r2 went out for this slot"
+    },
+    {
+      "id": "2026-w51-hot-1215e-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Young job seekers",
+      "line": "KDF scraps calling letters and introduces *biometric checks* for 2026 recruitment.",
+      "fact": "Tuko News reports KDF scrapped calling letters and introduced biometric checks for 2026 recruitment.",
+      "message": "KDF job seekers in 2026 will face biometric checks and will not receive calling letters.",
+      "action": "Check official KDF notices before you travel for 2026 recruitment.",
+      "beats": [
+        "KDF scraps calling letters and introduces *biometric checks* for 2026.",
+        "Tuko News reported the change for 2026 recruitment on 15 December.",
+        "Applicants will prove identity through biometric checks at recruitment.",
+        "Will biometric checks stop fake calling letters in recruitment?"
+      ],
+      "photo_query": "Kenya Defence Forces headquarters",
+      "event_query": "KDF recruitment biometric checks Kenya",
+      "caption": "KDF has scrapped calling letters for 2026 recruitment. Applicants will prove identity through biometric checks during recruitment.\nWill biometric checks make recruitment fairer for young Kenyans?\n\n#KDF #KenyaOnRecord",
+      "source": "Tuko News, 2026-12-15",
+      "who": "Kenya Defence Forces",
+      "where": "National",
+      "when": "15 Dec 2026",
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Young Kenyans seeking KDF jobs must pass biometric checks and cannot rely on calling letters.",
+      "demand": 6,
+      "bg": "usiku",
+      "publish_at": "2026-12-15T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Governors warned of a healthcare shutdown unless national health funds are released by December 18.",
+        "SHA has invited Kenyan suppliers to bid for six new supply contracts.",
+        "Murang’a County trained 100 youths to work as certified football referees across local leagues.",
+        "Hundreds of young Kenyans turned up for military recruitment in West Pokot seeking stable jobs.",
+        "IEBC announced January 11 as the start date for the second wave of mass voter registration.",
+        "IEBC has scheduled the second phase of mass voter registration to start on January 11.",
+        "Check your KRA status today to ensure your compliance certificate remains active.",
+        "Mount Kenya has a large share of government jobs, Ruku says."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Tuko News",
+          "title": "KDF Scraps Calling Letters, Introduces Biometric Checks for 2026 Recruitment",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTlk2X3lxcnpsOGRNRVl2bV9OeVB2ckEzdTFDM00yY3VIRElvdExDZlNzWmZSUDBEZlFtRVpMZ3JRdXBGYi1SN2h1bE5KT0tVaU1QQWp6N19UNUxVQzlCYlRZYklLa0ZvWXcxQ3hiQWVzejd1c1I2eFFZMzJ1TFNxMGZzbWp6YVEtZ0l0VVhXTWVDX2I3TDB1aG1vWVFqN05mWXA4Y1VNTkk3N3kx?oc=5",
+          "published": "2026-12-15"
+        }
+      ],
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.9/10. Lead with a punchier hook and give readers a concrete next step (e.g., link to KDF portal) instead of a vague question."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 5,
+        "hold": 6,
+        "demand": 4,
+        "action": 4,
+        "fair": 8,
+        "impact": 6,
+        "human": 8,
+        "avg": 5.9,
+        "note": "Lead with a punchier hook and give readers a concrete next step (e.g., link to KDF portal) instead of a vague question."
+      },
+      "drafted_at": "2026-12-15T18:30:18.313997+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1215e-r5-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127959-kdf-dismisses-fake-20262027-military-recruitment-notices",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "KDF Explains to 2026/2027 Mass Recruitment Notices"
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3264,
+      "closed_why": "2026-w51-hot-1215e-r2 went out for this slot"
     }
   ],
   "scripts": {
-    "radio": "Good morning, dear listeners of Community FM. This is your host, Amina, bringing you a story of Kenyan pride from far beyond our borders. In the bustling city of Kolkata, India, a Kenyan runner named Lasoi has taken the lead in the 25‑kilometre race, guiding a squad of our elite athletes to the front of the pack. Lasoi, known for his relentless training on the dusty tracks of Eldoret, showed the world that Kenyan endurance is not just a local legend but a global force. \n\nThe Kolkata 25k, part of the city’s annual marathon series, attracted runners from across Asia and Africa. Our runners, under Lasoi’s steady pace, surged ahead in the middle kilometres, battling humidity and unfamiliar terrain. By the final stretch, Lasoi’s strategic surge had the Kenyan team well ahead, clinching top positions and drawing applause from an international crowd. \n\nWhat does this mean for us back home? It’s a reminder that with dedication, our athletes can shine anywhere, inspiring the next generation of runners in the highlands and the lowlands alike. Let’s celebrate this achievement and keep supporting our sports heroes, whether they’re racing on the streets of Nairobi or in distant cities like Kolkata. \n\nNow, a quick Kiswahili summary: \n\nMuhtasari: Lasoi amekuwa kiongozi wa wakimbiaji wa Kenya katika mashindano ya 25k Kolkata, India. Kwa juhudi zake na mbinu bora, timu ya Kenya imefanya vizuri, ikionyesha nguvu ya ujasiri wetu wa kukimbia duniani. Endeleeni kushangilia na kuunga mkono wachezaji wetu. Asanteni kwa kusikiliza, na msikie habari zaidi jioni hii.",
-    "voice_note": "Hey team, quick update: our own Lasoi has been leading Kenya’s elite runners at the Kolkata 25k race in India. He’s been pacing the group through the humid streets, keeping us ahead of the pack. The Kenyan squad is making a strong statement on the global stage, showing that our endurance training pays off anywhere. This performance not only brings medals but also inspires the next generation back home. Keep cheering them on, share this pride with your friends, and let’s continue to support our athletes wherever they race. That’s the scoop – stay tuned for more updates!",
-    "sms": "Usiibiwe tip: Celebrate local heroes abroad – share Lasoi’s Kolkata win to inspire Kenya’s next generation of runners. #PrideInPerformance",
-    "reels": "This week, Kenya’s own Lasoi leads the elite at Kolkata’s 25k race, steering the team to the front in a humid, foreign course. His strategic surge showcases Kenyan endurance on the world stage, proving our runners can dominate anywhere. Celebrate this triumph and keep the spirit alive for the next generation of champions."
+    "radio": "Good morning, listeners! You’re tuned into Community Voice FM with your host, Aisha. Today we’re talking about a major change in the Kenya Defence Forces recruitment process for 2026. The KDF has announced that all job seekers will now undergo biometric verification – fingerprint and facial scans – before any appointment is confirmed. In addition, the army will stop sending out traditional calling letters to shortlisted candidates. What does this mean for you?\n\nFirst, the biometric checks are meant to curb impersonation and ensure that the person who applied is the one who gets the job. You’ll be required to visit a designated KDF recruitment centre, present your national ID, and have your biometrics captured. It’s a one‑time process, and the data will be stored securely for future reference.\n\nSecond, the absence of calling letters means you won’t get a paper invitation telling you to report for an interview. Instead, the KDF will notify successful applicants via SMS and email. Make sure the contact details you provide are accurate and up‑to‑date. If you haven’t received any communication within two weeks of the advertised deadline, assume you were not shortlisted – the KDF won’t follow up with a phone call.\n\nWhat can you do? Double‑check your application details, keep your phone and email active, and be ready to attend the biometric centre promptly. If you’re unsure about the process, visit the official KDF recruitment website or call the helpline.\n\nThat’s all for today’s briefing. Stay informed, stay prepared, and keep your ambitions alive. This is Aisha, signing off.\n\n---\n\nMuhtasari wa Kiswahili: KDF itafanya ukaguzi wa biometrics kwa waombaji kazi mwaka 2026, na haitatuma barua za mwito. Hakikisha maelezo yako sahihi, angalia SMS na barua pepe kwa taarifa, na jiandikishe kwenye kituo cha biometrics haraka. Endelea kuwa macho na usikose nafasi yako.",
+    "voice_note": "Hey there, it’s Aisha from Kenya on Record. Quick update: the KDF recruitment for 2026 now requires biometric checks – fingerprints and facial scans – and they’ve stopped sending calling letters. So, if you applied, make sure your phone number and email are correct because you’ll get an SMS or email if you’re shortlisted. No letter means no surprise visits – you’ll know instantly. Head to the nearest KDF recruitment centre for the biometric capture as soon as you’re notified. Keep your ID handy, and double‑check all your contact details. Stay sharp, stay ready, and good luck!",
+    "sms": "Usiibiwe: KDF 2026 itahitaji biometrics na haitatumia barua za mwito. Hakikisha maelezo yako sahihi, jifunze jinsi ya kupokea SMS na barua pepe.",
+    "reels": "This week’s top story: KDF recruitment is changing. No more calling letters – you’ll get SMS or email alerts. And every applicant must now complete biometric verification – fingerprints and facial scans – at a designated centre. Make sure your contact details are spot on, and be ready to act fast. Stay ahead, stay informed."
   },
   "spend_usd": 0.0
 }
