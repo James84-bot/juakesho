@@ -11086,7 +11086,7 @@
           "published": "2026-12-13"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 6.2/10. Replace the generic action beat with a direct question to the reader about the title race and remove stacked hashtags."
@@ -11127,7 +11127,8 @@
       ],
       "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3144
+      "tg_msg": 3144,
+      "closed_why": "36 h past its slot: the story is old"
     }
   ],
   "scripts": {
