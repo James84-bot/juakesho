@@ -2626,7 +2626,7 @@
           "published": "2026-12-15"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 3.4/10. Pick a story from the top 5 Kenyan news items rather than an obscure tender notice."
@@ -2668,7 +2668,8 @@
       ],
       "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3231
+      "tg_msg": 3231,
+      "closed_why": "2026-w51-hot-1215-r2 went out for this slot"
     },
     {
       "id": "2026-w51-hot-1215-r2",
@@ -2721,7 +2722,7 @@
         }
       ],
       "fix": "failed a guard rule",
-      "status": "awaiting",
+      "status": "approved",
       "guard": {
         "errors": [
           "weak: editor scored 6.4/10. Remove the generic hashtags and replace the abstract call-to-action with a concrete question about local tournaments."
@@ -2763,7 +2764,10 @@
       ],
       "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3232
+      "tg_msg": 3232,
+      "auto": true,
+      "decided_at": "2026-12-15T12:40:05.202817+03:00",
+      "auto_why": "best of 5 version(s): editor 6.4/10, every other check passed"
     },
     {
       "id": "2026-w51-hot-1215-r3",
@@ -2809,7 +2813,7 @@
         }
       ],
       "quotes": [],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 3.5/10. Use a real photo from West Pokot instead of a Nairobi skyline, and make the action demand a concrete office check rather than a generic web link."
@@ -2851,7 +2855,8 @@
       ],
       "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3233
+      "tg_msg": 3233,
+      "closed_why": "2026-w51-hot-1215-r2 went out for this slot"
     },
     {
       "id": "2026-w51-hot-1215-r4",
@@ -2898,7 +2903,7 @@
         }
       ],
       "fix": "failed a guard rule",
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 5.2/10. Tie the story to a current Kenyan concern (e.g., rising youth doping scandals) and lead with a punchy hook that shows why this matters now."
@@ -2940,18 +2945,37 @@
       ],
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3234
+      "tg_msg": 3234,
+      "closed_why": "2026-w51-hot-1215-r2 went out for this slot"
     },
     {
       "id": "2026-w51-hot-1215-r5",
       "template": "sauti",
       "lane": "everyone",
+      "kicker": "Workers",
+      "line": "SHA deploys a *tracking tool* to monitor worker contributions.",
+      "fact": "SHA introduced a tool to track if employers remit monthly worker cover.",
+      "source": "Kenyans.co.ke, 2026-12-15",
+      "photo_query": "hospital ward Kenya",
+      "message": "SHA deploys a compliance tool to track and boost health cover payments from employers.",
+      "action": "Check your SHA contribution status on the official SHA portal.",
+      "who": "Social Health Authority",
+      "where": "National",
+      "when": "15 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Workers face stricter enforcement on monthly health insurance pay deductions.",
+      "caption": "SHA has launched a new tool to track health insurance collections from employers. The system checks if companies deduct and remit employee cover promptly. The Social Health Authority must publish clear guidelines for workers to verify their monthly contributions. Has your employer been remitting your health cover regularly?\n\n#SHA #CostOfLiving #KenyaOnRecord",
+      "beats": [
+        "SHA tracks *employer remittals* using a new digital compliance tool.",
+        "The system monitors whether companies remit employee health cover on time.",
+        "The Social Health Authority must *publish* clear steps for workers to check payments.",
+        "Has your employer been remitting your health cover regularly?"
+      ],
       "bg": "usiku",
       "publish_at": "2026-12-15T12:45:00+03:00",
       "hot": true,
       "beat": "life",
-      "version": 4,
-      "status": "planned",
       "avoid": [
         "Governors warned of a healthcare shutdown unless national health funds are released by December 18.",
         "SHA has invited Kenyan suppliers to bid for six new supply contracts.",
@@ -2959,14 +2983,92 @@
         "Hundreds of young Kenyans turned up for military recruitment in West Pokot seeking stable jobs.",
         "Kenyan runner Emmanuel Wafula gets an 8-year ban over testosterone doping, threatening athletics integrity."
       ],
-      "fix": "failed a guard rule"
+      "version": 4,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "To strengthen compliance and protect employees' health cover, SHA is rolling out a Compliance Monitoring Tool in the SHA Beneficiary Management System",
+          "speaker": "Mwangangi",
+          "context": "\"To strengthen compliance and protect employees' health cover, SHA is rolling out a Compliance Monitoring Tool in the SHA Beneficiary Management System,\" Mwangangi stated in a notice to employers.",
+          "outlet": "Kenyans.co.ke",
+          "link": "https://www.kenyans.co.ke/news/130280-sha-seeks-agents-boost-shif-contributions-govt-steps-collections"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "SHA Unveils New Plan to Increase Health Insurance Contributions",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTE1uVGVRcjlFTHUxOElabXQydTZ4cmlZRThhSFg2OTFidnNYRHhRZ19xN2FnUjZQdW93NlRIb2tLWjFiT2NyaUpQODVJZlo0N1Jtc21iWnlxandvMHJ1RDNKc1d3SGp3MTA1WTlNZ05sUEcybnVUOGlEYmplaDVta2JWd2paaXB2NHlxT0twYmRGdnJHeVk1S0MyblpNTUtNWjg0Xw?oc=5",
+          "published": "2026-12-15"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "hook: the first line has no figure and no named person, place or body: it is a topic, not a hook",
+          "beats[1] is too long: max 12 words / 72 characters",
+          "beats[2] is too long: max 12 words / 72 characters",
+          "weak: editor scored 6.2/10. Replace the generic action beat with a concrete, lawful demand on the Social Health Authority and fix the hashtag penalty by removing stacked tags."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 7,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 7,
+        "picture": 6,
+        "hold": 6,
+        "demand": 8,
+        "action": 3,
+        "fair": 7,
+        "impact": 7,
+        "human": 4,
+        "avg": 6.2,
+        "note": "Replace the generic action beat with a concrete, lawful demand on the Social Health Authority and fix the hashtag penalty by removing stacked tags."
+      },
+      "drafted_at": "2026-12-15T12:36:04.623922+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1215-r5-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/128877-sha-details-how-kenyans-can-get-cover-despite-struggling-pay-premiums",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1215-r5-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1215-r5-photo-3.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "SHA Explains How Kenyans Unable to Pay Contributions Can Access Healthcare"
+        },
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "SHA Unveils New Plan to Increase Health Insurance Contributions"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "KPC Shares Could Double or Triple, Ruto Says After Dangote Deal"
+        }
+      ],
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/videos/2026-w51-hot-1215-r5-broll.mp4",
+      "broll_credit": "Footage: Hassas_Arts / Pixabay",
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3237,
+      "closed_why": "2026-w51-hot-1215-r2 went out for this slot"
     }
   ],
   "scripts": {
-    "radio": "Hujambo na karibu kwenye Kenya on Record. Mimi ni mwenyeji wako, na leo tunagusa swala ambalo linavuja machozi katika ulimwengu wetu wa riadha. Mwanariadha Emmanuel Wafula amejipata taabani baada ya kupewa marufuku ya miaka nane nzito kwa kupatikana na kosa la kutumia dawa za kuongeza nguvu, haswa testosterone.\n\nSasa ndugu msikilizaji, hili sio tu pigo kwa Emmanuel binafsi, bali linatishia sifa nzuri ya nchi yetu kama kitovu cha mabingwa wa dunia. Kila siku tunajivunia jasho la vijana wetu wanaotuwakilisha kimataifa, lakini visa hivi vya doping vinaleta doa kubwa. Je, ni kwa nini baadhi ya wanariadha wetu wanaamua kuchukua njia ya mkato licha ya maonyo na vipimo vya mara kwa mara?\n\nTunaendelea kuuliza: ni wapi hasa wakufunzi, madaktari, na viongozi wa riadha wanapokosa kuwajibika? Tunahitaji mifumo thabiti ya kuchunguza na kuwashughulikia wale wote wanaowashawishi vijana wetu kuharibu vipaji vyao kwa njia haramu. Riadha yetu ni utajiri wetu; tusiruhusu wachache kuuharibu.\n\n[Kiswahili Summary]\nKwa kifupi, mwanariadha Emmanuel Wafula amefungiwa miaka nane kwa kutumia dawa za kusisimua misuli. Hili ni tisho kubwa kwa heshima ya riadha yetu, na linahitaji ukaguzi mkali kwa wale wanaowapotosha vijana wetu.",
-    "voice_note": "Sasa mabingwa, habari ya wiki hii? Hapa ni Kenya on Record. Kuna habari mbaya kutoka ulimwengu wa riadha—mwanariadha Emmanuel Wafula amepokea ban ya miaka nane nzito baada ya kupatikana na hatia ya kutumia testosterone. Miaka nane! Hii sio joke. Inasikitisha sana kuona talanta zikizama kwa sababu ya njia za mkato. Hii inatupa aibu kama nchi inayojulikana kwa kutokeza magwiji wa dunia. Ni wakati sasa vyombo vinavyohusika vimeshughulikie mtandao mzima wa wanaowapa hawa vijana hizi dawa. Endelea kufuatilia Kenya on Record tujue ukweli.",
-    "sms": "Usiibiwe na njia za mkato! Emmanuel Wafula kapata ban ya miaka 8 kwa testosterone doping. Jasho la kweli halidanganyi. Linda heshima ya Kenya!",
-    "reels": "[Visual: Frustrated Kenyan sports fan shaking head, headlines flash of Emmanuel Wafula's 8-year ban]\n\nVoice-over (Firm, serious, Kenyan English):\nMiaka nane! Ndivyo mwanariadha Emmanuel Wafula alivyopigwa marufuku baada ya kupatikana na hatia ya kutumia testosterone.\n\nHii sio tu kuhusu mtu mmoja—ni pigo kubwa kwa heshima ya Kenya ulimwenguni.\n\nLini tutaacha njia za mkato na kulinda talanta zetu?\n\nKenya on Record. Simama na ukweli."
+    "radio": "Habari zenu na karibu kwa Kenya on Record. I’m your host, bringing you the plain truth about your hard-earned salary.\n\nRemember when the Social Health Authority—SHA—promised that the new health levy would be fixed at 2.75% of your gross pay? Well, hold onto your payslips, because the goalposts are moving. Fresh details reveal plans to push deductions even higher beyond that 2.75% mark, coming at a time when Kenyan workers are already suffocating under rising taxes and mandatory cuts.\n\nLet’s be straightforward. If SHA was delivering flawless healthcare—if dispensaries had drugs, if referral hospitals had working equipment, and if facilities weren’t turning patients away due to unpaid claims—perhaps citizens would understand. But asking Kenyan workers to dig deeper into empty pockets for a system that is still struggling to provide basic care is not accountability. It is an unfair burden on honest citizens.\n\nWe must demand transparency now. Before any public authority talks about increasing deductions, they must account for every single shilling collected so far. Healthcare is a constitutional right, not an excuse to milk workers dry.\n\nKwa ufupi: SHA inapanga kuongeza makato ya afya zaidi ya ile asilimia 2.75 ya awali. Huku wafanyakazi wakiteseka na makato mengi ya mshahara, huduma hospitalini bado ni duni. Lazima tuulize: Pesa zetu zilizochukuliwa zimetumika vipi kabla hawajaongeza makato mengine?\n\nStay sharp, stay informed, and keep your leaders on record.",
+    "voice_note": "Bwana asifiwe ama habari zenu family. Quick update from Kenya on Record that you should share in your office WhatsApp group right now. Remember SHA promised to cap health deductions at 2.75% of your gross pay? Well, plans are now underway to push those health deductions even higher. Meanwhile, hospitals are still complaining about unpaid claims, medicine is out of stock, and workers are taking home peanuts after endless statutory cuts. You cannot keep raising deductions on a service that isn't delivering. Ask your local MP today: where is the accountability for the SHA money already deducted? Share this voice note and let's keep them on record.",
+    "sms": "Usiibiwe: SHA plans to raise health deductions beyond 2.75%. Check your payslip monthly & demand your MP accounts for your SHA contributions.",
+    "reels": "Your payslip is under attack again. SHA promised a 2.75% cap on health deductions, but now plans are underway to push that rate even higher. Kenyan workers are paying more, yet public hospitals still lack basic supplies and turn patients away. Higher deductions for a failing service? Absolutely not. Demand full accountability for your money. This is Kenya on Record."
   },
   "spend_usd": 0.0
 }
