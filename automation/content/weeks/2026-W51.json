@@ -129,7 +129,7 @@
         "outlet": "World Heritage Site",
         "photo_query": "Thimlich Ohinga Migori Kenya"
       },
-      "status": "approved",
+      "status": "published",
       "source_links": [
         {
           "outlet": "World Heritage Site",
@@ -176,7 +176,14 @@
       "tg_msg": 3119,
       "auto": true,
       "decided_at": "2026-12-13T17:25:24.361397+03:00",
-      "fresh_checked": "2026-12-14T13:18:50.816035+03:00"
+      "fresh_checked": "2026-12-14T13:18:50.816035+03:00",
+      "published_at": "2026-12-15T11:18:05.705434+03:00",
+      "ig_id": "18120081620111095",
+      "fb_id": "1153640057555618",
+      "story_id": "17920326840558099",
+      "fb_story_id": "1187003507415705",
+      "yt_id": "I5Wxmy6twfQ",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w51-d3-promise",
@@ -723,7 +730,8 @@
       ],
       "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3122
+      "tg_msg": 3122,
+      "fresh_checked": "2026-12-15T11:17:07.890124+03:00"
     },
     {
       "id": "2026-w51-d6-sauti",
