@@ -1,13 +1,75 @@
-feed KBC: 60 items, 60 with an image
-feed Capital FM: 60 items, 60 with an image
-feed Capital FM Politics: 60 items, 60 with an image
+feed KBC failed: <urlopen error _ssl.c:1001: The handshake operation timed out>
+feed Capital FM failed: HTTP Error 500: Internal Server Error
+feed Capital FM Politics failed: HTTP Error 500: Internal Server Error
 feed Kenyans.co.ke: 20 items, 0 with an image
 feed The Standard: 30 items, 30 with an image
 feed Nation: 25 items, 0 with an image
-posted for 2026-w51-hot-1215b1345: 2 matching reports (person '', names ['meru', 'dci'], words ['officers', 'meru'])
-Capital FM page not read: HTTP Error 403: Forbidden
-skipped Capital FM image: HTTP Error 403: Forbidden
-skipped Kenyans.co.ke image: HTTP Error 404: Not Found
-picked Kenyans.co.ke (3, detail 0.295, 700x350): Five Suspects Overpower Police Officers, Escape From Cells in Kiambu
-Capital FM page not read: HTTP Error 403: Forbidden
-skipped Capital FM image: HTTP Error 403: Forbidden
+posted for 2026-w51-hot-1215a: 0 matching reports (person '', names ['fkf'], words ['deaf', 'football', 'team', 'demands', 'inclusion'])
+news search: left out 2 about another story (懂球帝: Ghana Black Wonders beat Kenya 2-1 to top Group C ; Citizen Digital: South Africa confirms 21 cases of Perijove COVID-1)
+not Citizen Digital: not looked at (Deaf football team call for inclusion in FKF programs)
+skipped Football Kenya Federation: image too small or not a photo (227x200, https://storage.googleapis.com/gpt-engineer-file-uploads/4VNceBfBZ2Ocw)
+topic photos for 2026-w51-hot-1215a: 0 recent reports on ['football', 'stadium']
+commons 'football stadium Kenya' for 2026-w51-hot-1215a: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+commons 'football stadium' for 2026-w51-hot-1215a: 25 found, 0 usable, dropped {'size': 5, 'licence': 2, 'place': 18, 'subject': 0}
+commons 'football stadium Kenya' for 2026-w51-hot-1215a: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+commons 'football stadium' for 2026-w51-hot-1215a: 25 found, 0 usable, dropped {'size': 6, 'licence': 1, 'place': 18, 'subject': 0}
+openverse 'football stadium Kenya' for 2026-w51-hot-1215a: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+openverse 'football stadium' for 2026-w51-hot-1215a: 20 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 20, 'subject': 0}
+commons 'Parliament Buildings Nairobi' for 2026-w51-hot-1215a: 21 found, 5 usable, dropped {'size': 8, 'licence': 0, 'place': 2, 'subject': 6}
+photo for 2026-w51-hot-1215a: nothing for 'football stadium Kenya', used 'Parliament Buildings Nairobi'
+posted for 2026-w51-hot-1215a-r2: 0 matching reports (person '', names ['emmanuel', 'wafula'], words ['runner', 'emmanuel', 'wafula', 'gets', 'testosterone'])
+news search: left out 1 about another story (Facebook: President William Samoei Ruto has the password of )
+The Eastleigh Voice page not read: HTTP Error 403: Forbidden
+not Mozzart Sport Kenya: not looked at (Kenyan distance runner Emmanuel Wafula's hefty 8-year doping)
+not DNE Africa: not looked at (Kenyan runner Emmanuel Wafula banned eight years for doping)
+The Eastleigh Voice page not read: HTTP Error 403: Forbidden
+topic photos for 2026-w51-hot-1215a-r2: 0 recent reports on ['athletics', 'stadium', 'running', 'track']
+commons 'athletics stadium running track Kenya' for 2026-w51-hot-1215a-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+commons 'athletics stadium running Kenya' for 2026-w51-hot-1215a-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+commons 'athletics stadium' for 2026-w51-hot-1215a-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+commons 'athletics stadium running track Kenya' for 2026-w51-hot-1215a-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+commons 'athletics stadium running Kenya' for 2026-w51-hot-1215a-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+commons 'athletics stadium' for 2026-w51-hot-1215a-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+openverse 'athletics stadium running track Kenya' for 2026-w51-hot-1215a-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+openverse 'athletics stadium running Kenya' for 2026-w51-hot-1215a-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+openverse 'athletics stadium' for 2026-w51-hot-1215a-r2: 20 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 20, 'subject': 0}
+commons 'Parliament Buildings Nairobi' for 2026-w51-hot-1215a-r2: 21 found, 5 usable, dropped {'size': 8, 'licence': 0, 'place': 2, 'subject': 6}
+photo for 2026-w51-hot-1215a-r2: nothing for 'athletics stadium running track Kenya', used 'Parliament Buildings Nairobi'
+posted for 2026-w51-hot-1215a-r3: 0 matching reports (person '', names ['emmanuel', 'wafula', 'eastleigh', 'voice'], words ['runner', 'emmanuel', 'wafula', 'eight-year', 'testosterone'])
+news search: left out 1 about another story (Facebook: President William Samoei Ruto has the password of )
+The Eastleigh Voice page not read: HTTP Error 403: Forbidden
+not Mozzart Sport Kenya: not looked at (Kenyan distance runner Emmanuel Wafula's hefty 8-year doping)
+not DNE Africa: not looked at (Kenyan runner Emmanuel Wafula banned eight years for doping)
+The Eastleigh Voice page not read: HTTP Error 403: Forbidden
+topic photos for 2026-w51-hot-1215a-r3: 0 recent reports on ['athletics', 'track']
+commons 'athletics track Kenya' for 2026-w51-hot-1215a-r3: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+commons 'athletics track' for 2026-w51-hot-1215a-r3: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+commons 'athletics track Kenya' for 2026-w51-hot-1215a-r3: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+commons 'athletics track' for 2026-w51-hot-1215a-r3: 25 found, 0 usable, dropped {'size': 2, 'licence': 0, 'place': 23, 'subject': 0}
+photo source openverse failed for 2026-w51-hot-1215a-r3: HTTP Error 504: Gateway Timeout
+commons 'Parliament Buildings Nairobi' for 2026-w51-hot-1215a-r3: 21 found, 5 usable, dropped {'size': 8, 'licence': 0, 'place': 2, 'subject': 6}
+photo for 2026-w51-hot-1215a-r3: nothing for 'athletics track Kenya', used 'Parliament Buildings Nairobi'
+posted for 2026-w51-hot-1215a-r4: 0 matching reports (person 'wafula', names ['emmanuel', 'wafula', 'eastleigh', 'voice'], words ['runner', 'emmanuel', 'faces', 'eight-year', 'doping'])
+news search 'wafula eastleigh voice' for 2026-w51-hot-1215a-r4: 5 reports
+news search: left out 3 about another story (The Eastleigh Voice: Revealed: Why more Kenyans are being denied US vis; The Eastleigh Voice: Ruto announces higher monthly payments for 1.7 mil; The Eastleigh Voice: Kenyan athletes face mandatory doping tests ahead )
+The Eastleigh Voice page not read: HTTP Error 403: Forbidden
+The Eastleigh Voice page not read: HTTP Error 403: Forbidden
+file photo for 2026-w51-hot-1215a-r4: 0 recent reports name 'wafula'
+news search: left out 3 about another story (The Eastleigh Voice: Revealed: Why more Kenyans are being denied US vis; The Eastleigh Voice: Ruto announces higher monthly payments for 1.7 mil; The Eastleigh Voice: Kenyan athletes face mandatory doping tests ahead )
+own posts for 2026-w51-hot-1215a-r4: a report not read (HTTP Error 403: Forbidden)
+own posts for 2026-w51-hot-1215a-r4: a report not read (HTTP Error 403: Forbidden)
+portrait "Emmanuel Wafula" for 2026-w51-hot-1215a-r4: 0 found, 0 usable so far, dropped {'title': 0, 'size': 0, 'licence': 0}
+portrait Runner Emmanuel Wafula for 2026-w51-hot-1215a-r4: 0 found, 0 usable so far, dropped {'title': 0, 'size': 0, 'licence': 0}
+topic photos for 2026-w51-hot-1215a-r4: 0 recent reports on ['athletics', 'track']
+commons 'athletics track Kenya' for 2026-w51-hot-1215a-r4: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+commons 'athletics track' for 2026-w51-hot-1215a-r4: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+commons 'athletics track Kenya' for 2026-w51-hot-1215a-r4: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
+commons 'athletics track' for 2026-w51-hot-1215a-r4: 25 found, 0 usable, dropped {'size': 2, 'licence': 0, 'place': 23, 'subject': 0}
+photo source openverse failed for 2026-w51-hot-1215a-r4: HTTP Error 504: Gateway Timeout
+commons 'Parliament Buildings Nairobi' for 2026-w51-hot-1215a-r4: 21 found, 5 usable, dropped {'size': 8, 'licence': 0, 'place': 2, 'subject': 6}
+photo for 2026-w51-hot-1215a-r4: nothing for 'athletics track Kenya', used 'Parliament Buildings Nairobi'
+event 'Lasoi Kolkata 25k' for 2026-w51-hot-1215a-r5 (11 Dec-16 Dec): 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'date': 0, 'subject': 0}
+event 'Lasoi Kolkata' for 2026-w51-hot-1215a-r5 (11 Dec-16 Dec): 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'date': 0, 'subject': 0}
+posted for 2026-w51-hot-1215a-r5: 0 matching reports (person '', names ['india', 'kolkata', 'digital'], words ['lasoi', 'kolkata'])
+news search: left out 5 about another story (France 24: About 40 Indian miners trapped after explosion in ; Olympics: East Bengal vs Mohun Bagan, ISL 2026-27: Kolkata D; Reuters: India's bottled-water crackdown widens as new Bisl; NDTV: Author Says Pilot Was "Not In Full Senses" During ; Reuters Connect: Licensable picture: Army Drill Ahead of Vijay Diwa)
+flags for 2026-w51-hot-1215a-r5: Kenya, India

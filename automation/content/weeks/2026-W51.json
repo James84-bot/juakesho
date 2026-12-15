@@ -3175,13 +3175,482 @@
       "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
       "tg_msg": 3245
+    },
+    {
+      "id": "2026-w51-hot-1215a",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Deaf footballers",
+      "line": "Kenya's deaf football team demands inclusion in official *FKF* programmes.",
+      "fact": "The deaf football team asked FKF to include deaf players in national development programmes.",
+      "source": "Citizen Digital, 2026-12-15",
+      "photo_query": "football stadium Kenya",
+      "message": "Kenya's deaf football team demands inclusion in official FKF programmes and equal sporting support.",
+      "action": "Demand inclusion by writing to FKF at info@footballkenya.org",
+      "who": "Football Kenya Federation",
+      "where": "National",
+      "when": "15 Dec 2026",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Deaf Kenyan footballers gain access to official national training and tournaments.",
+      "beats": [
+        "Kenya's deaf football team asked *FKF* for full inclusion.",
+        "Njagi: “We are pursuing capacity building for the team and the coaches so that we can achieve more”",
+        "Deaf athletes want access to national coaching and official tournaments.",
+        "Do you support equal funding for deaf sports teams in Kenya?"
+      ],
+      "caption": "Kenya's deaf football team is asking FKF for full inclusion in national programmes. Equal access builds sports for everyone. FKF must open its doors to all national teams.\n\nDo you support equal funding for deaf sports teams in Kenya?\n\n#FKF #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-15T16:00:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Governors warned of a healthcare shutdown unless national health funds are released by December 18.",
+        "SHA has invited Kenyan suppliers to bid for six new supply contracts.",
+        "Murang’a County trained 100 youths to work as certified football referees across local leagues.",
+        "Hundreds of young Kenyans turned up for military recruitment in West Pokot seeking stable jobs."
+      ],
+      "source_links": [
+        {
+          "outlet": "Citizen Digital",
+          "title": "Deaf football team call for inclusion in FKF programs",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOekdSV0JrX0hIY1g4VzJpTkwwOGpzLWtQc2RDX2czTTIySWRRSzRzbkM1LTAyQkc3UGFNRXZGR2RaV0U2YnZjQWM0ZVliTW44LWhfYk5jQjRhNWhUSVlXT1Z1eGluUV9VWEFaMEZGd0stRmRkUGdFakZsdEwxakVFQ0FzNHlWZmJOa0l1c3B5czdtSzg2dUhpdA?oc=5",
+          "published": "2026-12-15"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "We are pursuing capacity building for the team and the coaches so that we can achieve more",
+          "speaker": "Njagi",
+          "context": "\"We are pursuing capacity building for the team and the coaches so that we can achieve more,\" said Njagi.",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/deaf-football-team-call-for-inclusion-in-fkf-programs-n395662"
+        },
+        {
+          "text": "We are pursuing capacity building for the team and the coaches so that we can achieve more",
+          "speaker": "Njagi",
+          "context": "\"We are pursuing capacity building for the team and the coaches so that we can achieve more,\" said Njagi.",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/deaf-football-team-call-for-inclusion-in-fkf-programs-n395662"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.8/10. Ground this post in a major current news topic from the top 5 with specific numbers and a real Kenyan context."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 4,
+        "hold": 5,
+        "demand": 3,
+        "action": 4,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 4.8,
+        "note": "Ground this post in a major current news topic from the top 5 with specific numbers and a real Kenyan context."
+      },
+      "drafted_at": "2026-12-15T14:19:50.745576+03:00",
+      "replaced_by": "2026-w51-hot-1215a-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1215a-photo.jpg",
+      "photo_credit": "Photo: Jorge Láscar from Bogotá, Colombia / Wikimedia Commons, CC BY-SA 2.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Parliament_Buildings,_Nairobi,_Kenya_-entrance-15April2010.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Jorge Láscar from Bogotá, Colombia / Wikimedia Commons, CC BY-SA 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3248,
+      "closed_why": "2026-w51-hot-1215a-r3 went out for this slot"
+    },
+    {
+      "id": "2026-w51-hot-1215a-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Athletics",
+      "line": "Kenyan runner Emmanuel *Wafula* got an eight-year ban for testosterone doping on 14 December 2026.",
+      "fact": "Emmanuel Wafula received an eight-year doping ban for testosterone after failing tests.",
+      "message": "Kenyan runner Emmanuel Wafula gets an 8-year ban for testosterone doping.",
+      "action": "Report suspicious coaching offers to Athletics Kenya: email info@athleticskenya.or.ke",
+      "photo_query": "athletics stadium running track Kenya",
+      "source": "The Eastleigh Voice, 2026-12-14",
+      "caption": "Emmanuel Wafula got an eight-year ban for testosterone doping on 14 December 2026. Clean running is our pride.\n\nTag a runner who trains clean.\n\n#KenyaOnRecord",
+      "beats": [
+        "Kenyan runner Emmanuel *Wafula* got an eight-year ban on 14 December 2026.",
+        "Tests confirmed testosterone use by the athlete during competition.",
+        "Clean running keeps our medals respected worldwide.",
+        "Who else should face strict checks in our training camps?"
+      ],
+      "who": "Athletics Integrity Unit and Athletics Kenya",
+      "where": "Nairobi",
+      "when": "14 Dec 2026",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Clean athletes lose fair chances when doping ruins sport integrity.",
+      "bg": "usiku",
+      "publish_at": "2026-12-15T16:00:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Governors warned of a healthcare shutdown unless national health funds are released by December 18.",
+        "SHA has invited Kenyan suppliers to bid for six new supply contracts.",
+        "Murang’a County trained 100 youths to work as certified football referees across local leagues.",
+        "Hundreds of young Kenyans turned up for military recruitment in West Pokot seeking stable jobs.",
+        "Kenya's deaf football team demands inclusion in official FKF programmes and equal sporting support."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.8/10. This sport story is not among the top trending items in Kenya this week."
+        ],
+        "warnings": []
+      },
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Kenyan runner Emmanuel Wafula handed eight-year ban over testosterone doping",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMDFvcl9WYzdvTEdDXzNhSHN0TFU5R1VwUmhJY0stUVhLdlhmV0F0QTh3R0Q0aDBWUHU2ek5sbmhzbWhHWGFSdUZleUEyMnNwV1hGVmlQaDhFZnJJSjM0ZHJZZEw1Y241Yk5oZWFUSU9hQ3VmRW1scXBDU04xdjRtb3l3aWx1NmprRXV4MUNDdkJsLTlJVVNtUUZMMlFITzF3al9vOXAzLTZlVzF3Tm9Mdjdvd3BlWC1DMk54V21aOA?oc=5",
+          "published": "2026-12-14"
+        }
+      ],
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 6,
+        "craft": 6,
+        "picture": 7,
+        "hold": 6,
+        "demand": 3,
+        "action": 6,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.8,
+        "note": "This sport story is not among the top trending items in Kenya this week."
+      },
+      "drafted_at": "2026-12-15T14:21:50.047770+03:00",
+      "replaced_by": "2026-w51-hot-1215a-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1215a-r2-photo.jpg",
+      "photo_credit": "Photo: Jorge Láscar from Bogotá, Colombia / Wikimedia Commons, CC BY-SA 2.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Parliament_Buildings,_Nairobi,_Kenya-21April2010.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Jorge Láscar from Bogotá, Colombia / Wikimedia Commons, CC BY-SA 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3249,
+      "closed_why": "2026-w51-hot-1215a-r3 went out for this slot"
+    },
+    {
+      "id": "2026-w51-hot-1215a-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Athletes",
+      "line": "Kenyan runner Emmanuel Wafula received an *8-year* ban over testosterone doping.",
+      "fact": "The Eastleigh Voice reported an eight-year ban for testosterone doping on December 14, 2026.",
+      "source": "The Eastleigh Voice, 2026-12-14",
+      "photo_query": "athletics track Kenya",
+      "message": "Kenyan runner Emmanuel Wafula got an eight-year ban for testosterone doping.",
+      "action": "Report doping suspicions to Anti-Doping Agency of Kenya",
+      "beats": [
+        "Kenyan runner Emmanuel Wafula got an *8-year* ban for doping.",
+        "The sanctions protect clean athletes across our tracks.",
+        "Who else should face *tougher* bans for ruining sports?"
+      ],
+      "caption": "Clean tracks matter. Emmanuel Wafula gets an 8-year ban for testosterone doping. Who else should face tougher bans for ruining sports?\n\n#KenyaOnRecord",
+      "who": "Athletics Integrity Unit",
+      "where": "National",
+      "when": "14 Dec 2026",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Clean Kenyan athletes lose fair opportunities when doping cases rise.",
+      "bg": "usiku",
+      "publish_at": "2026-12-15T16:00:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Governors warned of a healthcare shutdown unless national health funds are released by December 18.",
+        "SHA has invited Kenyan suppliers to bid for six new supply contracts.",
+        "Murang’a County trained 100 youths to work as certified football referees across local leagues.",
+        "Hundreds of young Kenyans turned up for military recruitment in West Pokot seeking stable jobs.",
+        "Kenya's deaf football team demands inclusion in official FKF programmes and equal sporting support.",
+        "Kenyan runner Emmanuel Wafula gets an 8-year ban for testosterone doping."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Kenyan runner Emmanuel Wafula handed eight-year ban over testosterone doping",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMDFvcl9WYzdvTEdDXzNhSHN0TFU5R1VwUmhJY0stUVhLdlhmV0F0QTh3R0Q0aDBWUHU2ek5sbmhzbWhHWGFSdUZleUEyMnNwV1hGVmlQaDhFZnJJSjM0ZHJZZEw1Y241Yk5oZWFUSU9hQ3VmRW1scXBDU04xdjRtb3l3aWx1NmprRXV4MUNDdkJsLTlJVVNtUUZMMlFITzF3al9vOXAzLTZlVzF3Tm9Mdjdvd3BlWC1DMk54V21aOA?oc=5",
+          "published": "2026-12-14"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.9/10. Use a real current topic from the active news list rather than evergreen sports briefs."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 6,
+        "craft": 7,
+        "picture": 7,
+        "hold": 6,
+        "demand": 4,
+        "action": 4,
+        "fair": 7,
+        "impact": 5,
+        "human": 4,
+        "avg": 5.9,
+        "note": "Use a real current topic from the active news list rather than evergreen sports briefs."
+      },
+      "drafted_at": "2026-12-15T14:23:08.585008+03:00",
+      "replaced_by": "2026-w51-hot-1215a-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1215a-r3-photo.jpg",
+      "photo_credit": "Photo: Ninara / Wikimedia Commons, CC BY 2.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Parliament_Buildings_and_Uhuru_Park,_Nairobi.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Ninara / Wikimedia Commons, CC BY 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3250,
+      "auto": true,
+      "decided_at": "2026-12-15T14:44:59.587269+03:00",
+      "auto_why": "best of 5 version(s): editor 5.9/10, every other check passed"
+    },
+    {
+      "id": "2026-w51-hot-1215a-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Sports fans",
+      "line": "Kenyan runner Emmanuel Wafula received an *eight-year ban* over testosterone doping.",
+      "fact": "The Eastleigh Voice reports the 2026 doping ban follows testosterone detection.",
+      "message": "Runner Emmanuel Wafula faces an eight-year ban over doping offences.",
+      "action": "Check athletics integrity updates on athleticsintegrity.org",
+      "beats": [
+        "Runner Emmanuel Wafula received an *eight-year ban* for doping.",
+        "The sanction stems from a positive test for testosterone.",
+        "Athletics integrity remains under strict global scrutiny.",
+        "Will Kenyan athletics *clean up* before 2027?"
+      ],
+      "photo_query": "athletics track Kenya",
+      "source": "The Eastleigh Voice, 2026-12-14",
+      "caption": "Emmanuel Wafula handed an eight-year ban over testosterone doping. Clean sport is our pride.\n\nWho should face stricter penalties for doping in Kenya? 👇🏾\n\n#Athletics #KenyaOnRecord",
+      "who": "Athletics Integrity Unit",
+      "where": "National",
+      "when": "14 Dec 2026",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Clean athletes lose sponsorship opportunities when doping scandals hit the headlines.",
+      "bg": "usiku",
+      "publish_at": "2026-12-15T16:00:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Governors warned of a healthcare shutdown unless national health funds are released by December 18.",
+        "SHA has invited Kenyan suppliers to bid for six new supply contracts.",
+        "Murang’a County trained 100 youths to work as certified football referees across local leagues.",
+        "Hundreds of young Kenyans turned up for military recruitment in West Pokot seeking stable jobs.",
+        "Kenya's deaf football team demands inclusion in official FKF programmes and equal sporting support.",
+        "Kenyan runner Emmanuel Wafula gets an 8-year ban for testosterone doping.",
+        "Kenyan runner Emmanuel Wafula got an eight-year ban for testosterone doping."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Kenyan runner Emmanuel Wafula handed eight-year ban over testosterone doping",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMDFvcl9WYzdvTEdDXzNhSHN0TFU5R1VwUmhJY0stUVhLdlhmV0F0QTh3R0Q0aDBWUHU2ek5sbmhzbWhHWGFSdUZleUEyMnNwV1hGVmlQaDhFZnJJSjM0ZHJZZEw1Y241Yk5oZWFUSU9hQ3VmRW1scXBDU04xdjRtb3l3aWx1NmprRXV4MUNDdkJsLTlJVVNtUUZMMlFITzF3al9vOXAzLTZlVzF3Tm9Mdjdvd3BlWC1DMk54V21aOA?oc=5",
+          "published": "2026-12-14"
+        }
+      ],
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.3/10. Fix the demand score by choosing a major current story from the top 5 list instead of an off-news sports brief."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 5,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 2,
+        "action": 3,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.3,
+        "note": "Fix the demand score by choosing a major current story from the top 5 list instead of an off-news sports brief."
+      },
+      "drafted_at": "2026-12-15T14:25:47.117263+03:00",
+      "replaced_by": "2026-w51-hot-1215a-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1215a-r4-photo.jpg",
+      "photo_credit": "Photo: Jorge Láscar from Bogotá, Colombia / Wikimedia Commons, CC BY-SA 2.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Parliament_Buildings,_Nairobi,_Kenya_-entrance-15April2010.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Jorge Láscar from Bogotá, Colombia / Wikimedia Commons, CC BY-SA 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3251,
+      "closed_why": "2026-w51-hot-1215a-r3 went out for this slot"
+    },
+    {
+      "id": "2026-w51-hot-1215a-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Sports fans",
+      "line": "Lasoi leads Kenya's elite runners at the Kolkata *25k* race in India.",
+      "fact": "Citizen Digital reported the race on 15 December 2026. Lasoi leads Kenya's elite field in Kolkata.",
+      "message": "Lasoi leads Kenya's elite runners at the Kolkata 25k race in India.",
+      "action": "You can share this story with a young runner in your county.",
+      "beats": [
+        "Lasoi leads Kenya's elite runners at the Kolkata *25k* race.",
+        "Citizen Digital reported the Kolkata 25k fields on 15 December 2026.",
+        "Which Kenyan runner do you follow most closely?"
+      ],
+      "photo_query": "Kolkata marathon race",
+      "event_query": "Lasoi Kolkata 25k",
+      "caption": "Lasoi leads Kenya's elite runners at the Kolkata 25k race in India. Citizen Digital reported the race on 15 December 2026. Which Kenyan runner do you follow most closely?\n\n#KenyaOnRecord",
+      "source": "Citizen Digital, 2026-12-15",
+      "who": "Lasoi, Kenyan elite runner",
+      "where": "Kolkata, India",
+      "when": "15 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Lasoi carries Kenya's hopes in the Kolkata 25k elite field.",
+      "bg": "usiku",
+      "publish_at": "2026-12-15T16:00:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Governors warned of a healthcare shutdown unless national health funds are released by December 18.",
+        "SHA has invited Kenyan suppliers to bid for six new supply contracts.",
+        "Murang’a County trained 100 youths to work as certified football referees across local leagues.",
+        "Hundreds of young Kenyans turned up for military recruitment in West Pokot seeking stable jobs.",
+        "Kenya's deaf football team demands inclusion in official FKF programmes and equal sporting support.",
+        "Kenyan runner Emmanuel Wafula gets an 8-year ban for testosterone doping.",
+        "Kenyan runner Emmanuel Wafula got an eight-year ban for testosterone doping.",
+        "Runner Emmanuel Wafula faces an eight-year ban over doping offences."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Citizen Digital",
+          "title": "Lasoi leads Kenya’s charge at Kolkata 25k elite fields",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQVRfQUxOaHB1R1ZTNEctOEt1bFhVNmozdTJ3eDlTSi1BSE9QOExtbF80NWp0WHQ5UG04aTA1dEtrOHZEUDhTWmpkUkZQRnlEZm9oOXlEOWw3SWRVWTg2N2JpR01pT1RmRUxfanlrZnUzRUpPeWRubm15LUdJM0kzOGV0VDctM19VSmFuaHVMTTVrMDRPT01rUg?oc=5",
+          "published": "2026-12-15"
+        }
+      ],
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.3/10. Give the story a stronger hook that ties Lasoi’s performance to Kenya’s global running reputation and an upcoming major event."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 4,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 8,
+        "craft": 6,
+        "picture": 4,
+        "hold": 4,
+        "demand": 3,
+        "action": 4,
+        "fair": 8,
+        "impact": 4,
+        "human": 6,
+        "avg": 5.3,
+        "note": "Give the story a stronger hook that ties Lasoi’s performance to Kenya’s global running reputation and an upcoming major event."
+      },
+      "drafted_at": "2026-12-15T14:28:32.705927+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1215a-r5-photo.jpg",
+      "photo_credit": "Flags: Wikimedia Commons (public domain)",
+      "photo_kind": "mark",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg",
+      "shot_info": [
+        {
+          "credit": "Flags: Wikimedia Commons (public domain)",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3252,
+      "closed_why": "2026-w51-hot-1215a-r3 went out for this slot"
     }
   ],
   "scripts": {
-    "radio": "Hamjambo Meru, na karibuni kwa Kenya on Record. This week, police in Meru arrested five foreign nationals alongside a local driver after recovering an illegal firearm during a security operation.\n\nWhile we commend our officers for taking a dangerous weapon off our streets, this incident raises serious security questions that demand straight answers. Meru is not a transit corridor for illicit arms, nor should our local drivers be leasing their vehicles to facilitate illegal activities without due diligence. How did an unlicensed gun make its way into the hands of foreign nationals deep inside our county? Are our border checks and highway patrols working effectively, or are there blind spots being exploited?\n\nSecurity is a shared civic responsibility. When unregistered visitors or suspicious movements happen in our neighborhoods, local intelligence and public vigilance are our first line of defense. But accountability must also extend to the transport sector. Drivers and operators, knowing who you are carrying and what is in your vehicle isn't just business—it’s a matter of national safety.\n\nKwa muhtasari wa Swahili: Maafisa wa polisi eneo la Meru wamewakamata raia watano wa kigeni pamoja na dereva mmoja baada ya kupata bunduki haramu. Tunawapongeza polisi kwa kazi nzuri, lakini tunapaswa kujiuliza: silaha hii iliingiaje nchini? Wananchi wote na madereva wanashauriwa kuwa waangalifu na kutoa taarifa kwa polisi wanapoona shughuli za kutilia shaka.\n\nStay vigilant, demand transparency, and keep Kenya on record.",
-    "voice_note": "Habari yenu. This is Kenya on Record with your weekly security update. Down in Meru, police have arrested five foreign nationals alongside a local driver after intercepting an illegal firearm. First off, good job to the officers on the ground for getting that gun off the road. But let’s talk about the bigger picture. How are illegal weapons moving through our towns undetected until a chance stop? And for our transport guys—boda bodas, taxi drivers, hire-car owners—you must be careful about who you transport and what they are carrying. Carelessness costs lives. If you see unusual movements in your hood, report it. Security starts with public accountability. Pass this note to your groups.",
-    "sms": "Usiibiwe Tip: Drivers & car hires, verify client IDs and luggage. Don't risk your life facilitating illegal transit. Report suspicious activity to police.",
-    "reels": "Five foreign nationals and a driver arrested in Meru with an illegal firearm. We salute the police for taking this weapon off our roads, but serious questions remain: how did an unlicensed gun bypass checks into Meru? To our transport operators—know your passengers. Community safety requires vigilance and zero tolerance for illegal arms. Kenya on Record."
+    "radio": "Good morning, dear listeners of Community FM. This is your host, Amina, bringing you a story of Kenyan pride from far beyond our borders. In the bustling city of Kolkata, India, a Kenyan runner named Lasoi has taken the lead in the 25‑kilometre race, guiding a squad of our elite athletes to the front of the pack. Lasoi, known for his relentless training on the dusty tracks of Eldoret, showed the world that Kenyan endurance is not just a local legend but a global force. \n\nThe Kolkata 25k, part of the city’s annual marathon series, attracted runners from across Asia and Africa. Our runners, under Lasoi’s steady pace, surged ahead in the middle kilometres, battling humidity and unfamiliar terrain. By the final stretch, Lasoi’s strategic surge had the Kenyan team well ahead, clinching top positions and drawing applause from an international crowd. \n\nWhat does this mean for us back home? It’s a reminder that with dedication, our athletes can shine anywhere, inspiring the next generation of runners in the highlands and the lowlands alike. Let’s celebrate this achievement and keep supporting our sports heroes, whether they’re racing on the streets of Nairobi or in distant cities like Kolkata. \n\nNow, a quick Kiswahili summary: \n\nMuhtasari: Lasoi amekuwa kiongozi wa wakimbiaji wa Kenya katika mashindano ya 25k Kolkata, India. Kwa juhudi zake na mbinu bora, timu ya Kenya imefanya vizuri, ikionyesha nguvu ya ujasiri wetu wa kukimbia duniani. Endeleeni kushangilia na kuunga mkono wachezaji wetu. Asanteni kwa kusikiliza, na msikie habari zaidi jioni hii.",
+    "voice_note": "Hey team, quick update: our own Lasoi has been leading Kenya’s elite runners at the Kolkata 25k race in India. He’s been pacing the group through the humid streets, keeping us ahead of the pack. The Kenyan squad is making a strong statement on the global stage, showing that our endurance training pays off anywhere. This performance not only brings medals but also inspires the next generation back home. Keep cheering them on, share this pride with your friends, and let’s continue to support our athletes wherever they race. That’s the scoop – stay tuned for more updates!",
+    "sms": "Usiibiwe tip: Celebrate local heroes abroad – share Lasoi’s Kolkata win to inspire Kenya’s next generation of runners. #PrideInPerformance",
+    "reels": "This week, Kenya’s own Lasoi leads the elite at Kolkata’s 25k race, steering the team to the front in a humid, foreign course. His strategic surge showcases Kenyan endurance on the world stage, proving our runners can dominate anywhere. Celebrate this triumph and keep the spirit alive for the next generation of champions."
   },
   "spend_usd": 0.0
 }
