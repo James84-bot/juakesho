@@ -2585,13 +2585,388 @@
       "fb_story_id": "1560924269427769",
       "yt_id": "-ma-DLD1_Io",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w51-hot-1215",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Business owners",
+      "line": "SHA has launched *six new tenders* for Kenyan businesses with upcoming application deadlines.",
+      "fact": "The Social Health Authority published six new tenders for buying goods and services.",
+      "source": "People Daily, 2026-12-15",
+      "photo_query": "Nairobi office desk",
+      "message": "SHA has invited Kenyan suppliers to bid for six new supply contracts.",
+      "action": "Check the official SHA portal to review tender requirements before deadlines close.",
+      "who": "Social Health Authority",
+      "where": "National",
+      "when": "15 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Local firms can bid for public supply contracts with set deadlines.",
+      "beats": [
+        "SHA has launched *six new tenders* for Kenyan businesses.",
+        "The contracts cover buying local goods and professional services.",
+        "Local suppliers must submit applications before official deadlines.",
+        "Have you ever applied for *government tenders in Kenya?*"
+      ],
+      "caption": "The Social Health Authority published six new tenders for local suppliers. Business owners can review eligibility requirements and submit paperwork before deadlines.\n\nHave you ever applied for a government tender in Kenya?\n\n#SHA #KenyanBusiness #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-15T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Governors warned of a healthcare shutdown unless national health funds are released by December 18."
+      ],
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "SHA announces 6 new tenders for Kenyan businesses, lists application deadlines",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcmExSkdRdlpjY2ZzbUtNbmpjR0xIaHFBa0EtMVZ5NVpGLXFfNU1zNVk1TE1MR2lrelh1Ty1EcWI1dE9vYktpTXJSQXR2MTF2ZnBzQ002SVhTUkJZOWlJZGlQTnZsZEZZRE9VSEVMdTVsMFVsOXl1SnhWQy00ZnkyWERUWmM0YlZlalh1YVJORC1YOUZPRHM5WUZvRGlhQldITURvX21ycDllS0lIRmRz?oc=5",
+          "published": "2026-12-15"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 3.4/10. Pick a story from the top 5 Kenyan news items rather than an obscure tender notice."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 3,
+        "send": 2,
+        "clarity": 4,
+        "fresh": 3,
+        "voice": 4,
+        "craft": 4,
+        "picture": 3,
+        "hold": 3,
+        "demand": 2,
+        "action": 3,
+        "fair": 7,
+        "impact": 3,
+        "human": 3,
+        "avg": 3.4,
+        "note": "Pick a story from the top 5 Kenyan news items rather than an obscure tender notice."
+      },
+      "drafted_at": "2026-12-15T11:31:50.789666+03:00",
+      "replaced_by": "2026-w51-hot-1215-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1215-photo.jpg",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "file",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/128877-sha-details-how-kenyans-can-get-cover-despite-struggling-pay-premiums",
+      "shot_info": [
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "SHA Explains How Kenyans Unable to Pay Contributions Can Access Healthcare"
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3231
+    },
+    {
+      "id": "2026-w51-hot-1215-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "side": "government",
+      "tone": "credit",
+      "who": "Murang’a County Sports Department",
+      "where": "Murang'a",
+      "when": "15 Dec 2026",
+      "impact": "One hundred trained youths can now earn match fees across community leagues.",
+      "kicker": "Youth",
+      "line": "Murang’a County has trained *100 youths* as certified football referees.",
+      "fact": "The county government completed training for 100 young officials to fill referee shortages.",
+      "source": "Kenya News Agency, 2026-12-15",
+      "message": "Murang’a County trained 100 youths to work as certified football referees across local leagues.",
+      "action": "Check your county sports department for upcoming youth referee trainings",
+      "photo_query": "football referee pitch Kenya",
+      "caption": "Murang'a County trained 100 young referees to officiate local matches and earn income. One hundred trained youths can now earn match fees across community leagues.\n\nShould your county fund sports referee training for young people?\n\n#YouthInSports #Muranga #KenyaOnRecord",
+      "beats": [
+        "Murang’a County has trained *100 youths* as certified football referees.",
+        "Graduates earned official badges to officiate local tournament matches.",
+        "Certified referees will now *earn fees* from community fixtures.",
+        "Should your county train young people as *match referees?*"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-15T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Governors warned of a healthcare shutdown unless national health funds are released by December 18.",
+        "SHA has invited Kenyan suppliers to bid for six new supply contracts."
+      ],
+      "version": 1,
+      "quotes": [
+        {
+          "text": "The youth have had a good experience during the training. They have gone to the field and undertaken practical sessions, attended classroom lessons and gained theoretical knowledge. They are now ready to go into the field, officiate matches and earn an income",
+          "speaker": "Manoah",
+          "context": "“The youth have had a good experience during the training. They have gone to the field and undertaken practical sessions, attended classroom lessons and gained theoretical knowledge. They are now ready to go into the field, officiate matches and earn an income,” said Manoah on Sunday.",
+          "outlet": "Kenya News Agency",
+          "link": "https://www.kenyanews.go.ke/muranga-trains-100-youths-to-bridge-shortage-of-football-referees/"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Kenya News Agency",
+          "title": "Murang’a trains 100 youths to bridge shortage of football referees",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTE5c0hEcklCREh3endmcDBudnROV21lSzdQeFdUODRPSkw0WjJPR0M0aV9UWjZxeExJdl9BdU5KUks3V2pwVHlyeEVfUmpEWUdqWjhMOVlPTFFKd0NnWmlVWGVqS1FtelZHalB0c1VOc0lveEdsakZaX29wT0JIWVFYMHNjMW9wS29BX3ljUVk1d2wxY0lkSTV3?oc=5",
+          "published": "2026-12-15"
+        }
+      ],
+      "fix": "failed a guard rule",
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.4/10. Remove the generic hashtags and replace the abstract call-to-action with a concrete question about local tournaments."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 7,
+        "demand": 3,
+        "action": 6,
+        "fair": 7,
+        "impact": 7,
+        "human": 3,
+        "avg": 6.4,
+        "note": "Remove the generic hashtags and replace the abstract call-to-action with a concrete question about local tournaments."
+      },
+      "drafted_at": "2026-12-15T11:48:17.466351+03:00",
+      "replaced_by": "2026-w51-hot-1215-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1215-r2-photo.jpg",
+      "photo_credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:KES0100r.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3232
+    },
+    {
+      "id": "2026-w51-hot-1215-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Job seekers",
+      "line": "Hundreds of young job seekers reported for *KDF recruitment* in West Pokot.",
+      "fact": "Hundreds of youths turned up at Makutano grounds seeking military jobs during national recruitment.",
+      "source": "Kenya News Agency, 2026-12-15",
+      "photo_query": "Nairobi skyline",
+      "message": "Hundreds of young Kenyans turned up for military recruitment in West Pokot seeking stable jobs.",
+      "action": "Check official KDF recruitment schedules on mod.go.ke to verify dates",
+      "who": "Ministry of Defence",
+      "where": "West Pokot",
+      "when": "15 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Thousands of young Kenyans compete for limited public service vacancies.",
+      "beats": [
+        "Hundreds of youth joined the *KDF recruitment* drive in West Pokot.",
+        "Young Kenyans across counties are searching for reliable *work*.",
+        "Competition for each advertised government slot remains *intense*.",
+        "How many job interviews have you attended this *year*?"
+      ],
+      "caption": "Hundreds of young people turned out for KDF recruitment in West Pokot seeking employment. Stable opportunities remain scarce for millions of job seekers. How many job interviews have you attended this year?\n\n#KDF #JobsKE #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-15T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Governors warned of a healthcare shutdown unless national health funds are released by December 18.",
+        "SHA has invited Kenyan suppliers to bid for six new supply contracts.",
+        "Murang’a County trained 100 youths to work as certified football referees across local leagues."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Kenya News Agency",
+          "title": "KDF recruitment attracts hundreds of youths in West Pokot",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUdRa19Od3BUWnF0bU82d09WbWh2TzdtcUk2TVYxWFI4ZE9UUnlGUmIxOW9NOWQ3R0tzNldGVnU0TGgxbkhvYlVyMDBmcHUyWWN4WVo4dlpFNFJoanJ4cnNfNGIyTHdaRGtrUkYyV3J5emMwOXVmSjVoQ1FURTRGWmtqSWpETUNzM1pZYVUwVQ?oc=5",
+          "published": "2026-12-15"
+        }
+      ],
+      "quotes": [],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 3.5/10. Use a real photo from West Pokot instead of a Nairobi skyline, and make the action demand a concrete office check rather than a generic web link."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 4,
+        "send": 3,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 4,
+        "craft": 4,
+        "picture": 2,
+        "hold": 3,
+        "demand": 3,
+        "action": 2,
+        "fair": 6,
+        "impact": 4,
+        "human": 2,
+        "avg": 3.5,
+        "note": "Use a real photo from West Pokot instead of a Nairobi skyline, and make the action demand a concrete office check rather than a generic web link."
+      },
+      "drafted_at": "2026-12-15T11:56:15.709881+03:00",
+      "replaced_by": "2026-w51-hot-1215-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1215-r3-photo.jpg",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "file",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127925-cdf-kahariri-warns-kdf-soldiers-over-exploitative-lending",
+      "shot_info": [
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "KDF Chief Issues Warning to Soldiers Over Shylocking"
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3233
+    },
+    {
+      "id": "2026-w51-hot-1215-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Athletes",
+      "line": "Kenyan runner Emmanuel Wafula received an *8-year ban* after testing positive for testosterone.",
+      "fact": "Runner Emmanuel Wafula received an 8-year doping ban following a positive testosterone test result.",
+      "source": "The Eastleigh Voice, 2026-12-14",
+      "photo_query": "running track Nairobi",
+      "message": "Kenyan runner Emmanuel Wafula gets an 8-year ban over testosterone doping, threatening athletics integrity.",
+      "action": "Support clean sports by demanding strict anti-doping education for all young athletes.",
+      "caption": "Athletes speak out. Kenyan runner Emmanuel Wafula has been handed an 8-year ban after testing positive for testosterone. Clean competition protects Kenya's running legacy worldwide. What should Kenya do to stop doping among young athletes? 👇🏾\n\n#KenyanAthletics #KenyaOnRecord",
+      "beats": [
+        "Runner Emmanuel Wafula faces an *8-year ban* for testosterone doping.",
+        "Anti-doping tests confirmed the *prohibited substance* in his sample.",
+        "Strict penalties help keep *Kenyan athletics* clean and fair.",
+        "What should Kenya do to *stop doping* among young athletes?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-15T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Governors warned of a healthcare shutdown unless national health funds are released by December 18.",
+        "SHA has invited Kenyan suppliers to bid for six new supply contracts.",
+        "Murang’a County trained 100 youths to work as certified football referees across local leagues.",
+        "Hundreds of young Kenyans turned up for military recruitment in West Pokot seeking stable jobs."
+      ],
+      "version": 3,
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Unchecked doping threatens the global reputation and income of clean Kenyan runners.",
+      "who": "Anti-Doping Agency of Kenya",
+      "where": "Nairobi",
+      "when": "14 Dec 2026",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Kenyan runner Emmanuel Wafula handed eight-year ban over testosterone doping",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMDFvcl9WYzdvTEdDXzNhSHN0TFU5R1VwUmhJY0stUVhLdlhmV0F0QTh3R0Q0aDBWUHU2ek5sbmhzbWhHWGFSdUZleUEyMnNwV1hGVmlQaDhFZnJJSjM0ZHJZZEw1Y241Yk5oZWFUSU9hQ3VmRW1scXBDU04xdjRtb3l3aWx1NmprRXV4MUNDdkJsLTlJVVNtUUZMMlFITzF3al9vOXAzLTZlVzF3Tm9Mdjdvd3BlWC1DMk54V21aOA?oc=5",
+          "published": "2026-12-14"
+        }
+      ],
+      "fix": "failed a guard rule",
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.2/10. Tie the story to a current Kenyan concern (e.g., rising youth doping scandals) and lead with a punchy hook that shows why this matters now."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 4,
+        "send": 3,
+        "clarity": 8,
+        "fresh": 4,
+        "voice": 8,
+        "craft": 6,
+        "picture": 3,
+        "hold": 4,
+        "demand": 2,
+        "action": 5,
+        "fair": 8,
+        "impact": 5,
+        "human": 8,
+        "avg": 5.2,
+        "note": "Tie the story to a current Kenyan concern (e.g., rising youth doping scandals) and lead with a punchy hook that shows why this matters now."
+      },
+      "drafted_at": "2026-12-15T12:01:03.839680+03:00",
+      "replaced_by": "2026-w51-hot-1215-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1215-r4-photo.jpg",
+      "photo_credit": "Photo: Mozzart Sport Kenya",
+      "photo_kind": "posted",
+      "photo_outlet": "Mozzart Sport Kenya",
+      "photo_source": "https://www.mozzartsport.co.ke/athletics/news/kenyan-distance-runner-emmanuel-wafulas-hefty-8year-doping-ban-explained/71359",
+      "shot_info": [
+        {
+          "credit": "Photo: Mozzart Sport Kenya",
+          "title": "Kenyan distance runner Emmanuel Wafula's hefty 8-year doping ban explained"
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3234
+    },
+    {
+      "id": "2026-w51-hot-1215-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "bg": "usiku",
+      "publish_at": "2026-12-15T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "version": 4,
+      "status": "planned",
+      "avoid": [
+        "Governors warned of a healthcare shutdown unless national health funds are released by December 18.",
+        "SHA has invited Kenyan suppliers to bid for six new supply contracts.",
+        "Murang’a County trained 100 youths to work as certified football referees across local leagues.",
+        "Hundreds of young Kenyans turned up for military recruitment in West Pokot seeking stable jobs.",
+        "Kenyan runner Emmanuel Wafula gets an 8-year ban over testosterone doping, threatening athletics integrity."
+      ],
+      "fix": "failed a guard rule"
     }
   ],
   "scripts": {
-    "radio": "Habari za leo, mwananchi. Welcome to Kenya on Record. Let’s talk about your health and your taxes this week.\r\n\r\nEver since Universal Health Coverage rolled out, we’ve been hearing promises about better services. But right now, the ground is shaking. Governors have issued a very serious warning: if the national government does not release pending health funds by December 18th, our county hospitals are facing a total shutdown. \r\n\r\nThink about what that means. Dispensaries without painkillers, maternity wards without power, and referral hospitals turning away emergency cases. It means mwananchi at the bottom of the ladder will suffer the most, while the leaders argue in boardrooms.\r\n\r\nPublic funds are not pocket money. When national revenue allocation is delayed, it’s not just a political chess game—it is a matter of life and death. We must demand accountability. Keep your eyes open, ask your county leaders hard questions, and remember that quality healthcare is your constitutional right, not a favor.\r\n\r\n--- \r\n\r\n*Kwa kifupi:* Magavana wametoa onyo kali kuwa hospitali za umma zitafungwa kuanzia Desemba 18 ikiwa serikali kuu haitatoa fedha za afya kwa kaunti. Hali hii inatishia maisha ya wananchi wanaotegemea matibabu ya umma. Fuatilia haki yako na uwajibikaji wa viongozi.",
-    "voice_note": "Sasa ndugu yangu? Hapa ni Kenya on Record na kuna jambo kubwa linalohusu afya yako tunapaswa kulijua.\r\n\r\nMagavana wametoa deadline ya Desemba 18. Wanasema kama serikali kuu haitaachilia pesa za afya kufikia tarehe hiyo, hospitali zote za kaunti zitasimamisha huduma. Fikiria mgonjwa wako akienda dispensary akute mlango umefungwa kwa sababu ya siasa za pesa.\r\nHii si ya kukalia kimya. Mwananchi, fuatilia kinachoendelea na uhakikishe viongozi wetu wanafanya kazi yao. Health is not a privilege, it is a right. Usikubali kulala njaa ya habari hii—sambaza ujumbe huu kwa ndugu na rafiki.",
-    "sms": "KenyaOnRecord: Magavana watafunga hospitali za kaunti Desemba 18 fedha za afya zisiporudishwa. Dai uwajibikaji kutoka kwa viongozi wako leo. Afya si fadhila.",
-    "reels": "[Visual: Frustrated patient outside a locked county hospital gate, text overlay: 'December 18th Healthcare Shutdown?']\r\n\r\nVoice-over (steady, serious Kenyan English):\r\n\r\n\"Imagine walking to your local county hospital in December... and finding the gates locked.\r\n\r\nGovernors have drawn the line: unless national health funds are released by December 18th, our public hospitals are shutting down.\r\n\r\nYour taxes fund these services. Your life depends on them.\r\n\r\nDon't wait until it affects your family. Tag your leader, share this truth, and demand accountability now.\r\n\r\nKenya on Record. Facts, not noise.\""
+    "radio": "Hujambo na karibu kwenye Kenya on Record. Mimi ni mwenyeji wako, na leo tunagusa swala ambalo linavuja machozi katika ulimwengu wetu wa riadha. Mwanariadha Emmanuel Wafula amejipata taabani baada ya kupewa marufuku ya miaka nane nzito kwa kupatikana na kosa la kutumia dawa za kuongeza nguvu, haswa testosterone.\n\nSasa ndugu msikilizaji, hili sio tu pigo kwa Emmanuel binafsi, bali linatishia sifa nzuri ya nchi yetu kama kitovu cha mabingwa wa dunia. Kila siku tunajivunia jasho la vijana wetu wanaotuwakilisha kimataifa, lakini visa hivi vya doping vinaleta doa kubwa. Je, ni kwa nini baadhi ya wanariadha wetu wanaamua kuchukua njia ya mkato licha ya maonyo na vipimo vya mara kwa mara?\n\nTunaendelea kuuliza: ni wapi hasa wakufunzi, madaktari, na viongozi wa riadha wanapokosa kuwajibika? Tunahitaji mifumo thabiti ya kuchunguza na kuwashughulikia wale wote wanaowashawishi vijana wetu kuharibu vipaji vyao kwa njia haramu. Riadha yetu ni utajiri wetu; tusiruhusu wachache kuuharibu.\n\n[Kiswahili Summary]\nKwa kifupi, mwanariadha Emmanuel Wafula amefungiwa miaka nane kwa kutumia dawa za kusisimua misuli. Hili ni tisho kubwa kwa heshima ya riadha yetu, na linahitaji ukaguzi mkali kwa wale wanaowapotosha vijana wetu.",
+    "voice_note": "Sasa mabingwa, habari ya wiki hii? Hapa ni Kenya on Record. Kuna habari mbaya kutoka ulimwengu wa riadha—mwanariadha Emmanuel Wafula amepokea ban ya miaka nane nzito baada ya kupatikana na hatia ya kutumia testosterone. Miaka nane! Hii sio joke. Inasikitisha sana kuona talanta zikizama kwa sababu ya njia za mkato. Hii inatupa aibu kama nchi inayojulikana kwa kutokeza magwiji wa dunia. Ni wakati sasa vyombo vinavyohusika vimeshughulikie mtandao mzima wa wanaowapa hawa vijana hizi dawa. Endelea kufuatilia Kenya on Record tujue ukweli.",
+    "sms": "Usiibiwe na njia za mkato! Emmanuel Wafula kapata ban ya miaka 8 kwa testosterone doping. Jasho la kweli halidanganyi. Linda heshima ya Kenya!",
+    "reels": "[Visual: Frustrated Kenyan sports fan shaking head, headlines flash of Emmanuel Wafula's 8-year ban]\n\nVoice-over (Firm, serious, Kenyan English):\nMiaka nane! Ndivyo mwanariadha Emmanuel Wafula alivyopigwa marufuku baada ya kupatikana na hatia ya kutumia testosterone.\n\nHii sio tu kuhusu mtu mmoja—ni pigo kubwa kwa heshima ya Kenya ulimwenguni.\n\nLini tutaacha njia za mkato na kulinda talanta zetu?\n\nKenya on Record. Simama na ukweli."
   },
   "spend_usd": 0.0
 }
