@@ -5128,13 +5128,120 @@
       "tg_msg": 3310,
       "auto": true,
       "decided_at": "2026-12-16T14:26:24.289815+03:00"
+    },
+    {
+      "id": "2026-w51-hot-1216b1443",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Arsenal fans",
+      "line": "Arsenal defender Jurrien Timber signs new contract until *2031*.",
+      "fact": "Jurrien Timber signed a long-term contract extension with Arsenal through 2031.",
+      "source": "Sky Sports, 2026-12-16, BBC, 2026-12-16, ESPN, 2026-12-16",
+      "message": "Arsenal secures Jurrien Timber with a long-term contract extension until 2031.",
+      "action": "Send this to the Arsenal fan in your WhatsApp group.",
+      "photo_query": "football stadium pitch",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Kenyan Arsenal fans get guaranteed defensive stability as Jurrien Timber commits until 2031.",
+      "who": "Arsenal defender Jurrien Timber",
+      "where": "National",
+      "when": "16 Dec 2026",
+      "beats": [
+        "Jurrien Timber signs new Arsenal contract until *2031*.",
+        "The defender locked in a five-year contract *extension*.",
+        "Kenyan Gunners get defensive stability for five *years*.",
+        "Will Timber help Arsenal win the league *title*?"
+      ],
+      "caption": "Arsenal defender Jurrien Timber has signed a long-term deal keeping him at the club until 2031.\n\nSend this to the Arsenal fan in your WhatsApp group.\n\n#Arsenal #PremierLeague #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-16T15:03:00+03:00",
+      "hot": true,
+      "avoid": [
+        "Change your M-Pesa PIN today if it uses your national ID number.",
+        "Court nullifies Sh208bn Kenya-US health deal, raising anxiety for patients.",
+        "A new TIFA poll confirms unemployment is the number one crisis facing ordinary Kenyans.",
+        "Always ensure meat is inspected by health officials before buying or cooking."
+      ],
+      "breaking": {
+        "title": "Arsenal's Jurrien Timber signs new contract as defender commits to deal until 2031 with Gunners",
+        "outlets": [
+          "BBC",
+          "ESPN",
+          "Sky Sports"
+        ],
+        "world_sport": true
+      },
+      "quotes": [],
+      "status": "awaiting",
+      "source_links": [
+        {
+          "outlet": "ESPN",
+          "title": "Jurriën Timber signs new Arsenal contract through to 2031",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV1FCQTNCYVZFWWlaN0lXcDFpMS1TRGYtMklqYmRPWE5fZWhQQjFVQnlUQThVQ3dQQUQwMjJDaUIyUkgwT0FDVmxka2tZZVdOWFlLZkg1TmdlM09OMEVOdmVrRmhuTGx5UVd6SklEM2dSOTRjeE9HV1E1M1d5NGpIdzdNVnFlN3k3UXhrR0I2UFhqZkZ3?oc=5",
+          "published": "2026-12-16"
+        },
+        {
+          "outlet": "BBC",
+          "title": "Arsenal news: Jurrien Timber signs new long-term deal",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWm1DeEJnZXB4U0ZRZGp0ejJhUmJnY1Y1UDZ1NW80Nk5wT1cyVGExNHJpd1A3TE5vVV9rbFdxdy1GQThjbk0tMDc3ZFhIWWFOWjFrOWVDdkFfWkxKa0hHZmZtek9pcEtiUTc5d3VINk9Oendub0RsWWItOG9nLTBkZ1UxOWthY3FNV3FnbE9ERlpnUWc3N3VmZEkyVGZBZ1h1emhPQ2FDYXFqeER1SlY3LTdmS2lraUFrMGIzVnUzRTJUanNjbW5NN1VFX3V3eDVMcFN6TjZSUUtQYVpYYmcySkpYUnNLNWxsN1E?oc=5",
+          "published": "2026-12-16"
+        },
+        {
+          "outlet": "Sky Sports",
+          "title": "Arsenal's Jurrien Timber signs new contract as defender commits to deal until 2031 with Gunners",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbFlEMzd6dlpNRmVFY1JpX3NTS3dpODBIbFRSSXRMZEJ5Y0VuS09UVjZuOUtWdVVoejk4a1phbUJ0RUFxckxUVFBpTVBMaDNqdnRpaUhMRG82Zk4zWU5iMnVoX2NQc3BlV0w4WWhDajRBV3p6SXByR1loZjhSb0hBVkk1aHpYQmNfQklrdEN1VnBxSXBpXzJVeGRaZHk0VjVJMjlaOGJDUHF2T1ZvZWdrQlU4MW9MVXF3b0x3a1ZWVG8wTU8zTlVYazN5NzBabUpaM0hCZTQzVkFuSDA?oc=5",
+          "published": "2026-12-16"
+        }
+      ],
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.6/10. Pick a story from the Kenyan news list in the prompt instead of a foreign football transfer."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 4,
+        "voice": 7,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 3,
+        "action": 5,
+        "fair": 7,
+        "impact": 5,
+        "human": 4,
+        "avg": 5.6,
+        "note": "Pick a story from the Kenyan news list in the prompt instead of a foreign football transfer."
+      },
+      "drafted_at": "2026-12-16T14:56:06.412231+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1216b1443-photo.jpg",
+      "photo_credit": "Photo: Sky Sports",
+      "photo_kind": "posted",
+      "photo_outlet": "Sky Sports",
+      "photo_source": "https://www.skysports.com/football/news/13624377/arsenals-jurrien-timber-signs-new-contract-as-defender-commits-to-deal-until-2031-with-gunners",
+      "shot_info": [
+        {
+          "credit": "Photo: Sky Sports",
+          "title": "Arsenal's Jurrien Timber signs new contract as defender commits to deal until 2031 with Gunners"
+        }
+      ],
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/videos/2026-w51-hot-1216b1443-broll.mp4",
+      "broll_credit": "Footage: gerardolagosmoya / Pixabay",
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3314
     }
   ],
   "scripts": {
-    "radio": "Jambo and welcome to Kenya on Record. I am your host.\n\nNandi County has long been hailed as the cradle of Kenyan athletics. Generations of world-class runners have honed their craft along its high-altitude trails. Yet, for decades, many of the pioneer athletes who laid the foundation for Kenya’s global track dominance—running in an era before lucrative endorsement deals—have gone without formal county recognition or structured support.\n\nThis week marks an important shift. Nandi County is holding its first official celebration specifically dedicated to recognizing pioneer Kenyan athletics legends. This is a long-overdue step toward documenting our sporting history and paying tribute to those who raised our national flag high.\n\nFrom an accountability perspective, public recognition must go hand-in-hand with civic responsibility. Honoring legends should not end with a single event or ceremonial plaque. It must translate into transparent county sports budgeting, healthcare support for aging veterans, and sustainable grassroots facilities for the next generation. As Nandi takes this step, local residents should monitor how sports funds are allocated to ensure our heroes are genuinely supported.\n\nKwa ufupi: Wiki hii, Kaunti ya Nandi inaandaa sherehe ya kwanza rasmi ya kuwatambua na kuwaheshimu wanariadha waanzilishi wa Kenya. Ni hatua njema ya kuhifadhi historia, lakini ni muhimu bajeti za michezo zitumike kwa uwazi ili kuwezesha afya na ustawi wa wazee hawa na kukuza vipaji vipya.",
-    "voice_note": "Habari zenu. This is Kenya on Record with your weekly civic update. This week, Nandi County is taking a historic step by holding its first official celebration to recognize pioneer Kenyan athletics legends. For years, the men and women who put Kenya on the global sports map ran for pride, long before modern corporate sponsorships existed. Publicly recognizing them is a commendable step. But as citizens, we must ask what follows the ceremony. Honor must be backed by structural support—like accessible healthcare for retired athletes and well-funded local sports academies. Let’s applaud the recognition while tracking how county sports budgets care for our legends.",
-    "sms": "Usiibiwe: Nandi is honoring pioneer athletes! Ensure county sports budgets prioritize real welfare for retired heroes, not just one-off ceremonies.",
-    "reels": "[VISUAL: Archive footage of Kenya's early athletics victories blending into views of Nandi County's training grounds.]\n\nNandi County is finally documenting history. This week, the county holds its first official celebration honoring pioneer Kenyan athletics legends. These are the runners who built Kenya’s track legacy before big sponsorship deals existed. Recognition is great—but civic accountability demands more. True honor means protecting their welfare and investing transparently in the next generation."
+    "radio": "Hamjambo msikilizaji, karibu kwa Kenya on Record.\n\nIn European football, Arsenal have secured defender Jurrien Timber on a new long-term deal that keeps him in North London until 2031. For football enthusiasts across Kenya, it is an impressive statement of intent. But beyond the pitch, there is a clear lesson in how serious institutions plan for the future.\n\nWhen Timber joined Arsenal, a severe knee injury ruled him out for almost his entire debut campaign. Rather than reacting with panic, the club backed his recovery, trusted the process, and have now rewarded that mutual commitment with a contract stretching five years ahead. They understand that sustainable progress requires stability, patience, and clear foresight.\n\nHere at home, we often see the exact opposite. Whether in our sports federations, local community initiatives, or public sector planning, we tend to run on short cycles and knee-jerk decisions. Projects are abandoned halfway whenever leadership changes, wasting public goodwill and valuable resources. True growth is impossible if every new manager tears up the previous blueprint. Whether you are running a sports team or managing a public office, long-term planning and honoring commitments are what build lasting institutions.\n\nKwa ufupi kwa Kiswahili: Beki wa Arsenal Jurrien Timber ameongeza mkataba utakaomweka klabuni hadi mwaka wa 2031 licha ya kuwa alikosa msimu wake wa kwanza kutokana na jeraha. Hatua hii inatufunza umuhimu wa mipango thabiti ya muda mrefu badala ya maamuzi ya zimamoto—funzo tosha hata kwa usimamizi wa miradi yetu hapa nchini.\n\nHii ni Kenya on Record. Endelea kuwa nasi.",
+    "voice_note": "Habari zenu. A quick update from Kenya on Record this week. Arsenal have tied down Dutch defender Jurrien Timber to a long-term contract running up to 2031. Whether you support Arsenal or not, there is a major takeaway here regarding institutional planning. Timber lost almost his entire first season to an ACL injury, but the club stayed patient, managed his return, and locked down his best years ahead. Contrast that with our local landscape, where patience is thin, contracts are easily discarded, and long-term blueprints get scrapped with every boardroom shakeup. Lasting success—whether in professional sports, public projects, or personal investments—relies on consistency and long horizons. Mifumo thabiti haijengwi kwa siku moja. Share this with your football circles and have a thoughtful week ahead.",
+    "sms": "Usiibiwe: Usikubali kusaini mkataba au kufanya makubaliano bila kusoma masharti. Kila ahadi lazima iwe kwa maandishi. Linda haki yako kabla ya kuweka sahihi.",
+    "reels": "Arsenal have locked in Jurrien Timber until 2031. Think about that: after losing his entire debut season to a serious knee injury, the club backed him, and now they are planning the next five years around stability. The takeaway goes far beyond football. Real progress isn’t built on quick fixes or knee-jerk panic. It is built on long-term vision. Something our own sports managers and public institutions desperately need to learn."
   },
   "spend_usd": 0.0
 }
