@@ -46,6 +46,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 import brands  # noqa: E402  (which brand this run works for: its files and accounts)
 import sponsors  # noqa: E402  (paid partner lines on the positive Kenya series, off by default)
+import receipt  # noqa: E402  (the document itself on screen in a Reel, off by default)
 ROOT = HERE.parent
 WEEKS = brands.CONTENT / "weeks"
 STATE = brands.STATE
@@ -1143,6 +1144,85 @@ def _voice_note(msg: dict, chat: str) -> None:
         log(f"voice note reply skipped: {e}")
 
 
+DOC_HOW_TO = ("🧾 To show a document in a post's Reel: <b>reply to that post's card</b> with the PDF, sent as a file. "
+              "The caption's first line is the exact words to highlight, copied from the document "
+              f"({receipt.MIN_WORDS} to {receipt.MAX_WORDS} words). A second line can say what it is, e.g. "
+              "<code>Kenya Gazette, 12 Dec 2026, Notice 1234</code>.\n"
+              "The page shows from the Reel's second line, zoomed in on your words. Only the page with your words is "
+              "kept, and it is seen by everyone who watches.")
+DOC_MAX_BYTES = 20 * 1024 * 1024   # the most a Telegram bot may download
+
+
+def _is_pdf(msg: dict) -> bool:
+    doc = msg.get("document") or {}
+    return doc.get("mime_type") == "application/pdf" or str(doc.get("file_name", "")).lower().endswith(".pdf")
+
+
+def _card_post(msg: dict) -> tuple[dict, dict] | None:
+    """(week, post) whose Telegram card this message replies to, in the newest three weeks."""
+    target = (msg.get("reply_to_message") or {}).get("message_id")
+    for f in sorted(WEEKS.glob("*.json"), reverse=True)[:3] if target else []:
+        data = json.loads(f.read_text(encoding="utf-8"))
+        post = next((p for p in data["posts"] if p.get("tg_msg") == target), None)
+        if post:
+            return data, post
+    return None
+
+
+def _doc_intake(msg: dict, chat: str) -> None:
+    """You replied to a card with a PDF: that post's Reel shows the page with your words highlighted (receipt.py),
+    under a new id with a fresh card. The words are checked against the PDF when the Reel is made."""
+    import tazama
+
+    def reply(text: str) -> None:
+        try:
+            tg("sendMessage", {"chat_id": chat, "text": text, "parse_mode": "HTML", "reply_to_message_id": msg["message_id"]})
+        except Exception as e:
+            log(f"document reply skipped: {e}")
+
+    if not policy_on("receipts"):
+        return reply("🧾 Document videos are switched off (policy.json, \"receipts\"), so nothing changed.")
+    hit = _card_post(msg)
+    if not hit:
+        return reply(DOC_HOW_TO)
+    data, post = hit
+    if post["status"] not in {"awaiting", "approved"} or post.get("group"):
+        return reply(f"🧾 <b>{_esc(post['id'])}</b> can't take a document now ({_esc(post['status'])}).")
+    if not is_reel(post) or len(post.get("beats") or []) < 2:
+        return reply(f"🧾 <b>{_esc(post['id'])}</b> isn't a Reel with lines, so there is nowhere to show a document.")
+    lines = [ln.strip() for ln in (msg.get("caption") or "").splitlines() if ln.strip()]
+    n = len(receipt.words_of(lines[0])) if lines else 0
+    if not receipt.MIN_WORDS <= n <= receipt.MAX_WORDS:
+        return reply(f"🧾 Got the PDF, but the caption's first line needs {receipt.MIN_WORDS} to {receipt.MAX_WORDS} "
+                     f"words copied from it (it has {n}).\n\n" + DOC_HOW_TO)
+    doc = msg["document"]
+    if int(doc.get("file_size") or 0) > DOC_MAX_BYTES:
+        return reply("🧾 That PDF is over 20 MB, the most the bot can download. Send just the pages you need.")
+    label = data["collection"]
+    new_id = _next_rev(post["id"], _ids(data))
+    target = EXPORTS / label / "docs" / f"{new_id}.pdf"   # the whole PDF never leaves this run (.gitignore)
+    try:
+        target.parent.mkdir(parents=True, exist_ok=True)
+        tazama.download(_tg_file_path, need("TELEGRAM_BOT_TOKEN")["TELEGRAM_BOT_TOKEN"], doc["file_id"], target)
+        with target.open("rb") as f:
+            if not f.read(5).startswith(b"%PDF"):
+                raise ValueError("that file isn't a PDF")
+    except Exception as e:
+        target.unlink(missing_ok=True)
+        return reply(f"🧾 Couldn't take that document ({_esc(str(e)[:120])}). Try again.")
+    post["version"] = _version(post)   # same words, a document added
+    for k in ("tg_msg", "decided_at", "auto"):
+        post.pop(k, None)
+    _relink(data, post["id"], new_id)
+    post.update(id=new_id, status="drafted",
+                receipt={"pdf": str(target), "words": lines[0][:600], "label": lines[1][:80] if len(lines) > 1 else ""})
+    save_week(data)
+    log(f"document: {new_id}")
+    reply(f"🧾 Got it. <b>{_esc(new_id)}</b> gets the document in its Reel; the new card comes back here in a few "
+          "minutes for ✅. If your words aren't in the PDF's text, I'll say so and the Reel stays as it was. "
+          "The old card's buttons no longer do anything.")
+
+
 def _photo_intake(msg: dict, chat: str) -> None:
     """You replied to a card with a photo: that post gets your picture, a new id and a fresh card. With no first
     line it is yours (no credit); "ruhusa @who" or "chanzo @page link" credit someone; agency photos are refused."""
@@ -1205,11 +1285,12 @@ def _photo_intake(msg: dict, chat: str) -> None:
 
 
 def swapwork() -> int:
-    """Renders and re-sends posts whose photo you swapped (status drafted after a photo reply)."""
+    """Renders and re-sends posts whose photo you swapped or that you sent a document for (status drafted)."""
     done = 0
     for f in sorted(WEEKS.glob("*.json")):
         data = json.loads(f.read_text(encoding="utf-8"))
-        if any(p["status"] == "drafted" and str(p.get("photo", "")).startswith("sent:") for p in data["posts"]):
+        if any(p["status"] == "drafted" and (str(p.get("photo", "")).startswith("sent:") or p.get("receipt"))
+               for p in data["posts"]):
             render_week(data["collection"])
             ask(data["collection"])
             done += 1
@@ -1574,6 +1655,14 @@ def render_week(label: str) -> dict:
         videos.attach([p for p in todo if is_reel(p)], out_dir)
     except Exception as e:   # footage is a bonus: the photo Reel still goes out
         log(f"footage skipped: {e}")
+    held = [p for p in todo if p.get("receipt")]
+    if held and policy_on("receipts"):   # a document you sent: its page, your words highlighted, after the first line
+        told = receipt.attach([p for p in held if is_reel(p)], out_dir, log=log, root=ROOT)
+        for p in held:
+            if p.get("footage_from") == "document" and (p.get("receipt") or {}).get("label"):
+                p["doc_credit"] = f"Document: {p['receipt']['label']}"
+        if told:
+            _notify("🧾 " + "\n🧾 ".join(_esc(t) for t in told))
     qa: dict = {}
     renderer.render(todo, out_dir, qa=qa)
     for p in todo:
@@ -1696,6 +1785,9 @@ def _preview_text(p: dict) -> str:
         lines += ["", f"⭐ {c.get('avg')}/10  {parts}", f"✏️ {esc(str(c.get('note', '')))}"]
     if p.get("video_file"):
         lines += [f"🎥 Real footage behind the Reel ({esc(str(p.get('video_credit') or ''))})"]
+    if p.get("footage_from") == "document":
+        r = p.get("receipt") or {}
+        lines += [f"🧾 The document on screen from the second line, your words highlighted (page {r.get('page', '?')})"]
     clip = p.get("tv_clip") if policy_on("station_footage") else None
     if clip:
         lines += [f"🎬 TV clip of this story: <a href=\"{esc(clip['url'])}\">{esc(clip['channel'])}: {esc(clip['title'][:80])}</a>",
@@ -2249,6 +2341,8 @@ def collect() -> None:
                     _voice_note(msg, allowed_chat)
             elif _is_image(msg):          # a photo you replied to a card with: swaps that post's picture
                 _photo_intake(msg, allowed_chat)
+            elif _is_pdf(msg):            # a PDF you replied to a card with: the page shows in that post's Reel
+                _doc_intake(msg, allowed_chat)
             else:                         # a clip you sent for a Tazama Hii Reel
                 _clip_intake(msg, allowed_chat)
             continue
@@ -2682,7 +2776,8 @@ def credit_lines(post: dict) -> list[str]:
     in the Sources comment (Instagram, Facebook) or at the end of the text where there is no comment of ours
     (YouTube, TikTok), never in the middle of the caption. CC0 and public-domain media need none."""
     out = []
-    for icon, c in (("📺", post.get("clip_credit")), ("🎥", post.get("video_credit")), ("🎥", post.get("broll_credit")),
+    for icon, c in (("📺", post.get("clip_credit")), ("🧾", post.get("doc_credit")), ("🎥", post.get("video_credit")),
+                    ("🎥", post.get("broll_credit")),
                     ("📷", post.get("person_credit") or post.get("photo_credit")), ("🎵", post.get("track_credit"))):
         if c and not NO_CREDIT_NEEDED.search(str(c)):
             out.append(f"{icon} {c}")
