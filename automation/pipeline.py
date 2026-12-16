@@ -45,6 +45,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 import brands  # noqa: E402  (which brand this run works for: its files and accounts)
+import sponsors  # noqa: E402  (paid partner lines on the positive Kenya series, off by default)
 ROOT = HERE.parent
 WEEKS = brands.CONTENT / "weeks"
 STATE = brands.STATE
@@ -1823,6 +1824,7 @@ def _send_card(chat: str, label: str, p: dict, out_dir: Path) -> None:
 # 5. Collect approvals
 # ---------------------------------------------------------------------------
 POLICY = brands.CONTENT / "policy.json"
+SPONSORS = brands.CONTENT / "sponsors.json"   # paid partners: read only while policy.json "sponsors" is true
 AUTO_NEVER = {"promise", "scorecard"}   # a real person's record: a human decides
 AUTO_PHOTO_NEVER = {"file", "event"}              # a named person's portrait on a story
 
@@ -2704,7 +2706,10 @@ def caption_for(post: dict, credits: bool = False) -> str:
     clip = post.get("credit") if post.get("template") == "tazama" and post.get("rights_kind") not in {"own", "owner"} else None
     lines = ([f"📹 Video: {clip}"] if clip and clip not in cap else []) + \
             ([c for c in credit_lines(post) if c[2:] not in cap] if credits else [])
-    return f"{cap}\n\n" + "\n".join(lines) if lines else cap
+    cap = f"{cap}\n\n" + "\n".join(lines) if lines else cap
+    if policy_on("sponsors"):   # a paid partner's line, only on the positive Kenya series (sponsors.py)
+        cap = sponsors.apply(cap, post, sponsors.load(SPONSORS), sponsors.post_day(post, now().date()))
+    return cap
 
 
 def _same_text(a: str, b: str) -> bool:
