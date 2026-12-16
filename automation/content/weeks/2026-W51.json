@@ -5293,7 +5293,7 @@
           "published": "2026-12-16"
         }
       ],
-      "status": "approved",
+      "status": "publish_failed",
       "guard": {
         "errors": [
           "weak: editor scored 4.6/10. Pick a story from the top 5 in WHAT KENYA IS ON this week, remove the hashtag, and anchor the action to a specific office."
@@ -5338,7 +5338,9 @@
       "tg_msg": 3327,
       "auto": true,
       "decided_at": "2026-12-16T19:25:29.517100+03:00",
-      "auto_why": "best of 4 version(s): editor 4.6/10, every other check passed"
+      "auto_why": "best of 4 version(s): editor 4.6/10, every other check passed",
+      "attempts": 1,
+      "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W51/2026-w51-hot-1216e.mp4. Has GitHub Pages finished deploying?"
     },
     {
       "id": "2026-w51-hot-1216e-r2",
