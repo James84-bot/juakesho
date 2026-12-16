@@ -297,7 +297,8 @@
       "auto": true,
       "decided_at": "2026-12-13T17:25:24.365898+03:00",
       "photo_checked": "2026-12-13T17:32:41.722418+03:00",
-      "photo_fit": "2026-12-13T17:32:41.722430+03:00"
+      "photo_fit": "2026-12-13T17:32:41.722430+03:00",
+      "fresh_checked": "2026-12-16T12:54:10.228153+03:00"
     },
     {
       "id": "2026-w51-d5-straight",
@@ -4980,7 +4981,7 @@
       "who": "Health officials",
       "where": "National",
       "when": "16 Dec 2026",
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": [
@@ -5031,7 +5032,14 @@
       "reel": true,
       "tg_msg": 3302,
       "auto": true,
-      "decided_at": "2026-12-16T12:16:40.201875+03:00"
+      "decided_at": "2026-12-16T12:16:40.201875+03:00",
+      "published_at": "2026-12-16T12:56:21.563647+03:00",
+      "ig_id": "17949023751390319",
+      "fb_id": "4842093429347927",
+      "story_id": "18422550406088636",
+      "fb_story_id": "1695470975553740",
+      "yt_id": "Dx55GqI_7c0",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
