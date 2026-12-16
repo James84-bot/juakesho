@@ -5652,6 +5652,93 @@
       "reel": true,
       "tg_msg": 3330,
       "closed_why": "2026-w51-hot-1216e went out for this slot"
+    },
+    {
+      "id": "2026-w51-searching-1216",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Wednesday 16 December",
+      "rows": [
+        {
+          "query": "psg vs mamelodi sundowns",
+          "label": "10K+",
+          "title": "PSG vs Mamelodi Sundowns LIVE: FIFA Intercontinental Cup Final",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final"
+        },
+        {
+          "query": "al-fayha vs al-nassr",
+          "label": "5K+",
+          "title": "Al-Fayha v Al-Nassr: Confirmed team news and line-ups as Ronaldo starts in pursuit of goal 990",
+          "source": "101 Great Goals",
+          "url": "https://www.101greatgoals.com/football/al-fayha-al-nassr-confirmed-team-news-line-ups-cristiano-ronaldo-starts-in-pursuit-of-goal-990/"
+        },
+        {
+          "query": "psg",
+          "label": "500+",
+          "title": "PSG - Mamelodi Sundowns : une grande première dans l'histoire va être inaugurée lors de la finale",
+          "source": "Onze Mondial",
+          "url": "https://www.onzemondial.com/coupe-du-monde/psg-mamelodi-sundowns-une-grande-premiere-dans-lhistoire-va-etre-inauguree-lors-de-la-finale-1015564"
+        },
+        {
+          "query": "pierre-emerick aubameyang",
+          "label": "200+",
+          "title": "Huge sum in Pierre-Emerick Aubameyang's Marseille contract revealed",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/a-first-in-marseille-s-history-pierre-emerick-aubameyang-s-staggering-om-contract-revealed/blt18b8276290f1082c"
+        },
+        {
+          "query": "pharmacy",
+          "label": "100+",
+          "title": "Pharmacy Board Issues New Directives Affecting Medicine Sold in Kenya",
+          "source": "Kenyans.co.ke",
+          "url": "https://www.kenyans.co.ke/news/130301-ppb-remove-products-lapsed-authorisations-active-register-december-31"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "Al Jazeera",
+          "link": "https://www.aljazeera.com/sports/liveblog/2026/12/16/psg-vs-mamelodi-sundown-live-fifa-intercontinental-cup-final",
+          "title": "PSG vs Mamelodi Sundowns LIVE: FIFA Intercontinental Cup Final"
+        },
+        {
+          "outlet": "101 Great Goals",
+          "link": "https://www.101greatgoals.com/football/al-fayha-al-nassr-confirmed-team-news-line-ups-cristiano-ronaldo-starts-in-pursuit-of-goal-990/",
+          "title": "Al-Fayha v Al-Nassr: Confirmed team news and line-ups as Ronaldo starts in pursuit of goal 990"
+        },
+        {
+          "outlet": "Onze Mondial",
+          "link": "https://www.onzemondial.com/coupe-du-monde/psg-mamelodi-sundowns-une-grande-premiere-dans-lhistoire-va-etre-inauguree-lors-de-la-finale-1015564",
+          "title": "PSG - Mamelodi Sundowns : une grande première dans l'histoire va être inaugurée lors de la finale"
+        },
+        {
+          "outlet": "Goal.com",
+          "link": "https://www.goal.com/en/news/a-first-in-marseille-s-history-pierre-emerick-aubameyang-s-staggering-om-contract-revealed/blt18b8276290f1082c",
+          "title": "Huge sum in Pierre-Emerick Aubameyang's Marseille contract revealed"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "link": "https://www.kenyans.co.ke/news/130301-ppb-remove-products-lapsed-authorisations-active-register-december-31",
+          "title": "Pharmacy Board Issues New Directives Affecting Medicine Sold in Kenya"
+        }
+      ],
+      "publish_at": "2026-12-16T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-16T20:01:58+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 3339,
+      "auto": true,
+      "decided_at": "2026-12-16T20:02:02.352743+03:00"
     }
   ],
   "scripts": {
