@@ -690,7 +690,7 @@
       "where": "China",
       "when": "16 Dec 2026",
       "impact": "",
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "no `side`: every post says side: government, opposition, both or none",
@@ -735,7 +735,8 @@
       ],
       "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3326
+      "tg_msg": 3326,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w51-d6-sauti",
