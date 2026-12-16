@@ -1943,6 +1943,8 @@ def auto_ok(p: dict) -> str:
     g = p.get("guard") or {}
     if g.get("errors"):
         return "failed a guard rule"
+    if p.get("receipt"):   # a document you sent: you see the page and the highlighted words in the Reel before it goes
+        return "a document on screen is checked by you first"
     if p.get("words_approved"):   # you approved these words; the system only swapped an outlet's graphic for a photo
         return "a face beside an allegation" if _face_beside_allegation(p) else ""
     if p.get("template") == "tazama":   # you sent the clip: that is the decision; the guard passed when it was made

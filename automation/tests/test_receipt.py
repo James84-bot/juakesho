@@ -229,6 +229,10 @@ class DocIntake(TempWeeks):
         self.assertIn("isn't a PDF", self.sent[-1][1]["text"])
         self.assertEqual(list((self.root / "docs" / "exports").rglob("*.pdf")), [])
 
+    def test_a_post_with_a_document_always_waits_for_your_tap(self):
+        p = {"id": "x", "template": "sauti", "critic": {"avg": 10}, "receipt": {"page": 1}}
+        self.assertIn("document", pl.auto_ok(p))
+
     def test_the_card_and_the_credits_say_a_document_is_shown(self):
         p = {"id": "x", "template": "sauti", "caption": "c", "footage_from": "document", "receipt": {"page": 3},
              "publish_at": "2026-12-20T19:00:00+03:00",
