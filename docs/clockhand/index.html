@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clockhand: done before you ask</title>
+<meta name="claude:search" content="One-page website for Clockhand, a one-person automation studio in Kenya. A white opening with a large black C holding a yellow clock face, whose long hand runs one full turn and lands on a tick, three promises and the tools it works with, then one enquiry shown step by step with a sample morning summary, services with prices, white-label work for agencies, two built projects, an about section, FAQ and an enquiry form. Like a freelancer or small agency landing page.">
+<meta name="description" content="AI lead-response systems and n8n automations for agencies and service businesses. Fixed prices, built in your accounts, from Kenya (UTC+3).">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Clockhand: done before you ask">
+<meta property="og:description" content="AI lead-response systems and n8n automations for agencies and service businesses. Fixed prices, built in your accounts.">
+<meta property="og:image" content="https://james84-bot.github.io/juakesho/clockhand/og.png">
+<meta property="og:url" content="https://james84-bot.github.io/juakesho/clockhand/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://james84-bot.github.io/juakesho/clockhand/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%2316150F%22/%3E%3Cg transform=%22translate%2814 14%29 scale%280.72%29%22%3E%3Cg transform=%22translate%283.246 0%29%22%3E%3Cpath d=%22M48.8950276243094 100.0Q34.530386740331494 100.0 23.54972375690608 93.57734806629834Q12.569060773480665 87.15469613259668 6.284530386740332 75.89779005524862Q0.0 64.64088397790056 0.0 50.0Q0.0 35.35911602209944 6.284530386740332 24.10220994475138Q12.569060773480665 12.845303867403317 23.54972375690608 6.422651933701658Q34.530386740331494 0.0 48.8950276243094 0.0Q59.39226519337017 0.0 68.16298342541437 3.6602209944751323Q76.93370165745856 7.3204419889502645 83.35635359116021 13.950276243093917Q89.77900552486187 20.58011049723757 93.23204419889503 29.2817679558011L72.37569060773481 36.32596685082873Q70.30386740331491 31.491712707182316 66.7817679558011 27.90055248618784Q63.2596685082873 24.309392265193367 58.7707182320442 22.375690607734803Q54.28176795580111 20.44198895027624 48.8950276243094 20.44198895027624Q41.29834254143647 20.44198895027624 35.35911602209945 24.171270718232044Q29.41988950276243 27.90055248618785 26.104972375690608 34.59944751381215Q22.79005524861879 41.29834254143646 22.79005524861879 50.0Q22.79005524861879 58.70165745856353 26.174033149171272 65.40055248618785Q29.55801104972376 72.09944751381215 35.566298342541444 75.89779005524862Q41.57458563535912 79.69613259668509 49.309392265193374 79.69613259668509Q54.97237569060774 79.69613259668509 59.39226519337017 77.62430939226519Q63.8121546961326 75.5524861878453 67.05801104972376 71.82320441988949Q70.30386740331491 68.0939226519337 72.65193370165746 63.25966850828729L93.50828729281768 70.30386740331491Q90.19337016574586 79.14364640883977 83.70165745856355 85.84254143646407Q77.20994475138122 92.54143646408839 68.37016574585635 96.2707182320442Q59.530386740331494 100.0 48.8950276243094 100.0Z%22 fill=%22%23FFFFFF%22/%3E%3Ccircle cx=%2246.75%22 cy=%2250.00%22 r=%2219.85%22 fill=%22%23FFDB2E%22/%3E%3Cpath d=%22M46.75 50.00L39.35 45.37%22 fill=%22none%22 stroke=%22%2316150f%22 stroke-width=%227.2%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M46.75 50.00L56.53 37.48%22 fill=%22none%22 stroke=%22%2316150f%22 stroke-width=%227.2%22 stroke-linecap=%22round%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+/* Clockhand. The brand idea: done before you ask. White and ink carry the page; yellow is the clock and the things that are done; it never carries body text. One family: Figtree, self-hosted, 800 for headlines, the same family as the logo. */
+@font-face{font-family:"Figtree";src:url(fonts/figtree-latin-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121210);--soft:light-dark(#f1f1ef,#1c1c19);--ink:light-dark(#16150f,#f1f1ef);--mute:light-dark(#5e5d58,#a9a79f);--line:light-dark(#e2e1dc,#2e2d28);--y:#ffdb2e;--black:#16150f;--panel:#22211c;--panel2:#2e2d27}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:calc(4.2rem + 24px);scroll-behavior:smooth;font-size:clamp(17px,calc(10.5px + .58vw),22px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 "Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.rows .p,.lead .price{font-variant-numeric:tabular-nums}
+.rows .p small,.lead .price small{font-variant-numeric:normal}
+h1,h2,h3{line-height:1.05;margin:0;font-weight:800;letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:clamp(32px,3.4vw,64px)}
+p{margin:0 0 1em}
+a{color:inherit}
+.band{padding-block:clamp(56px,6.5vw,136px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1520px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.1rem;padding:0 1.45rem;border-radius:999px;background:var(--ink);color:var(--bg);font-family:inherit;font-size:1rem;font-weight:600;line-height:1;text-decoration:none;border:0;cursor:pointer}
+.btn:disabled{opacity:.6;cursor:wait}
+.skip{position:absolute;left:-9999px;top:12px;z-index:10;background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:600}
+.skip:focus{left:16px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.dark{background:var(--black);color:#fff}
+.dark :focus-visible{outline-color:var(--y)}
+.dark .btn{background:var(--y);color:var(--black)}@media (prefers-reduced-motion: no-preference){.ch-anim .ch-long{transform-box:fill-box;transform-origin:0% 100%}.ch-anim .ch-short{transform-box:fill-box;transform-origin:100% 100%}.ch-anim .ch-long{animation:ch-sweep 2.2s cubic-bezier(.45,.05,.25,1) .3s both}.ch-anim .ch-short{animation:ch-hour 2.2s cubic-bezier(.45,.05,.25,1) .3s both}}@keyframes ch-sweep{from{transform:rotate(-360deg)}to{transform:rotate(0deg)}}@keyframes ch-hour{from{transform:rotate(-30deg)}to{transform:rotate(0deg)}}
+.lede{color:var(--mute);max-width:52ch;font-size:clamp(1.125rem,1.3vw,1.5rem)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:24px;min-height:4.2rem;padding-inline:max(5vw,16px);max-width:calc(1520px + 2 * max(5vw,16px));margin:0 auto}
+.mark{display:inline-flex;align-items:center;text-decoration:none;color:inherit}
+.logo{height:2rem;width:auto;display:block}
+nav{display:flex;gap:24px;margin-left:auto;font-size:1rem}
+nav a{text-decoration:none;color:var(--mute);white-space:nowrap}
+nav,.mark{flex:none}
+nav a:hover{color:var(--ink)}
+header .btn{min-height:2.6rem;padding:0 1.15rem;font-size:1rem;white-space:nowrap}
+@media(max-width:480px){header .wrap{gap:12px}.logo{height:2.15rem}header .btn{padding:0 14px;font-size:0.9375rem}}
+@media(max-width:1000px){nav{display:none}header .btn{margin-left:auto}}@media(max-width:385px){header .wrap .logo{height:1.8rem}header .btn{padding:0 12px;font-size:.875rem}}
+</style>
+<header>
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Clockhand home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 692.7 131.0" width="692.7" height="131.0" class="logo" aria-hidden="true" focusable="false"><g transform="scale(1.30000)"><path d="M48.8950276243094 100.0Q34.530386740331494 100.0 23.54972375690608 93.57734806629834Q12.569060773480665 87.15469613259668 6.284530386740332 75.89779005524862Q0.0 64.64088397790056 0.0 50.0Q0.0 35.35911602209944 6.284530386740332 24.10220994475138Q12.569060773480665 12.845303867403317 23.54972375690608 6.422651933701658Q34.530386740331494 0.0 48.8950276243094 0.0Q59.39226519337017 0.0 68.16298342541437 3.6602209944751323Q76.93370165745856 7.3204419889502645 83.35635359116021 13.950276243093917Q89.77900552486187 20.58011049723757 93.23204419889503 29.2817679558011L72.37569060773481 36.32596685082873Q70.30386740331491 31.491712707182316 66.7817679558011 27.90055248618784Q63.2596685082873 24.309392265193367 58.7707182320442 22.375690607734803Q54.28176795580111 20.44198895027624 48.8950276243094 20.44198895027624Q41.29834254143647 20.44198895027624 35.35911602209945 24.171270718232044Q29.41988950276243 27.90055248618785 26.104972375690608 34.59944751381215Q22.79005524861879 41.29834254143646 22.79005524861879 50.0Q22.79005524861879 58.70165745856353 26.174033149171272 65.40055248618785Q29.55801104972376 72.09944751381215 35.566298342541444 75.89779005524862Q41.57458563535912 79.69613259668509 49.309392265193374 79.69613259668509Q54.97237569060774 79.69613259668509 59.39226519337017 77.62430939226519Q63.8121546961326 75.5524861878453 67.05801104972376 71.82320441988949Q70.30386740331491 68.0939226519337 72.65193370165746 63.25966850828729L93.50828729281768 70.30386740331491Q90.19337016574586 79.14364640883977 83.70165745856355 85.84254143646407Q77.20994475138122 92.54143646408839 68.37016574585635 96.2707182320442Q59.530386740331494 100.0 48.8950276243094 100.0Z" fill="currentColor"/><circle cx="46.75" cy="50.00" r="19.85" fill="#FFDB2E"/><path d="M46.75 50.00L39.35 45.37" fill="none" stroke="#16150f" stroke-width="7.2" stroke-linecap="round"/><path d="M46.75 50.00L56.53 37.48" fill="none" stroke="#16150f" stroke-width="7.2" stroke-linecap="round"/></g><path d="M127.56077348066299 127.84530386740332V27.845303867403317H149.84648776637727V127.84530386740332ZM193.9893449092344 129.55958958168904Q182.7036306235201 129.55958958168904 174.13220205209154 124.77387529597475Q165.56077348066296 119.98816101026046 160.63220205209154 111.55958958168904Q155.70363062352013 103.13101815311761 155.70363062352013 92.1310181531176Q155.70363062352013 81.13101815311761 160.4893449092344 72.70244672454618Q165.27505919494868 64.27387529597475 173.91791633780582 59.48816101026046Q182.56077348066296 54.70244672454618 193.56077348066296 54.70244672454618Q204.84648776637727 54.70244672454618 213.4893449092344 59.48816101026046Q222.13220205209154 64.27387529597475 226.91791633780582 72.70244672454618Q231.7036306235201 81.13101815311761 231.7036306235201 92.1310181531176Q231.7036306235201 103.13101815311761 226.91791633780582 111.55958958168904Q222.13220205209154 119.98816101026046 213.560773480663 124.77387529597475Q204.9893449092344 129.55958958168904 193.9893449092344 129.55958958168904ZM193.9893449092344 108.98816101026046Q198.27505919494868 108.98816101026046 201.63220205209154 106.84530386740332Q204.9893449092344 104.70244672454618 206.91791633780582 100.9167324388319Q208.84648776637727 97.13101815311761 208.84648776637727 92.1310181531176Q208.84648776637727 87.1310181531176 206.91791633780582 83.34530386740332Q204.9893449092344 79.55958958168904 201.560773480663 77.4167324388319Q198.13220205209154 75.27387529597475 193.7036306235201 75.27387529597475Q189.27505919494868 75.27387529597475 185.84648776637727 77.4167324388319Q182.41791633780582 79.55958958168904 180.48934490923438 83.34530386740332Q178.56077348066296 87.1310181531176 178.56077348066296 92.1310181531176Q178.56077348066296 97.13101815311761 180.48934490923438 100.9167324388319Q182.41791633780582 104.70244672454618 185.91791633780582 106.84530386740332Q189.41791633780582 108.98816101026046 193.9893449092344 108.98816101026046ZM273.13220205209154 129.55958958168904Q261.70363062352016 129.55958958168904 252.7750591949487 124.77387529597475Q243.8464877663773 119.98816101026046 238.8464877663773 111.48816101026046Q233.8464877663773 102.98816101026046 233.8464877663773 92.1310181531176Q233.8464877663773 81.13101815311761 238.8464877663773 72.70244672454618Q243.8464877663773 64.27387529597475 252.6322020520916 59.48816101026046Q261.4179163378059 54.70244672454618 272.84648776637727 54.70244672454618Q283.84648776637727 54.70244672454618 292.98934490923443 60.27387529597475Q302.13220205209154 65.84530386740332 306.13220205209154 76.4167324388319L284.98934490923443 83.55958958168904Q283.4179163378059 80.13101815311761 279.7750591949487 77.9167324388319Q276.13220205209154 75.70244672454618 271.70363062352016 75.70244672454618Q267.2750591949487 75.70244672454618 263.9179163378059 77.77387529597475Q260.560773480663 79.84530386740332 258.63220205209154 83.55958958168904Q256.70363062352016 87.27387529597475 256.70363062352016 92.1310181531176Q256.70363062352016 96.98816101026046 258.63220205209154 100.6310181531176Q260.560773480663 104.27387529597475 264.060773480663 106.4167324388319Q267.560773480663 108.55958958168904 271.98934490923443 108.55958958168904Q276.4179163378059 108.55958958168904 279.98934490923443 106.27387529597475Q283.560773480663 103.98816101026046 285.2750591949487 100.27387529597475L306.4179163378059 107.41673243883189Q302.2750591949487 118.13101815311761 293.2036306235201 123.84530386740332Q284.13220205209154 129.55958958168904 273.13220205209154 129.55958958168904ZM310.84648776637727 127.84530386740332V27.845303867403317H333.13220205209154V80.4167324388319L354.7036306235201 56.416732438831886H380.84648776637727L353.84648776637727 87.27387529597475L382.7036306235201 127.84530386740332H356.84648776637727L339.7036306235201 103.41673243883189L333.13220205209154 110.70244672454618V127.84530386740332ZM386.4179163378058 127.84530386740332V27.845303867403317H408.7036306235201V64.98816101026046Q412.2750591949487 59.84530386740332 417.2750591949487 57.27387529597475Q422.2750591949487 54.70244672454618 428.4179163378058 54.70244672454618Q437.13220205209154 54.70244672454618 442.98934490923443 58.20244672454618Q448.84648776637727 61.70244672454618 451.77505919494865 68.84530386740332Q454.7036306235201 75.98816101026046 454.7036306235201 87.1310181531176V127.84530386740332H432.4179163378058V91.27387529597475Q432.4179163378058 85.55958958168904 431.13220205209154 82.20244672454618Q429.84648776637727 78.84530386740332 427.4179163378059 77.27387529597475Q424.98934490923443 75.70244672454618 421.7036306235201 75.55958958168904Q415.2750591949487 75.4167324388319 411.98934490923443 79.05958958168904Q408.7036306235201 82.70244672454618 408.7036306235201 90.1310181531176V127.84530386740332ZM486.2750591949487 129.55958958168904Q473.560773480663 129.55958958168904 466.560773480663 123.84530386740332Q459.560773480663 118.13101815311761 459.560773480663 107.70244672454618Q459.560773480663 96.41673243883189 466.8464877663773 90.84530386740332Q474.1322020520916 85.27387529597475 487.2750591949487 85.27387529597475H504.70363062352016Q503.98934490923443 79.55958958168904 501.3464877663773 76.34530386740332Q498.70363062352016 73.13101815311761 492.84648776637727 73.13101815311761Q488.84648776637727 73.13101815311761 485.84648776637727 74.98816101026046Q482.84648776637727 76.84530386740332 480.70363062352016 80.13101815311761L461.2750591949487 73.70244672454618Q463.70363062352016 68.4167324388319 467.9179163378059 64.13101815311761Q472.1322020520916 59.84530386740332 478.27505919494877 57.27387529597475Q484.4179163378059 54.70244672454618 492.560773480663 54.70244672454618Q503.70363062352016 54.70244672454618 511.4179163378059 58.845303867403324Q519.1322020520915 62.98816101026047 522.9893449092344 70.4167324388319Q526.8464877663773 77.84530386740332 526.8464877663773 87.98816101026046L526.560773480663 127.84530386740332H505.70363062352016L505.4179163378059 120.55958958168902Q502.560773480663 124.98816101026046 497.7036306235201 127.27387529597475Q492.84648776637727 129.55958958168904 486.2750591949487 129.55958958168904ZM491.13220205209154 112.70244672454618Q495.2750591949487 112.70244672454618 498.4179163378059 110.98816101026046Q501.560773480663 109.27387529597475 503.34648776637727 106.34530386740332Q505.13220205209154 103.41673243883189 505.13220205209154 99.98816101026046V99.55958958168904H495.70363062352016Q488.560773480663 99.55958958168904 485.4179163378059 101.55958958168904Q482.2750591949487 103.55958958168904 482.2750591949487 107.13101815311761Q482.2750591949487 109.70244672454618 484.63220205209154 111.20244672454618Q486.98934490923443 112.70244672454618 491.13220205209154 112.70244672454618ZM535.4179163378059 127.84530386740332V56.416732438831886H556.4179163378059L557.2750591949487 65.55958958168904Q560.8464877663772 60.416732438831886 565.9893449092344 57.55958958168903Q571.1322020520915 54.70244672454618 577.560773480663 54.70244672454618Q586.1322020520915 54.70244672454618 591.9893449092344 58.20244672454618Q597.8464877663772 61.70244672454618 600.7750591949487 68.84530386740332Q603.7036306235201 75.98816101026046 603.7036306235201 87.1310181531176V127.84530386740332H581.4179163378059V91.27387529597475Q581.4179163378059 85.55958958168904 580.1322020520915 82.20244672454618Q578.8464877663772 78.84530386740332 576.4893449092344 77.27387529597475Q574.1322020520915 75.70244672454618 570.7036306235201 75.55958958168904Q564.2750591949487 75.4167324388319 560.9893449092344 79.05958958168904Q557.7036306235201 82.70244672454618 557.7036306235201 90.1310181531176V127.84530386740332ZM640.8464877663772 129.55958958168904Q630.8464877663772 129.55958958168904 623.6322020520915 125.05958958168904Q616.4179163378058 120.55958958168902 612.4893449092343 112.1310181531176Q608.5607734806629 103.70244672454618 608.5607734806629 92.1310181531176Q608.5607734806629 80.4167324388319 612.4893449092343 72.05958958168904Q616.4179163378058 63.70244672454618 623.6322020520915 59.20244672454618Q630.8464877663772 54.70244672454618 640.8464877663772 54.70244672454618Q647.5607734806629 54.70244672454618 652.6322020520914 57.345303867403324Q657.70363062352 59.98816101026047 661.1322020520914 64.84530386740332V27.845303867403317H683.4179163378058V127.84530386740332H662.1322020520914L661.5607734806629 118.84530386740332Q658.2750591949487 123.98816101026046 652.9893449092343 126.77387529597475Q647.70363062352 129.55958958168904 640.8464877663772 129.55958958168904ZM646.70363062352 108.98816101026046Q650.70363062352 108.98816101026046 653.7750591949487 107.1310181531176Q656.8464877663772 105.27387529597475 658.7750591949487 101.77387529597475Q660.70363062352 98.27387529597475 661.1322020520914 93.98816101026046V90.27387529597475Q660.70363062352 85.98816101026046 658.7750591949487 82.55958958168904Q656.8464877663772 79.13101815311761 653.70363062352 77.20244672454618Q650.5607734806629 75.27387529597475 646.5607734806629 75.27387529597475Q642.2750591949487 75.27387529597475 638.9179163378058 77.4167324388319Q635.5607734806629 79.55958958168904 633.6322020520914 83.34530386740332Q631.70363062352 87.1310181531176 631.70363062352 92.1310181531176Q631.70363062352 97.13101815311761 633.70363062352 100.9167324388319Q635.70363062352 104.70244672454618 639.0607734806629 106.84530386740332Q642.4179163378058 108.98816101026046 646.70363062352 108.98816101026046Z" fill="currentColor"/></svg></a>
+    <nav aria-label="Sections"><a href="#how">How it works</a><a href="#services">Services and prices</a><a href="#agencies">For agencies</a><a href="#work">Work</a><a href="#about">About</a></nav>
+    <a class="btn cta-main" href="#contact">Send an enquiry</a>
+  </div>
+</header>
+
+<style>
+.hero{padding-top:clamp(40px,6vw,88px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(48px,6.5vw,128px);letter-spacing:-.05em;line-height:.95}
+.hero .lede{margin:24px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.line:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.hero-clock{width:100%;height:auto;max-width:560px;display:block;margin-left:auto}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero-clock{max-width:300px;margin:8px 0 0}}.proof{max-width:1520px;margin:clamp(40px,5vw,80px) auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1.5px solid var(--ink)}.proof div{padding:clamp(18px,2vw,28px) clamp(16px,2vw,32px) 0 0}.proof div+div{padding-left:clamp(16px,2vw,32px);border-left:1px solid var(--line)}.proof b{display:block;font-size:clamp(1.5rem,2.3vw,2.6rem);font-weight:800;letter-spacing:-.03em;line-height:1.1}.proof span{display:block;margin-top:6px;color:var(--mute);font-size:.9375rem;max-width:30ch}.tools{max-width:1520px;margin:clamp(28px,3vw,44px) auto 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 26px;color:var(--mute);font-size:.9375rem}.tools strong{color:var(--ink);font-weight:600;margin-right:4px}@media(max-width:700px){.proof{grid-template-columns:minmax(0,1fr)}.proof div,.proof div+div{padding:18px 0;border-left:0}.proof div+div{border-top:1px solid var(--line)}}
+.hero-art{position:relative}
+.how{padding-top:0}
+.how-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px}
+.how-head p{margin:0;color:var(--mute);font-size:.875rem}
+.how-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,88px);align-items:center;margin-top:clamp(28px,3.5vw,56px)}
+.clockline{list-style:none;margin:0 0 0 7px;padding:0;border-left:2px solid var(--ink)}
+.clockline li{position:relative;display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);column-gap:clamp(16px,2vw,32px);padding:0 0 clamp(20px,2.2vw,34px) clamp(20px,2vw,32px)}
+.clockline li:last-child{padding-bottom:0}
+.clockline li::before{content:"";position:absolute;left:-9px;top:.6em;width:16px;height:16px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 4px var(--bg)}
+.clockline li.done::before{background:var(--y);box-shadow:0 0 0 2px var(--ink),0 0 0 6px var(--bg)}
+.clockline time{grid-row:1/3;font-size:clamp(1.5rem,2vw,2.4rem);font-weight:700;letter-spacing:-.02em;line-height:1.1;width:4.4em;white-space:nowrap}
+.clockline b{font-size:1.0625rem;line-height:1.3}
+.clockline span{color:var(--mute);font-size:.9375rem}
+.summary{background:var(--bg);border-radius:22px;padding:1.3rem 1.4rem 1rem;box-shadow:0 30px 70px -30px rgba(22,21,15,.45),0 0 0 1px var(--line);max-width:32rem;width:100%;justify-self:end}
+.sum-head{display:flex;align-items:center;gap:.75rem;margin-bottom:.7rem}
+.sum-head svg{width:2.1rem;height:2.1rem;flex:none}
+.sum-head b{display:block;font-size:1.0625rem;line-height:1.2}
+.sum-head span{display:block;font-size:.875rem;color:var(--mute)}
+.summary ol{list-style:none;margin:0;padding:0}
+.summary li{display:grid;grid-template-columns:3.4rem minmax(0,1fr) auto;gap:.7rem;align-items:baseline;padding:.6rem 0;border-top:1px solid var(--line);font-size:.9375rem}
+.summary time,.summary em{color:var(--mute);font-style:normal;font-size:.875rem}
+.summary .note{margin:.5rem 0 0;font-size:.8125rem;color:var(--mute)}
+@media(max-width:860px){.how-grid{grid-template-columns:minmax(0,1fr)}.summary{justify-self:start}}
+@media(max-width:480px){.clockline li{grid-template-columns:minmax(0,1fr)}.clockline time{grid-row:auto;width:auto;margin-bottom:.2rem}}
+</style>
+<main id="main">
+<section class="band hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Done before you ask.</h1>
+      <p class="lede">I build AI lead-response systems and n8n automations for agencies and service businesses. New enquiries get a useful reply in under a minute, and the good ones reach you with a summary.</p>
+      <div class="cta">
+        <a class="btn cta-main" href="#contact">Send an enquiry</a>
+        <a class="btn line" href="#agencies">White-label for agencies</a>
+      </div>
+    </div>
+    <div class="hero-art ch-anim"><svg class="hero-clock" xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 102 102" width="600" height="600" role="img" aria-label="The Clockhand clock: a yellow clock face inside the C, whose hands sweep round and land on a tick"><g transform="translate(3.246 0)"><path d="M48.8950276243094 100.0Q34.530386740331494 100.0 23.54972375690608 93.57734806629834Q12.569060773480665 87.15469613259668 6.284530386740332 75.89779005524862Q0.0 64.64088397790056 0.0 50.0Q0.0 35.35911602209944 6.284530386740332 24.10220994475138Q12.569060773480665 12.845303867403317 23.54972375690608 6.422651933701658Q34.530386740331494 0.0 48.8950276243094 0.0Q59.39226519337017 0.0 68.16298342541437 3.6602209944751323Q76.93370165745856 7.3204419889502645 83.35635359116021 13.950276243093917Q89.77900552486187 20.58011049723757 93.23204419889503 29.2817679558011L72.37569060773481 36.32596685082873Q70.30386740331491 31.491712707182316 66.7817679558011 27.90055248618784Q63.2596685082873 24.309392265193367 58.7707182320442 22.375690607734803Q54.28176795580111 20.44198895027624 48.8950276243094 20.44198895027624Q41.29834254143647 20.44198895027624 35.35911602209945 24.171270718232044Q29.41988950276243 27.90055248618785 26.104972375690608 34.59944751381215Q22.79005524861879 41.29834254143646 22.79005524861879 50.0Q22.79005524861879 58.70165745856353 26.174033149171272 65.40055248618785Q29.55801104972376 72.09944751381215 35.566298342541444 75.89779005524862Q41.57458563535912 79.69613259668509 49.309392265193374 79.69613259668509Q54.97237569060774 79.69613259668509 59.39226519337017 77.62430939226519Q63.8121546961326 75.5524861878453 67.05801104972376 71.82320441988949Q70.30386740331491 68.0939226519337 72.65193370165746 63.25966850828729L93.50828729281768 70.30386740331491Q90.19337016574586 79.14364640883977 83.70165745856355 85.84254143646407Q77.20994475138122 92.54143646408839 68.37016574585635 96.2707182320442Q59.530386740331494 100.0 48.8950276243094 100.0Z" fill="#16150F"/><circle cx="46.75" cy="50.00" r="19.85" fill="#FFDB2E"/><path class="ch-short" d="M46.75 50.00L39.35 45.37" fill="none" stroke="#16150f" stroke-width="7.2" stroke-linecap="round"/><path class="ch-long" d="M46.75 50.00L56.53 37.48" fill="none" stroke="#16150f" stroke-width="7.2" stroke-linecap="round"/></g></svg></div>
+  </div>
+  <div class="proof" role="list">
+    <div role="listitem"><b>Under a minute</b><span>for the first reply to every new enquiry, day or night</span></div>
+    <div role="listitem"><b>Fixed prices</b><span>agreed in writing before any work starts, from $100</span></div>
+    <div role="listitem"><b>Yours to keep</b><span>built in your own accounts, documented and handed over</span></div>
+  </div>
+  <p class="tools"><strong>Works with</strong><span>n8n</span><span>Gmail</span><span>Slack</span><span>WhatsApp</span><span>Telegram</span><span>Google Sheets</span><span>Postgres</span><span>Supabase</span><span>Claude</span><span>Gemini</span></p>
+</section>
+
+<section class="band how" id="how">
+  <div class="wrap">
+    <div class="how-head"><h2>One enquiry, by the clock</h2><p>Sample timings</p></div>
+    <div class="how-grid">
+      <ol class="clockline">
+        <li><time>21:47:03</time><b>Enquiry arrives</b><span>From your website, inbox or DMs</span></li>
+        <li class="done"><time>21:47:44</time><b>Reply sent</b><span>Personal, in your voice, 41 seconds later</span></li>
+        <li><time>21:47:46</time><b>Routed</b><span>Ready buyers go straight to the right person</span></li>
+        <li><time>07:30:00</time><b>Summary in your inbox</b><span>Everything that happened overnight, like this</span></li>
+      </ol>
+    <div class="summary" role="group" aria-label="Sample morning summary">
+      <div class="sum-head"><svg aria-hidden="true" focusable="false" viewBox="-1 -1 102 102"><g transform="translate(3.246 0)"><path d="M48.8950276243094 100.0Q34.530386740331494 100.0 23.54972375690608 93.57734806629834Q12.569060773480665 87.15469613259668 6.284530386740332 75.89779005524862Q0.0 64.64088397790056 0.0 50.0Q0.0 35.35911602209944 6.284530386740332 24.10220994475138Q12.569060773480665 12.845303867403317 23.54972375690608 6.422651933701658Q34.530386740331494 0.0 48.8950276243094 0.0Q59.39226519337017 0.0 68.16298342541437 3.6602209944751323Q76.93370165745856 7.3204419889502645 83.35635359116021 13.950276243093917Q89.77900552486187 20.58011049723757 93.23204419889503 29.2817679558011L72.37569060773481 36.32596685082873Q70.30386740331491 31.491712707182316 66.7817679558011 27.90055248618784Q63.2596685082873 24.309392265193367 58.7707182320442 22.375690607734803Q54.28176795580111 20.44198895027624 48.8950276243094 20.44198895027624Q41.29834254143647 20.44198895027624 35.35911602209945 24.171270718232044Q29.41988950276243 27.90055248618785 26.104972375690608 34.59944751381215Q22.79005524861879 41.29834254143646 22.79005524861879 50.0Q22.79005524861879 58.70165745856353 26.174033149171272 65.40055248618785Q29.55801104972376 72.09944751381215 35.566298342541444 75.89779005524862Q41.57458563535912 79.69613259668509 49.309392265193374 79.69613259668509Q54.97237569060774 79.69613259668509 59.39226519337017 77.62430939226519Q63.8121546961326 75.5524861878453 67.05801104972376 71.82320441988949Q70.30386740331491 68.0939226519337 72.65193370165746 63.25966850828729L93.50828729281768 70.30386740331491Q90.19337016574586 79.14364640883977 83.70165745856355 85.84254143646407Q77.20994475138122 92.54143646408839 68.37016574585635 96.2707182320442Q59.530386740331494 100.0 48.8950276243094 100.0Z" fill="#16150F"/><circle cx="46.75" cy="50.00" r="19.85" fill="#FFDB2E"/><path d="M46.75 50.00L39.35 45.37" fill="none" stroke="#16150f" stroke-width="7.2" stroke-linecap="round"/><path d="M46.75 50.00L56.53 37.48" fill="none" stroke="#16150f" stroke-width="7.2" stroke-linecap="round"/></g></svg><div><b>While you were away</b><span>Sent to you at 07:30</span></div></div>
+      <ol>
+        <li><time>21:47</time><span>Kitchen refit enquiry answered</span><em>41 s</em></li>
+        <li><time>22:10</time><span>Bulk order question answered</span><em>38 s</em></li>
+        <li><time>23:52</time><span>Sara M. ready to buy, sent to Sales</span><em>52 s</em></li>
+        <li><time>07:02</time><span>Call booked for Thursday 10:00</span><em></em></li>
+      </ol>
+      <p class="note">Sample morning summary</p>
+    </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.svc .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:36px}
+.svc .head p{margin:0}
+.lead{background:var(--y);color:var(--black);border-radius:24px;padding:clamp(24px,3.4vw,44px);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px)}
+.lead h3{font-size:clamp(26px,2.3vw,44px);margin-bottom:12px}
+.lead .price{font-size:clamp(20px,1.6vw,30px);font-weight:700;margin:18px 0 0}
+.lead .price small{display:block;font-size:1rem;font-weight:400;opacity:.9}
+.lead p{opacity:.94;margin:0}
+.flow{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:f}
+.flow li{position:relative;padding:12px 0 12px 34px;border-top:1px solid rgba(22,21,15,.18)}
+.flow li:first-child{border-top:0;padding-top:2px}
+.flow li::before{content:"";position:absolute;left:4px;top:15px;width:7px;height:13px;border:solid var(--black);border-width:0 3px 3px 0;transform:rotate(40deg)}
+.flow li:first-child::before{top:5px}
+.flow b{display:block}
+.flow span{opacity:.8;font-size:1rem}
+.try{margin-top:16px;font-size:1rem}
+.try a{color:var(--black);font-weight:700}
+.rows{list-style:none;margin:28px 0 0;padding:0}
+.rows li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) minmax(0,.8fr);gap:8px 32px;padding:20px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.rows h3{font-size:1.3125rem}
+.rows p{margin:0;color:var(--mute)}
+.rows .p{text-align:right;font-weight:600}
+.rows .p small{display:block;color:var(--mute);font-weight:400;font-size:0.9375rem}
+.terms{margin:22px 0 0;color:var(--mute);max-width:70ch}
+@media(max-width:860px){.svc .head,.lead{grid-template-columns:minmax(0,1fr)}.rows li{grid-template-columns:minmax(0,1fr) auto}.rows p{grid-column:1/-1;grid-row:2}.rows .p{grid-column:2;grid-row:1;max-width:10.5rem}}
+</style>
+<section class="band svc" id="services">
+  <div class="wrap">
+    <div class="head">
+      <h2>What I build, and what it costs</h2>
+      <p class="lede">Every price is fixed before work starts. These are starting points; the quote depends on how many tools and steps are involved.</p>
+    </div>
+    <div class="lead">
+      <div>
+        <h3>AI lead-response system</h3>
+        <p>Every enquiry from your website, email or DMs is captured, read by AI and answered while the person is still interested. You see only the ones worth your time.</p>
+        <p class="price">From $600<small>One-off build, plus your own tool costs</small></p>
+      </div>
+      <div>
+        <ol class="flow">
+          <li><b>Enquiry arrives</b><span>Website form, email or social DM</span></li>
+          <li><b>AI reads and scores it</b><span>What they want, budget, urgency</span></li>
+          <li><b>A personal first reply goes out</b><span>In under a minute, with your booking link</span></li>
+          <li><b>Routed to the right person</b><span>Slack, email or your CRM</span></li>
+          <li><b>Follow-ups until they book</b><span>And they stop as soon as they do</span></li>
+        </ol>
+        <p class="try" id="try" hidden>The enquiry form on this page runs on a small version of it. <a href="#contact">Send one and see the reply arrive.</a></p>
+      </div>
+    </div>
+    <ul class="rows">
+      <li><h3>Workflow automation</h3><p>A repeated task between your apps that runs by itself: CRM, email, spreadsheets, invoicing, Slack.</p><div class="p">From $300<small>per workflow</small></div></li>
+      <li><h3>AI document processing</h3><p>PDFs, emails and forms read by AI, the data saved where you need it, and anything unclear sent to a person to check.</p><div class="p">From $500</div></li>
+      <li><h3>AI chat assistant</h3><p>Answers customer questions from your own information on your website or WhatsApp, and hands over to a person when needed.</p><div class="p">From $500<small>plus running costs</small></div></li>
+      <li><h3>Fix one broken workflow</h3><p>An n8n workflow that fails or does the wrong thing, found and fixed.</p><div class="p">$100 flat<small>paid once it works</small></div></li>
+      <li><h3>Care plan</h3><p>Monitoring, fixes and small changes to what I've built for you.</p><div class="p">From $150<small>a month</small></div></li>
+      <li><h3>Ongoing admin help</h3><p>Inbox, CRM updates, customer replies and research, for clients I already build for.</p><div class="p">From $300<small>a month, about 10 hours a week</small></div></li>
+    </ul>
+    <p class="terms">Builds are half up front, half on delivery; a single fix is paid once it works. Everything is built in your accounts and is yours once paid. Invoices in US dollars.</p>
+  </div>
+</section>
+
+<style>
+.agency{background:var(--soft)}
+.agency .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px)}
+.agency .lede{margin:18px 0 26px}
+.pts{list-style:none;margin:0;padding:0}
+.pts li{padding:18px 0;border-bottom:1px solid var(--line)}
+.pts li:first-child{padding-top:0}
+.pts b{display:block;font-size:1.1875rem;margin-bottom:2px}
+.pts span{color:var(--mute)}
+@media(max-width:860px){.agency .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band agency" id="agencies">
+  <div class="wrap">
+    <div>
+      <h2>Your clients see your agency. I build behind it.</h2>
+      <p class="lede">If you sell automation or AI work and need another builder, I take projects white-label. You keep the client and set the price. I build, test and document.</p>
+      <a class="btn" href="#contact">Talk about white-label work</a>
+    </div>
+    <ul class="pts">
+      <li><b>A fixed quote within one working day</b><span>Send the brief; get a price and a plan before anything starts.</span></li>
+      <li><b>Built in your client's accounts</b><span>Under your brand, with no mention of me unless you want it.</span></li>
+      <li><b>Handover notes your team can follow</b><span>What each workflow does, where it runs and how to change it.</span></li>
+      <li><b>A day that runs ahead of yours</b><span>Kenya is up to 3 hours ahead of Europe and 7 to 11 hours ahead of the mainland US, depending on city and season.</span></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.work .lede{margin-top:12px}
+.cases{display:grid;gap:clamp(18px,3vw,28px);margin-top:32px}
+.case{border:1.5px solid var(--line);border-radius:24px;padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(20px,4vw,48px)}
+.case h3{font-size:clamp(22px,1.9vw,36px);margin-bottom:10px}
+.case p{color:var(--mute)}
+.facts{display:flex;flex-wrap:wrap;gap:8px}
+.facts span{background:var(--soft);border-radius:999px;padding:5px 12px;font-size:0.9375rem}
+.chain{list-style:none;margin:0;padding:0}
+.chain li{position:relative;padding:11px 0 11px 30px;font-size:1rem}
+.chain li::before{content:"";position:absolute;left:6px;top:18px;width:10px;height:10px;border-radius:50%;background:var(--ink)}
+.chain li::after{content:"";position:absolute;left:10px;top:30px;bottom:-11px;width:2px;background:var(--line)}
+.chain li:last-child::after{display:none}
+.chain li.ai::before{background:var(--y);box-shadow:0 0 0 2px var(--ink)}
+.chain small{display:block;color:var(--mute);font-size:0.875rem}
+@media(max-width:860px){.case{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band work" id="work">
+  <div class="wrap">
+    <h2>Work I've built</h2>
+    <p class="lede">Two real systems, step by step. Yellow marks the steps where AI does the work.</p>
+    <div class="cases">
+      <article class="case">
+        <div>
+          <h3>Lead triage for a property company</h3>
+          <p>Each enquiry from the website is matched against current listings, answered by email with the matches, and handed to an agent in Slack. I built the enquiry forms too, including a multi-step one.</p>
+          <div class="facts"><span>n8n</span><span>Google Sheets</span><span>Slack</span><span>HTML email</span><span>Web forms</span></div>
+        </div>
+        <ol class="chain">
+          <li>Enquiry arrives from the website form</li>
+          <li>Matched against current listings<small>Google Sheets</small></li>
+          <li>Email sent with the matching listings</li>
+          <li>Agent assigned in Slack<small>By rotation, so work is shared fairly</small></li>
+        </ol>
+      </article>
+      <article class="case">
+        <div>
+          <h3>Document pipeline for a campus assistant</h3>
+          <p>COMRADE reads timetables, memos and notices that arrive as PDFs and turns them into messages students can use, with a person approving anything sensitive. Built and tested; a student pilot is next.</p>
+          <div class="facts"><span>Six n8n workflows</span><span>Postgres</span><span>93 automated test checks</span><span>Telegram approvals</span></div>
+        </div>
+        <ol class="chain">
+          <li>PDF uploaded</li>
+          <li>Duplicate check<small>Files already seen are skipped</small></li>
+          <li class="ai">Document type identified by AI<small>Timetable, memo, notice and more</small></li>
+          <li class="ai">Details extracted by AI</li>
+          <li>Checked and saved to the database</li>
+          <li>Low-confidence items go to review<small>Approved by a person in Telegram</small></li>
+        </ol>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{background:var(--soft)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.me{display:flex;align-items:center;gap:18px;margin-bottom:22px}
+.face{width:88px;height:88px;border-radius:50%;flex:none;background:var(--y);color:var(--black);display:grid;place-items:center;font-size:2.5rem;font-weight:700;overflow:hidden}
+.face img{width:100%;height:100%;object-fit:cover}
+.about p{max-width:60ch}
+.about .wrap{align-items:center}
+.skills{list-style:none;margin:0;padding:0}
+.skills li{padding:14px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px}
+.skills li span:last-child{color:var(--mute);text-align:right}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="about">
+  <div class="wrap">
+    <div>
+      <div class="me"><div class="face" id="face">J</div><h2>Hi, I'm James</h2></div>
+      <p>I'm a computer science graduate in Kenya. I build automations in n8n and Python, and design and build web front-ends.</p>
+      <p>Clockhand is how I work with clients abroad: one person who builds the system, answers your messages and keeps it running. I build in your accounts, document what I make, and hand everything over.</p>
+    </div>
+    <ul class="skills">
+      <li><span>Automation</span><span>n8n, webhooks, APIs</span></li>
+      <li><span>Code</span><span>Python, Flask, SQL</span></li>
+      <li><span>Data</span><span>Postgres, Supabase, Google Sheets</span></li>
+      <li><span>AI</span><span>Claude, Gemini, document extraction</span></li>
+      <li><span>Messaging</span><span>Gmail, Slack, WhatsApp, Telegram</span></li>
+      <li><span>Front-end and design</span><span>HTML, CSS, JavaScript, brand graphics</span></li>
+      <li><span>Time zone</span><span>Nairobi, UTC+3</span></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start}
+.faq-note{color:var(--mute);margin:16px 0 0;max-width:28ch}
+.faq-note a{color:var(--ink)}
+@media(max-width:860px){.faq .wrap{grid-template-columns:minmax(0,1fr)}}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-weight:600;font-size:1.1875rem;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--ink);font-size:1.625rem;line-height:1;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mute);margin:0 0 18px;max-width:62ch}
+</style>
+<section class="band faq" id="faq">
+  <div class="wrap">
+    <div><h2>Questions</h2><p class="faq-note">Something else? <a href="#contact">Ask in the form</a> and I'll answer within one working day.</p></div>
+    <div class="faq-list">
+    <details><summary>Who owns what you build?</summary><p>You do. I build in your accounts, and everything is yours once the final payment is made.</p></details>
+    <details><summary>What do you need access to?</summary><p>Only the tools the project touches. You add me as a user or give delegated access, never your personal password, and you can remove it at any time.</p></details>
+    <details><summary>What happens if something breaks?</summary><p>For 14 days after handover I fix bugs in what I built at no cost. After that, the care plan covers monitoring and fixes, or I quote each fix.</p></details>
+    <details><summary>Which tools do you work with?</summary><p>Mostly n8n, with Python where a step needs real code. I've connected Google Sheets, Gmail, Slack, Postgres and Supabase, WhatsApp, Telegram and AI models such as Claude and Gemini. Most tools with an API can be connected; tell me what you use and I'll check before quoting.</p></details>
+    <details><summary>How do I pay?</summary><p>I invoice in US dollars. Builds are half before work starts and half on delivery; a single fix is paid once it works. Monthly work is billed at the start of each month.</p></details>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px)}
+.contact .lede{color:#c9c7bf;margin:18px 0 22px}
+.direct{color:#c9c7bf;font-size:1rem}
+.next{list-style:none;margin:8px 0 28px;padding:0;counter-reset:n;display:grid;gap:18px;max-width:34rem}
+.next li{counter-increment:n;display:grid;grid-template-columns:2.4rem minmax(0,1fr);column-gap:14px;color:#c9c7bf;font-size:.9375rem}
+.next li::before{content:counter(n);grid-row:1/3;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--y);color:var(--black);display:grid;place-items:center;font-weight:800;font-size:1rem}
+.next b{color:#fff;font-size:1.0625rem;line-height:1.3}
+.next li,.proof span,.faq-note,details p{text-wrap:pretty}
+.next-title{margin:0 0 14px;color:#fff;font-weight:700;font-size:1.0625rem}
+.direct a{color:#fff}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font-size:0.9375rem;font-weight:600}
+input,select,textarea{font:inherit;font-size:1rem;padding:12px 14px;border-radius:12px;border:1.5px solid #45443d;background:var(--panel);color:#fff;min-height:48px;width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--y)}
+input::placeholder,textarea::placeholder{color:#8c8a82}
+textarea{min-height:130px;resize:vertical}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.privacy{font-size:0.875rem;color:#a9a79f;margin:0}
+#status{min-height:1.5em;margin:0;font-size:1rem;color:#fff}
+#status a{color:#fff}
+@media(max-width:860px){.contact .wrap,.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact dark" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>What should stop landing on your desk?</h2>
+      <p class="lede" id="contact-lede">Tell me the task, or the leads you're losing. I'll reply within one working day with a few questions or a fixed quote.</p>
+      <p class="next-title">What happens next</p>
+      <ol class="next">
+        <li><b>A short call</b>20 minutes on what's slowing you down</li>
+        <li><b>A fixed quote</b>Scope, price and dates in writing within a working day</li>
+        <li><b>The build</b>Half up front, with progress shown as I go</li>
+        <li><b>Handover</b>A written guide, a walkthrough and 14 days of free fixes</li>
+      </ol>
+      <p class="direct" id="direct"></p>
+      <p id="book-wrap" hidden><a class="btn" id="book-link" href="#" rel="noopener">Book a 20-minute call</a></p>
+    </div>
+    <form id="form" novalidate>
+      <div class="two">
+        <label for="f-name">Name<input id="f-name" name="name" autocomplete="name" required maxlength="100"></label>
+        <label for="f-email">Email<input id="f-email" name="email" type="email" autocomplete="email" required maxlength="200"></label>
+      </div>
+      <label for="f-company">Company or website<input id="f-company" name="company" autocomplete="organization" maxlength="200"></label>
+      <label for="f-need">What should be automated or taken off your plate?<textarea id="f-need" name="need" required maxlength="3000" placeholder="For example: we answer website enquiries by hand and often reply the next day."></textarea></label>
+      <label for="f-budget">Budget
+        <select id="f-budget" name="budget"><option>Not sure yet</option><option>Under $500</option><option>$500 to $1,500</option><option>Over $1,500</option><option>Monthly help</option><option>White-label (agency)</option></select>
+      </label>
+      <div class="hp" aria-hidden="true"><label for="f-website">Leave this empty<input id="f-website" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <p class="privacy" id="privacy">I use these details only to reply to you. They aren't sold, shared for marketing or added to a mailing list.</p>
+      <div><button class="btn" type="submit" id="send">Send enquiry</button></div>
+      <p id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<style>
+footer{background:var(--black);color:#a9a79f;padding:26px max(5vw,16px);font-size:0.9375rem;border-top:1px solid #2e2d28}
+footer .wrap{max-width:1520px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer .mark{color:#fff}
+footer .logo{height:2rem}
+footer .wrap>span:first-child{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap}
+footer :focus-visible{outline-color:var(--y)}
+</style>
+<footer>
+  <div class="wrap"><span><a class="mark" href="#top" aria-label="Clockhand home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 692.7 131.0" width="692.7" height="131.0" class="logo" aria-hidden="true" focusable="false"><g transform="scale(1.30000)"><path d="M48.8950276243094 100.0Q34.530386740331494 100.0 23.54972375690608 93.57734806629834Q12.569060773480665 87.15469613259668 6.284530386740332 75.89779005524862Q0.0 64.64088397790056 0.0 50.0Q0.0 35.35911602209944 6.284530386740332 24.10220994475138Q12.569060773480665 12.845303867403317 23.54972375690608 6.422651933701658Q34.530386740331494 0.0 48.8950276243094 0.0Q59.39226519337017 0.0 68.16298342541437 3.6602209944751323Q76.93370165745856 7.3204419889502645 83.35635359116021 13.950276243093917Q89.77900552486187 20.58011049723757 93.23204419889503 29.2817679558011L72.37569060773481 36.32596685082873Q70.30386740331491 31.491712707182316 66.7817679558011 27.90055248618784Q63.2596685082873 24.309392265193367 58.7707182320442 22.375690607734803Q54.28176795580111 20.44198895027624 48.8950276243094 20.44198895027624Q41.29834254143647 20.44198895027624 35.35911602209945 24.171270718232044Q29.41988950276243 27.90055248618785 26.104972375690608 34.59944751381215Q22.79005524861879 41.29834254143646 22.79005524861879 50.0Q22.79005524861879 58.70165745856353 26.174033149171272 65.40055248618785Q29.55801104972376 72.09944751381215 35.566298342541444 75.89779005524862Q41.57458563535912 79.69613259668509 49.309392265193374 79.69613259668509Q54.97237569060774 79.69613259668509 59.39226519337017 77.62430939226519Q63.8121546961326 75.5524861878453 67.05801104972376 71.82320441988949Q70.30386740331491 68.0939226519337 72.65193370165746 63.25966850828729L93.50828729281768 70.30386740331491Q90.19337016574586 79.14364640883977 83.70165745856355 85.84254143646407Q77.20994475138122 92.54143646408839 68.37016574585635 96.2707182320442Q59.530386740331494 100.0 48.8950276243094 100.0Z" fill="currentColor"/><circle cx="46.75" cy="50.00" r="19.85" fill="#FFDB2E"/><path d="M46.75 50.00L39.35 45.37" fill="none" stroke="#16150f" stroke-width="7.2" stroke-linecap="round"/><path d="M46.75 50.00L56.53 37.48" fill="none" stroke="#16150f" stroke-width="7.2" stroke-linecap="round"/></g><path d="M127.56077348066299 127.84530386740332V27.845303867403317H149.84648776637727V127.84530386740332ZM193.9893449092344 129.55958958168904Q182.7036306235201 129.55958958168904 174.13220205209154 124.77387529597475Q165.56077348066296 119.98816101026046 160.63220205209154 111.55958958168904Q155.70363062352013 103.13101815311761 155.70363062352013 92.1310181531176Q155.70363062352013 81.13101815311761 160.4893449092344 72.70244672454618Q165.27505919494868 64.27387529597475 173.91791633780582 59.48816101026046Q182.56077348066296 54.70244672454618 193.56077348066296 54.70244672454618Q204.84648776637727 54.70244672454618 213.4893449092344 59.48816101026046Q222.13220205209154 64.27387529597475 226.91791633780582 72.70244672454618Q231.7036306235201 81.13101815311761 231.7036306235201 92.1310181531176Q231.7036306235201 103.13101815311761 226.91791633780582 111.55958958168904Q222.13220205209154 119.98816101026046 213.560773480663 124.77387529597475Q204.9893449092344 129.55958958168904 193.9893449092344 129.55958958168904ZM193.9893449092344 108.98816101026046Q198.27505919494868 108.98816101026046 201.63220205209154 106.84530386740332Q204.9893449092344 104.70244672454618 206.91791633780582 100.9167324388319Q208.84648776637727 97.13101815311761 208.84648776637727 92.1310181531176Q208.84648776637727 87.1310181531176 206.91791633780582 83.34530386740332Q204.9893449092344 79.55958958168904 201.560773480663 77.4167324388319Q198.13220205209154 75.27387529597475 193.7036306235201 75.27387529597475Q189.27505919494868 75.27387529597475 185.84648776637727 77.4167324388319Q182.41791633780582 79.55958958168904 180.48934490923438 83.34530386740332Q178.56077348066296 87.1310181531176 178.56077348066296 92.1310181531176Q178.56077348066296 97.13101815311761 180.48934490923438 100.9167324388319Q182.41791633780582 104.70244672454618 185.91791633780582 106.84530386740332Q189.41791633780582 108.98816101026046 193.9893449092344 108.98816101026046ZM273.13220205209154 129.55958958168904Q261.70363062352016 129.55958958168904 252.7750591949487 124.77387529597475Q243.8464877663773 119.98816101026046 238.8464877663773 111.48816101026046Q233.8464877663773 102.98816101026046 233.8464877663773 92.1310181531176Q233.8464877663773 81.13101815311761 238.8464877663773 72.70244672454618Q243.8464877663773 64.27387529597475 252.6322020520916 59.48816101026046Q261.4179163378059 54.70244672454618 272.84648776637727 54.70244672454618Q283.84648776637727 54.70244672454618 292.98934490923443 60.27387529597475Q302.13220205209154 65.84530386740332 306.13220205209154 76.4167324388319L284.98934490923443 83.55958958168904Q283.4179163378059 80.13101815311761 279.7750591949487 77.9167324388319Q276.13220205209154 75.70244672454618 271.70363062352016 75.70244672454618Q267.2750591949487 75.70244672454618 263.9179163378059 77.77387529597475Q260.560773480663 79.84530386740332 258.63220205209154 83.55958958168904Q256.70363062352016 87.27387529597475 256.70363062352016 92.1310181531176Q256.70363062352016 96.98816101026046 258.63220205209154 100.6310181531176Q260.560773480663 104.27387529597475 264.060773480663 106.4167324388319Q267.560773480663 108.55958958168904 271.98934490923443 108.55958958168904Q276.4179163378059 108.55958958168904 279.98934490923443 106.27387529597475Q283.560773480663 103.98816101026046 285.2750591949487 100.27387529597475L306.4179163378059 107.41673243883189Q302.2750591949487 118.13101815311761 293.2036306235201 123.84530386740332Q284.13220205209154 129.55958958168904 273.13220205209154 129.55958958168904ZM310.84648776637727 127.84530386740332V27.845303867403317H333.13220205209154V80.4167324388319L354.7036306235201 56.416732438831886H380.84648776637727L353.84648776637727 87.27387529597475L382.7036306235201 127.84530386740332H356.84648776637727L339.7036306235201 103.41673243883189L333.13220205209154 110.70244672454618V127.84530386740332ZM386.4179163378058 127.84530386740332V27.845303867403317H408.7036306235201V64.98816101026046Q412.2750591949487 59.84530386740332 417.2750591949487 57.27387529597475Q422.2750591949487 54.70244672454618 428.4179163378058 54.70244672454618Q437.13220205209154 54.70244672454618 442.98934490923443 58.20244672454618Q448.84648776637727 61.70244672454618 451.77505919494865 68.84530386740332Q454.7036306235201 75.98816101026046 454.7036306235201 87.1310181531176V127.84530386740332H432.4179163378058V91.27387529597475Q432.4179163378058 85.55958958168904 431.13220205209154 82.20244672454618Q429.84648776637727 78.84530386740332 427.4179163378059 77.27387529597475Q424.98934490923443 75.70244672454618 421.7036306235201 75.55958958168904Q415.2750591949487 75.4167324388319 411.98934490923443 79.05958958168904Q408.7036306235201 82.70244672454618 408.7036306235201 90.1310181531176V127.84530386740332ZM486.2750591949487 129.55958958168904Q473.560773480663 129.55958958168904 466.560773480663 123.84530386740332Q459.560773480663 118.13101815311761 459.560773480663 107.70244672454618Q459.560773480663 96.41673243883189 466.8464877663773 90.84530386740332Q474.1322020520916 85.27387529597475 487.2750591949487 85.27387529597475H504.70363062352016Q503.98934490923443 79.55958958168904 501.3464877663773 76.34530386740332Q498.70363062352016 73.13101815311761 492.84648776637727 73.13101815311761Q488.84648776637727 73.13101815311761 485.84648776637727 74.98816101026046Q482.84648776637727 76.84530386740332 480.70363062352016 80.13101815311761L461.2750591949487 73.70244672454618Q463.70363062352016 68.4167324388319 467.9179163378059 64.13101815311761Q472.1322020520916 59.84530386740332 478.27505919494877 57.27387529597475Q484.4179163378059 54.70244672454618 492.560773480663 54.70244672454618Q503.70363062352016 54.70244672454618 511.4179163378059 58.845303867403324Q519.1322020520915 62.98816101026047 522.9893449092344 70.4167324388319Q526.8464877663773 77.84530386740332 526.8464877663773 87.98816101026046L526.560773480663 127.84530386740332H505.70363062352016L505.4179163378059 120.55958958168902Q502.560773480663 124.98816101026046 497.7036306235201 127.27387529597475Q492.84648776637727 129.55958958168904 486.2750591949487 129.55958958168904ZM491.13220205209154 112.70244672454618Q495.2750591949487 112.70244672454618 498.4179163378059 110.98816101026046Q501.560773480663 109.27387529597475 503.34648776637727 106.34530386740332Q505.13220205209154 103.41673243883189 505.13220205209154 99.98816101026046V99.55958958168904H495.70363062352016Q488.560773480663 99.55958958168904 485.4179163378059 101.55958958168904Q482.2750591949487 103.55958958168904 482.2750591949487 107.13101815311761Q482.2750591949487 109.70244672454618 484.63220205209154 111.20244672454618Q486.98934490923443 112.70244672454618 491.13220205209154 112.70244672454618ZM535.4179163378059 127.84530386740332V56.416732438831886H556.4179163378059L557.2750591949487 65.55958958168904Q560.8464877663772 60.416732438831886 565.9893449092344 57.55958958168903Q571.1322020520915 54.70244672454618 577.560773480663 54.70244672454618Q586.1322020520915 54.70244672454618 591.9893449092344 58.20244672454618Q597.8464877663772 61.70244672454618 600.7750591949487 68.84530386740332Q603.7036306235201 75.98816101026046 603.7036306235201 87.1310181531176V127.84530386740332H581.4179163378059V91.27387529597475Q581.4179163378059 85.55958958168904 580.1322020520915 82.20244672454618Q578.8464877663772 78.84530386740332 576.4893449092344 77.27387529597475Q574.1322020520915 75.70244672454618 570.7036306235201 75.55958958168904Q564.2750591949487 75.4167324388319 560.9893449092344 79.05958958168904Q557.7036306235201 82.70244672454618 557.7036306235201 90.1310181531176V127.84530386740332ZM640.8464877663772 129.55958958168904Q630.8464877663772 129.55958958168904 623.6322020520915 125.05958958168904Q616.4179163378058 120.55958958168902 612.4893449092343 112.1310181531176Q608.5607734806629 103.70244672454618 608.5607734806629 92.1310181531176Q608.5607734806629 80.4167324388319 612.4893449092343 72.05958958168904Q616.4179163378058 63.70244672454618 623.6322020520915 59.20244672454618Q630.8464877663772 54.70244672454618 640.8464877663772 54.70244672454618Q647.5607734806629 54.70244672454618 652.6322020520914 57.345303867403324Q657.70363062352 59.98816101026047 661.1322020520914 64.84530386740332V27.845303867403317H683.4179163378058V127.84530386740332H662.1322020520914L661.5607734806629 118.84530386740332Q658.2750591949487 123.98816101026046 652.9893449092343 126.77387529597475Q647.70363062352 129.55958958168904 640.8464877663772 129.55958958168904ZM646.70363062352 108.98816101026046Q650.70363062352 108.98816101026046 653.7750591949487 107.1310181531176Q656.8464877663772 105.27387529597475 658.7750591949487 101.77387529597475Q660.70363062352 98.27387529597475 661.1322020520914 93.98816101026046V90.27387529597475Q660.70363062352 85.98816101026046 658.7750591949487 82.55958958168904Q656.8464877663772 79.13101815311761 653.70363062352 77.20244672454618Q650.5607734806629 75.27387529597475 646.5607734806629 75.27387529597475Q642.2750591949487 75.27387529597475 638.9179163378058 77.4167324388319Q635.5607734806629 79.55958958168904 633.6322020520914 83.34530386740332Q631.70363062352 87.1310181531176 631.70363062352 92.1310181531176Q631.70363062352 97.13101815311761 633.70363062352 100.9167324388319Q635.70363062352 104.70244672454618 639.0607734806629 106.84530386740332Q642.4179163378058 108.98816101026046 646.70363062352 108.98816101026046Z" fill="currentColor"/></svg></a>Automation from Nairobi, Kenya</span><span id="copy">© Clockhand</span></div>
+</footer>
+
+<script>
+{
+  // ---- Settings: fill these in before the site goes live. ----
+  const CONFIG = {
+    email: "jamesndaiga84@gmail.com",
+    phone: "+254 718 824 138", // shown as typed; the link dials the digits
+    linkedin: "",       // your LinkedIn profile URL
+    booking: "",        // optional: Cal.com or Calendly link
+    webhook: "",        // the n8n Production URL of the "Clockhand enquiry" workflow
+    liveReply: false,   // set to true once that workflow is active and sends the first reply
+    photo: "",          // optional: e.g. "james.jpg", placed next to index.html
+  };
+
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const loadedAt = Date.now();
+
+  // Contact details, booking and photo
+  const links = [];
+  if (CONFIG.email) links.push(`Email: <a href="mailto:${esc(CONFIG.email)}">${esc(CONFIG.email)}</a>`);
+  if (CONFIG.phone) links.push(`Phone: <a href="tel:${esc(CONFIG.phone.replace(/[^+\d]/g, ""))}">${esc(CONFIG.phone)}</a>`);
+  if (CONFIG.linkedin) links.push(`LinkedIn: <a href="${esc(CONFIG.linkedin)}" rel="noopener">${esc(CONFIG.linkedin.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""))}</a>`);
+  $("direct").innerHTML = links.join("<br>");
+  if (CONFIG.booking) {
+    $("book-link").href = CONFIG.booking;
+    $("book-wrap").hidden = false;
+  }
+  if (CONFIG.photo) {
+    const img = new Image();
+    img.alt = "James";
+    img.onload = () => { $("face").textContent = ""; $("face").append(img); };
+    img.src = CONFIG.photo;
+  }
+  if (CONFIG.webhook && CONFIG.liveReply) {
+    $("try").hidden = false;
+    $("contact-lede").textContent = "Tell me the task, or the leads you're losing. You'll get a first reply in under a minute, written by the same kind of system I build, and a personal reply from me within one working day.";
+  }
+  if (CONFIG.webhook) {
+    $("privacy").textContent = "I use these details only to reply to you. An AI service reads your message to help draft the first reply. Nothing is sold, shared for marketing or added to a mailing list.";
+  }
+  $("copy").textContent = "© " + new Date().getFullYear() + " Clockhand";
+
+  // ---- Enquiry form ----
+  const form = $("form"), status = $("status"), send = $("send");
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    const data = Object.fromEntries(new FormData(form));
+    if (!data.name.trim() || !data.need.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email.trim())) {
+      status.textContent = "Add your name, a valid email and what you need, then send again.";
+      return;
+    }
+    const body = `Name: ${data.name}\nEmail: ${data.email}\nCompany: ${data.company}\nBudget: ${data.budget}\n\n${data.need}`;
+    const mailto = CONFIG.email ? `mailto:${CONFIG.email}?subject=${encodeURIComponent("Enquiry from " + data.name)}&body=${encodeURIComponent(body)}` : "";
+    const fallback = () => {
+      status.innerHTML = mailto
+        ? `This form couldn't send. Email me instead: <a href="${esc(mailto)}">open your email app</a> or write to ${esc(CONFIG.email)}.`
+        : "This form couldn't send. Please try again in a few minutes.";
+    };
+    if (!CONFIG.webhook) {
+      if (!mailto) { fallback(); return; }
+      window.location.href = mailto;
+      status.innerHTML = `Your email app should open with your message filled in; press send there. If it doesn't open, write to <a href="mailto:${esc(CONFIG.email)}">${esc(CONFIG.email)}</a>.`;
+      return;
+    }
+    send.disabled = true;
+    status.textContent = "Sending…";
+    try {
+      const r = await fetch(CONFIG.webhook, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...data, elapsed_ms: Date.now() - loadedAt, page: location.href })
+      });
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      let j = {};
+      try { j = await r.json(); } catch (err) {}
+      if (j.ok === false) {
+        status.textContent = "Check your email address and message, then send again.";
+      } else {
+        status.textContent = CONFIG.liveReply
+          ? "Sent. Check your inbox: a first reply is on its way, and I'll follow up personally within one working day."
+          : "Sent. I'll reply within one working day.";
+        form.reset();
+      }
+    } catch (err) {
+      fallback();
+    } finally {
+      send.disabled = false;
+    }
+  });
+}
+</script>
+</body>
+</html>
