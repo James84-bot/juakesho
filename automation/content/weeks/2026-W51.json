@@ -4416,7 +4416,7 @@
           "published": "2026-12-16"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "beats[0] is too long: max 12 words / 72 characters",
@@ -4479,7 +4479,8 @@
       "reel": true,
       "tg_msg": 3287,
       "photo_checked": "2026-12-16T09:03:41.042650+03:00",
-      "photo_fit": "2026-12-16T09:03:41.042664+03:00"
+      "photo_fit": "2026-12-16T09:03:41.042664+03:00",
+      "closed_why": "2026-w51-hot-1216m-r2 went out for this slot"
     },
     {
       "id": "2026-w51-hot-1216m-r2",
