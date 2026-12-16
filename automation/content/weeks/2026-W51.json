@@ -634,107 +634,108 @@
       "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
-      "id": "2026-w51-d3-sauti",
+      "id": "2026-w51-d3-sauti-r2",
       "template": "sauti",
       "lane": "techie",
       "series": "The World Is Building",
-      "side": "none",
-      "tone": "explainer",
-      "who": "SpaceX",
-      "where": "",
-      "when": "10 Dec 2026",
-      "impact": "",
-      "kicker": "The World Is Building",
-      "line": "SpaceX secures approval for a giant *supercomputer campus* in Arizona to power advanced AI.",
-      "fact": "SpaceX approved supercomputing facilities as experts evaluate data hub hosting in Kenya.",
-      "source": "Reuters, 2026-12-10; Daily Nation, 2026-07-26",
-      "photo_query": "supercomputer server racks",
+      "kicker": "Techies",
+      "line": "Oman and Brookfield are building a *$1.5B* data centre in Salalah to power future tech.",
+      "fact": "Kenya balances grid power shortages against an ongoing data centre real estate boom.",
+      "message": "Global tech investments surge as Kenya balances power shortages against a growing data centre real estate boom.",
+      "action": "Share how Kenya should balance energy supply with digital data growth",
+      "source": "Semafor, 2026-12-15; The Standard, 2026-07-09",
+      "photo_query": "data center server room",
       "beats": [
-        "SpaceX won approval for a massive *supercomputer campus* in Arizona.",
-        "Supercomputers process big data needed for artificial intelligence.",
-        "Kenyan experts are analyzing terms for hosting major regional data hubs.",
-        "Would you support hosting foreign supercomputers on Kenyan soil?"
+        "Oman is building a *$1.5B* data centre complex with Brookfield.",
+        "Data centres hold giant computers that power cloud applications and AI.",
+        "Kenya faces power shortages while managing a data centre building boom.",
+        "Should Kenya build *data centres* despite power grid shortages?"
       ],
-      "message": "SpaceX builds supercomputer hubs while Kenya evaluates host terms for global data facilities.",
-      "action": "Read ministry guidelines on data center energy and land incentives",
-      "caption": "SpaceX gets green light for an AI supercomputer campus. Kenya is examining terms for hosting major data centres. Where should Kenya focus technology investments?\n\n#TheWorldIsBuilding #KenyaOnRecord",
+      "caption": "Oman is investing $1.5B in a massive new data centre hub. At home, Kenya faces a dilemma balancing power shortages with a data centre real estate boom. Should Kenya expand data infrastructure despite power grid limits? Drop your answer below.\n\n#TheWorldIsBuilding #Tech #KenyaOnRecord",
       "bg": "usiku",
-      "publish_at": "2026-12-16T16:45:00+03:00",
+      "publish_at": "2026-12-16T17:28:00+03:00",
       "angle": "future",
+      "version": 1,
+      "fix": "failed a guard rule",
       "material": {
         "kind": "future",
-        "key": "news:https://news.google.com/rss/articles/CBMitgFBVV95cUxORUtwZ1ZlQTBMNXlmX2Joc2VVX0JWcnhjUkdfNHpzOGllYlMxWlhndHRHLUxCemp1ZldzdmIwanM1U25tc1IzTmdjMm9VaHUzc3RveEpVSU4wZTVhczZtcVdZVzNuX0dibURJbnc5QUR6VHk0emlLekdQVWN0SFRUUllqWGZJbHVUdTZwbEx6cnBLc3JwVlBwU1NuT2JzcXZwRGlqaU5nTmZGNGJ3RnFWRFYwbVZpQQ?oc=5",
-        "title": "SpaceX says Arizona county approves supercomputer campus",
-        "outlet": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORUtwZ1ZlQTBMNXlmX2Joc2VVX0JWcnhjUkdfNHpzOGllYlMxWlhndHRHLUxCemp1ZldzdmIwanM1U25tc1IzTmdjMm9VaHUzc3RveEpVSU4wZTVhczZtcVdZVzNuX0dibURJbnc5QUR6VHk0emlLekdQVWN0SFRUUllqWGZJbHVUdTZwbEx6cnBLc3JwVlBwU1NuT2JzcXZwRGlqaU5nTmZGNGJ3RnFWRFYwbVZpQQ?oc=5",
-        "published": "2026-12-10",
+        "key": "news:https://news.google.com/rss/articles/CBMisAFBVV95cUxPVTVHVnRYTlhxWV9wWUlVRmZRQmNtaHliNFlEOUNkM3JKZlNEaXpMVjhWVnozUm1QX1FlUFJFWFAyQzc1MHhnb1B5a0NqRmlTblpYMDEyOVAzcVdfaXNoMUN1NTh0NDVsX3hkYnBMR2REYjAwOUJHSlYwWnhyVkxXQ3YxbVdsZ0RuRVFNTERPZlFHZG0yXzN3SWdoSFVVbzV0VVJ6cWFmWVdEczJCVHplWQ?oc=5",
+        "title": "Oman partners with Brookfield to build $1.5B data center in seaside Salalah",
+        "outlet": "Semafor",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVTVHVnRYTlhxWV9wWUlVRmZRQmNtaHliNFlEOUNkM3JKZlNEaXpMVjhWVnozUm1QX1FlUFJFWFAyQzc1MHhnb1B5a0NqRmlTblpYMDEyOVAzcVdfaXNoMUN1NTh0NDVsX3hkYnBMR2REYjAwOUJHSlYwWnhyVkxXQ3YxbVdsZ0RuRVFNTERPZlFHZG0yXzN3SWdoSFVVbzV0VVJ6cWFmWVdEczJCVHplWQ?oc=5",
+        "published": "2026-12-15",
         "kenya": {
-          "title": "Kenya can accept these data centres — free",
-          "outlet": "Daily Nation",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOenpKc1ZxN2YyN2ZGUzRwTVotQ0RGOG1raWxmZ0l6Y01yZnZrR0wzU2s2cDdlak5CRkpSUXBqQUlRX013Z0hOemQ5eEZfN0dPMnF1elZQRU1qbWdCSm9PNlEyMi1LY0V5TUJteS0tM0xQZGdIU0E1YzhULVV6QTJ6YzZrbnNSNDJNb0U2SE1oRWFHNE50cVNna3FLQ3E2Zw?oc=5",
-          "published": "2026-07-26"
+          "title": "Kenya's dilemma in balancing power shortages, UN green goals, and a data centre real estate boom",
+          "outlet": "The Standard",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMHdlX1E5S243dklZR0RMYnQ3OElOcEwzV1ZzMDlJVjVGQTRPM0ZwcnZoSjQ3UXZqOTdkWGdTdk9KakMxbGZ0Tk5rOENFMEFqYzZESHBGSE9PdHpIWnFIeUlNUDNCWDhwQnAxYng1dkk4Uk1nMTBKMHBPOGJYMGZvendwODRqNlRldUg2N3M4NW94SlBmQlBiNVZ2ZXo4eTVoUHVER0NheDAyZHRGUWdpM1NDdDliTXVxZWhudnh0MWN4U011WmY5TF83UHRaMW41UVFFWTA5MzdHaWVJOFJJZUJyckFJaVVaanRmcTVtMkktTVl1VndnUg?oc=5",
+          "published": "2026-07-09"
         },
-        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMingFBVV95cUxOenpKc1ZxN2YyN2ZGUzRwTVotQ0RGOG1raWxmZ0l6Y01yZnZrR0wzU2s2cDdlak5CRkpSUXBqQUlRX013Z0hOemQ5eEZfN0dPMnF1elZQRU1qbWdCSm9PNlEyMi1LY0V5TUJteS0tM0xQZGdIU0E1YzhULVV6QTJ6YzZrbnNSNDJNb0U2SE1oRWFHNE50cVNna3FLQ3E2Zw?oc=5"
+        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMHdlX1E5S243dklZR0RMYnQ3OElOcEwzV1ZzMDlJVjVGQTRPM0ZwcnZoSjQ3UXZqOTdkWGdTdk9KakMxbGZ0Tk5rOENFMEFqYzZESHBGSE9PdHpIWnFIeUlNUDNCWDhwQnAxYng1dkk4Uk1nMTBKMHBPOGJYMGZvendwODRqNlRldUg2N3M4NW94SlBmQlBiNVZ2ZXo4eTVoUHVER0NheDAyZHRGUWdpM1NDdDliTXVxZWhudnh0MWN4U011WmY5TF83UHRaMW41UVFFWTA5MzdHaWVJOFJJZUJyckFJaVVaanRmcTVtMkktTVl1VndnUg?oc=5"
       },
-      "event_query": "SpaceX Arizona county approves supercomputer",
+      "event_query": "Oman partners Brookfield build 1 5B data center",
+      "where": "Oman",
+      "when": "15 Dec 2026",
+      "impact": "",
+      "side": "none",
+      "tone": "explainer",
+      "who": "Energy CS Opiyo Wandayi",
       "source_links": [
         {
-          "outlet": "Reuters",
-          "title": "SpaceX says Arizona county approves supercomputer campus",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORUtwZ1ZlQTBMNXlmX2Joc2VVX0JWcnhjUkdfNHpzOGllYlMxWlhndHRHLUxCemp1ZldzdmIwanM1U25tc1IzTmdjMm9VaHUzc3RveEpVSU4wZTVhczZtcVdZVzNuX0dibURJbnc5QUR6VHk0emlLekdQVWN0SFRUUllqWGZJbHVUdTZwbEx6cnBLc3JwVlBwU1NuT2JzcXZwRGlqaU5nTmZGNGJ3RnFWRFYwbVZpQQ?oc=5",
-          "published": "2026-12-10"
+          "outlet": "Semafor",
+          "title": "Oman partners with Brookfield to build $1.5B data center in seaside Salalah",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVTVHVnRYTlhxWV9wWUlVRmZRQmNtaHliNFlEOUNkM3JKZlNEaXpMVjhWVnozUm1QX1FlUFJFWFAyQzc1MHhnb1B5a0NqRmlTblpYMDEyOVAzcVdfaXNoMUN1NTh0NDVsX3hkYnBMR2REYjAwOUJHSlYwWnhyVkxXQ3YxbVdsZ0RuRVFNTERPZlFHZG0yXzN3SWdoSFVVbzV0VVJ6cWFmWVdEczJCVHplWQ?oc=5",
+          "published": "2026-12-15"
         },
         {
-          "outlet": "Daily Nation",
-          "title": "Kenya can accept these data centres — free",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOenpKc1ZxN2YyN2ZGUzRwTVotQ0RGOG1raWxmZ0l6Y01yZnZrR0wzU2s2cDdlak5CRkpSUXBqQUlRX013Z0hOemQ5eEZfN0dPMnF1elZQRU1qbWdCSm9PNlEyMi1LY0V5TUJteS0tM0xQZGdIU0E1YzhULVV6QTJ6YzZrbnNSNDJNb0U2SE1oRWFHNE50cVNna3FLQ3E2Zw?oc=5",
-          "published": "2026-07-26"
+          "outlet": "The Standard",
+          "title": "Kenya's dilemma in balancing power shortages, UN green goals, and a data centre real estate boom",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMHdlX1E5S243dklZR0RMYnQ3OElOcEwzV1ZzMDlJVjVGQTRPM0ZwcnZoSjQ3UXZqOTdkWGdTdk9KakMxbGZ0Tk5rOENFMEFqYzZESHBGSE9PdHpIWnFIeUlNUDNCWDhwQnAxYng1dkk4Uk1nMTBKMHBPOGJYMGZvendwODRqNlRldUg2N3M4NW94SlBmQlBiNVZ2ZXo4eTVoUHVER0NheDAyZHRGUWdpM1NDdDliTXVxZWhudnh0MWN4U011WmY5TF83UHRaMW41UVFFWTA5MzdHaWVJOFJJZUJyckFJaVVaanRmcTVtMkktTVl1VndnUg?oc=5",
+          "published": "2026-07-09"
         }
       ],
       "status": "awaiting",
       "guard": {
         "errors": [
-          "no `where`: say where (county, town or national)",
-          "weak: editor scored 4.0/10. Match the post to the top trending news in Kenya rather than random foreign tech announcements."
+          "weak: editor scored 5.5/10. Ground this global tech story in a local Kenyan data center project and replace the generic hashtag and textbook phrasing."
         ],
         "warnings": [
-          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
-          "caption has no send/share/save call: sends and saves drive reach"
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
         ]
       },
       "critic": {
-        "hook": 4,
-        "send": 3,
+        "hook": 6,
+        "send": 6,
         "clarity": 5,
-        "fresh": 4,
-        "voice": 5,
-        "craft": 4,
-        "picture": 4,
-        "hold": 4,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 5,
+        "hold": 6,
         "demand": 3,
-        "action": 3,
+        "action": 5,
         "fair": 7,
-        "impact": 3,
-        "human": 3,
-        "avg": 4.0,
-        "note": "Match the post to the top trending news in Kenya rather than random foreign tech announcements."
+        "impact": 5,
+        "human": 4,
+        "avg": 5.5,
+        "note": "Ground this global tech story in a local Kenyan data center project and replace the generic hashtag and textbook phrasing."
       },
-      "drafted_at": "2026-12-13T17:12:09.289476+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d3-sauti-photo.jpg",
-      "photo_credit": "Logo: SpaceX / Wikimedia Commons, Public domain",
-      "photo_kind": "mark",
-      "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:SpaceX_logo_black.svg",
+      "drafted_at": "2026-12-16T16:49:28.472272+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d3-sauti-r2-photo.jpg",
+      "photo_credit": "Photo: TechAfrica News",
+      "photo_kind": "posted",
+      "photo_outlet": "TechAfrica News",
+      "photo_source": "https://techafricanews.com/2026/12/15/omantel-1-5-billion-ai-data-centre-project-oman/",
       "shot_info": [
         {
-          "credit": "Logo: SpaceX / Wikimedia Commons, Public domain",
-          "title": ""
+          "credit": "Photo: TechAfrica News",
+          "title": "Omantel Leads $1.5 Billion AI Data Centre Project in Oman"
         }
       ],
-      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/videos/2026-w51-d3-sauti-r2-broll.mp4",
+      "broll_credit": "Footage: cipnt / Pixabay",
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3122,
-      "fresh_checked": "2026-12-15T11:17:07.890124+03:00"
+      "tg_msg": 3321
     },
     {
       "id": "2026-w51-d6-sauti",
@@ -5246,10 +5247,10 @@
     }
   ],
   "scripts": {
-    "radio": "Hamjambo msikilizaji, karibu kwa Kenya on Record.\n\nIn European football, Arsenal have secured defender Jurrien Timber on a new long-term deal that keeps him in North London until 2031. For football enthusiasts across Kenya, it is an impressive statement of intent. But beyond the pitch, there is a clear lesson in how serious institutions plan for the future.\n\nWhen Timber joined Arsenal, a severe knee injury ruled him out for almost his entire debut campaign. Rather than reacting with panic, the club backed his recovery, trusted the process, and have now rewarded that mutual commitment with a contract stretching five years ahead. They understand that sustainable progress requires stability, patience, and clear foresight.\n\nHere at home, we often see the exact opposite. Whether in our sports federations, local community initiatives, or public sector planning, we tend to run on short cycles and knee-jerk decisions. Projects are abandoned halfway whenever leadership changes, wasting public goodwill and valuable resources. True growth is impossible if every new manager tears up the previous blueprint. Whether you are running a sports team or managing a public office, long-term planning and honoring commitments are what build lasting institutions.\n\nKwa ufupi kwa Kiswahili: Beki wa Arsenal Jurrien Timber ameongeza mkataba utakaomweka klabuni hadi mwaka wa 2031 licha ya kuwa alikosa msimu wake wa kwanza kutokana na jeraha. Hatua hii inatufunza umuhimu wa mipango thabiti ya muda mrefu badala ya maamuzi ya zimamoto—funzo tosha hata kwa usimamizi wa miradi yetu hapa nchini.\n\nHii ni Kenya on Record. Endelea kuwa nasi.",
-    "voice_note": "Habari zenu. A quick update from Kenya on Record this week. Arsenal have tied down Dutch defender Jurrien Timber to a long-term contract running up to 2031. Whether you support Arsenal or not, there is a major takeaway here regarding institutional planning. Timber lost almost his entire first season to an ACL injury, but the club stayed patient, managed his return, and locked down his best years ahead. Contrast that with our local landscape, where patience is thin, contracts are easily discarded, and long-term blueprints get scrapped with every boardroom shakeup. Lasting success—whether in professional sports, public projects, or personal investments—relies on consistency and long horizons. Mifumo thabiti haijengwi kwa siku moja. Share this with your football circles and have a thoughtful week ahead.",
-    "sms": "Usiibiwe: Usikubali kusaini mkataba au kufanya makubaliano bila kusoma masharti. Kila ahadi lazima iwe kwa maandishi. Linda haki yako kabla ya kuweka sahihi.",
-    "reels": "Arsenal have locked in Jurrien Timber until 2031. Think about that: after losing his entire debut season to a serious knee injury, the club backed him, and now they are planning the next five years around stability. The takeaway goes far beyond football. Real progress isn’t built on quick fixes or knee-jerk panic. It is built on long-term vision. Something our own sports managers and public institutions desperately need to learn."
+    "radio": "Jambo listener, welcome to Kenya on Record. Let’s talk about power—literally. Right now, Kenya is positioning itself as Africa’s primary tech hub. Global tech giants are pouring billions into building massive data centres across Nairobi and neighbouring counties, creating a massive real estate boom for server facilities.\n\nOn paper, this sounds like grand economic progress. But let’s look at the reality on the ground. Data centres operate round the clock, consuming immense amounts of electricity to keep servers cool and online. Meanwhile, everyday Kenyans in our estates and small business owners running kinyozis, bakeries, or butcheries are left dealing with frequent blackouts, unstable voltage, and high token tariffs.\n\nThe critical question we must ask energy regulators and leaders is straightforward: how are we guaranteeing continuous power supply to multi-billion-dollar corporate server farms while the local citizen is sitting in the dark? Are we prioritizing high-end tech PR over basic grid reliability for local communities? Sustainable development cannot mean trading off public access to electricity for corporate interests.\n\nKwa ufupi: Ukuzaji wa vituo vya data nchini unatuletea uwekezaji mkubwa wa kiteknolojia, lakini vituo hivi vinatumia umeme mwingi mno. Wakati makampuni ya kigeni yanapata stima ya kuaminika, wananchi na biashara ndogo ndogo bado wanateseka na giza. Lazima serikali ihakikishe kuwa Mkenya wa kawaida haachiwi gizani kupisha uwekezaji huu.",
+    "voice_note": "Bana, have you noticed all these mega data centres popping up around town? Global tech firms are putting huge money into real estate here, setting up massive server hubs. On one side, it looks like a win. But think about it: where is all that electricity coming from? We’re already dealing with constant blackouts, token issues, and high power bills. A single large data centre can pull as much power as an entire town estate! If the grid is already strained, who gets cut off first when power drops? Your local estate or the multi-million-dollar server farm? We need to demand clear answers from the Ministry of Energy on how public power is being allocated. Forward this to your group.",
+    "sms": "USIIBIWE: Mega data centres are surging energy demand. Hold energy providers accountable for stable estate power. Report unfair rationing to EPRA.",
+    "reels": "Kenya is having a massive data centre boom, with global tech firms building mega server hubs across the country. But while big tech gets guaranteed, uninterrupted power, local estates and small businesses are still fighting blackouts. Is our energy grid being managed for citizens, or just for server farms? Follow Kenya on Record for the facts."
   },
   "spend_usd": 0.0
 }
