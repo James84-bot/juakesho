@@ -6,6 +6,8 @@ docs/exports/**/.*.html
 docs/exports/**/photos/
 automation/run.log
 docs/exports/**/videos/
+# a PDF you send the bot: only the page with your words is kept (exports/**/receipts), the whole file never
+docs/exports/**/docs/
 # Telegram notes stay in the chat, never in this public repo
 automation/state/inbox.jsonl
 # samples sent to Telegram for review are not published

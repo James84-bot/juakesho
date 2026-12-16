@@ -209,18 +209,24 @@ def render_frames(html_path: Path, frame_dir: Path, frames: int, w: int = 1080, 
 TV_KEEP = (0.08, 0.72)   # from 8% to 72% of the frame's height; the sides go when it is cropped to the picture slot
 
 
-def footage_graph(dur: float, slot: tuple[int, int] | None = None, tv: bool = False) -> str:
+def footage_graph(dur: float, slot: tuple[int, int] | None = None, tv: bool = False, doc: bool = False) -> str:
     """The clip under the transparent design frames (looped if short).
     Stock footage: filling 9:16 (cropped from the centre), slightly darkened.
     A TV clip (tv): its graphics band cut off first. With `slot` (top, height: where the open layout's pictures sit)
     the clip takes the picture's place, sharp, across the full width, over a blurred, darkened copy of itself, so the
-    footage lines look like the photo lines. Without a slot it fills the screen."""
-    if not tv:
+    footage lines look like the photo lines. Without a slot it fills the screen.
+    A document (doc, receipt.py): like a TV clip but nothing cut off; without a slot it sits whole across the middle
+    (a page cropped to 9:16 would lose the words it is there to show)."""
+    if doc and not slot:
+        return ("[0:v]scale=1080:-2,setsar=1,fps=30,"
+                f"trim=duration={dur},setpts=PTS-STARTPTS,pad=1080:1920:0:(oh-ih)/2:color=0x0E0C0B[bg];"
+                "[bg][1:v]overlay=0:0:format=auto:shortest=1,format=yuv420p[v]")
+    if not tv and not doc:
         return ("[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,fps=30,"
                 f"eq=brightness=-0.08:saturation=1.05,trim=duration={dur},setpts=PTS-STARTPTS[bg];"
                 "[bg][1:v]overlay=0:0:format=auto:shortest=1,format=yuv420p[v]")
     a, b = TV_KEEP
-    band = f"crop=iw:trunc(ih*{b - a:.2f}/2)*2:0:trunc(ih*{a:.2f}/2)*2"
+    band = f"crop=iw:trunc(ih*{b - a:.2f}/2)*2:0:trunc(ih*{a:.2f}/2)*2" if tv else "null"
     clock = f"fps=30,trim=duration={dur},setpts=PTS-STARTPTS"
     if not slot:
         return (f"[0:v]{band},scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,{clock},"
@@ -306,7 +312,8 @@ def make_reel(page, env, post: dict, out_dir: Path, ff: str) -> Path:
         if footage:   # real moving footage underneath, the design frames on top
             cmd = [ff, "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", str(under),
                    "-framerate", str(FPS), "-i", str(tmp / "f%04d.png"), "-i", str(tmp / "audio.wav"),
-                   "-filter_complex", footage_graph(dur, slot, tv=post.get("footage_from") == "tv"), "-map", "[v]", "-map", "2:a",
+                   "-filter_complex", footage_graph(dur, slot, tv=post.get("footage_from") == "tv",
+                                                     doc=post.get("footage_from") == "document"), "-map", "[v]", "-map", "2:a",
                    *X264,
                    "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-t", str(dur),
                    "-movflags", "+faststart", str(target_mp4)]
