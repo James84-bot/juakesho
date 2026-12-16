@@ -634,110 +634,108 @@
       "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
-      "id": "2026-w51-d3-sauti-r2",
+      "id": "2026-w51-d3-sauti-r3",
       "template": "sauti",
       "lane": "techie",
       "series": "The World Is Building",
       "kicker": "Techies",
-      "line": "Oman and Brookfield are building a *$1.5B* data centre in Salalah to power future tech.",
-      "fact": "Kenya balances grid power shortages against an ongoing data centre real estate boom.",
-      "message": "Global tech investments surge as Kenya balances power shortages against a growing data centre real estate boom.",
-      "action": "Share how Kenya should balance energy supply with digital data growth",
-      "source": "Semafor, 2026-12-15; The Standard, 2026-07-09",
-      "photo_query": "data center server room",
+      "line": "China's AI investment *surged 333%* to lead global capital flows.",
+      "fact": "China's AI funding grew 333%, overtaking finance as the top sector for capital.",
+      "source": "South China Morning Post, 2026-12-16; KBC Digital, 2026-12-16",
       "beats": [
-        "Oman is building a *$1.5B* data centre complex with Brookfield.",
-        "Data centres hold giant computers that power cloud applications and AI.",
-        "Kenya faces power shortages while managing a data centre building boom.",
-        "Should Kenya build *data centres* despite power grid shortages?"
+        "China's AI investment surged 333 percent this year.",
+        "It now draws more capital than the finance sector.",
+        "Kenya left a top ATU post, pushing a common AI governance stance.",
+        "Should Kenya build its own AI infrastructure or keep renting foreign clouds?"
       ],
-      "caption": "Oman is investing $1.5B in a massive new data centre hub. At home, Kenya faces a dilemma balancing power shortages with a data centre real estate boom. Should Kenya expand data infrastructure despite power grid limits? Drop your answer below.\n\n#TheWorldIsBuilding #Tech #KenyaOnRecord",
+      "photo_query": "AI data centre",
+      "message": "China's AI spending leap shows where global power is moving; Kenya must choose its place.",
+      "action": "Read Kenya's AI governance position at ict.go.ke and share your view",
+      "caption": "China's AI money just overtook finance. Kenya just walked out of a key African telecom seat to demand a united AI stance. We need our own compute power, not just policies. What should Kenya build first? 👇\n\n#TheWorldIsBuilding #KenyaOnRecord",
       "bg": "usiku",
-      "publish_at": "2026-12-16T17:28:00+03:00",
+      "publish_at": "2026-12-16T19:19:00+03:00",
       "angle": "future",
-      "version": 1,
+      "source_links": [
+        {
+          "outlet": "South China Morning Post",
+          "title": "China’s AI investment surges 333%, overtaking finance as top capital magnet",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcGw5djZYSGhSRFZwdXhBMjRETUNYNGlNZXVtRzdNb0E2dHNBcVAwU01GWm9MTklIZFZhNEk0M01EQmpBUW5MSFlkZ2VWVDV0NkZpMVJvcEdNbXFiTEVvbEYyZkFTcFgyOHFUbjNEYW55SlRzcU9hOFYyYnN5MlltRFBmN0p3LXcxN2UtMzZENWU3dkxmZmRDV3MwUFdNSXo1czFjaXN0MTZScEpPaE9XYnAtM01nMlZSWEwyMERUSnpyd2tidnc?oc=5",
+          "published": "2026-12-16"
+        },
+        {
+          "outlet": "KBC Digital",
+          "title": "Kenya exits key ATU position, urges common position on AI governance",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ05CUzBjSWxfQ2lMYmtYTkJITDdjRS1hNVFGeVkzcG92NDlybUoxWjdKYnRMLWRnby00aEVpQVNEUkJyVmVLOW5wUFEwUU9sVUVoUUhyZEJEeWM2c2V4ampLS1FsR1F1akNUQXpERHl4MFlFUWNyQ29CWFdtSHIyYl9qUGhJNkVpazZzVjhjREdIOHE3?oc=5",
+          "published": "2026-12-16"
+        }
+      ],
+      "version": 2,
       "fix": "failed a guard rule",
       "material": {
         "kind": "future",
-        "key": "news:https://news.google.com/rss/articles/CBMisAFBVV95cUxPVTVHVnRYTlhxWV9wWUlVRmZRQmNtaHliNFlEOUNkM3JKZlNEaXpMVjhWVnozUm1QX1FlUFJFWFAyQzc1MHhnb1B5a0NqRmlTblpYMDEyOVAzcVdfaXNoMUN1NTh0NDVsX3hkYnBMR2REYjAwOUJHSlYwWnhyVkxXQ3YxbVdsZ0RuRVFNTERPZlFHZG0yXzN3SWdoSFVVbzV0VVJ6cWFmWVdEczJCVHplWQ?oc=5",
-        "title": "Oman partners with Brookfield to build $1.5B data center in seaside Salalah",
-        "outlet": "Semafor",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVTVHVnRYTlhxWV9wWUlVRmZRQmNtaHliNFlEOUNkM3JKZlNEaXpMVjhWVnozUm1QX1FlUFJFWFAyQzc1MHhnb1B5a0NqRmlTblpYMDEyOVAzcVdfaXNoMUN1NTh0NDVsX3hkYnBMR2REYjAwOUJHSlYwWnhyVkxXQ3YxbVdsZ0RuRVFNTERPZlFHZG0yXzN3SWdoSFVVbzV0VVJ6cWFmWVdEczJCVHplWQ?oc=5",
-        "published": "2026-12-15",
+        "key": "news:https://news.google.com/rss/articles/CBMixgFBVV95cUxNcGw5djZYSGhSRFZwdXhBMjRETUNYNGlNZXVtRzdNb0E2dHNBcVAwU01GWm9MTklIZFZhNEk0M01EQmpBUW5MSFlkZ2VWVDV0NkZpMVJvcEdNbXFiTEVvbEYyZkFTcFgyOHFUbjNEYW55SlRzcU9hOFYyYnN5MlltRFBmN0p3LXcxN2UtMzZENWU3dkxmZmRDV3MwUFdNSXo1czFjaXN0MTZScEpPaE9XYnAtM01nMlZSWEwyMERUSnpyd2tidnc?oc=5",
+        "title": "China’s AI investment surges 333%, overtaking finance as top capital magnet",
+        "outlet": "South China Morning Post",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcGw5djZYSGhSRFZwdXhBMjRETUNYNGlNZXVtRzdNb0E2dHNBcVAwU01GWm9MTklIZFZhNEk0M01EQmpBUW5MSFlkZ2VWVDV0NkZpMVJvcEdNbXFiTEVvbEYyZkFTcFgyOHFUbjNEYW55SlRzcU9hOFYyYnN5MlltRFBmN0p3LXcxN2UtMzZENWU3dkxmZmRDV3MwUFdNSXo1czFjaXN0MTZScEpPaE9XYnAtM01nMlZSWEwyMERUSnpyd2tidnc?oc=5",
+        "published": "2026-12-16",
         "kenya": {
-          "title": "Kenya's dilemma in balancing power shortages, UN green goals, and a data centre real estate boom",
-          "outlet": "The Standard",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMHdlX1E5S243dklZR0RMYnQ3OElOcEwzV1ZzMDlJVjVGQTRPM0ZwcnZoSjQ3UXZqOTdkWGdTdk9KakMxbGZ0Tk5rOENFMEFqYzZESHBGSE9PdHpIWnFIeUlNUDNCWDhwQnAxYng1dkk4Uk1nMTBKMHBPOGJYMGZvendwODRqNlRldUg2N3M4NW94SlBmQlBiNVZ2ZXo4eTVoUHVER0NheDAyZHRGUWdpM1NDdDliTXVxZWhudnh0MWN4U011WmY5TF83UHRaMW41UVFFWTA5MzdHaWVJOFJJZUJyckFJaVVaanRmcTVtMkktTVl1VndnUg?oc=5",
-          "published": "2026-07-09"
+          "title": "Kenya exits key ATU position, urges common position on AI governance",
+          "outlet": "KBC Digital",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ05CUzBjSWxfQ2lMYmtYTkJITDdjRS1hNVFGeVkzcG92NDlybUoxWjdKYnRMLWRnby00aEVpQVNEUkJyVmVLOW5wUFEwUU9sVUVoUUhyZEJEeWM2c2V4ampLS1FsR1F1akNUQXpERHl4MFlFUWNyQ29CWFdtSHIyYl9qUGhJNkVpazZzVjhjREdIOHE3?oc=5",
+          "published": "2026-12-16"
         },
-        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMHdlX1E5S243dklZR0RMYnQ3OElOcEwzV1ZzMDlJVjVGQTRPM0ZwcnZoSjQ3UXZqOTdkWGdTdk9KakMxbGZ0Tk5rOENFMEFqYzZESHBGSE9PdHpIWnFIeUlNUDNCWDhwQnAxYng1dkk4Uk1nMTBKMHBPOGJYMGZvendwODRqNlRldUg2N3M4NW94SlBmQlBiNVZ2ZXo4eTVoUHVER0NheDAyZHRGUWdpM1NDdDliTXVxZWhudnh0MWN4U011WmY5TF83UHRaMW41UVFFWTA5MzdHaWVJOFJJZUJyckFJaVVaanRmcTVtMkktTVl1VndnUg?oc=5"
+        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ05CUzBjSWxfQ2lMYmtYTkJITDdjRS1hNVFGeVkzcG92NDlybUoxWjdKYnRMLWRnby00aEVpQVNEUkJyVmVLOW5wUFEwUU9sVUVoUUhyZEJEeWM2c2V4ampLS1FsR1F1akNUQXpERHl4MFlFUWNyQ29CWFdtSHIyYl9qUGhJNkVpazZzVjhjREdIOHE3?oc=5"
       },
-      "event_query": "Oman partners Brookfield build 1 5B data center",
-      "where": "Oman",
-      "when": "15 Dec 2026",
+      "event_query": "China AI investment surges 333 overtaking finance",
+      "where": "China",
+      "when": "16 Dec 2026",
       "impact": "",
-      "side": "none",
-      "tone": "explainer",
-      "who": "Energy CS Opiyo Wandayi",
-      "source_links": [
-        {
-          "outlet": "Semafor",
-          "title": "Oman partners with Brookfield to build $1.5B data center in seaside Salalah",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVTVHVnRYTlhxWV9wWUlVRmZRQmNtaHliNFlEOUNkM3JKZlNEaXpMVjhWVnozUm1QX1FlUFJFWFAyQzc1MHhnb1B5a0NqRmlTblpYMDEyOVAzcVdfaXNoMUN1NTh0NDVsX3hkYnBMR2REYjAwOUJHSlYwWnhyVkxXQ3YxbVdsZ0RuRVFNTERPZlFHZG0yXzN3SWdoSFVVbzV0VVJ6cWFmWVdEczJCVHplWQ?oc=5",
-          "published": "2026-12-15"
-        },
-        {
-          "outlet": "The Standard",
-          "title": "Kenya's dilemma in balancing power shortages, UN green goals, and a data centre real estate boom",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMHdlX1E5S243dklZR0RMYnQ3OElOcEwzV1ZzMDlJVjVGQTRPM0ZwcnZoSjQ3UXZqOTdkWGdTdk9KakMxbGZ0Tk5rOENFMEFqYzZESHBGSE9PdHpIWnFIeUlNUDNCWDhwQnAxYng1dkk4Uk1nMTBKMHBPOGJYMGZvendwODRqNlRldUg2N3M4NW94SlBmQlBiNVZ2ZXo4eTVoUHVER0NheDAyZHRGUWdpM1NDdDliTXVxZWhudnh0MWN4U011WmY5TF83UHRaMW41UVFFWTA5MzdHaWVJOFJJZUJyckFJaVVaanRmcTVtMkktTVl1VndnUg?oc=5",
-          "published": "2026-07-09"
-        }
-      ],
       "status": "awaiting",
       "guard": {
         "errors": [
-          "weak: editor scored 5.5/10. Ground this global tech story in a local Kenyan data center project and replace the generic hashtag and textbook phrasing."
+          "no `side`: every post says side: government, opposition, both or none",
+          "no `tone`: every post says tone: credit, criticism or explainer",
+          "no `who`: say who did it (office and name)",
+          "beats[3] is too long: max 12 words / 72 characters",
+          "weak: editor scored 4.5/10. Start with a Kenyan‑focused hook (e.g., how the AI surge could affect local jobs or data‑centres) before mentioning China."
         ],
         "warnings": [
-          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
         ]
       },
       "critic": {
-        "hook": 6,
-        "send": 6,
-        "clarity": 5,
-        "fresh": 6,
+        "hook": 3,
+        "send": 3,
+        "clarity": 6,
+        "fresh": 5,
         "voice": 7,
         "craft": 6,
-        "picture": 5,
-        "hold": 6,
-        "demand": 3,
+        "picture": 4,
+        "hold": 5,
+        "demand": 0,
         "action": 5,
         "fair": 7,
-        "impact": 5,
+        "impact": 4,
         "human": 4,
-        "avg": 5.5,
-        "note": "Ground this global tech story in a local Kenyan data center project and replace the generic hashtag and textbook phrasing."
+        "avg": 4.5,
+        "note": "Start with a Kenyan‑focused hook (e.g., how the AI surge could affect local jobs or data‑centres) before mentioning China."
       },
-      "drafted_at": "2026-12-16T16:49:28.472272+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d3-sauti-r2-photo.jpg",
-      "photo_credit": "Photo: TechAfrica News",
-      "photo_kind": "posted",
-      "photo_outlet": "TechAfrica News",
-      "photo_source": "https://techafricanews.com/2026/12/15/omantel-1-5-billion-ai-data-centre-project-oman/",
+      "drafted_at": "2026-12-16T19:09:49.387308+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d3-sauti-r3-photo.jpg",
+      "photo_credit": "Flags: Wikimedia Commons (public domain)",
+      "photo_kind": "mark",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg",
       "shot_info": [
         {
-          "credit": "Photo: TechAfrica News",
-          "title": "Omantel Leads $1.5 Billion AI Data Centre Project in Oman"
+          "credit": "Flags: Wikimedia Commons (public domain)",
+          "title": ""
         }
       ],
-      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/videos/2026-w51-d3-sauti-r2-broll.mp4",
-      "broll_credit": "Footage: cipnt / Pixabay",
-      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3321,
-      "photo_checked": "2026-12-16T17:22:49.387912+03:00",
-      "photo_fit": "2026-12-16T17:22:49.387928+03:00"
+      "tg_msg": 3326
     },
     {
       "id": "2026-w51-d6-sauti",
@@ -5250,13 +5248,408 @@
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
       "tg_msg": 3314
+    },
+    {
+      "id": "2026-w51-hot-1216e",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "Government promoted *16,338 police officers* while facing a shortfall of 22,000 housing units.",
+      "fact": "The National Police Service promoted 16,338 officers but faces a 22,000 unit housing deficit.",
+      "message": "Promoting police officers without adequate housing leaves thousands in poor living conditions.",
+      "action": "Ask your MP to track police housing allocations in Parliament",
+      "who": "Ministry of Interior",
+      "where": "National",
+      "when": "16 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Police officers face poor living conditions despite earning promotions.",
+      "demand": "The Ministry of Interior must publish the police housing construction schedule by March 2027.",
+      "photo_query": "Kenya police vehicle",
+      "source": "People Daily, 2026-12-16",
+      "caption": "The government promoted 16,338 police officers, but the service faces a deficit of 22,000 housing units. Promoted officers deserve decent living quarters. The Ministry of Interior must publish the police housing construction schedule by March 2027. How is police housing in your sub-county?\n\n#KenyaOnRecord",
+      "beats": [
+        "Government promoted *16,338 police officers* today.",
+        "The police service still lacks *22,000 housing units* nationwide.",
+        "Officers face poor living conditions despite earning promotions.",
+        "How is police housing in *your county?*"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-16T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Change your M-Pesa PIN today if it uses your national ID number.",
+        "Court nullifies Sh208bn Kenya-US health deal, raising anxiety for patients.",
+        "A new TIFA poll confirms unemployment is the number one crisis facing ordinary Kenyans.",
+        "Always ensure meat is inspected by health officials before buying or cooking."
+      ],
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Govt promotes 16,338 police officers but faces 22,000 housing shortage",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObzNBZFU0WVJTT2U4eDlISEJkNHlJN0FpSTRRbmtNcDRPSkh3SjRQdEZTM3ZEWmR3MUJSNy1wZlZjbHhsQ3VtVDBiSVp3SEtYUkw0dzRjMUJ1UFJZNU5QWUtFeExkT0pjZDVOWjZvOTNuVUQwZlRtVXhKNEk5WmZDQUJzcmtKdTZidXFNcFFmc0NjN2VlV0hWdVZZRHVpdzNKbXN3?oc=5",
+          "published": "2026-12-16"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.6/10. Pick a story from the top 5 in WHAT KENYA IS ON this week, remove the hashtag, and anchor the action to a specific office."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 6,
+        "voice": 5,
+        "craft": 5,
+        "picture": 4,
+        "hold": 5,
+        "demand": 3,
+        "action": 3,
+        "fair": 6,
+        "impact": 5,
+        "human": 3,
+        "avg": 4.6,
+        "note": "Pick a story from the top 5 in WHAT KENYA IS ON this week, remove the hashtag, and anchor the action to a specific office."
+      },
+      "drafted_at": "2026-12-16T18:19:03.993404+03:00",
+      "replaced_by": "2026-w51-hot-1216e-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1216e-photo.jpg",
+      "photo_credit": "Photo: Khaleedasa / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Official_Kenyan_Presidential_Election_Result.png",
+      "shot_info": [
+        {
+          "credit": "Photo: Khaleedasa / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3327,
+      "auto": true,
+      "decided_at": "2026-12-16T19:25:29.517100+03:00",
+      "auto_why": "best of 4 version(s): editor 4.6/10, every other check passed"
+    },
+    {
+      "id": "2026-w51-hot-1216e-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "IEBC launches the second phase of voter registration for the 2027 General Election starting January 11.",
+      "fact": "The IEBC begins continuous voter registration on January 11 to capture unregistered Kenyans before 2027.",
+      "source": "TV47 Digital, 2026-12-16, Capital FM Africa, 2026-12-16",
+      "photo_query": "Kenyan National ID card",
+      "message": "IEBC begins second phase of voter registration on January 11 ahead of 2027.",
+      "action": "Check your registration status by sending your ID number to 70000.",
+      "beats": [
+        "IEBC launches the second phase of voter registration this January.",
+        "IEBC: “The statistics provide a disaggregated breakdown of interim registered voters by county and constituency.”",
+        "Registration for all eligible Kenyans officially begins on January 11.",
+        "Will you be registering to vote for the first time?"
+      ],
+      "caption": "The IEBC opens the second phase of voter registration on January 11 ahead of the 2027 General Election. Check your status today. 👇🏾\n\nWill you be registering to vote for the first time?\n\n#IEBC #KenyaOnRecord",
+      "who": "IEBC",
+      "where": "National",
+      "when": "11 Jan 2027",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "New voters get the power to choose their leaders in 2027.",
+      "bg": "usiku",
+      "publish_at": "2026-12-16T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Change your M-Pesa PIN today if it uses your national ID number.",
+        "Court nullifies Sh208bn Kenya-US health deal, raising anxiety for patients.",
+        "A new TIFA poll confirms unemployment is the number one crisis facing ordinary Kenyans.",
+        "Always ensure meat is inspected by health officials before buying or cooking.",
+        "Promoting police officers without adequate housing leaves thousands in poor living conditions."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "The statistics provide a disaggregated breakdown of interim registered voters by county and constituency, covering key demographic variables, including gender, youth and Persons with Disabilities (PWDs)",
+          "speaker": "IEBC",
+          "context": "“The statistics provide a disaggregated breakdown of interim registered voters by county and constituency, covering key demographic variables, including gender, youth and Persons with Disabilities (PWDs),” IEBC stated.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/news/iebc-announces-number-of-kenyans-registered-to-vote-as-of-december-2026"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "TV47 Digital",
+          "title": "IEBC announces second phase voter registration ahead of 2027 general elections",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTTg1cUlLSzJ0YlVXdGZISS10aUtsQmFLRXNOY3o0cEd0d3FIVTZFdUFwR2Z1b3g4cVRxTnlTQkJTdGJ0dTVOU050amJ3eUFuN0Z4TlRpaFZPbzBzQWZzTHZkTDlhRjZxVnRJZkhPdFJ2TVlCNVVQUTN3LUwtZ25RR2J3RExiN040RDAxWmpZZlFDVVVzZ3I5Rko5Umo2eV9kMzR0dGZXSmFkbXdtb2JhMQ?oc=5",
+          "published": "2026-12-16"
+        },
+        {
+          "outlet": "Capital FM Africa",
+          "title": "TIFA: Lack of IDs, Time and Political Apathy Keep Kenyans Off Voter Register",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV1EtMi16VVF1alQ5NzM2OGZWM2xZYkVFTFRZNmxqSzB4TEZ4cWstMnVDaHlTOGQzMGNzWTBVck1BZWJMU2E0NUhCTVF4U2tUUTlSUlJrTEJUcmtXS3AyR2VUVDl5MkdOalR1TmI3ellJN2E1MllzaGVIMmpHcV8yRWJrZGRueDhnQW83b2x0aGF0clc4bVFCVjIyWThncVZLOVE?oc=5",
+          "published": "2026-12-16"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.5/10. The post relies on textbook phrasing and generic labels; replace the bureaucratic quotes with the real, documented barriers (lack of IDs, apathy) that Kenyans are currently debating."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 3,
+        "voice": 4,
+        "craft": 5,
+        "picture": 7,
+        "hold": 4,
+        "demand": 9,
+        "action": 6,
+        "fair": 7,
+        "impact": 4,
+        "human": 3,
+        "avg": 5.5,
+        "note": "The post relies on textbook phrasing and generic labels; replace the bureaucratic quotes with the real, documented barriers (lack of IDs, apathy) that Kenyans are currently debating."
+      },
+      "drafted_at": "2026-12-16T18:23:40.678147+03:00",
+      "replaced_by": "2026-w51-hot-1216e-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1216e-r2-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/iebc-seeks-2-9m-more-voters-in-second-phase-of-enhanced-voter-registration/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "IEBC seeks 2.9M more voters in second phase of enhanced registration"
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3328,
+      "closed_why": "2026-w51-hot-1216e went out for this slot"
+    },
+    {
+      "id": "2026-w51-hot-1216e-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voter Registration",
+      "line": "IEBC launches phase two of voter registration for 2027.",
+      "fact": "IEBC announced the second phase of voter registration to boost participation before the 2027 General Election.",
+      "source": "TV47 Digital, 2026-12-16, Capital FM Africa, 2026-12-16",
+      "photo_query": "voter registration booth Kenya",
+      "message": "IEBC opens voter registration on January 11 to prepare for the 2027 General Election.",
+      "action": "Check your status: SMS your ID number to 70000.",
+      "beats": [
+        "IEBC launches phase two of voter registration for 2027.",
+        "The commission aims to fix gaps in the register.",
+        "Registration exercises start nationwide on January 11.",
+        "Are you ready to cast your vote in 2027?"
+      ],
+      "caption": "IEBC is opening voter registration on January 11 to boost the roll before the 2027 polls. \n\nAre you ready to cast your vote in 2027?\n\n#IEBC #KenyaOnRecord",
+      "who": "IEBC",
+      "where": "National",
+      "when": "11 Jan 2027",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "The voter roll determines the ballot and leadership for the next five years.",
+      "bg": "usiku",
+      "publish_at": "2026-12-16T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "version": 2,
+      "fix": "failed a guard rule",
+      "avoid": [
+        "Change your M-Pesa PIN today if it uses your national ID number.",
+        "Court nullifies Sh208bn Kenya-US health deal, raising anxiety for patients.",
+        "A new TIFA poll confirms unemployment is the number one crisis facing ordinary Kenyans.",
+        "Always ensure meat is inspected by health officials before buying or cooking.",
+        "Promoting police officers without adequate housing leaves thousands in poor living conditions.",
+        "IEBC begins second phase of voter registration on January 11 ahead of 2027."
+      ],
+      "source_links": [
+        {
+          "outlet": "TV47 Digital",
+          "title": "IEBC announces second phase voter registration ahead of 2027 general elections",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTTg1cUlLSzJ0YlVXdGZISS10aUtsQmFLRXNOY3o0cEd0d3FIVTZFdUFwR2Z1b3g4cVRxTnlTQkJTdGJ0dTVOU050amJ3eUFuN0Z4TlRpaFZPbzBzQWZzTHZkTDlhRjZxVnRJZkhPdFJ2TVlCNVVQUTN3LUwtZ25RR2J3RExiN040RDAxWmpZZlFDVVVzZ3I5Rko5Umo2eV9kMzR0dGZXSmFkbXdtb2JhMQ?oc=5",
+          "published": "2026-12-16"
+        },
+        {
+          "outlet": "Capital FM Africa",
+          "title": "TIFA: Lack of IDs, Time and Political Apathy Keep Kenyans Off Voter Register",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV1EtMi16VVF1alQ5NzM2OGZWM2xZYkVFTFRZNmxqSzB4TEZ4cWstMnVDaHlTOGQzMGNzWTBVck1BZWJMU2E0NUhCTVF4U2tUUTlSUlJrTEJUcmtXS3AyR2VUVDl5MkdOalR1TmI3ellJN2E1MllzaGVIMmpHcV8yRWJrZGRueDhnQW83b2x0aGF0clc4bVFCVjIyWThncVZLOVE?oc=5",
+          "published": "2026-12-16"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "gives the number 70000, which is in none of this post's reports: name the office people should go to and leave the number out",
+          "weak: editor scored 6.0/10. Start with a punchy hook that shows why the registration matters now – e.g., ‘Only 3 million Kenyans are still off the roll; will you be one of them?’"
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 4,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 4,
+        "voice": 8,
+        "craft": 6,
+        "picture": 4,
+        "hold": 4,
+        "demand": 7,
+        "action": 8,
+        "fair": 8,
+        "impact": 5,
+        "human": 8,
+        "avg": 6.0,
+        "note": "Start with a punchy hook that shows why the registration matters now – e.g., ‘Only 3 million Kenyans are still off the roll; will you be one of them?’"
+      },
+      "drafted_at": "2026-12-16T18:26:45.168956+03:00",
+      "replaced_by": "2026-w51-hot-1216e-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1216e-r3-photo.jpg",
+      "photo_credit": "Photo: Aguahrz / Wikimedia Commons, CC0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:2022_Kenyan_Presidential_Election_in_Embu_County.png",
+      "shot_info": [
+        {
+          "credit": "Photo: Aguahrz / Wikimedia Commons, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3329,
+      "closed_why": "2026-w51-hot-1216e went out for this slot"
+    },
+    {
+      "id": "2026-w51-hot-1216e-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "Former Chief Justice Maraga wants Parliament recalled to fix *2027 election gaps*.",
+      "fact": "Maraga raised alarm over 2027 polls and urged Parliament to address election gaps.",
+      "source": "People Daily, 2026-12-16",
+      "beats": [
+        "Former Chief Justice Maraga warns about gaps in 2027 election laws.",
+        "Maraga: “it would be a tragedy to squander the sacrifices of Gen Z in 2024 and let Ruto return to office in 2027”",
+        "He wants Parliament recalled before recess ends.",
+        "Will MPs cut their holiday short to secure your vote?"
+      ],
+      "photo_query": "Kenya National Assembly",
+      "message": "Maraga warns 2027 polls risk chaos unless Parliament fixes election laws now.",
+      "action": "Email your MP at parliament.go.ke demanding they recall Parliament for election laws",
+      "caption": "Maraga didn't mince words: the 2027 election framework is broken and MPs are on recess. The voter register is messy, results rules are missing, and time is running out. Your MP can fix this — if they show up. 👇\n\n#Maraga #2027Elections #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-16T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Change your M-Pesa PIN today if it uses your national ID number.",
+        "Court nullifies Sh208bn Kenya-US health deal, raising anxiety for patients.",
+        "A new TIFA poll confirms unemployment is the number one crisis facing ordinary Kenyans.",
+        "Always ensure meat is inspected by health officials before buying or cooking.",
+        "Promoting police officers without adequate housing leaves thousands in poor living conditions.",
+        "IEBC begins second phase of voter registration on January 11 ahead of 2027.",
+        "IEBC opens voter registration on January 11 to prepare for the 2027 General Election."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Maraga raises alarm over 2027 polls, wants Parliament recalled to fix election gaps",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTlRfa0pOVG0tYlRmNnFiREtxVFJUMUhVdkdScTNxQkNkQ3ctMmxiUS1NLVpQNXVmZm5zSUhkS1NlWkRoWnM5M21rZmR0cXdjazViS0k4bTBBREtTNzkxTTZzeVUyZnBtSldTNTA4X1h0dkRxQ04ya2FBLTdlNEFnbjV5QnJHMTFJSXBHekdncXFDYlBPaGIxYnF1NWVjMklwOWg4al9EenphTVAxaGd6S295MFp6clJBVmJTdThHT0Z1WUJW?oc=5",
+          "published": "2026-12-16"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Fellow Kenyans, I have said it before and I say it again: it would be a tragedy to squander the sacrifices of Gen Z in 2024 and let Ruto return to office in 2027",
+          "speaker": "Maraga",
+          "context": "“Fellow Kenyans, I have said it before and I say it again: it would be a tragedy to squander the sacrifices of Gen Z in 2024 and let Ruto return to office in 2027,” Maraga stated.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/inside-politics/maraga-announces-5-minimum-reforms-he-wants-iebc-to-implement-ahead-of-2027-elections"
+        },
+        {
+          "text": "I am advocating for legislation that will enable Kenyans in the diaspora to vote electronically in the 2027 General Elections. No Kenyan should be shut out of shaping the nation’s future because of distance",
+          "speaker": "Maraga",
+          "context": "“ I am advocating for legislation that will enable Kenyans in the diaspora to vote electronically in the 2027 General Elections. No Kenyan should be shut out of shaping the nation’s future because of distance,\" said Maraga in a press statement on Sunday.",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/maraga-pushes-for-electronic-voting-by-diaspora-kenyans-in-2027-n394769"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "no `side`: every post says side: government, opposition, both or none",
+          "no `tone`: every post says tone: credit, criticism or explainer",
+          "no `impact`: say in one sentence what this changes for an ordinary Kenyan (pocket, services, rights, safety or vote)",
+          "no `who`: say who did it (office and name)",
+          "no `where`: say where (county, town or national)",
+          "no `when`: say when (the date, or the deadline)",
+          "sounds AI-written: em dash; use a full stop or a comma",
+          "hashtag is a politician's PR or a personal insult (#Maraga): never our tags"
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 7,
+        "send": 6,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 2,
+        "action": 8,
+        "fair": 8,
+        "impact": 6,
+        "human": 7,
+        "avg": 7.1,
+        "note": "Add a concrete figure – e.g., how many days of recess remain – to stress the urgency of recalling Parliament."
+      },
+      "drafted_at": "2026-12-16T19:09:49.387348+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1216e-r4-photo.jpg",
+      "photo_credit": "Photo: Sir. Kevin / Wikimedia Commons, CC BY-SA 2.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Kenya_National_Assembly_front.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Sir. Kevin / Wikimedia Commons, CC BY-SA 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3330,
+      "closed_why": "2026-w51-hot-1216e went out for this slot"
     }
   ],
   "scripts": {
-    "radio": "Jambo listener, welcome to Kenya on Record. Let’s talk about power—literally. Right now, Kenya is positioning itself as Africa’s primary tech hub. Global tech giants are pouring billions into building massive data centres across Nairobi and neighbouring counties, creating a massive real estate boom for server facilities.\n\nOn paper, this sounds like grand economic progress. But let’s look at the reality on the ground. Data centres operate round the clock, consuming immense amounts of electricity to keep servers cool and online. Meanwhile, everyday Kenyans in our estates and small business owners running kinyozis, bakeries, or butcheries are left dealing with frequent blackouts, unstable voltage, and high token tariffs.\n\nThe critical question we must ask energy regulators and leaders is straightforward: how are we guaranteeing continuous power supply to multi-billion-dollar corporate server farms while the local citizen is sitting in the dark? Are we prioritizing high-end tech PR over basic grid reliability for local communities? Sustainable development cannot mean trading off public access to electricity for corporate interests.\n\nKwa ufupi: Ukuzaji wa vituo vya data nchini unatuletea uwekezaji mkubwa wa kiteknolojia, lakini vituo hivi vinatumia umeme mwingi mno. Wakati makampuni ya kigeni yanapata stima ya kuaminika, wananchi na biashara ndogo ndogo bado wanateseka na giza. Lazima serikali ihakikishe kuwa Mkenya wa kawaida haachiwi gizani kupisha uwekezaji huu.",
-    "voice_note": "Bana, have you noticed all these mega data centres popping up around town? Global tech firms are putting huge money into real estate here, setting up massive server hubs. On one side, it looks like a win. But think about it: where is all that electricity coming from? We’re already dealing with constant blackouts, token issues, and high power bills. A single large data centre can pull as much power as an entire town estate! If the grid is already strained, who gets cut off first when power drops? Your local estate or the multi-million-dollar server farm? We need to demand clear answers from the Ministry of Energy on how public power is being allocated. Forward this to your group.",
-    "sms": "USIIBIWE: Mega data centres are surging energy demand. Hold energy providers accountable for stable estate power. Report unfair rationing to EPRA.",
-    "reels": "Kenya is having a massive data centre boom, with global tech firms building mega server hubs across the country. But while big tech gets guaranteed, uninterrupted power, local estates and small businesses are still fighting blackouts. Is our energy grid being managed for citizens, or just for server farms? Follow Kenya on Record for the facts."
+    "radio": "Good morning, Kenya on Record listeners. I’m your host, Aisha Mwangi, bringing you the week’s two stories that could shape our nation’s future.\n\nFirst, China has announced a massive leap in AI spending, earmarking billions to accelerate research, development and deployment. The move signals a shift in global power toward technology‑driven economies. For Kenya, the lesson is clear: we must decide where we want to sit in this new world. Will we be passive observers, or will we invest in home‑grown AI talent, infrastructure and policies that protect our data while fostering innovation? Our government, private sector and universities need a coordinated strategy, otherwise we risk falling behind the very technologies that will drive jobs, health, agriculture and security.\n\nSecond, former Chief Justice Martha Koome’s colleague, Justice Philomena Maraga, warns that the 2027 general elections could descend into chaos unless Parliament reforms the electoral laws now. She points to outdated voter registration processes, ambiguous party nomination rules and weak dispute‑resolution mechanisms. The call is urgent: amend the laws, strengthen the Independent Electoral and Boundaries Commission, and ensure transparent, credible elections that reflect the will of the people.\n\nBoth stories remind us that Kenya stands at a crossroads – technologically and democratically. Our choices today will determine the quality of life for future generations.\n\n---\n\nMuhtasari wa Kiswahili: China inajitolea zaidi katika AI, ikionyesha mabadiliko ya nguvu duniani. Kenya inahitajika kuamua nafasi yake – iwe ni mtazamaji au mtoaji wa maendeleo. Sisi pia tunapaswa kusikiliza onyo la Jaji Maraga kuhusu hatari ya machafuko katika uchaguzi wa 2027, ikihitaji marekebisho ya sheria za uchaguzi mara moja. Tuchukue hatua sasa ili kujenga mustakabali bora.",
+    "voice_note": "Hey there, this is Aisha from Kenya on Record. In just a minute, two crucial updates: China is pouring billions into artificial intelligence, a clear sign that the future of global power is tech‑driven. Kenya must decide whether to invest in our own AI capabilities or risk being left behind. And a stark warning from former Justice Maraga – if Parliament doesn’t fix our election laws now, the 2027 polls could turn chaotic. She’s urging us to tighten voter registration, clarify party rules and strengthen dispute mechanisms. Stay tuned, stay informed, and let’s shape Kenya’s future together.",
+    "sms": "Usiibiwe: Check your voter registration today. Ensure your details are correct before the 2027 elections. Stay informed, protect your vote.",
+    "reels": "Kenya, the world is racing ahead with AI – China just announced a massive spending boost, reshaping global power. What does that mean for us? It’s a wake‑up call to invest in our own tech talent, build AI labs, and craft policies that protect our data while fostering innovation. The choice is ours: be leaders or lag behind. Act now, Kenya."
   },
   "spend_usd": 0.0
 }
