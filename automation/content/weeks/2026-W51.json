@@ -6190,13 +6190,113 @@
       "fb_story_id": "2106438920012471",
       "yt_id": "cDB-GGyslVs",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w51-hot-1217",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Parents",
+      "line": "The Ministry of Education will place *1.2 million* learners into Grade 10.",
+      "fact": "The Ministry of Education will place 1.2 million KJSEA learners into Grade 10 across Kenya.",
+      "source": "People Daily, 2026-12-17",
+      "photo_query": "classroom Kenya",
+      "message": "Over 1.2 million learners will be placed into Grade 10 senior schools across Kenya.",
+      "action": "Ask your headteacher whether any fee is required to choose Grade 10 pathways.",
+      "who": "Ministry of Education",
+      "where": "National",
+      "when": "17 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Over 1.2 million families must prepare for senior school admissions and pathway choices.",
+      "caption": "The Ministry of Education will place 1.2 million learners into Grade 10 senior schools.\n\nDid your child's school ask you to pay any money to pick or change their Grade 10 choices? Send this to other parents and tell us below.",
+      "beats": [
+        "Over *1.2 million* learners are heading to Grade 10 senior schools.",
+        "Ogamba: “We will place all the learners and give a chance their school choices.”",
+        "Did your school charge you any fee for *Grade 10* choices?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-17T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Ending repeated security checks will speed up domestic air travel across Kenyan airports.",
+        "Five people died in Kilifi from anthrax-infected hippo meat, and health teams warn against bushmeat.",
+        "IMF report flags Kenya's Sh13.53tn debt as a critical threat to public spending and jobs."
+      ],
+      "quotes": [
+        {
+          "text": "It is important to emphasise that these percentages are indicators of learners’ pathway strengths and do not represent final placement decisions",
+          "speaker": "Ogamba",
+          "context": "“It is important to emphasise that these percentages are indicators of learners’ pathway strengths and do not represent final placement decisions,” Ogamba said.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/news/how-1-2m-kjsea-learners-will-be-placed-in-grade-10"
+        },
+        {
+          "text": "We will place all the learners and give a chance their school choices. We’ll make sure we accommodate as many requests as we receive, but this will depend on the capacity in schools",
+          "speaker": "Ogamba",
+          "context": "“We will place all the learners and give a chance their school choices. We’ll make sure we accommodate as many requests as we receive, but this will depend on the capacity in schools,” Ogamba explained.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/news/how-1-2m-kjsea-learners-will-be-placed-in-grade-10"
+        }
+      ],
+      "status": "awaiting",
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "How 1.2M KJSEA learners will be placed in Grade 10",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYk55a3hWY2E2ZUJ2RXVTOUpaQWF5LS1ld2N0V0dRU3FEcWtvbmFVUmkyVUxPWlhEMlFMdG4xeEtsN3BfLXFtU29Xb1B2M3lpSDVfZkRkNzhkSTM5QzJkR19GTTFFSUNwWXN2NkI0MHZEME9ZWnhYZDJYdEZvWGFKaG5kamRGZlJvZjRN?oc=5",
+          "published": "2026-12-17"
+        }
+      ],
+      "guard": {
+        "errors": [
+          "shouting reads as clickbait: words in capitals (BY-SA, KJSEA, SEED) (let the numbers carry the urgency)"
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 8,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 8,
+        "action": 8,
+        "fair": 8,
+        "impact": 8,
+        "human": 8,
+        "avg": 7.9,
+        "note": "keep the strict factual tone throughout without using generic placeholders like quotes from unverified sources"
+      },
+      "drafted_at": "2026-12-17T11:33:03.903757+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1217-photo.jpg",
+      "photo_credit": "Photo: Bureau of  Reclamation / Wikimedia Commons, CC BY-SA 2.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:30th_International_SEED_Seminar_(48001570423).jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Bureau of  Reclamation / Wikimedia Commons, CC BY-SA 2.0",
+          "title": ""
+        }
+      ],
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/videos/2026-w51-hot-1217-broll.mp4",
+      "broll_credit": "Footage: ninosouza / Pixabay",
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3375
     }
   ],
   "scripts": {
-    "radio": "Welcome back to Kenya on Record. Today, we are looking at a sober reality check on our national economy. The International Monetary Fund has issued a stark warning regarding Kenya’s public debt, which has now escalated to 13.53 trillion shillings. But the IMF isn't just worried about the debt figure alone; they have explicitly flagged corruption as a twin threat that is directly undermining public spending and job creation.\n\nWhat does this mean for the ordinary citizen? When a huge portion of our national revenue goes toward servicing massive loans, very little is left for essential services like healthcare, education, and municipal infrastructure. Combine that debt load with revenue leaking through corrupt channels, and the economic squeeze falls squarely on public sector spending and private sector growth. Businesses stall, hiring freezes, and everyday costs remain unmanageable.\n\nThis is not abstract economics—it affects the funds reaching your local dispensary and the job opportunities available for our youth. Demanding fiscal discipline and strict anti-corruption measures from our leaders is no longer just political discourse; it is a matter of economic survival.\n\nKwa ufupi: Shirika la IMF limeonya kwamba deni la Kenya la shilingi trilioni 13.53 pamoja na ufisadi vinaangamiza huduma za umma na fursa za ajira. Lazima tulinde ushuru wetu na kudai uwajibikaji kikamilifu kutoka kwa viongozi wetu.",
-    "voice_note": "Habari zenu. Kenya on Record here with a crucial update on where our money is going. The IMF has officially flagged Kenya’s 13.53 trillion shilling debt load and ongoing corruption as critical threats to public spending and employment. Look at it this way: when billions go into paying high debt interest and plugging leakage caused by graft, public development stops. Hospitals run out of supplies, road projects stall, and companies stop hiring. We cannot borrow our way out of wasteful spending. It is time we pay close attention to how national and county allocations are being utilized in our areas. Pass this note to your groups. Knowledge is how we protect our future. Usiibiwe.",
-    "sms": "Kenya's debt hits Sh13.53Tn. IMF warns corruption & debt service are choking jobs and public spending. Demand budget accountability locally. Usiibiwe!",
-    "reels": "13.53 trillion shillings. That is Kenya’s current debt load. The IMF warns that this debt, paired with systemic corruption, is now directly killing jobs and crippling public spending. When our taxes pay for bad loans and graft instead of medicine and infrastructure, every Kenyan pays the price. Demand transparency in public spending. Stay informed with Kenya on Record."
+    "radio": "Good evening, and welcome back to Kenya on Record.\n\nThis week, our focus is squarely on the Ministry of Education as over 1.2 million learners who sat their KJSEA prepare to transition into Grade 10. This marks the historic rollout of Senior School under the Competency-Based Curriculum, and the scale is massive.\n\nFor families across Kenya, this transition brings both pride and deep anxiety. Senior School is built around three pathways: STEM, Social Sciences, and the Arts and Sports Science track. Our position is straightforward: every child has earned their placement based on their assessment and ability, not through backdoor influence or the depth of a parent’s pocket.\n\nAs placement letters are processed, parents must remain vigilant. Every year, extortion cartels pop up, claiming they can alter placement lists or guarantee slots in premier institutions for a fee. Let us be clear: that is illegal. Furthermore, secondary school heads must not exploit this transition to demand unauthorized fees or levies for pathway equipment.\n\nWe urge the Ministry to maintain total transparency in pathway allocations, release capitation funds promptly, and protect parents from rogue administrators.\n\nKwa ufupi: Zaidi ya wanafunzi milioni moja nukta mbili wanajiunga na gredi ya kumi. Wazazi kuweni macho—msikubali kulipa hongo kwa madalali wanaodai kubadilisha shule au mikondo ya masomo. Tumieni mifumo rasmi ya serikali, na mkikumbana na ada haramu shuleni, toeni ripoti mara moja.\n\nThis is Kenya on Record. Stay informed, stay vigilant.",
+    "voice_note": "Hello everyone, this is Kenya on Record with an important check-in for parents and guardians.\n\nOver 1.2 million candidates are currently being placed into Grade 10 Senior Schools across the country. As this happens, please protect your hard-earned money. Transition seasons always attract opportunists. If an individual calls claiming they sit on a placement committee and can switch your child’s school or move them into a competitive STEM pathway for a fee, do not engage. That is extortion.\n\nSenior School placement is run strictly through official Ministry systems. Do not pay for admission letters, and do not accept unapproved development levies outside government guidelines. Confirm everything through your child's current school head or verified county education offices. Share this note with any parent preparing for Grade 10 admissions this month.",
+    "sms": "Usiibiwe: Grade 10 placement is processed online only. Never pay brokers promising to change schools or pathways. Verify letters via official school channels.",
+    "reels": "Over 1.2 million learners are heading to Grade 10, marking Kenya’s first-ever Senior School intake. But will placement be transparent, or will cartels cash in? Remember: pathways into STEM, Arts, or Social Sciences cannot be bought. Do not pay any broker claiming they can alter your child's admission letter. Verify everything through official channels. Kenya on Record is watching—let's hold the system accountable."
   },
   "spend_usd": 0.0
 }
