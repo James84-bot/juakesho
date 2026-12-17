@@ -6059,13 +6059,136 @@
       "fb_story_id": "3537124409793318",
       "yt_id": "-kHNsIAX-j0",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w51-hot-1217b1038",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "IMF report warns Kenya as public debt reaches *Sh13.53 trillion*.",
+      "fact": "Public debt stands at Sh13.53 trillion, while high debt service cuts money meant for development.",
+      "source": "The Standard, 2026-12-17, People Daily, 2026-12-17",
+      "photo_query": "National Treasury Nairobi",
+      "message": "IMF report flags Kenya's Sh13.53tn debt as a critical threat to public spending and jobs.",
+      "action": "The National Treasury must publish all debt payment schedules by January 2027.",
+      "who": "National Treasury and President William Ruto",
+      "where": "National",
+      "when": "17 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "High public debt payments reduce funds available for healthcare, roads, and job creation.",
+      "beats": [
+        "IMF warns Ruto over *Sh13.53tn* public debt.",
+        "Debt service costs now limit funding for essential public services.",
+        "The Treasury must publish all debt schedules by *January 2027*.",
+        "How is the high debt load affecting your pocket today?"
+      ],
+      "caption": "The IMF report warns that Kenya's Sh13.53 trillion public debt threatens development spending. High debt service costs drain funds meant for public services like health and roads. The Treasury must publish all debt payment schedules by January 2027.\n\nHow is the high debt load affecting your pocket today?\n\n#CostOfLiving #IMF #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-17T10:58:00+03:00",
+      "hot": true,
+      "avoid": [
+        "Ending repeated security checks will speed up domestic air travel across Kenyan airports.",
+        "Five people died in Kilifi from anthrax-infected hippo meat, and health teams warn against bushmeat."
+      ],
+      "breaking": {
+        "title": "IMF warns Ruto on debt, jobs and corruption",
+        "outlets": [
+          "People Daily",
+          "The Standard",
+          "Tuko News"
+        ]
+      },
+      "quotes": [
+        {
+          "text": "Persistent fiscal deficits, increasing public debt, and rising debt service costs constrain fiscal space and limit resources for priority social and development spending",
+          "speaker": "IMF Mission Chief Pablo Lopez-Murphy",
+          "context": "“Persistent fiscal deficits, increasing public debt, and rising debt service costs constrain fiscal space and limit resources for priority social and development spending,” IMF Mission Chief Pablo Lopez-Murphy said.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/business/imf-warns-ruto-as-kenyas-ksh13-53t-debt-threatens-development-spending"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Tuko News",
+          "title": "IMF Issues Fresh Warning to Ruto Govt Over Kenya’s Debt, Revenue and Public Spending",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMm1lOUVELWpPaExwQXBIUEN0UGhUZjRsMGhsVnJDQ0JnNzhKbWJQcHZQRVNTbGszM0gzaWQzZGVSZ2pZZ241RnBROWI2d2hxTnJTN3lkSFNhQUlBWUxWZWswTzVLN0VCdE44WU9nS0dnbngtdWdBRjJSdmxjLWs5ckpVaTZSeVlHb2Vmc3VZTndWU0pEaHRncWJnbU9oaHBMdlZ5OGR1MF9zLTJVTThNbHlXdTlNVzQ5eFViTkc0UFo2TXhoUVNwTzE4cDk?oc=5",
+          "published": "2026-12-17"
+        },
+        {
+          "outlet": "People Daily",
+          "title": "IMF warns Ruto as Kenya’s Ksh13.53T debt threatens development spending",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa1BSQUhicWc2Z0xVYXgwMFUyak5hVm5ldFBnaHJzSzhTQl9BQUhJYVdKa19uR3FfQWdWRk5TaDVYWUs0RVQwSW5ER2V4UkNLc3JocXJtNVFnYU1xRGZBRWtlZHhwYVhyeEhEa19nejAwdVhXajNVUVdzaTJSRnhwdloxNUVrY0RZakNMYjB1ZkZhZlAxT2VJVTJuenNhZjdyclNmeUJsN3VXNGs?oc=5",
+          "published": "2026-12-17"
+        },
+        {
+          "outlet": "The Standard",
+          "title": "IMF warns Ruto on debt, jobs and corruption",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTGNWM1Z2RjNScFBTWDVVYnNycE5pZF9KOWM4OFlCdkI0UG9NandDMnUxdjZHc2ZLWXl4blRybUR5RW1UTmJmQzZVcGl0cXY3QzVwNUNYMklRSVI0Q0hHTzFjb0NvMHBRS05nd0ljMFY5Q2xiS0ZjbXlvVXNocEZ6eVRUN2o4dHI1c3NLOENIb0lOR24wWFJYUlhFUzlqUXZ5c2F0cjJEZEkzWGZ1eS1YanNyT243RU9hcXgyVk1WWUVVSWk1aU9la2otNERpMzlWd1NHaWln?oc=5",
+          "published": "2026-12-17"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 8,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 9,
+        "craft": 9,
+        "picture": 8,
+        "hold": 9,
+        "demand": 10,
+        "action": 9,
+        "fair": 9,
+        "impact": 9,
+        "human": 9,
+        "avg": 8.8,
+        "note": ""
+      },
+      "drafted_at": "2026-12-17T10:41:30.544133+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1217b1038-photo.jpg",
+      "photo_credit": "Photo: Khusoko · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Khusoko",
+      "photo_source": "https://khusoko.com/2026/12/16/imf-urges-kenya-cut-debt-spending-2026-mission/",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1217b1038-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1217b1038-photo-3.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: Khusoko",
+          "title": "IMF Urges Kenya to Cut Debt and Spending"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Treasury Gives Progress Update on Nairobi-Mombasa Expressway Project"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Treasury Reveals Planned Changes in November-December Fuel Prices"
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3367,
+      "auto": true,
+      "decided_at": "2026-12-17T10:46:06.204481+03:00"
     }
   ],
   "scripts": {
-    "radio": "Habari za leo, mwananchi. Hapa Kenya on Record, tunakuletea tahadhari nzito kutoka kaunti ya Kilifi. Watu watano wamepoteza maisha yao baada ya kula nyama ya kiboko aliyekufa kwa ugonjwa wa kimeta, ama anthrax. Hii sio ajali ya kawaida; ni onyo kali kuhusu ulaji wa nyama ya porini.\n\nIdara ya afya imeweka wazi: ugonjwa wa anthrax si wa mchezo. Unapouza au kununua nyama ambayo haijapitia ukaguzi wa daktari wa mifugo, unacheza na uhai wako na wa familia yako. Wanyama wa porini hubeba magonjwa hatari sana ambayo yanaweza kuua kwa muda mfupi.\n\nTunaomba jamii zetu ziwe macho. Tusijaribu kuokoa pesa au njaa kwa kula mzoga wa mnyama pori anayepatikana kando ya mto au msituni. Ripoti kwa maafisa wa afya au chifu ukiona nyama inayouzwa kwa njia ya kutilia shaka. Usiwe takwimu ya kesho. Afya yako iko mikononi mwako.\n\n*Kwa ufupi: Watu 5 wamefariki Kilifi baada ya kula nyama ya kiboko mwenye anthrax. Wizara ya afya inonya vikali dhidi ya ulaji wa nyama ya porini isiyokaguliwa. Linda uhai wako.*",
-    "voice_note": "Sikiza hapa, rafiki yangu. Habari kutoka Kilifi zinaumiza sana. Watu watano wamekufa kwa mpigo baada ya kula nyama ya kiboko aliyekufa kwa ugonjwa hatari wa anthrax, ama kimeta. Hii tabia ya kula nyama ya porini isiyokaguliwa na madaktari wa mifugo ni ya hatari sana. Ukiona mzoga au nyama ya porini inauzwa ovyo ovyo, kimbia mbali! Usiuze uhai wako kwa sababu ya kitoweo cha bei rahisi. Sambazia jirani ujumbe huu ili tuokoe maisha. Kenya on Record tunajali.",
-    "sms": "Onyo la Kenya on Record: Watu 5 wamefariki Kilifi kwa kula nyama ya kiboko yenye kimeta (anthrax). Usile nyama ya porini isiyokaguliwa na daktari wa mifugo!",
-    "reels": "Watu watano wamekufa Kilifi kwa sababu moja tu: kula nyama ya kiboko mwenye anthrax. Wataalamu wa afya wanasema wazi, nyama ya porini isiyokaguliwa ni kifo kinachotembea. Usiwe shujaa wa kula mizoga. Linda maisha yako na ya familia yako. Kenya on Record."
+    "radio": "Welcome back to Kenya on Record. Today, we are looking at a sober reality check on our national economy. The International Monetary Fund has issued a stark warning regarding Kenya’s public debt, which has now escalated to 13.53 trillion shillings. But the IMF isn't just worried about the debt figure alone; they have explicitly flagged corruption as a twin threat that is directly undermining public spending and job creation.\n\nWhat does this mean for the ordinary citizen? When a huge portion of our national revenue goes toward servicing massive loans, very little is left for essential services like healthcare, education, and municipal infrastructure. Combine that debt load with revenue leaking through corrupt channels, and the economic squeeze falls squarely on public sector spending and private sector growth. Businesses stall, hiring freezes, and everyday costs remain unmanageable.\n\nThis is not abstract economics—it affects the funds reaching your local dispensary and the job opportunities available for our youth. Demanding fiscal discipline and strict anti-corruption measures from our leaders is no longer just political discourse; it is a matter of economic survival.\n\nKwa ufupi: Shirika la IMF limeonya kwamba deni la Kenya la shilingi trilioni 13.53 pamoja na ufisadi vinaangamiza huduma za umma na fursa za ajira. Lazima tulinde ushuru wetu na kudai uwajibikaji kikamilifu kutoka kwa viongozi wetu.",
+    "voice_note": "Habari zenu. Kenya on Record here with a crucial update on where our money is going. The IMF has officially flagged Kenya’s 13.53 trillion shilling debt load and ongoing corruption as critical threats to public spending and employment. Look at it this way: when billions go into paying high debt interest and plugging leakage caused by graft, public development stops. Hospitals run out of supplies, road projects stall, and companies stop hiring. We cannot borrow our way out of wasteful spending. It is time we pay close attention to how national and county allocations are being utilized in our areas. Pass this note to your groups. Knowledge is how we protect our future. Usiibiwe.",
+    "sms": "Kenya's debt hits Sh13.53Tn. IMF warns corruption & debt service are choking jobs and public spending. Demand budget accountability locally. Usiibiwe!",
+    "reels": "13.53 trillion shillings. That is Kenya’s current debt load. The IMF warns that this debt, paired with systemic corruption, is now directly killing jobs and crippling public spending. When our taxes pay for bad loans and graft instead of medicine and infrastructure, every Kenyan pays the price. Demand transparency in public spending. Stay informed with Kenya on Record."
   },
   "spend_usd": 0.0
 }
