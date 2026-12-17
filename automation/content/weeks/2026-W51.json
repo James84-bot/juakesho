@@ -7196,6 +7196,93 @@
       "decided_at": "2026-12-17T18:22:14.208640+03:00",
       "photo_checked": "2026-12-17T19:15:57.104192+03:00",
       "photo_fit": "2026-12-17T19:15:57.104202+03:00"
+    },
+    {
+      "id": "2026-w51-searching-1217",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Thursday 17 December",
+      "rows": [
+        {
+          "query": "abc bank kdic moratorium",
+          "label": "2K+",
+          "title": "ABC Capital now distances itself from parent’s woes",
+          "source": "Business Daily",
+          "url": "https://www.businessdailyafrica.com/bd/markets/capital-markets/abc-capital-now-distances-itself-from-parent-s-woes-11252350"
+        },
+        {
+          "query": "gor mahia vs ulinzi",
+          "label": "500+",
+          "title": "Gor Mahia vs Ulinzi Stars – 17 December 2026: Preview, Team News, H2H, and Title Race Stakes",
+          "source": "SportPesa Blog",
+          "url": "https://blog.ke.sportpesa.com/2026/12/17/gor-mahia-vs-ulinzi-stars/"
+        },
+        {
+          "query": "al-hilal vs abha",
+          "label": "500+",
+          "title": "Second meeting: Inzaghi takes on Ben Zekri ahead of Al-Hilal v Abha clash",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/second-meeting-inzaghi-takes-on-ben-zekri-ahead-of-al-hilal-v-abha-clash/blt521a664fdce9852a"
+        },
+        {
+          "query": "qarabag",
+          "label": "200+",
+          "title": "Qarabağ – Kapaz match appointments confirmed",
+          "source": "qarabagh.com",
+          "url": "https://qarabagh.com/en/qarabag-kepez-oyununun-teyinatlari-mueyyenlesdi"
+        },
+        {
+          "query": "anthrax",
+          "label": "200+",
+          "title": "Anthrax outbreak: Five die in Kenya after eating infected hippo meat",
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/articles/c6205rz9np0ro"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "Business Daily",
+          "link": "https://www.businessdailyafrica.com/bd/markets/capital-markets/abc-capital-now-distances-itself-from-parent-s-woes-11252350",
+          "title": "ABC Capital now distances itself from parent’s woes"
+        },
+        {
+          "outlet": "SportPesa Blog",
+          "link": "https://blog.ke.sportpesa.com/2026/12/17/gor-mahia-vs-ulinzi-stars/",
+          "title": "Gor Mahia vs Ulinzi Stars – 17 December 2026: Preview, Team News, H2H, and Title Race Stakes"
+        },
+        {
+          "outlet": "Goal.com",
+          "link": "https://www.goal.com/en/news/second-meeting-inzaghi-takes-on-ben-zekri-ahead-of-al-hilal-v-abha-clash/blt521a664fdce9852a",
+          "title": "Second meeting: Inzaghi takes on Ben Zekri ahead of Al-Hilal v Abha clash"
+        },
+        {
+          "outlet": "qarabagh.com",
+          "link": "https://qarabagh.com/en/qarabag-kepez-oyununun-teyinatlari-mueyyenlesdi",
+          "title": "Qarabağ – Kapaz match appointments confirmed"
+        },
+        {
+          "outlet": "BBC",
+          "link": "https://www.bbc.com/news/articles/c6205rz9np0ro",
+          "title": "Anthrax outbreak: Five die in Kenya after eating infected hippo meat"
+        }
+      ],
+      "publish_at": "2026-12-17T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-17T20:02:52+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 3413,
+      "auto": true,
+      "decided_at": "2026-12-17T20:02:56.293256+03:00"
     }
   ],
   "scripts": {
