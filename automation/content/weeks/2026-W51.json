@@ -5862,13 +5862,201 @@
       "fb_story_id": "1166995276195186",
       "yt_id": "6GZNJ4xhvyU",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w51-hot-1217m",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Domestic Travellers",
+      "line": "Transport CS Murkomen plans to end *repeated security checks* for domestic air travellers.",
+      "fact": "Government plan aims to streamline screening to improve efficiency for internal flights.",
+      "source": "People Daily, 2026-12-16",
+      "message": "Ending repeated security checks will speed up domestic air travel across Kenyan airports.",
+      "action": "Share your experience with domestic airport security checks in the comments",
+      "photo_query": "Jomo Kenyatta International Airport Nairobi",
+      "who": "Ministry of Roads and Transport",
+      "where": "National",
+      "when": "16 Dec 2026",
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Domestic travellers will spend less time in screening queues at Kenyan airports.",
+      "beats": [
+        "Transport CS Murkomen wants to cut *repeated checks* for local flights.",
+        "Murkomen: “cut this process to become one screening”",
+        "Have you been delayed by *security checks* at local airports?"
+      ],
+      "caption": "Transport CS Murkomen plans to end repeated security checks for domestic air travellers at local airports. The plan aims to streamline screening and ease travel delays for internal passengers.\n\nHave you ever faced long airport security queues? Drop your experience below.\n\n#DomesticTravel #HaveYouSubmitted #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-17T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "quotes": [
+        {
+          "text": "We will also cut this process to become one screening, so that we make sure that travel is easy and Kenyans can feel at home within the country",
+          "speaker": "Murkomen",
+          "context": "“We will also cut this process to become one screening, so that we make sure that travel is easy and Kenyans can feel at home within the country,” Murkomen said.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/news/murkomen-announces-plan-to-end-repeated-security-checks-for-domestic-air-travellers"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Murkomen announces plan to end repeated security checks for domestic air travellers",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdWRDZnJ2SWlCcDRITlJoamRPM3AzTDhRbUVBUm1mWXFpbk56aXlwX0MxV1hxaHVGNENrN3JXTlBqcjFkVGdLYl9QVXl0SElaQmNlQ0p6ekVTU3pOTkRyaktvSGxBRXBtd0ZjNUFaNFhadXo1cTQ2WUhlMS1ub1A5NEJ0aWJ0cFBOaE5KNVZya0NLYVEwS3lUS2Z4UHRTaGJPeUoyNDBhUWRzeVZmckRSbUdmSHZvcTg?oc=5",
+          "published": "2026-12-16"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.4/10. Replace textbook phrasing and generic hashtags with specific details about which airports face the worst screening delays."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 7,
+        "fresh": 7,
+        "voice": 7,
+        "craft": 7,
+        "picture": 6,
+        "hold": 6,
+        "demand": 5,
+        "action": 6,
+        "fair": 7,
+        "impact": 7,
+        "human": 6,
+        "avg": 6.4,
+        "note": "Replace textbook phrasing and generic hashtags with specific details about which airports face the worst screening delays."
+      },
+      "trend": "#HaveYouSubmitted",
+      "drafted_at": "2026-12-17T08:31:49.890826+03:00",
+      "replaced_by": "2026-w51-hot-1217m-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1217m-photo.jpg",
+      "photo_credit": "Photo: The Standard",
+      "photo_kind": "posted",
+      "photo_outlet": "The Standard",
+      "photo_source": "https://www.standardmedia.co.ke/article/2001564405/murkomen-promises-end-to-double-screening-for-domestic-air-travellers",
+      "shot_info": [
+        {
+          "credit": "Photo: The Standard",
+          "title": "Murkomen promises end to double screening for domestic air travellers"
+        }
+      ],
+      "ink": {
+        "2": "#FFFFFF"
+      },
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3358
+    },
+    {
+      "id": "2026-w51-hot-1217m-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Kenyans",
+      "line": "Five people died after eating *anthrax-infected* hippo meat in Kilifi County.",
+      "fact": "Five people died and 23 others were hospitalised after eating meat from an infected hippo in Kilifi.",
+      "source": "AP News, 2026-12-16",
+      "photo_query": "Kenyan coastal village market",
+      "message": "Five people died in Kilifi from anthrax-infected hippo meat, and health teams warn against bushmeat.",
+      "action": "Report uninspected meat to your nearest public health office.",
+      "beats": [
+        "Five people died in Kilifi after eating infected hippo meat.",
+        "Sidi Katana: “The meat was shared in at least three villages and people are tense”",
+        "Veterinary officers urge wananchi to avoid uninspected bushmeat.",
+        "Have you seen uninspected meat sold in your market?"
+      ],
+      "caption": "Five people dead, 23 in hospital after eating anthrax-infected hippo meat in Kilifi. Always check your meat is inspected by health officials. Have you seen uninspected meat sold in your market?\n\n#HaveYouSubmitted #KenyaOnRecord",
+      "who": "Ministry of Health",
+      "where": "Kilifi",
+      "when": "December 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Uninspected bushmeat risks lives across local communities.",
+      "bg": "usiku",
+      "publish_at": "2026-12-17T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Ending repeated security checks will speed up domestic air travel across Kenyan airports."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "The meat was shared in at least three villages and people are tense after the news of deaths and illness",
+          "speaker": "Sidi Katana",
+          "context": "“The meat was shared in at least three villages and people are tense after the news of deaths and illness,” said Sidi Katana, a mother of four whose 16-year-old son has been admitted to hospital with a swollen neck and hand after eating the meat.",
+          "outlet": "NTV Kenya",
+          "link": "https://www.youtube.com/watch?v=qSLo5H4gI-8"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "AP News",
+          "title": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRVpPZWxzV0JVTEFmdE5TczJjMVk1MWdfS1lraU4tcW9XV3RCdFdVQ2FkcWlibWRDTy1xUm14dkt3Q1AzbHpkaW5ISGstUGtJeFFOM1B2WXdNOXgtT0dKMzI5VU5OM0F5X0UtSGJJVzZKTzNwSVh3Z1pDMngwb1RmaXdXZ3NrdG9Pbjk4Mjh2WmpPdWFfcTd6dTZDTjk1YlR6RVVvRGh2WE0?oc=5",
+          "published": "2026-12-16"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 8,
+        "action": 6,
+        "fair": 9,
+        "impact": 8,
+        "human": 6,
+        "avg": 7.6,
+        "note": "Replace the generic hashtag with a real demand directed at the county veterinary office."
+      },
+      "trend": "#HaveYouSubmitted",
+      "drafted_at": "2026-12-17T08:34:06.888522+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1217m-r2-photo.jpg",
+      "photo_credit": "Photo: NTV Kenya",
+      "photo_kind": "posted",
+      "photo_outlet": "NTV Kenya",
+      "photo_source": "https://ntvkenya.co.ke/news/at-least-four-dead-in-kilifi-after-eating-hippo-infected-with-anthrax/",
+      "shot_info": [
+        {
+          "credit": "Photo: NTV Kenya",
+          "title": "At least five dead in Kilifi after hundreds eat hippo meat infected with anthrax"
+        }
+      ],
+      "tv_clip": {
+        "channel": "NTV Kenya",
+        "title": "Five people die in Kilifi after consuming meat from hippo said to have anthrax",
+        "url": "https://www.youtube.com/watch?v=qSLo5H4gI-8"
+      },
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3359,
+      "auto": true,
+      "decided_at": "2026-12-17T08:38:41.857123+03:00"
     }
   ],
   "scripts": {
-    "radio": "Habari zenu na karibuni kwa Kenya on Record. Today on our sports update, Arsenal Women have agreed a deal to appoint Nick Cushing as their new head coach. \n\nNow, why does a managerial change in North London matter to us here at home? Because football at the highest level offers a clear lesson in organizational leadership and accountability. When a top club makes a leadership change, it is driven by a clear mandate: maintaining high standards, setting long-term strategy, and delivering measurable results. Cushing brings a strong track record in the women’s game, but the expectation from the fans and management remains straightforward—deliver performance on the pitch.\n\nAs Kenyan sports fans, we invest heavily in international leagues because we appreciate structure and professionalism. But this should also hold up a mirror to our local sports federations and public institutions. Leadership transitions in our sports bodies must be based on merit, clear planning, and transparency—not political patronage or administrative inertia. When organizations are held accountable for results, growth naturally follows.\n\nKwa kifupi: Arsenal Women wamemteua Nick Cushing kuwa kocha wao mpya. Hatua hii inatukumbusha kuwa uongozi katika michezo unahitaji mipango dhabiti, uwajibikaji, na usimamizi wa kitaalamu ili kupata matokeo bora—iwe majuu au hapa nyumbani Kenya.",
-    "voice_note": "Habari zenu! Quick update today on Kenya on Record. Arsenal Women have agreed a deal to appoint Nick Cushing as their new head coach. For those following the women's game, this is a major move. Beyond the headlines, it’s a classic lesson in how professional organizations operate: when leadership transitions happen, they are backed by clear expectations, merit, and a plan for results. In sports, just like in public governance, strong systems depend on holding management accountable to high standards. Let's see how Cushing performs, and hopefully, our own sports administrators here at home take notes on how structure drives progress. Stay safe na muwe na siku njema!",
-    "sms": "Usiibiwe: Professionalism requires merit and accountability. Demand high leadership standards in local sports and community governance. Stay sharp!",
-    "reels": "Arsenal Women have agreed a deal to appoint Nick Cushing as their new head coach. At the highest level, leadership is about structure, clear strategy, and holding management accountable for results. High standards build winning teams. Are our local sports administrators paying attention?"
+    "radio": "Habari za leo, mwananchi. Hapa Kenya on Record, tunakuletea tahadhari nzito kutoka kaunti ya Kilifi. Watu watano wamepoteza maisha yao baada ya kula nyama ya kiboko aliyekufa kwa ugonjwa wa kimeta, ama anthrax. Hii sio ajali ya kawaida; ni onyo kali kuhusu ulaji wa nyama ya porini.\n\nIdara ya afya imeweka wazi: ugonjwa wa anthrax si wa mchezo. Unapouza au kununua nyama ambayo haijapitia ukaguzi wa daktari wa mifugo, unacheza na uhai wako na wa familia yako. Wanyama wa porini hubeba magonjwa hatari sana ambayo yanaweza kuua kwa muda mfupi.\n\nTunaomba jamii zetu ziwe macho. Tusijaribu kuokoa pesa au njaa kwa kula mzoga wa mnyama pori anayepatikana kando ya mto au msituni. Ripoti kwa maafisa wa afya au chifu ukiona nyama inayouzwa kwa njia ya kutilia shaka. Usiwe takwimu ya kesho. Afya yako iko mikononi mwako.\n\n*Kwa ufupi: Watu 5 wamefariki Kilifi baada ya kula nyama ya kiboko mwenye anthrax. Wizara ya afya inonya vikali dhidi ya ulaji wa nyama ya porini isiyokaguliwa. Linda uhai wako.*",
+    "voice_note": "Sikiza hapa, rafiki yangu. Habari kutoka Kilifi zinaumiza sana. Watu watano wamekufa kwa mpigo baada ya kula nyama ya kiboko aliyekufa kwa ugonjwa hatari wa anthrax, ama kimeta. Hii tabia ya kula nyama ya porini isiyokaguliwa na madaktari wa mifugo ni ya hatari sana. Ukiona mzoga au nyama ya porini inauzwa ovyo ovyo, kimbia mbali! Usiuze uhai wako kwa sababu ya kitoweo cha bei rahisi. Sambazia jirani ujumbe huu ili tuokoe maisha. Kenya on Record tunajali.",
+    "sms": "Onyo la Kenya on Record: Watu 5 wamefariki Kilifi kwa kula nyama ya kiboko yenye kimeta (anthrax). Usile nyama ya porini isiyokaguliwa na daktari wa mifugo!",
+    "reels": "Watu watano wamekufa Kilifi kwa sababu moja tu: kula nyama ya kiboko mwenye anthrax. Wataalamu wa afya wanasema wazi, nyama ya porini isiyokaguliwa ni kifo kinachotembea. Usiwe shujaa wa kula mizoga. Linda maisha yako na ya familia yako. Kenya on Record."
   },
   "spend_usd": 0.0
 }
