@@ -5908,7 +5908,7 @@
           "published": "2026-12-16"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 6.4/10. Replace textbook phrasing and generic hashtags with specific details about which airports face the worst screening delays."
@@ -5951,7 +5951,8 @@
       },
       "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3358
+      "tg_msg": 3358,
+      "closed_why": "2026-w51-hot-1217m-r2 went out for this slot"
     },
     {
       "id": "2026-w51-hot-1217m-r2",
@@ -6354,7 +6355,7 @@
           "published": "2026-12-17"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [
           "weak: editor scored 4.6/10. This evergreen story is not on this week's active news list, and the action asks to support products rather than answer a personal question."
@@ -6399,7 +6400,14 @@
       "tg_msg": 3378,
       "auto": true,
       "decided_at": "2026-12-17T14:45:57.903110+03:00",
-      "auto_why": "best of 1 version(s): editor 4.6/10, every other check passed"
+      "auto_why": "best of 1 version(s): editor 4.6/10, every other check passed",
+      "published_at": "2026-12-17T15:43:34.695181+03:00",
+      "ig_id": "18007199715041814",
+      "fb_id": "1144783198177247",
+      "story_id": "18212919607329110",
+      "fb_story_id": "1575856538935377",
+      "yt_id": "T--Ow-Y3v2M",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w51-hot-1217-r2",
@@ -6530,7 +6538,7 @@
       ],
       "caption": "DCI detectives in Siaya have arrested a second suspect over a Sh350k police recruitment scam. Government calling letters are free and no officer is authorised to sell job slots.\n\nReport fake job offers directly to your nearest DCI station.\n\nHave you ever been asked for money to get a public job?\n\n#KenyaOnRecord #Siaya #DCI",
       "bg": "usiku",
-      "publish_at": "2026-12-17T14:44:00+03:00",
+      "publish_at": "2026-12-17T19:14:00+03:00",
       "hot": true,
       "beat": "life",
       "avoid": [
@@ -6598,7 +6606,8 @@
       "reel": true,
       "tg_msg": 3380,
       "auto": true,
-      "decided_at": "2026-12-17T14:45:57.903078+03:00"
+      "decided_at": "2026-12-17T14:45:57.903078+03:00",
+      "slot_at": "2026-12-17T14:44:00+03:00"
     },
     {
       "id": "2026-w51-hot-1217a",
