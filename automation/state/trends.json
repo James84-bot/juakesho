@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-17T15:13:20.799651+00:00",
+  "fetched": "2026-12-17T15:25:08.115316+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -69,14 +69,36 @@
           "source": "Haaretz"
         },
         {
-          "title": "Ministers hail broken glass ceiling after Shaked named Defense Ministry director",
-          "url": "https://www.timesofisrael.com/liveblog_entry/ministers-hail-broken-glass-ceiling-after-shaked-named-defense-ministry-director/",
-          "source": "The Times of Israel"
-        },
-        {
           "title": "Israel News Live Updates: Politics, Diplomacy, Security, and Breaking News",
           "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/2026-12-17/live-updates-918476",
           "source": "The Jerusalem Post"
+        },
+        {
+          "title": "Ministers hail broken glass ceiling after Shaked named Defense Ministry director",
+          "url": "https://www.timesofisrael.com/liveblog_entry/ministers-hail-broken-glass-ceiling-after-shaked-named-defense-ministry-director/",
+          "source": "The Times of Israel"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "new hampshire",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "Dozens of New Hampshire schools, institutions announce closings, delays for Thursday morning",
+          "url": "https://www.wmur.com/article/new-hampshire-school-closings-delays-121726/74730102",
+          "source": "WMUR"
+        },
+        {
+          "title": "Thousands still without power across NH after burst of wintery weather",
+          "url": "https://www.nhpr.org/nh-news/2026-12-17/nh-newhampshire-power-outage-winter-snow-weather",
+          "source": "New Hampshire Public Radio"
+        },
+        {
+          "title": "Record warm temperatures on tap for Maine with highs in the low 60s",
+          "url": "https://wgme.com/news/local/record-warm-temperatures-on-tap-for-maine-with-highs-in-the-low-60s",
+          "source": "WGME"
         }
       ]
     },
@@ -108,11 +130,6 @@
       "traffic": "100+",
       "news": [
         {
-          "title": "Anthrax-infected hippo meat kills 5 people in Kenya",
-          "url": "https://www.cnn.com/2026/12/17/africa/hippo-anthrax-meat-kenya-scli-intl",
-          "source": "CNN"
-        },
-        {
           "title": "Anthrax outbreak: Five die in Kenya after eating infected hippo meat",
           "url": "https://www.bbc.com/news/articles/c6205rz9np0ro",
           "source": "BBC"
@@ -121,6 +138,11 @@
           "title": "State confirms five deaths in suspected Kilifi anthrax outbreak",
           "url": "https://nation.africa/kenya/counties/kilifi/state-confirms-five-deaths-in-suspected-kilifi-anthrax-outbreak-11251902",
           "source": "Daily Nation"
+        },
+        {
+          "title": "State Outlines New Measures After 5 Deaths Linked to Hippo Meat Consumption",
+          "url": "https://www.kenyans.co.ke/news/130321-govt-moves-restrict-access-sabaki-river-after-5-deaths-linked-anthrax",
+          "source": "Kenyans.co.ke"
         }
       ]
     },
@@ -143,28 +165,6 @@
           "title": "État de la nation : Christian Malick Kanku voit dans l'engagement de Félix Tshisekedi un espoir pour le développement de la RDC",
           "url": "https://actualite.cd/2026/12/17/etat-de-la-nation-christian-malick-kanku-voit-dans-lengagement-de-felix-tshisekedi-un",
           "source": "Actualite.cd"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "muhoozi kainerugaba",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
-          "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Muhoozi calls for repeal of anti-gay law, says Uganda has more pressing problems to address",
-          "url": "https://www.thecitizen.co.tz/tanzania/news/east-africa-news/muhoozi-calls-for-repeal-of-anti-gay-law-says-uganda-has-more-pressing-problems-to-address-11248672",
-          "source": "The Citizen"
-        },
-        {
-          "title": "Uganda’s army chief Muhoozi backs scrapping of Anti-Homosexuality Act",
-          "url": "https://peopledaily.digital/news/ugandas-army-chief-muhoozi-backs-scrapping-of-anti-homosexuality-act",
-          "source": "People Daily"
         }
       ]
     },
@@ -193,8 +193,8 @@
   ],
   "dropped": [
     {
-      "title": "new hampshire",
-      "why": "unsafe: 'Missing'"
+      "title": "muhoozi kainerugaba",
+      "why": "unsafe: 'death'"
     }
   ],
   "errors": {}
