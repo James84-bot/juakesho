@@ -6468,7 +6468,7 @@
           "link": "https://peopledaily.digital/business/safaricom-expands-m-pesa-payments-to-uganda-rwanda-and-tanzania"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "source_links": [
         {
           "outlet": "People Daily",
@@ -6519,7 +6519,8 @@
       ],
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3379
+      "tg_msg": 3379,
+      "closed_why": "2026-w51-hot-1217-r3 went out for this slot"
     },
     {
       "id": "2026-w51-hot-1217-r3",
@@ -6573,7 +6574,7 @@
         }
       ],
       "fix": "failed a guard rule",
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": [
@@ -6617,7 +6618,14 @@
       "decided_at": "2026-12-17T14:45:57.903078+03:00",
       "slot_at": "2026-12-17T14:44:00+03:00",
       "photo_checked": "2026-12-17T15:47:13.604421+03:00",
-      "photo_fit": "2026-12-17T15:47:13.604436+03:00"
+      "photo_fit": "2026-12-17T15:47:13.604436+03:00",
+      "published_at": "2026-12-17T19:16:43.926547+03:00",
+      "ig_id": "18106361654433330",
+      "fb_id": "928131346989593",
+      "story_id": "17909862831355432",
+      "fb_story_id": "1091776157299166",
+      "yt_id": "1b62pSrsB-g",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w51-hot-1217a",
@@ -7185,7 +7193,9 @@
       "reel": true,
       "tg_msg": 3405,
       "auto": true,
-      "decided_at": "2026-12-17T18:22:14.208640+03:00"
+      "decided_at": "2026-12-17T18:22:14.208640+03:00",
+      "photo_checked": "2026-12-17T19:15:57.104192+03:00",
+      "photo_fit": "2026-12-17T19:15:57.104202+03:00"
     }
   ],
   "scripts": {
