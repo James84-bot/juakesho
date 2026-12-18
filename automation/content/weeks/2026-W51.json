@@ -7606,13 +7606,139 @@
       "fb_story_id": "1490431143288179",
       "yt_id": "GoksW5BLHAM",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w51-hot-1218b1805",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Motorists",
+      "line": "EACC deploys *detectives* across Kenya on 18 December to stop police bribery.",
+      "fact": "EACC deployed officers on 18 December to stop police bribery on major roads.",
+      "source": "The Eastleigh Voice, 2026-12-18",
+      "photo_query": "traffic police roadblock Kenya",
+      "message": "EACC deployed detectives across Kenya on 18 December to halt police bribery during holiday travels.",
+      "action": "Report police bribery directly to the nearest EACC office.",
+      "caption": "EACC deployed detectives across Kenya on 18 December to stop traffic police bribery during holiday travels. We should not have to pay bribes to travel safely across our own country.\n\nThe Inspector-General of Police must discipline every officer caught extorting road users.\n\nShare this with anyone travelling today. Did traffic police demand a bribe from you on the road?",
+      "beats": [
+        "EACC deployed *detectives* on 18 December to stop road bribery.",
+        "EACC says bribery *dishonours* the uniform and erodes public confidence.",
+        "Detectives will monitor traffic *roadblocks* across Kenya this December.",
+        "Did traffic police demand a *bribe* from you today?"
+      ],
+      "who": "Ethics and Anti-Corruption Commission",
+      "where": "National",
+      "when": "18 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Drivers and passengers face fewer extortion stops on major roads.",
+      "bg": "usiku",
+      "publish_at": "2026-12-18T18:25:00+03:00",
+      "hot": true,
+      "avoid": [
+        "IEBC workers demand police protection following political threats ahead of the 2027 General Election.",
+        "A collapsed tower cut power to Kwale, Diani and Likoni, and Kenya Power must restore it.",
+        "Siaya County owes local suppliers Sh1.5 billion, leaving small businesses unpaid and cash-strapped.",
+        "Athletics Kenya requires all runners to register before the January 8–9 national track meeting."
+      ],
+      "breaking": {
+        "title": "EACC to deploy officers on highways to curb bribery during festive season",
+        "outlets": [
+          "Capital FM News",
+          "TV47 Digital",
+          "The Eastleigh Voice"
+        ]
+      },
+      "quotes": [
+        {
+          "text": "Unlike other regions, Western region where citizens complain about that which hurts them when seeking public services at various delivery points",
+          "speaker": "Mohamud",
+          "context": "“Unlike other regions, Western region where citizens complain about that which hurts them when seeking public services at various delivery points,” Mohamud stated, adding that when citizens see EACC intervening, it often means a complaint has already been raised.",
+          "outlet": "TV47 Digital",
+          "link": "https://www.tv47.digital/eacc-cautions-traffic-officers-against-exploiting-motorists-during-festive-season-172563/"
+        },
+        {
+          "text": "An officer who solicits a bribe does more than commit an offence. Such conduct dishonours the uniform, diminishes the Service and erodes public confidence in law enforcement",
+          "speaker": "Abdi",
+          "context": "Listen \"EACC to deploy officers on highways to curb bribery during festive season. Summary. EACC also urged motorists, public service vehicle operators and commercial transporters not to offer bribes to escape lawful enforcement, calling on police commanders to strengthen supervision and hold officers accountable for m",
+          "outlet": "The Eastleigh Voice",
+          "link": "https://eastleighvoice.co.ke/national/436432/eacc-to-deploy-officers-on-highways-to-curb-bribery-during-festive-season"
+        }
+      ],
+      "status": "approved",
+      "source_links": [
+        {
+          "outlet": "TV47 Digital",
+          "title": "EACC warns traffic officers against exploiting motorists during festive season",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTmExWDJWaUlvUWlIaDQtWXE1Wl94bWJnT2VjQW90WlhaRXFGYmVvckhVSUItWUhFWkZ6Y0FZVmwyZGpseFZuZThuY0Ntek5zb1R5cTdwUW1LaTFRdW1CTzY1UXZvSW9vWXVTbE1lSkpsOUxRamt4Zk80OGplTFN2UWJVdGFwNlhOZ01EdmNUb2pLQ21McmktQWhDblhKWmhQS1F5dnJMeXY0UEkwLXhLSF9Ia2E?oc=5",
+          "published": "2026-12-18"
+        },
+        {
+          "outlet": "Capital FM News",
+          "title": "EACC warns traffic officers against turning Christmas roadblocks into bribe points",
+          "link": "https://capitalfm.africa/eacc-warns-traffic-officers-against-turning-christmas-roadblocks-into-bribe-points/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-18"
+        },
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "EACC to deploy officers on highways to curb bribery during festive season",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWV9iOVdpVjg4cVY3Q3N4R0lyQ3VFWXJsX3RhLU80bWlOWEFjQ2pfVmVQeDJUdHNhd21iVjUzMFhXdFg1SjloWWZ2MGJ3VzdFa09HQm9ZYnYzM19kT1QwZnVMbjViTE9EZFpPRzVTOE1JekRqWXNYMHdtcXRSRHljOS1MWW1BRkNlZnY4Tmx1M3lKS1ZmNjdBeUhBZ2hNYlNwTWlPSWs5aWpvUDBxZHJqbGViZU1QalI0bnc?oc=5",
+          "published": "2026-12-18"
+        }
+      ],
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "serious allegation words: attribute them to the record ('the Auditor-General found', 'charged with', 'the court ruled') and keep the source in `source`"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 8,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 8,
+        "hold": 8,
+        "demand": 9,
+        "action": 8,
+        "fair": 8,
+        "impact": 8,
+        "human": 8,
+        "avg": 8.1,
+        "note": "Make the call to action a concrete lawful demand to the EACC rather than a general report instruction."
+      },
+      "drafted_at": "2026-12-18T18:30:17.286366+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1218b1805-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke · Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127896-eacc-arrests-traffic-police-officers-over-alleged-bribery-maua-makutano-road",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1218b1805-photo-2.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "EACC Arrests Traffic Police Officers on Major Highway Over Bribery"
+        },
+        {
+          "credit": "Photo: KBC",
+          "title": "Tourism Fund officers arrested over bribery allegations"
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3453,
+      "auto": true,
+      "decided_at": "2026-12-18T18:37:36.061139+03:00"
     }
   ],
   "scripts": {
-    "radio": "Good evening and welcome to Kenya on Record. I am your host.\n\nThis week, Athletics Kenya issued a directive requiring all athletes planning to compete in the national track and field meeting on January 8th and 9th to complete their registration in advance.\n\nOn paper, this sounds like routine administration. Updating athlete databases helps streamline heats, manages venue logistics, and tightens anti-doping compliance. But as we often see in Kenyan sports governance, procedural shifts can easily turn into gatekeeping if communication is sluggish or systems fail.\n\nOur runners, especially the emerging talent in grassroots camps across Iten, Kaptagat, and Ngong, operate with limited resources. Late registration notices or technical bottlenecks at regional desks can easily lock genuine contenders out while favoring well-connected stables. If Athletics Kenya wants true accountability, registration desks must be accessible, transparent, and functional across every branch without bureaucratic friction or exploitative middlemen.\n\nAthletes, coaches, and camp managers: do not wait for the final week. Verify your documentation now so that administrative hurdles do not rob you of your season opener.\n\nKwa ufupi: Shirika la Riadha nchini, Athletics Kenya, limewataka wanariadha wote wanaopanga kushiriki mkutano wa kitaifa wa tarehe nane na tisa Januari kujisajili mapema. Wasimamizi wanafaa kuhakikisha mfumo huu ni wazi na unamfikia kila mwanariadha bila vikwazo visivyo vya lazima.\n\nStay informed, and let us protect the integrity of our track.",
-    "voice_note": "Habari zenu, this is Kenya on Record with an important heads-up for our athletes and coaches. Athletics Kenya has confirmed that anyone planning to compete at the national track and field meeting on January 8th and 9th must register before the event. There will be no last-minute walk-ins at the gate.\n\nNow, while proper records protect the sport and streamline anti-doping compliance, we are watching Athletics Kenya closely to ensure the process remains fair. Many young runners in rural camps do not have daily internet access or direct ties to regional federations. The registration process must remain open, simple, and completely free of brokers.\n\nIf you are a runner, sort out your paperwork today. Do not let administrative delays cut your season short. Forward this note to any camp or athlete who needs to take action immediately.",
-    "sms": "Usiibiwe: Athletics Kenya registration for the Jan 8–9 meet must follow official AK channels. Never pay unauthorized brokers claiming they can secure your lane.",
-    "reels": "Athletics Kenya has drawn the line: register before the January 8th and 9th national track meeting, or stay on the stands. Structure and anti-doping compliance are vital, but accessibility is non-negotiable. Our runners train far too hard across Iten and Kaptagat to be locked out by administrative red tape. Coaches and athletes, verify your papers now. AK officials, keep the process transparent, accessible, and completely fair."
+    "radio": "Good evening and welcome to Kenya on Record. As thousands of families travel across the country for the December holidays, our highways have become exceptionally busy. Historically, this season also brings an increase in roadside extortion, where rogue traffic officers exploit motorists rushing upcountry.\n\nThis week, the Ethics and Anti-Corruption Commission announced the deployment of covert detectives on high-risk transport corridors to monitor and arrest officers demanding bribes. While this enforcement is a welcome step, lasting accountability requires our cooperation as citizens.\n\nRoad safety cannot be negotiated on the roadside. Before you embark on your journey, ensure your vehicle is fully compliant—check your tires, lights, speed governor, and ensure all permits and insurance are valid. When stopped, be respectful, request lawful identification if necessary, and refuse to settle alleged infractions with cash on the spot. Paying a bribe to overlook an unroadworthy vehicle puts everyone on that road in danger.\n\nKwa ufupi: Msimu huu wa likizo, Tume ya Maadili na Kupambana na Ufisadi, EACC, imetuma maafisa fiche kwenye barabara kuu nchini kuwanasa polisi wa trafiki wanaoitisha hongo kutoka kwa madereva. Wajibu wetu kama wananchi ni kuhakikisha magari yetu yako salama na kufuata sheria bila kutoa chochote cha ziada. Usikubali kulipa hongo barabarani; ripoti visa vya ufisadi kupitia nambari ya bure 989.\n\nLet us get home safely and keep our integrity intact. Have a safe and peaceful journey.",
+    "voice_note": "Habari zenu, this is Kenya on Record. As many of us hit the road upcountry for the festive season, here is something you need to know. The Ethics and Anti-Corruption Commission has deployed undercover detectives along major highways—including the Mombasa Road corridor, Nakuru-Eldoret, and Thika Superhighway—to crack down on traffic officers soliciting bribes. We all know how December turns our highways into toll stations for rogue officers. But remember, bribery is a two-way crime. Make sure your vehicle is roadworthy, your insurance is current, and do not carry excess passengers. If you are stopped, insist on lawful procedures or an official fine instead of offering kitu kidogo to bypass safety checks. Let us protect both our pockets and our lives. Safe travels, everyone.",
+    "sms": "Usiibiwe: Travelling this festive season? Do not pay road bribes. EACC detectives are deployed on major highways. Report rogue officers to EACC on toll-free 989.",
+    "reels": "December travel shouldn’t come with an illegal highway tax. This week, the EACC confirmed it is deploying undercover detectives across major transport corridors to catch traffic police extorting motorists. But accountability goes both ways: ensure your vehicle is roadworthy, carry valid paperwork, and refuse to pay cash on the spot. If an officer solicits a bribe, report it immediately to 989. Let’s keep our roads safe without feeding corruption this holiday season."
   },
   "spend_usd": 0.0
 }
