@@ -7810,7 +7810,7 @@
           "published": "2026-12-18"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [
           "weak: editor scored 4.8/10. Match the post to the current top stories on the news list and demand an official accountability measure."
@@ -7851,7 +7851,14 @@
       "tg_msg": 3457,
       "auto": true,
       "decided_at": "2026-12-18T18:52:58.750700+03:00",
-      "auto_why": "best of 1 version(s): editor 4.8/10, every other check passed"
+      "auto_why": "best of 1 version(s): editor 4.8/10, every other check passed",
+      "published_at": "2026-12-18T20:30:49.675283+03:00",
+      "ig_id": "18106153445187793",
+      "fb_id": "1865362251448727",
+      "story_id": "17929597194448274",
+      "fb_story_id": "4146691308804196",
+      "yt_id": "annkDcqDuv0",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w51-hot-1218e",
@@ -8149,7 +8156,9 @@
       },
       "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3467
+      "tg_msg": 3467,
+      "photo_checked": "2026-12-18T20:29:55.754693+03:00",
+      "photo_fit": "2026-12-18T20:29:55.754706+03:00"
     },
     {
       "id": "2026-w51-hot-1218e-r4",
@@ -8176,7 +8185,7 @@
       ],
       "caption": "The High Court ordered IEBC to establish a clear technology policy within 12 months. Public participation must come first.\n\nDo you trust electronic voting for the 2027 election?\n\n#IEBC #KenyaOnRecord",
       "bg": "usiku",
-      "publish_at": "2026-12-18T20:30:00+03:00",
+      "publish_at": "2026-12-19T07:00:00+03:00",
       "hot": true,
       "beat": "politics",
       "avoid": [
@@ -8277,7 +8286,8 @@
       "reel": true,
       "tg_msg": 3470,
       "auto": true,
-      "decided_at": "2026-12-18T20:02:19.415122+03:00"
+      "decided_at": "2026-12-18T20:02:19.415122+03:00",
+      "slot_at": "2026-12-18T20:30:00+03:00"
     },
     {
       "id": "2026-w51-searching-1218",
@@ -8354,7 +8364,7 @@
         }
       ],
       "publish_at": "2026-12-18T20:30:00+03:00",
-      "status": "approved",
+      "status": "published",
       "drafted_at": "2026-12-18T20:08:32+03:00",
       "guard": {
         "errors": [],
@@ -8364,7 +8374,11 @@
       },
       "tg_msg": 3474,
       "auto": true,
-      "decided_at": "2026-12-18T20:08:37.083031+03:00"
+      "decided_at": "2026-12-18T20:08:37.083031+03:00",
+      "published_at": "2026-12-18T20:32:25.794813+03:00",
+      "ig_id": "18109189313457639",
+      "fb_id": null,
+      "fb_story_id": "1823264948753053"
     }
   ],
   "scripts": {
