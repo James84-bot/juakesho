@@ -8278,6 +8278,93 @@
       "tg_msg": 3470,
       "auto": true,
       "decided_at": "2026-12-18T20:02:19.415122+03:00"
+    },
+    {
+      "id": "2026-w51-searching-1218",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Friday 18 December",
+      "rows": [
+        {
+          "query": "nice vs toulouse",
+          "label": "200+",
+          "title": "Tout sur Nice - Toulouse (32e - 2026/27)",
+          "source": "OGC Nice",
+          "url": "https://www.ogcnice.com/fr/article/131280/tout-sur-nice-toulouse-32e-2026-27.html"
+        },
+        {
+          "query": "how to check kjsea school placement 2026",
+          "label": "200+",
+          "title": "Grade 10 placement 2027: how to check your child’s school and ask for a change",
+          "source": "Techish Kenya",
+          "url": "https://tech-ish.com/2026/12/15/grade-10-placement-2027-check-school-change/"
+        },
+        {
+          "query": "cuba",
+          "label": "200+",
+          "title": "High-level military planning is underway for a potential US operation in Cuba, sources say",
+          "source": "CNN",
+          "url": "https://www.cnn.com/2026/12/17/politics/cuba-military-planning-potential-us-operation"
+        },
+        {
+          "query": "pochettino fitness updates arsenal match",
+          "label": "100+",
+          "title": "Team news for Arsenal encounter",
+          "source": "Manchester United",
+          "url": "https://www.manutd.com/en/news/team-news-for-arsenal-v-man-united-encounter"
+        },
+        {
+          "query": "roblox replay",
+          "label": "100+",
+          "title": "The 2026 Roblox Replay: What Players Searched, Wore, and Watched, and What Comes Next",
+          "source": "Roblox",
+          "url": "https://about.roblox.com/newsroom/2026/12/the-2026-roblox-replay-what-players-searched-wore-and-watched-and-what-comes-next"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "OGC Nice",
+          "link": "https://www.ogcnice.com/fr/article/131280/tout-sur-nice-toulouse-32e-2026-27.html",
+          "title": "Tout sur Nice - Toulouse (32e - 2026/27)"
+        },
+        {
+          "outlet": "Techish Kenya",
+          "link": "https://tech-ish.com/2026/12/15/grade-10-placement-2027-check-school-change/",
+          "title": "Grade 10 placement 2027: how to check your child’s school and ask for a change"
+        },
+        {
+          "outlet": "CNN",
+          "link": "https://www.cnn.com/2026/12/17/politics/cuba-military-planning-potential-us-operation",
+          "title": "High-level military planning is underway for a potential US operation in Cuba, sources say"
+        },
+        {
+          "outlet": "Manchester United",
+          "link": "https://www.manutd.com/en/news/team-news-for-arsenal-v-man-united-encounter",
+          "title": "Team news for Arsenal encounter"
+        },
+        {
+          "outlet": "Roblox",
+          "link": "https://about.roblox.com/newsroom/2026/12/the-2026-roblox-replay-what-players-searched-wore-and-watched-and-what-comes-next",
+          "title": "The 2026 Roblox Replay: What Players Searched, Wore, and Watched, and What Comes Next"
+        }
+      ],
+      "publish_at": "2026-12-18T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-18T20:08:32+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 3474,
+      "auto": true,
+      "decided_at": "2026-12-18T20:08:37.083031+03:00"
     }
   ],
   "scripts": {
