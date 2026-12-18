@@ -8155,12 +8155,30 @@
       "id": "2026-w51-hot-1218e-r4",
       "template": "sauti",
       "lane": "everyone",
+      "kicker": "Voters",
+      "line": "High Court gives IEBC *12 months* to prepare a clear election technology policy.",
+      "fact": "The High Court ordered IEBC to establish a legal framework for election technology within 12 months.",
+      "source": "People Daily, 2026-12-18",
+      "message": "The High Court ordered IEBC to create a proper election technology policy within 12 months.",
+      "action": "Track IEBC public participation notices on upcoming election technology policies.",
+      "photo_query": "Supreme Court of Kenya",
+      "who": "High Court and IEBC",
+      "where": "National",
+      "when": "18 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Clear rules ensure transparent election technology for all Kenyan voters.",
+      "beats": [
+        "High Court gave IEBC *12 months* to set election tech rules.",
+        "Judges ruled new voting tech needs a legal framework first.",
+        "IEBC must involve the public before picking election systems.",
+        "Do you trust electronic voting for the 2027 election?"
+      ],
+      "caption": "The High Court ordered IEBC to establish a clear technology policy within 12 months. Public participation must come first.\n\nDo you trust electronic voting for the 2027 election?\n\n#IEBC #KenyaOnRecord",
       "bg": "usiku",
       "publish_at": "2026-12-18T20:30:00+03:00",
       "hot": true,
       "beat": "politics",
-      "version": 3,
-      "status": "planned",
       "avoid": [
         "IEBC workers demand police protection following political threats ahead of the 2027 General Election.",
         "A collapsed tower cut power to Kwale, Diani and Likoni, and Kenya Power must restore it.",
@@ -8170,14 +8188,103 @@
         "Siaya County owes local suppliers Sh1.5 billion in delayed payments.",
         "EACC sends detectives to highways to stop holiday police bribery."
       ],
-      "fix": "failed a guard rule"
+      "version": 3,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "We started the process of procuring them in July. We have gone through several processes. We have had eight cases on the procurement, but we are at the stage of giving an award letter",
+          "speaker": "Ethekon",
+          "context": "“We started the process of procuring them in July. We have gone through several processes. We have had eight cases on the procurement, but we are at the stage of giving an award letter,” Ethekon said.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/insights/2027-elections-how-new-court-ruling-complicates-iebcs-miru-systems-technology-plan"
+        },
+        {
+          "text": "We shall force IEBC to abandon Miru Systems of Technology",
+          "speaker": "Gachagua",
+          "context": "“We shall force IEBC to abandon Miru Systems of Technology,” Gachagua said on Thursday, December 17, during a meeting with DCP women leaders in Nairobi.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/insights/2027-elections-how-new-court-ruling-complicates-iebcs-miru-systems-technology-plan"
+        },
+        {
+          "text": "This is not an ordinary procurement. It concerns the very system that will identify voters and transmit results in the General Election of 10 August 2027",
+          "speaker": "Kalonzo",
+          "context": "“This is not an ordinary procurement. It concerns the very system that will identify voters and transmit results in the General Election of 10 August 2027,” Kalonzo said.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/insights/2027-elections-how-new-court-ruling-complicates-iebcs-miru-systems-technology-plan"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "2027 elections: How new court ruling complicates IEBC’s Miru Systems technology plan",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaUZLYkVjb0ZmNW5mWkxkTXdnbDV4QUZNOEFQelJwSHBGS3NrY0RicWFZdGU5Y01DM0lyUjdCNDMyUTBFd3JiRlh1OFNVV2lIenhRTGFyeDRsQzRUczlta3pUZTZFRG8ybzl5NFFVLW9fVVF0TGM0SVNCNDZPTDlOTEdxVDh0WTdhVnVYZFpoaG1hNEJRQW1iVTRzRDZQQl9GdlAtdFMxSHdGdm1xUTEzbmdBVnM5OWF4UDFB?oc=5",
+          "published": "2026-12-18"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 7,
+        "action": 7,
+        "fair": 9,
+        "impact": 8,
+        "human": 9,
+        "avg": 7.8,
+        "note": "Make the second beat name the specific technology contract or court ruling under scrutiny to tighten the news anchor."
+      },
+      "drafted_at": "2026-12-18T19:59:38.516018+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1218e-r4-photo.jpg",
+      "photo_credit": "Photo: The Standard · Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "The Standard",
+      "photo_source": "https://www.standardmedia.co.ke/article/2001564535/court-rejects-bid-to-scrap-iebc-s-2027-manual-voting-orders-technology-reforms",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1218e-r4-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1218e-r4-photo-3.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: The Standard",
+          "title": "Court rejects bid to scrap IEBC's 2027 manual voting, orders technology reforms"
+        },
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "IEBC Suspends By-Election"
+        },
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "High Court Rules on IEBC's Manual Vote Counting"
+        }
+      ],
+      "ink": {
+        "2": "#FFFFFF"
+      },
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3470,
+      "auto": true,
+      "decided_at": "2026-12-18T20:02:19.415122+03:00"
     }
   ],
   "scripts": {
-    "radio": "Habari za leo? Karibu kwenye segment ya Kenya on Record. As we head into the thick of the festive season, tunajua safari ni mingi kuelekea mashinani. Lakini kuna jambo moja linatuhangaisha kila mwaka: hiyo ‘chai’ ya barabarani.\n\nGood news is, the EACC has finally decided to take the bull by the horns. Wamepeleka detectives wao kwenye highways kuu kote nchini ili kunasa maafisa wa polisi wanaoomba hongo kutoka kwa madereva. It is a bold move, but it is also a reminder that bribery is a two-way street. Ukiambiwa utoe kitu kidogo, kumbuka unahatarisha haki yako na usalama wa wengine.\n\nWe are tired of the constant harassment on our roads. If you are stopped, stand your ground. Uliza makosa yako, na kama ni faini, lazima upewe official receipt. Usikubali kuibiwa pesa yako eti kwa sababu ni msimu wa sherehe. We need to hold these officers accountable. If you witness extortion, note down the officer’s details and report them to the EACC. Let’s make this holiday season free of corruption. Remember, ukitii sheria, barabara ni zako. Stay safe, drive sober, and keep your wallet safe from those who don't deserve it.\n\n[Summary in Kiswahili]: EACC imepeleka wapelelezi kwenye barabara kuu ili kukomesha maafisa wa polisi wanaoomba hongo wakati wa msimu wa sherehe. Tunawahimiza madereva wasitoe hongo na wadai risiti rasmi wakikosea sheria.",
-    "voice_note": "Habari za asubuhi. Nataka kuwapa update ya muhimu sana kuhusu safari zenu za likizo. EACC wameamua kuweka detectives kwenye barabara zetu nchi nzima ili kumaliza ile tabia ya polisi kuomba hongo kwenye roadblocks. Kama unatarajia kusafiri, tafadhali kuwa macho. Usitoe ‘chai’ hata kidogo. Ukisimamishwa, uliza makosa yako na dai receipt ya serikali. Tusiendelee kulisha ufisadi eti kwa sababu ni msimu wa sherehe. Ukiona maafisa wanatisha watu, record details zao na uripoti. Tuwe raia wajanja, tusikubali kuibiwa. Safari njema na uwe mwangalifu barabarani.",
-    "sms": "Usiibiwe: EACC imepeleka wapelelezi barabarani kukamata polisi wanao omba hongo. Usitoe hongo, dai risiti ya serikali ukikosea. Ripoti unyang'anyi wowote.",
-    "reels": "Sasa ni msimu wa sherehe, na barabara zimejaa. Lakini tahadhari! EACC wamepeleka detectives kwenye highways kote nchini kunasa polisi wanaoomba hongo. Usiwe mwathiriwa; usitoe hongo, dai risiti, na usikubali kuibiwa. Pigania haki yako barabarani. Kenya on Record: Tunafuatilia!"
+    "radio": "Hamjambo na karibuni kwa Kenya on Record. I am your host, bringing you this week’s civic accountability update.\n\nThe High Court has issued a landmark directive regarding how our democracy is governed. The court has ordered the Independent Electoral and Boundaries Commission—IEBC—to formulate and implement a comprehensive election technology policy within the next twelve months.\n\nWhy is this ruling significant for you as a Kenyan voter? For the past several election cycles, national conversation has been dominated by disputes over server access, electronic voter identification failures, and result transmission system integrity. While technology is intended to build trust, using advanced systems without a clear, legally binding framework leaves crucial decisions to discretion and last-minute procurement.\n\nThis High Court order compels IEBC to lay down definitive rules: how public data is safeguarded, how system audits are conducted, and what standard protocols kick in when technology fails. Technology must be a tool for transparency, not a source of public doubt. As citizens, our duty now is to track this twelve-month deadline and ensure the commission delivers a policy that protects the vote.\n\nKwa ufupi: Mahakama Kuu imeiamuru Tume ya IEBC kutengeneza sera rasmi na thabiti ya teknolojia ya uchaguzi ndani ya miezi 12 ijayo. Hii itahakikisha kwamba mifumo ya kielektroniki inayotumika kwenye uchaguzi ina usalama, uwazi, na kanuni zinazoeleweka na Wakenya wote.\n\nThis is Kenya on Record. Stay informed, stay vigilant.",
+    "voice_note": "Habari yenu. Here is your quick civic update from Kenya on Record. The High Court has officially given IEBC a 12-month deadline to draft a proper, transparent election technology policy. Every election year, Kenyans end up in heated debates about server access, KIEMS kit failures, and transmission glitches. The High Court is saying: no more last-minute fixes or ad-hoc rules. IEBC must put down clear, enforceable guidelines on how election tech is managed, audited, and secured long before voters head to the polls. Technology should guarantee transparency, not raise questions. Keep your eyes on this 12-month window. Share this voice note with your network to keep everyone alert.",
+    "sms": "USIIBIWE: High Court has ordered IEBC to create a clear election tech policy within 12 months. Transparent rules protect your vote. Demand accountability!",
+    "reels": "The High Court just gave IEBC a 12-month deadline to establish a legal framework for election technology. No more last-minute confusion over servers or transmission systems. The court insists on clear rules for audit, security, and public trust. Election tech must serve the voter, not hide behind system errors. We are tracking the 12-month clock. Follow Kenya on Record for civic updates."
   },
   "spend_usd": 0.0
 }
