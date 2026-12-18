@@ -7297,13 +7297,98 @@
       "ig_id": "18117571244335851",
       "fb_id": null,
       "fb_story_id": "1817876309445316"
+    },
+    {
+      "id": "2026-w51-hot-1218m",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Coastal residents",
+      "line": "A collapsed transmission tower cuts power across *Kwale, Diani and Likoni*.",
+      "fact": "Kenya Power confirmed a collapsed transmission tower cut the main supply to Kwale, Diani and Likoni.",
+      "source": "Capital FM News, 2026-12-18",
+      "photo_query": "electricity transmission tower Kenya",
+      "message": "A collapsed tower cut power to Kwale, Diani and Likoni, and Kenya Power must restore it.",
+      "action": "Report outages in your area to Kenya Power on 97771",
+      "who": "Kenya Power",
+      "where": "Kwale",
+      "when": "18 Dec 2026",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Thousands of homes and beach businesses in Kwale and Likoni have no power.",
+      "caption": "A collapsed transmission tower knocked out power across Kwale, Diani and Likoni. Businesses, cold storage and households are sitting in darkness. Kenya Power must repair the line and restore supply by tonight.\n\nIs your electricity on right now?\n\n#Blackout #KenyaPower #KenyaOnRecord",
+      "beats": [
+        "A collapsed tower cut power across *Kwale, Diani and Likoni*.",
+        "The outage hit businesses and homes across the South Coast.",
+        "Kenya Power must repair the *fallen line* by tonight.",
+        "Is your electricity on right now?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-18T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "IEBC workers demand police protection following political threats ahead of the 2027 General Election."
+      ],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Power Outage Hits Kwale, Diani and Likoni After Transmission Tower Collapses",
+          "link": "https://capitalfm.africa/power-outage-hits-kwale-diani-and-likoni-after-transmission-tower-collapses/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-18"
+        }
+      ],
+      "quotes": [],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 8,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 9,
+        "action": 8,
+        "fair": 7,
+        "impact": 8,
+        "human": 8,
+        "avg": 7.8,
+        "note": "make the action beat name the specific office or channel clearly"
+      },
+      "drafted_at": "2026-12-18T08:35:02.256580+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1218m-photo.jpg",
+      "photo_credit": "Photo: CT Cooper / Wikimedia Commons, CC BY 3.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Electric_power_transmission_line_towards_the_south-east_in_the_Tsavo_East_National_Park,_Kenya.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: CT Cooper / Wikimedia Commons, CC BY 3.0",
+          "title": ""
+        }
+      ],
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/videos/2026-w51-hot-1218m-broll.mp4",
+      "broll_credit": "Footage: 19168820 / Pixabay",
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3425,
+      "auto": true,
+      "decided_at": "2026-12-18T08:40:22.999265+03:00"
     }
   ],
   "scripts": {
-    "radio": "Good morning listeners, welcome to Kenya on Record. Today, we turn our attention to a matter that strikes at the core of our democracy.\n\nAhead of the 2027 General Election, field officers and staff from the Independent Electoral and Boundaries Commission have formally demanded police protection, citing an alarming rise in political threats and intimidation.\n\nLet us be straight with each other: an election cannot be free or fair if the people tasked with running it are operating under fear for their safety. When politicians use intimidation against electoral officials, it is a calculated effort to undermine the independence of the commission and manipulate the outcome before a single vote is cast.\n\nProtecting electoral integrity goes beyond checking voter registers and buying technology; it requires safeguarding the individuals managing the process. We call upon the National Police Service to provide impartial, robust security to all IEBC staff across the country, and we urge citizens to reject leaders who use violence and threats as campaign tools.\n\nKwa kifupi: Wafanyikazi wa IEBC wameomba ulinzi wa polisi kufuatia vitisho kutoka kwa wanasiasa kuelekea uchaguzi mkuu wa 2027. Kulinda maafisa wa uchaguzi ni kulinda kura yako. Tusikubali vitisho vya kisiasa viharibu uwazi na haki katika uchaguzi wetu.",
-    "voice_note": "Hujambo. This is Kenya on Record with an important update. IEBC workers are officially demanding police protection following a wave of political threats ahead of the 2027 elections. This is a huge red flag. When politicians start intimidating election officials, they are trying to compromise the process long before polling day. We cannot sit back and watch history repeat itself. A safe electoral staff means a credible election. Let’s hold our leaders accountable, call out political threats, and demand that the police protect electoral workers without bias. Share this message to keep the conversation going.",
-    "sms": "Usiibiwe: A credible election starts with safe officials. Say NO to politicians threatening IEBC staff. Report intimidation to defend your vote.",
-    "reels": "Electoral workers are already demanding police protection following political threats ahead of the 2027 polls. Let’s be clear: when politicians intimidate IEBC staff, they aren’t just fighting the commission—they are trying to hijack your vote before election day. Protecting electoral integrity means protecting the people managing the process. Demand accountability now, not after the election."
+    "radio": "Good evening and welcome to Kenya on Record. Tonight, we turn our focus to the South Coast. Over the past few days, residents and businesses across Kwale County—including Likoni and the tourism hub of Diani—have been plunged into prolonged darkness following the collapse of a key transmission tower.\n\nNow, power supply disruptions are an unfortunate reality across the country, but the collapse of a major transmission line is a critical infrastructure failure. The economic fallout is immediate and severe. Small-scale traders—from fishmongers relying on cold storage to welding workshops and posho mills—are counting heavy losses. In Diani, hoteliers and tour operators are burning thousands of liters of costly diesel on backup generators just to sustain operations. Ordinary households, meanwhile, are bearing the brunt of spoiled food and heightened security concerns.\n\nWhile Kenya Power has issued standard notices, what the people of the South Coast need right now is not vague reassurance. They need clear, accountable timelines, emergency deployment on site, and an honest audit of how such critical infrastructure could fail without adequate contingency. We call on Kenya Power to treat this restoration with the urgency it demands.\n\nKwa ufupi: Kuanguka kwa nguzo kubwa ya umeme kumeacha sehemu kubwa ya Kwale, Diani na Likoni gizani, na kusababisha hasara kubwa kwa wafanyabiashara na wakaazi. Tunaitaka kampuni ya Kenya Power kuharakisha ukarabati huu kwa uwazi na kurejesha umeme bila kuchelewa.",
+    "voice_note": "Habari zenu, this is a quick accountability update from Kenya on Record. If you have family or running a business in Kwale, Likoni, or Diani, you know the South Coast is currently dealing with a serious power blackout. A major transmission tower collapsed, knocking out supply to homes and businesses across the area. Small businesses are losing stock, and hospitality operators are burning through millions on diesel generators. We are calling out Kenya Power on two fronts: first, give the public honest, realistic timelines for full restoration, not vague statements. Second, conduct a transparent audit on the structural integrity of these towers so this doesn’t happen again. We cannot treat basic public infrastructure as an afterthought. Keep pressing your local representatives and Kenya Power for answers. Let's look out for each other.",
+    "sms": "USIIBIWE: During power blackouts, beware of conmen demanding cash to fix local lines. Kenya Power staff never charge cash on the ground for line repairs.",
+    "reels": "A collapsed transmission tower has plunged Kwale, Diani, and Likoni into darkness. Small businesses are counting heavy losses, food is spoiling, and hotels are burning millions on fuel just to keep the lights on. Routine press statements won't cut it. Kenya Power must deliver rapid, transparent restoration and explain why critical infrastructure failed. The Coast deserves reliable power."
   },
   "spend_usd": 0.0
 }
