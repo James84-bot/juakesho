@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-18T11:33:31.668558+00:00",
+  "fetched": "2026-12-18T11:38:52.440726+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -96,6 +96,11 @@
       "traffic": "200+",
       "news": [
         {
+          "title": "\"Dit wil ik nooit meer zien\": Tolu deelt al na 3 minuten rake elleboogstoot uit, die Ajax-coach misnoegd achterlaat",
+          "url": "https://sporza.be/nl/matches/voetbal/eur/uefa-conference-league/2026-2027/leaguefase/06/ajax-getafe-cf-dit-wil-ik-nooit-meer-zien-tolu-deelt-al-na-3-minuten-rake-elleboogstoot-uit-die-ajax-coach-misnoegd-achterlaat~1781706127189/",
+          "source": "Sporza"
+        },
+        {
           "title": "Wissels Míchel leiden tot onbegrip: 'Wat denkt zo'n trainer dan?'",
           "url": "https://www.vi.nl/nieuws/wissels-michel-leiden-tot-onbegrip-wat-denkt-zo-n-trainer-dan",
           "source": "Voetbal International"
@@ -104,11 +109,6 @@
           "title": "Ajax ziet Amrabat onthulling doen: 'Arokodare zei in de rust...'",
           "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ajax-amrabat-verdedigt-arokodare-rode-kaart-getafe",
           "source": "FCUpdate.nl"
-        },
-        {
-          "title": "Scorende Ajacied Bouwman: 'Met een man minder krijg je boost om harder te werken'",
-          "url": "https://nos.nl/video/2644433-scorende-ajacied-bouwman-met-een-man-minder-krijg-je-boost-om-harder-te-werken",
-          "source": "NOS"
         }
       ]
     },
@@ -158,6 +158,28 @@
     },
     {
       "geo": "KE",
+      "title": "midtjylland",
+      "traffic": "100+",
+      "news": [
+        {
+          "title": "Nigeria’s teenager Okuaghare commits future to Midtjylland",
+          "url": "https://thenationonlineng.net/nigerias-teenager-okuaghare-commits-future-to-midtjylland/",
+          "source": "The Nation Newspaper"
+        },
+        {
+          "title": "Confirmed: Another 18yo Nigerian commits future to Midtjylland after Okuaghare and Ude-Chukwu",
+          "url": "https://www.allnigeriasoccer.com/confirmed-another-18yo-nigerian-commits-future-to-midtjylland-after-okuaghare-and-ude-chukwu",
+          "source": "AllNigeriaSoccer"
+        },
+        {
+          "title": "Transfer: Nigerian youngster signs five-year contract with Midtjylland",
+          "url": "https://dailypost.ng/2026/12/15/transfer-nigerian-youngster-signs-five-year-contract-extension-with-midtjylland/",
+          "source": "Daily Post Nigeria"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
       "title": "trabzonspor",
       "traffic": "100+",
       "news": [
@@ -172,22 +194,35 @@
           "source": "beinsports.com.tr"
         },
         {
-          "title": "Trabzonspor Avrupa’da kupayı kaldırabilir mi? İşte verilen yüzde!",
-          "url": "https://www.takagazete.com.tr/trabzonspor-avrupada-kupayi-kaldirabilir-mi-iste-verilen-yuzde",
-          "source": "Taka Gazete"
+          "title": "UEFA Konferans Ligi'nde lig aşaması sona erdi: Trabzonspor ilk 8'de — Muhtemel rakipleri belli oldu",
+          "url": "https://www.numedya24.tv/uefa-konferans-ligi-nde-lig-asamasi-sona-erdi-trabzonspor-ilk-8-de/",
+          "source": "Nûmedya24"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "fc porto",
+      "traffic": "100+",
+      "news": [
+        {
+          "title": "FC Porto visita GC Coruche na Taça de Portugal com Ezequiel Mena a pedir seriedade",
+          "url": "https://superportistas.pt/noticias/modalidades/hoquei/fc-porto-visita-gc-coruche-na-taca-de-portugal-com-ezequiel-mena-a-pedir-seriedade/",
+          "source": "Sou Portista"
+        },
+        {
+          "title": "Ezequiel Mena aponta à vitória do FC Porto na Taça: “Queremos continuar nesta senda de vitórias”",
+          "url": "https://onefootball.com/pt-br/noticias/ezequiel-mena-aponta-a-vitoria-do-fc-porto-na-taca-queremos-continuar-nesta-senda-de-vitorias-43983544",
+          "source": "OneFootball"
+        },
+        {
+          "title": "Danilo (ex-FC Porto) ganha Prémio de Criatividade por estudo sobre futebol feminino",
+          "url": "https://cnnportugal.iol.pt/danilo/danilo-luiz/danilo-ex-fc-porto-ganha-premio-de-criatividade-por-estudo-sobre-futebol-feminino",
+          "source": "CNN Portugal"
         }
       ]
     }
   ],
-  "dropped": [
-    {
-      "title": "midtjylland",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "porto fc",
-      "why": "unsafe: 'betting'"
-    }
-  ],
+  "dropped": [],
   "errors": {}
 }
