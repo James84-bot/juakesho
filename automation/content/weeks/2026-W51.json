@@ -7664,7 +7664,7 @@
           "link": "https://eastleighvoice.co.ke/national/436432/eacc-to-deploy-officers-on-highways-to-curb-bribery-during-festive-season"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "source_links": [
         {
           "outlet": "TV47 Digital",
@@ -7731,7 +7731,14 @@
       "reel": true,
       "tg_msg": 3453,
       "auto": true,
-      "decided_at": "2026-12-18T18:37:36.061139+03:00"
+      "decided_at": "2026-12-18T18:37:36.061139+03:00",
+      "published_at": "2026-12-18T18:59:16.978781+03:00",
+      "ig_id": "18087449384539229",
+      "fb_id": "29494368633551534",
+      "story_id": "18144937963726609",
+      "fb_story_id": "1682967173281986",
+      "yt_id": "kTtq2DHvX4c",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w51-hot-1218b1843",
@@ -7845,13 +7852,332 @@
       "auto": true,
       "decided_at": "2026-12-18T18:52:58.750700+03:00",
       "auto_why": "best of 1 version(s): editor 4.8/10, every other check passed"
+    },
+    {
+      "id": "2026-w51-hot-1218e",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Kenyan voters",
+      "line": "President Ruto dismissed *January protest threats* and vowed that the 2027 elections will remain peaceful.",
+      "fact": "The President said voters will decide Kenya's leadership through the ballot box rather than street protests.",
+      "source": "People Daily, 2026-12-18",
+      "beats": [
+        "President Ruto: “Mimi naelewa siasa na hakuna mtu atanitisha.”",
+        "President Ruto dismissed threats of protests over the 2027 election.",
+        "He insisted voters will decide Kenya's leadership at the ballot.",
+        "Will you cast your ballot in 2027?"
+      ],
+      "message": "President Ruto dismissed opposition protest calls and promised that the 2027 election will be peaceful.",
+      "action": "Register to vote with the IEBC to decide Kenya's future peacefully.",
+      "photo_query": "ballot box Kenya",
+      "event_query": "Ruto State House Nairobi",
+      "who": "President William Ruto",
+      "where": "National",
+      "when": "18 Dec 2026",
+      "side": "both",
+      "tone": "explainer",
+      "impact": "Peaceful elections protect lives, daily businesses, and constitutional order for all Kenyans.",
+      "caption": "President Ruto has dismissed threats of January demonstrations by the opposition. He stated that the 2027 General Election will be decided by voters, not street protests. The President and opposition leaders must commit to peaceful, constitutional elections in 2027. Will you cast your vote in 2027?\n\n#2027Elections #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-18T20:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "IEBC workers demand police protection following political threats ahead of the 2027 General Election.",
+        "A collapsed tower cut power to Kwale, Diani and Likoni, and Kenya Power must restore it.",
+        "Siaya County owes local suppliers Sh1.5 billion, leaving small businesses unpaid and cash-strapped.",
+        "Athletics Kenya requires all runners to register before the January 8–9 national track meeting."
+      ],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Respect Ol Kalou people: Ruto invokes by-election as he responds to opposition’s 2027 warning",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa2pYSXZTZDhualRCaXVqcGt4WnJFNVFaSGctWUMwN3B6Ykl6a0c1UVRGVDhpbTJObGxSNjZhNmY2bUxCRWh4clFuN3J0b0hUTjRUSVZXanhMcWNIM25TQVhsZEdBdkNXSnhhcGxkMTdQMUR4NzFmUG1hc0diMFJWUzRsQmoyd25ubWllaXIwRXRqQ3JIVTFtcEloblBxRXZ4UVc1WmdRVGdIUzNtWnBmeEdSdDdCc29QX2tuTThOQ2NpVFpHS1RDNVRSeFJPejM2?oc=5",
+          "published": "2026-12-18"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Mimi naelewa siasa na hakuna mtu atanitisha. Nimejenga urafiki na watu wa Nyandarua na sio ya jana na sio ya juzi. Mimi mnanijua, mnanielewa",
+          "speaker": "Ruto",
+          "context": "“Mimi naelewa siasa na hakuna mtu atanitisha. Nimejenga urafiki na watu wa Nyandarua na sio ya jana na sio ya juzi. Mimi mnanijua, mnanielewa,” Ruto said.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/inside-politics/respect-ol-kalou-people-ruto-invokes-by-election-as-he-responds-to-oppositions-2027-warning"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.3/10. Replace textbook prose with a concrete detail about the protest threats and the exact date or venue."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 4,
+        "craft": 4,
+        "picture": 5,
+        "hold": 5,
+        "demand": 2,
+        "action": 3,
+        "fair": 5,
+        "impact": 5,
+        "human": 4,
+        "avg": 4.3,
+        "note": "Replace textbook prose with a concrete detail about the protest threats and the exact date or venue."
+      },
+      "drafted_at": "2026-12-18T19:13:02.511311+03:00",
+      "replaced_by": "2026-w51-hot-1218e-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1218e-photo.jpg",
+      "photo_credit": "Photo: Aguahrz / Wikimedia Commons, CC0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:2022_Kenyan_Presidential_Election_in_Embu_County.png",
+      "shot_info": [
+        {
+          "credit": "Photo: Aguahrz / Wikimedia Commons, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3465
+    },
+    {
+      "id": "2026-w51-hot-1218e-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "Siaya County owes local suppliers *Sh1.5 billion* in unpaid money.",
+      "fact": "Governor James Orengo confirmed Siaya County owes suppliers Sh1.5 billion.",
+      "message": "Siaya County owes local suppliers Sh1.5 billion in delayed payments.",
+      "action": "Ask your MCA at the next public participation when suppliers get paid",
+      "beats": [
+        "Siaya County owes *Sh1.5 billion* in unpaid money.",
+        "Governor Orengo: “Currently, about Ksh1.5 billion pending bills. These include some of the historical pending bills”",
+        "Did your local business survive waiting for county payments?"
+      ],
+      "photo_query": "Kenyan shilling banknotes",
+      "source": "People Daily, 2026-12-18",
+      "caption": "Siaya County owes suppliers Sh1.5 billion. Small businesses carry the debt while waiting for payments. Governor Orengo blames budget delays.\n\nDid your local business survive waiting for county payments? Tell us below.\n\n#KenyaOnRecord",
+      "who": "Governor James Orengo",
+      "where": "Siaya",
+      "when": "18 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Small businesses in Siaya run out of cash while waiting for county payments.",
+      "bg": "usiku",
+      "publish_at": "2026-12-18T20:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "IEBC workers demand police protection following political threats ahead of the 2027 General Election.",
+        "A collapsed tower cut power to Kwale, Diani and Likoni, and Kenya Power must restore it.",
+        "Siaya County owes local suppliers Sh1.5 billion, leaving small businesses unpaid and cash-strapped.",
+        "Athletics Kenya requires all runners to register before the January 8–9 national track meeting.",
+        "President Ruto dismissed opposition protest calls and promised that the 2027 election will be peaceful."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "Currently, about Ksh1.5 billion pending bills. These include some of the historical pending bills from the old county councils and what we owed over the years to KRA and other organizations to which we pay salary by-products",
+          "speaker": "Orengo",
+          "context": "“Currently, about Ksh1.5 billion pending bills. These include some of the historical pending bills from the old county councils and what we owed over the years to KRA and other organizations to which we pay salary by-products,” Orengo said.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/news/orengo-reveals-siaya-county-owes-ksh1-5b-in-pending-bills-explains-why-payments-are-delayed"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Orengo reveals Siaya County owes Ksh1.5B in pending bills, explains why payments are delayed",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV2U0SGFPOW5kN0pNcGpJR042YU42eFpkZ2JoY21zaUNXVkxGUUdFNDQxRzAzaXZzYmNvNU1CeFR3MVZDU1R6ZldrV3pPdHZWUkhUODFLRXFTdE82RDE0VUROVFVJV3BUN0dzb2dKUUNBOEFCbFk3TGlSRnNqbWRNQzloRUxDdmFoZHlNc3RYWnJKSERpbW5FRWhHeWNwWEtaRF9Jb1FwWklaa3o1anpMUVdrUVo2LW1NQkhHQmsxU05kUQ?oc=5",
+          "published": "2026-12-18"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.3/10. Use a specific Siaya county office photo instead of generic banknotes to make the scene land instantly.",
+          "same story as 2026-w51-hot-1218, already written for today: pick a different story"
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 7,
+        "craft": 7,
+        "picture": 5,
+        "hold": 6,
+        "demand": 4,
+        "action": 6,
+        "fair": 7,
+        "impact": 7,
+        "human": 6,
+        "avg": 6.3,
+        "note": "Use a specific Siaya county office photo instead of generic banknotes to make the scene land instantly."
+      },
+      "drafted_at": "2026-12-18T19:24:23.622630+03:00",
+      "replaced_by": "2026-w51-hot-1218e-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1218e-r2-photo.jpg",
+      "photo_credit": "File photo: LuffyDe / Wikimedia Commons, CC0",
+      "photo_kind": "file",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:James_Orengo_in_2024.jpg",
+      "shot_info": [
+        {
+          "credit": "File photo: LuffyDe / Wikimedia Commons, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3466
+    },
+    {
+      "id": "2026-w51-hot-1218e-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "EACC to deploy detectives on highways to *curb* bribery during the festive season.",
+      "fact": "EACC officers will monitor major transport routes to stop police extortion and holiday bribery.",
+      "source": "The Eastleigh Voice, 2026-12-18",
+      "photo_query": "Kenya police vehicle",
+      "message": "EACC sends detectives to highways to stop holiday police bribery.",
+      "action": "Report any police bribe demands to EACC on 1551.",
+      "beats": [
+        "EACC is deploying detectives to major highways this December.",
+        "Officers will monitor roads to catch police demanding bribes.",
+        "Report any officer demanding money on the road immediately.",
+        "Tell us below: have you been asked for a bribe this December?"
+      ],
+      "who": "EACC",
+      "where": "National",
+      "when": "18 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Travelers save money and avoid illegal roadside extortion.",
+      "caption": "EACC officers are on the highways to stop holiday bribery. Report any extortion on the road. What did you pay at the last roadblock?\n\n#KenyaOnRecord",
+      "fact_detail": "EACC deploys officers on highways to curb bribery during festive season.",
+      "bg": "usiku",
+      "publish_at": "2026-12-18T20:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "IEBC workers demand police protection following political threats ahead of the 2027 General Election.",
+        "A collapsed tower cut power to Kwale, Diani and Likoni, and Kenya Power must restore it.",
+        "Siaya County owes local suppliers Sh1.5 billion, leaving small businesses unpaid and cash-strapped.",
+        "Athletics Kenya requires all runners to register before the January 8–9 national track meeting.",
+        "President Ruto dismissed opposition protest calls and promised that the 2027 election will be peaceful.",
+        "Siaya County owes local suppliers Sh1.5 billion in delayed payments."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "An officer who solicits a bribe does more than commit an offence. Such conduct dishonours the uniform, diminishes the Service and erodes public confidence in law enforcement",
+          "speaker": "Abdi",
+          "context": "EACC official statement on festive season enforcement.",
+          "outlet": "The Eastleigh Voice",
+          "link": "https://eastleighvoice.co.ke/national/436432/eacc-to-deploy-officers-on-highways-to-curb-bribery-during-festive-season"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "EACC to deploy officers on highways to curb bribery during festive season",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWV9iOVdpVjg4cVY3Q3N4R0lyQ3VFWXJsX3RhLU80bWlOWEFjQ2pfVmVQeDJUdHNhd21iVjUzMFhXdFg1SjloWWZ2MGJ3VzdFa09HQm9ZYnYzM19kT1QwZnVMbjViTE9EZFpPRzVTOE1JekRqWXNYMHdtcXRSRHljOS1MWW1BRkNlZnY4Tmx1M3lKS1ZmNjdBeUhBZ2hNYlNwTWlPSWs5aWpvUDBxZHJqbGViZU1QalI0bnc?oc=5",
+          "published": "2026-12-18"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.2/10. The post relies on bureaucratic 'EACC says' language instead of capturing the raw, lived reality of a motorist facing a roadblock; ditch the passive voice for a sharper, more urgent tone.",
+          "same story as 2026-w51-hot-1218b1805, already written for today: pick a different story"
+        ],
+        "warnings": [
+          "serious allegation words: attribute them to the record ('the Auditor-General found', 'charged with', 'the court ruled') and keep the source in `source`",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 4,
+        "voice": 3,
+        "craft": 4,
+        "picture": 3,
+        "hold": 4,
+        "demand": 8,
+        "action": 5,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.2,
+        "note": "The post relies on bureaucratic 'EACC says' language instead of capturing the raw, lived reality of a motorist facing a roadblock; ditch the passive voice for a sharper, more urgent tone."
+      },
+      "drafted_at": "2026-12-18T19:39:59.883655+03:00",
+      "replaced_by": "2026-w51-hot-1218e-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1218e-r3-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127896-eacc-arrests-traffic-police-officers-over-alleged-bribery-maua-makutano-road",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "EACC Arrests Traffic Police Officers on Major Highway Over Bribery"
+        }
+      ],
+      "tv_clip": {
+        "channel": "NTV Kenya",
+        "title": "EACC cautions traffic police against bribery during the Christmas festive season",
+        "url": "https://www.youtube.com/watch?v=IQb_4bh431s"
+      },
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3467
+    },
+    {
+      "id": "2026-w51-hot-1218e-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "bg": "usiku",
+      "publish_at": "2026-12-18T20:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "version": 3,
+      "status": "planned",
+      "avoid": [
+        "IEBC workers demand police protection following political threats ahead of the 2027 General Election.",
+        "A collapsed tower cut power to Kwale, Diani and Likoni, and Kenya Power must restore it.",
+        "Siaya County owes local suppliers Sh1.5 billion, leaving small businesses unpaid and cash-strapped.",
+        "Athletics Kenya requires all runners to register before the January 8–9 national track meeting.",
+        "President Ruto dismissed opposition protest calls and promised that the 2027 election will be peaceful.",
+        "Siaya County owes local suppliers Sh1.5 billion in delayed payments.",
+        "EACC sends detectives to highways to stop holiday police bribery."
+      ],
+      "fix": "failed a guard rule"
     }
   ],
   "scripts": {
-    "radio": "Habari za leo, mwananchi. Karibu kwenye Kenya on Record. Mimi ni mtangazaji wako, na leo tunaangazia habari ambayo inatukumbusha kuwa mkono wa sheria ni mrefu sana, hata kama uko ng’ambo.\n\nWiki hii, polisi nchini Uingereza wamewakamata washukiwa wengine watatu kuhusiana na wizi wa sarafu za Kenya zenye thamani ya Shilingi milioni 34 zilizotendeka mwaka wa 2019. Hii si habari ya kawaida tu; ni ishara thabiti kwamba uhalifu hauna pa kujificha. Fedha za umma, ziwe ni noti au sarafu, hazina miguu lakini zikisafirishwa nje ya nchi, ushirikiano wa kimataifa wa vyombo vya usalama utazifuata.\n\nKisa hiki kinapaswa kuwa funzo kubwa kwa wale wote wanaofikiria kuwa wanaweza kuiba hapa Kenya kisha wakatorokea Ulaya au Marekani kuficha mali. Ulimwengu wa sasa umeziba mianya yote ya kupenyeza pesa za haramu. Ni lazima tuendelee kudai uwajibikaji kutoka kwa viongozi na wafanyabiashara ili kuhakikisha kila shilingi ya mwananchi inalindwa.\n\nTuwe macho, tujali mali ya umma, na tukumbuke kwamba haki huchelewa lakini haipotei.\n\n***\n\n*Kwa muhtasari:* Polisi nchini Uingereza wamewakamata washukiwa watatu zaidi kufuatia wizi wa sarafu za Kenya zenye thamani ya Shilingi milioni 34 uliotokea mwaka wa 2019, kuonyesha jinsi vyombo vya usalama vya kimataifa vinavyoshirikiana kupambana na uhalifu wa kifedha.",
-    "voice_note": "Wadau, mambo yakoje? Hapa ni Kenya on Record na kuna update muhimu sana kuhusu haki kutendeka. Polisi kule Uingereza wamewatia mbaroni washukiwa wengine watatu kwenye lile sakata la wizi wa sarafu za Kenya zenye thamani ya Shilingi milioni 34 zilizochorwa na kuibwa mwaka wa 2019. Kumbuka hii ilikuwa kesi kubwa sana. Sasa ujumbe hapa ni rahisi: unaweza kuiba ukahepa ng'ambo, lakini mkono wa sheria ni mrefu. Hata miaka saba baadaye, mambo yanamulikwa. Shiriki ujumbe huu na rafiki umwambie uhalifu haulipi!",
-    "sms": "Usiibiwe Tip: Uhalifu hauna pa kujificha wala muda wa kuzeeka. Washukiwa wa wizi wa Sh34M wa 2019 wamekamatwa Uingereza. Linda mali ya umma. #KenyaOnRecord",
-    "reels": "[Visual: A split screen showing a map linking Kenya and the UK, moving to a gavel striking] Voice-over: Unafikiri ukiiba pesa za Kenya ukahepa Uingereza umeshinda? Fikiria tena! Polisi nchini Uingereza wamewakamata washukiwa wengine watatu kuhusiana na wizi wa sarafu za Kenya zenye thamani ya Shilingi milioni 34 uliotokea mwaka wa 2019. Hata miaka mingapi ipite, haki itakupata. Endelea kufuatilia Kenya on Record kwa taarifa za ukweli."
+    "radio": "Habari za leo? Karibu kwenye segment ya Kenya on Record. As we head into the thick of the festive season, tunajua safari ni mingi kuelekea mashinani. Lakini kuna jambo moja linatuhangaisha kila mwaka: hiyo ‘chai’ ya barabarani.\n\nGood news is, the EACC has finally decided to take the bull by the horns. Wamepeleka detectives wao kwenye highways kuu kote nchini ili kunasa maafisa wa polisi wanaoomba hongo kutoka kwa madereva. It is a bold move, but it is also a reminder that bribery is a two-way street. Ukiambiwa utoe kitu kidogo, kumbuka unahatarisha haki yako na usalama wa wengine.\n\nWe are tired of the constant harassment on our roads. If you are stopped, stand your ground. Uliza makosa yako, na kama ni faini, lazima upewe official receipt. Usikubali kuibiwa pesa yako eti kwa sababu ni msimu wa sherehe. We need to hold these officers accountable. If you witness extortion, note down the officer’s details and report them to the EACC. Let’s make this holiday season free of corruption. Remember, ukitii sheria, barabara ni zako. Stay safe, drive sober, and keep your wallet safe from those who don't deserve it.\n\n[Summary in Kiswahili]: EACC imepeleka wapelelezi kwenye barabara kuu ili kukomesha maafisa wa polisi wanaoomba hongo wakati wa msimu wa sherehe. Tunawahimiza madereva wasitoe hongo na wadai risiti rasmi wakikosea sheria.",
+    "voice_note": "Habari za asubuhi. Nataka kuwapa update ya muhimu sana kuhusu safari zenu za likizo. EACC wameamua kuweka detectives kwenye barabara zetu nchi nzima ili kumaliza ile tabia ya polisi kuomba hongo kwenye roadblocks. Kama unatarajia kusafiri, tafadhali kuwa macho. Usitoe ‘chai’ hata kidogo. Ukisimamishwa, uliza makosa yako na dai receipt ya serikali. Tusiendelee kulisha ufisadi eti kwa sababu ni msimu wa sherehe. Ukiona maafisa wanatisha watu, record details zao na uripoti. Tuwe raia wajanja, tusikubali kuibiwa. Safari njema na uwe mwangalifu barabarani.",
+    "sms": "Usiibiwe: EACC imepeleka wapelelezi barabarani kukamata polisi wanao omba hongo. Usitoe hongo, dai risiti ya serikali ukikosea. Ripoti unyang'anyi wowote.",
+    "reels": "Sasa ni msimu wa sherehe, na barabara zimejaa. Lakini tahadhari! EACC wamepeleka detectives kwenye highways kote nchini kunasa polisi wanaoomba hongo. Usiwe mwathiriwa; usitoe hongo, dai risiti, na usikubali kuibiwa. Pigania haki yako barabarani. Kenya on Record: Tunafuatilia!"
   },
   "spend_usd": 0.0
 }
