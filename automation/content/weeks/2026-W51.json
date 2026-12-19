@@ -9470,6 +9470,81 @@
       "fb_story_id": "1484684643645481",
       "yt_id": "POxNMIH1MPg",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w51-searching-1219",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Saturday 19 December",
+      "rows": [
+        {
+          "query": "liverpool vs spurs",
+          "label": "5K+",
+          "title": "Team news: Confirmed Liverpool line-up v Tottenham Hotspur",
+          "source": "Liverpool FC",
+          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-tottenham-hotspur"
+        },
+        {
+          "query": "milan vs como",
+          "label": "2K+",
+          "title": "Pronóstico Ac Milán - Como 1907 - Serie A",
+          "source": "SportyTrader",
+          "url": "https://www.sportytrader.es/pronosticos/ac-milan-como-calcio-394372/"
+        },
+        {
+          "query": "edwin sifuna",
+          "label": "500+",
+          "title": "Sifuna to Ruto: Name your 2027 deputy first because Kindiki will not be your running mate",
+          "source": "People Daily",
+          "url": "https://peopledaily.digital/inside-politics/sifuna-to-ruto-name-your-2027-deputy-first-because-kindiki-will-not-be-your-running-mate"
+        },
+        {
+          "query": "grade 10 school placement",
+          "label": "100+",
+          "title": "Grade 10 placement 2027: how to check your child’s school and ask for a change",
+          "source": "Techish Kenya",
+          "url": "https://tech-ish.com/2026/12/15/grade-10-placement-2027-check-school-change/"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "Liverpool FC",
+          "link": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-tottenham-hotspur",
+          "title": "Team news: Confirmed Liverpool line-up v Tottenham Hotspur"
+        },
+        {
+          "outlet": "SportyTrader",
+          "link": "https://www.sportytrader.es/pronosticos/ac-milan-como-calcio-394372/",
+          "title": "Pronóstico Ac Milán - Como 1907 - Serie A"
+        },
+        {
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/inside-politics/sifuna-to-ruto-name-your-2027-deputy-first-because-kindiki-will-not-be-your-running-mate",
+          "title": "Sifuna to Ruto: Name your 2027 deputy first because Kindiki will not be your running mate"
+        },
+        {
+          "outlet": "Techish Kenya",
+          "link": "https://tech-ish.com/2026/12/15/grade-10-placement-2027-check-school-change/",
+          "title": "Grade 10 placement 2027: how to check your child’s school and ask for a change"
+        }
+      ],
+      "publish_at": "2026-12-19T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-19T20:02:36+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 3555,
+      "auto": true,
+      "decided_at": "2026-12-19T20:02:40.295669+03:00"
     }
   ],
   "scripts": {
