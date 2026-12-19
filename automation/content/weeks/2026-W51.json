@@ -761,69 +761,57 @@
       "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
-      "id": "2026-w51-d6-sauti-r2",
+      "id": "2026-w51-d6-sauti-r3",
       "template": "sauti",
       "lane": "techie",
       "series": "The World Is Building",
       "kicker": "The World Is Building",
-      "line": "India and South Korea launched new *government data centres* for public services.",
-      "fact": "India and South Korea launched state centres as IBTC Data Centre Academy expanded into Kenya.",
-      "source": "Data Center Dynamics, 2026-12-18; The Guardian Nigeria News, 2026-09-26",
-      "photo_query": "server room data centre",
-      "message": "Foreign states build their own data centres while Kenya expands tech workforce training.",
-      "action": "Track data centre technical training programmes launched by tech academies in Kenya.",
-      "beats": [
-        "India and South Korea launched new *government data centres* this week.",
-        "Data centres are computer buildings that hold files and *run apps*.",
-        "IBTC Data Centre Academy expanded its training *programme to Kenya*.",
-        "Should Kenya build state data centres or *rent server space* abroad?"
-      ],
-      "caption": "India and South Korea have launched government data centres to manage public data locally. In Kenya, IBTC Data Centre Academy is expanding its workforce training programme. Should Kenya build its own public data centres or keep renting cloud servers abroad?\n\n#TheWorldIsBuilding #KenyaOnRecord",
+      "line": "Khazna secured *$1.3 billion* in financing to build data centres across the UAE.",
+      "fact": "Khazna closed $1.3 billion in new financing to expand its UAE data centre network.",
+      "source": "Data Center Dynamics, 2026-12-18",
+      "photo_query": "data centre server racks",
+      "message": "The UAE is expanding cloud infrastructure with $1.3bn in private data centre funding.",
+      "action": "Read how regional data hosting affects local internet speeds and data safety.",
       "impact": "",
-      "who": "Governments of India and South Korea",
-      "where": "India",
+      "who": "Khazna Data Centers",
+      "where": "UAE",
       "when": "18 Dec 2026",
       "side": "none",
       "tone": "explainer",
+      "beats": [
+        "Khazna secured *$1.3 billion* to expand data centres across the UAE.",
+        "Data centres house the computers that run our everyday *apps*.",
+        "Nations with local centres keep tech jobs and data *secure*.",
+        "Should Kenya build *data centres* or keep renting from abroad?"
+      ],
+      "caption": "Khazna closed $1.3 billion in financing to build data centres in the UAE. Data centres house the computers that run modern apps and cloud services. Should Kenya build local data centres or keep renting abroad?\n\n#TheWorldIsBuilding #Tech #KenyaOnRecord",
       "bg": "usiku",
-      "publish_at": "2026-12-19T14:00:00+03:00",
+      "publish_at": "2026-12-19T14:45:00+03:00",
       "angle": "future",
       "source_links": [
         {
           "outlet": "Data Center Dynamics",
-          "title": "Gov't data centers launch in India and South Korea",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWYxeVhTUlphNlU5bEJnLTFfdm1NQmFyRGJkMEJWODAxSGVCZmhJeVFabEVwTms5ZlpWMTNTQ0Y4dVZCeXdhRTVTOHJTRnVzT3ZMWkt6N1c4eHh0RlEwSlJSTEFrQ2N4NGJUdFV5Nmw4SkhrZjBjLXZQTXU3eHpqWGlLZnJtOXVlUHl2ZlpXZWdocWJZdmRjbw?oc=5",
+          "title": "Khazna closes $1.3bn financing for UAE data center build out",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVjZmcWFmWUlUR2xiVmJLcXJDLXVLVkxfRGk1V3JvaTRKQUdjZGtJY3NHX29oYkVIdVlxeWpPQmVvbzZMRVhlUVhaRTlHdkZsUnV5a1NlT3ZhanR0LW9IbU82dG01b3ptNkdDM1EzNks2QVpZRlFKbFp5TlVLcnIzajJ3cUk3bXRZYlV5Si1HQkJaajNUNDlGdXJuQTRCZDRGWThYbg?oc=5",
           "published": "2026-12-18"
-        },
-        {
-          "outlet": "The Guardian Nigeria News",
-          "title": "IBTC Data Centre Academy expands workforce programme to Kenya",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1WSUFzT3FpanRiaXM1bU1oVUV6U210empzSDFTdXVoT01nTGFqZ2ZsUHMyVWdQT2M5QjhTSjdmWkp3bjNHUTlzcW1NMUxwZWhGRUxja09qRkpJdnM4aW82ZGhhWVBrOFZxc2t2WlJ4VnhiaFUwTy1yaWdlYkluU2wtSDhjdHdVUDZWM1ZrRXY?oc=5",
-          "published": "2026-09-26"
         }
       ],
-      "version": 1,
+      "version": 2,
       "fix": "failed a guard rule",
       "material": {
         "kind": "future",
-        "key": "news:https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWYxeVhTUlphNlU5bEJnLTFfdm1NQmFyRGJkMEJWODAxSGVCZmhJeVFabEVwTms5ZlpWMTNTQ0Y4dVZCeXdhRTVTOHJTRnVzT3ZMWkt6N1c4eHh0RlEwSlJSTEFrQ2N4NGJUdFV5Nmw4SkhrZjBjLXZQTXU3eHpqWGlLZnJtOXVlUHl2ZlpXZWdocWJZdmRjbw?oc=5",
-        "title": "Gov't data centers launch in India and South Korea",
+        "key": "news:https://news.google.com/rss/articles/CBMipAFBVV95cUxNVjZmcWFmWUlUR2xiVmJLcXJDLXVLVkxfRGk1V3JvaTRKQUdjZGtJY3NHX29oYkVIdVlxeWpPQmVvbzZMRVhlUVhaRTlHdkZsUnV5a1NlT3ZhanR0LW9IbU82dG01b3ptNkdDM1EzNks2QVpZRlFKbFp5TlVLcnIzajJ3cUk3bXRZYlV5Si1HQkJaajNUNDlGdXJuQTRCZDRGWThYbg?oc=5",
+        "title": "Khazna closes $1.3bn financing for UAE data center build out",
         "outlet": "Data Center Dynamics",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWYxeVhTUlphNlU5bEJnLTFfdm1NQmFyRGJkMEJWODAxSGVCZmhJeVFabEVwTms5ZlpWMTNTQ0Y4dVZCeXdhRTVTOHJTRnVzT3ZMWkt6N1c4eHh0RlEwSlJSTEFrQ2N4NGJUdFV5Nmw4SkhrZjBjLXZQTXU3eHpqWGlLZnJtOXVlUHl2ZlpXZWdocWJZdmRjbw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVjZmcWFmWUlUR2xiVmJLcXJDLXVLVkxfRGk1V3JvaTRKQUdjZGtJY3NHX29oYkVIdVlxeWpPQmVvbzZMRVhlUVhaRTlHdkZsUnV5a1NlT3ZhanR0LW9IbU82dG01b3ptNkdDM1EzNks2QVpZRlFKbFp5TlVLcnIzajJ3cUk3bXRZYlV5Si1HQkJaajNUNDlGdXJuQTRCZDRGWThYbg?oc=5",
         "published": "2026-12-18",
-        "kenya": {
-          "title": "IBTC Data Centre Academy expands workforce programme to Kenya",
-          "outlet": "The Guardian Nigeria News",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1WSUFzT3FpanRiaXM1bU1oVUV6U210empzSDFTdXVoT01nTGFqZ2ZsUHMyVWdQT2M5QjhTSjdmWkp3bjNHUTlzcW1NMUxwZWhGRUxja09qRkpJdnM4aW82ZGhhWVBrOFZxc2t2WlJ4VnhiaFUwTy1yaWdlYkluU2wtSDhjdHdVUDZWM1ZrRXY?oc=5",
-          "published": "2026-09-26"
-        },
-        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1WSUFzT3FpanRiaXM1bU1oVUV6U210empzSDFTdXVoT01nTGFqZ2ZsUHMyVWdQT2M5QjhTSjdmWkp3bjNHUTlzcW1NMUxwZWhGRUxja09qRkpJdnM4aW82ZGhhWVBrOFZxc2t2WlJ4VnhiaFUwTy1yaWdlYkluU2wtSDhjdHdVUDZWM1ZrRXY?oc=5"
+        "kenya": null
       },
-      "event_query": "Gov t data centers launch India South Korea",
+      "event_query": "Khazna closes 1 3bn financing UAE data center",
       "status": "awaiting",
       "guard": {
         "errors": [
-          "weak: editor scored 3.5/10. This global tech roundup has zero demand in Kenya this week; stick to the top stories Kenyans are actually talking about."
+          "weak: editor scored 4.4/10. Use an active news story from the current Kenyan news list instead of a foreign tech brief."
         ],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
@@ -831,39 +819,37 @@
         ]
       },
       "critic": {
-        "hook": 3,
-        "send": 3,
+        "hook": 5,
+        "send": 4,
         "clarity": 5,
-        "fresh": 3,
-        "voice": 4,
-        "craft": 4,
-        "picture": 4,
-        "hold": 3,
-        "demand": 2,
-        "action": 2,
+        "fresh": 4,
+        "voice": 5,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 1,
+        "action": 3,
         "fair": 7,
-        "impact": 2,
-        "human": 3,
-        "avg": 3.5,
-        "note": "This global tech roundup has zero demand in Kenya this week; stick to the top stories Kenyans are actually talking about."
+        "impact": 4,
+        "human": 4,
+        "avg": 4.4,
+        "note": "Use an active news story from the current Kenyan news list instead of a foreign tech brief."
       },
-      "drafted_at": "2026-12-19T12:50:11.899416+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d6-sauti-r2-photo.jpg",
-      "photo_credit": "Flags: Wikimedia Commons (public domain)",
-      "photo_kind": "mark",
-      "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_India.svg",
+      "drafted_at": "2026-12-19T14:03:42.463059+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d6-sauti-r3-photo.jpg",
+      "photo_credit": "Photo: Data Center Dynamics",
+      "photo_kind": "posted",
+      "photo_outlet": "Data Center Dynamics",
+      "photo_source": "https://www.datacenterdynamics.com/en/news/khazna-closes-13bn-financing-for-uae-data-center-build-out/",
       "shot_info": [
         {
-          "credit": "Flags: Wikimedia Commons (public domain)",
-          "title": ""
+          "credit": "Photo: Data Center Dynamics",
+          "title": "Khazna closes $1.3bn financing for UAE data center build out"
         }
       ],
-      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/videos/2026-w51-d6-sauti-r2-broll.mp4",
-      "broll_credit": "Footage: mignic / Pixabay",
-      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3520
+      "tg_msg": 3527
     },
     {
       "id": "2026-w51-hot-1214m",
@@ -8778,10 +8764,10 @@
     }
   ],
   "scripts": {
-    "radio": "Hamjambo. This is Kenya on Record.\n\nLook closely at the deals currently being signed in Kenya’s digital economy. On one hand, foreign governments and multinational corporations are racing to finance, build, and own massive data centres on Kenyan soil. On the other, our national tech policy is focused almost entirely on workforce training—skilling thousands of young Kenyans in coding, digital marketing, and data annotation.\n\nTraining our youth is commendable, but we must ask an uncomfortable question: what role are we actually carving out for ourselves? While we celebrate preparing our youth for service-level jobs, external actors are securing the critical infrastructure—the physical servers, the high-capacity power allocations, and the pipelines carrying our sovereign data.\n\nHistory teaches us that providing labour without owning the underlying capital turns a country into a tenant. If foreign entities own the compute infrastructure, they dictate the pricing, the security protocols, and the ultimate value created from our digital transition. A real digital powerhouse does not merely supply low-margin tech labour to foreign platforms; it invests in and protects its own strategic hardware.\n\nKwa ufupi: Wakati serikali ikijigamba kuwapa vijana mafunzo ya kidijitali, mataifa ya kigeni yanajenga na kumiliki vituo vikuu vya kuhifadhi data nchini. Ujuzi wa vijana pekee hautoshi; ni lazima Kenya imiliki miundombinu ya teknolojia ili kulinda usalama na uchumi wetu wa kidijitali.",
-    "voice_note": "Habari zenu. Quick thought from Kenya on Record this week. Have you noticed the split in our tech narrative? While the state celebrates training thousands of young people for remote gigs and coding jobs, foreign players are quietly buying up land and power to build and own our data centres. Why does this matter? Because skills make you an employee, but infrastructure gives you sovereignty. Owning data centres means controlling national data, cloud tariffs, and the digital backbone of the country. Training youth is important, but if we don't own the physical servers, we are simply preparing our people to be low-cost digital labour for foreign landlords. We need national investment in compute infrastructure, not just celebrations of gig work.",
-    "sms": "Usiibiwe: Digital skills mean little if foreign firms own all our data infrastructure. Kenya must invest in sovereign compute, not just digital labour.",
-    "reels": "Foreign powers are pouring billions into building and owning data centres on Kenyan soil, while our government’s big tech vision stops at training young people to work for them. Skills matter, but ownership matters more. When external players control the servers, the power grid allocations, and our sovereign data, we aren't building a tech powerhouse—we're just supplying cheap digital labour. Who will truly own Kenya’s digital future?"
+    "radio": "Hamjambo wasikilizaji, this is Kenya on Record. This week, the United Arab Emirates announced a 1.3-billion-dollar private funding drive to expand its cloud infrastructure and data centres. You might wonder what Gulf digital investments have to do with us here in Kenya.\n\nQuite a lot, actually. Kenya has increasingly looked to the Gulf, courting investors to set up mega data centres in places like Naivasha and Olkaria, attracted by our renewable geothermal energy. But as global capital races to build data hubs across the continent, our leaders must answer serious questions about accountability and digital sovereignty.\n\nBuilding massive warehouses filled with cooling fans and server racks is not an achievement if all we provide is cheap land and green power. Who controls the cloud systems hosting our public registries, financial transactions, and health data? Are Kenyan tech professionals getting real equity and knowledge transfer, or are we simply becoming digital tenants on our own soil? Real technological progress means safeguarding our national data and ensuring local industry leads the way.\n\nKwa ufupi: UAE inawekeza mabilioni ya dola kupanua vituo vya data. Wakati Kenya ikiendelea kukaribisha wawekezaji hao hao, lazima tujiulize: data za Wakenya zinalindwa vipi, na nchi inanufaika vipi zaidi ya kuuza umeme na ardhi?",
+    "voice_note": "Habari zenu, it’s Kenya on Record with a quick check-in. The UAE has just secured 1.3 billion dollars in private funding to expand its cloud and data centre footprint. Why should this matter to you? Because Gulf capital is actively targeting Kenya’s tech space, promising mega data centres powered by our geothermal grid. But let’s be sober about this. Hosting foreign server racks isn't the same as building our own digital economy. If foreign companies own the infrastructure, who guarantees the safety and privacy of Kenya’s sovereign data? Are we training our own engineers, or just acting as a digital power station for offshore firms? Investment is good, but digital sovereignty must come first. Share this note with someone who works in tech or policy.",
+    "sms": "Usiibiwe: Your personal data is valuable. Never upload ID photos or PINs to unverified cloud links or apps. Always demand data privacy from public services.",
+    "reels": "The UAE is pouring 1.3 billion dollars into data centres and cloud infrastructure. Meanwhile, foreign investors are eyeing Kenya’s green geothermal power for their own mega server hubs. But ask yourself: who actually owns the servers? Who controls our national data? A real tech hub isn’t just warehouses running on foreign capital. Without digital sovereignty, we are simply leasing out our future. Demand accountability."
   },
   "spend_usd": 0.0
 }
