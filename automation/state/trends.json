@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-19T11:43:50.927467+00:00",
+  "fetched": "2026-12-19T12:20:09.010771+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -29,19 +29,19 @@
       "traffic": "500+",
       "news": [
         {
-          "title": "IND vs SL 2026/27, IND vs SL 3rd ODI Match Preview - Sri Lanka seek a slice of history in Ahmedabad decider",
+          "title": "Sri Lanka seek a slice of history in Ahmedabad decider",
           "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/match-preview",
           "source": "Cricinfo"
-        },
-        {
-          "title": "India Sri Lanka Cricket",
-          "url": "https://www.dailyrecordnews.com/ap_news/sports/india-sri-lanka-cricket/image_04221623-7768-53e8-8baa-a77e56a9805e.html",
-          "source": "dailyrecordnews.com"
         },
         {
           "title": "Bumrah Claims Two Wickets as Sri Lanka Slips to 95 for 3",
           "url": "https://cwibc.co.id/en/bumrah-two-wickets-sri-lanka",
           "source": "cwibc.co.id"
+        },
+        {
+          "title": "India Sri Lanka Cricket",
+          "url": "https://www.dailyrecordnews.com/ap_news/sports/india-sri-lanka-cricket/image_1624098e-2672-505e-b51c-8480ecfd1ee3.html",
+          "source": "dailyrecordnews.com"
         }
       ]
     },
@@ -91,45 +91,23 @@
     },
     {
       "geo": "KE",
-      "title": "lionel messi",
-      "traffic": "200+",
+      "title": "bukayo saka",
+      "traffic": "100+",
       "news": [
         {
-          "title": "MLS Cup final: Vancouver Whitecaps 1-0 New England Revolution",
-          "url": "https://www.bbc.com/sport/football/articles/cmx272925q9do",
-          "source": "BBC"
+          "title": "Arteta gives injury update on Saka and Zubimendi",
+          "url": "https://www.arsenal.com/news/arteta-gives-injury-update-on-saka-and-zubimendi-abGAj3b0CMad",
+          "source": "Arsenal.com"
         },
         {
-          "title": "Daddy cool! Thomas Muller slams lazy MLS stars after inspiring Whitecaps' historic title triumph",
-          "url": "https://www.goal.com/en-ke/news/thomas-muller-vancouver-whitecaps-mls-cup-2026-title/blt1a60b72d62fe885f",
-          "source": "Goal.com"
+          "title": "Mikel Arteta issues Bukayo Saka injury update as new Arsenal return timeline emerges",
+          "url": "https://www.standard.co.uk/sport/football/arsenal-fc-saka-injury-arteta-b1309560.html",
+          "source": "London Evening Standard"
         },
         {
-          "title": "Muller becomes most decorated German player in football history | This is Vancouver Whitecaps FC's 1st MLS title | Inshorts",
-          "url": "https://inshorts.com/en/news/muller-becomes-most-decorated-german-player-in-football-history-1797666572660",
-          "source": "Inshorts"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "liverpool vs tottenham",
-      "traffic": "200+",
-      "news": [
-        {
-          "title": "Liverpool vs Tottenham Hotspur: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c6174j4jk17xt",
-          "source": "BBC"
-        },
-        {
-          "title": "Liverpool v Tottenham: Two works in progress might cancel each other out",
-          "url": "https://betting.betfair.com/football/premier-league/todays-football-tips---liverpool-v-tottenham-prediction-and-best-bets-171226-140.html",
-          "source": "Betfair"
-        },
-        {
-          "title": "Liverpool v Spurs buildup as festive season kicks off; Mourinho closes door on Endrick exit – matchday live",
-          "url": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
-          "source": "The Guardian"
+          "title": "Thierry Henry: Arsenal’s lead allows Saka to be eased back",
+          "url": "https://blog.betway.com/football/thierry-henry-arsenals-lead-allows-saka-to-be-eased-back/",
+          "source": "Betway Insider"
         }
       ]
     },
@@ -144,29 +122,33 @@
           "source": "DerWesten"
         },
         {
-          "title": "Borussia Mönchengladbach: Hoffnung oder Horror vor Weihnachten",
-          "url": "https://www1.wdr.de/sport/borussia-moenchengladbach/-borussia-moenchengladbach-schalke-vorbericht100.html",
-          "source": "WDR"
+          "title": "Schalkes Mustang-Duo: Über den heimlichen Erfolgshelden von Miron Muslic spricht kaum jemand",
+          "url": "https://www.absolutfussball.com/deutschland/fc-schalke-04/ueber-den-stillen-schalker-erfolgshelden-spricht-fast-niemand-94646577.html",
+          "source": "Absolut Fussball"
         },
         {
-          "title": "Miron Muslic: Wir treten die Aufgabe mit großer Überzeugung an",
-          "url": "https://schalke04.de/bundesliga/vorschau-auf-s04-bmg-saison-26-27/",
-          "source": "FC Gelsenkirchen-Schalke 04 e.V."
+          "title": "Bundesliga-Abstiegsduell: Hoffnung oder Tristesse – Gladbach vor NRW-Kracher am Abgrund",
+          "url": "https://www.np-coburg.de/inhalt.bundesliga-abstiegsduell-hoffnung-oder-tristesse-gladbach-vor-nrw-kracher-am-abgrund.373c9614-3cf2-48cb-a8ff-81579888ff95.html",
+          "source": "Neue Presse Coburg"
         }
       ]
     }
   ],
   "dropped": [
     {
+      "title": "birmingham vs west ham",
+      "why": "unsafe: 'Betting'"
+    },
+    {
       "title": "leeds vs fulham",
       "why": "unsafe: 'Betting'"
     },
     {
-      "title": "roma vs juventus",
+      "title": "valencia vs espanyol",
       "why": "unsafe: 'Betting'"
     },
     {
-      "title": "colchester vs fleetwood",
+      "title": "roma vs juventus",
       "why": "unsafe: 'Betting'"
     }
   ],
