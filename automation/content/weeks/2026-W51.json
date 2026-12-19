@@ -453,7 +453,7 @@
         }
       ],
       "fix": "failed a guard rule",
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": []
@@ -491,7 +491,14 @@
       "reel": true,
       "tg_msg": 3506,
       "auto": true,
-      "decided_at": "2026-12-19T10:56:30.562840+03:00"
+      "decided_at": "2026-12-19T10:56:30.562840+03:00",
+      "published_at": "2026-12-19T11:57:22.946538+03:00",
+      "ig_id": "18105062837414664",
+      "fb_id": "1743171064042007",
+      "story_id": "17967170472267014",
+      "fb_story_id": "1740554617683938",
+      "yt_id": "1m__PA7-KWA",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w51-d7-glasspoll",
@@ -8573,7 +8580,9 @@
       ],
       "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3510
+      "tg_msg": 3510,
+      "photo_checked": "2026-12-19T11:56:11.376874+03:00",
+      "photo_fit": "2026-12-19T11:56:11.376884+03:00"
     },
     {
       "id": "2026-w51-hot-1219-r2",
