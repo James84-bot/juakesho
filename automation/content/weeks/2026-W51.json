@@ -808,7 +808,7 @@
         "kenya": null
       },
       "event_query": "Khazna closes 1 3bn financing UAE data center",
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 4.4/10. Use an active news story from the current Kenyan news list instead of a foreign tech brief."
@@ -849,7 +849,8 @@
       ],
       "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3527
+      "tg_msg": 3527,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w51-hot-1214m",
