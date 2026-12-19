@@ -761,67 +761,69 @@
       "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
-      "id": "2026-w51-d6-sauti",
+      "id": "2026-w51-d6-sauti-r2",
       "template": "sauti",
       "lane": "techie",
-      "kicker": "Techies",
-      "line": "SpaceX built a *64-foot wall* at its data centre while Kenya set new operator licence rules.",
-      "fact": "Kenya introduced data centre licences costing up to Sh15 million to regulate digital service operators.",
-      "source": "TechCrunch, 2026-12-11; Techweez, 2026-08-21",
-      "photo_query": "data centre server room",
-      "message": "Global tech firms expand data infrastructure while Kenya introduces Sh15 million provider licensing tiers.",
-      "action": "Read data provider licensing requirements on the Communications Authority page.",
-      "beats": [
-        "SpaceX built a *64-foot wall* around its data centre facility.",
-        "Kenya now charges up to Sh15 million for data centre licences.",
-        "Data centres host the computer servers running global apps and AI.",
-        "Will higher licence fees help or hurt local tech startups?"
-      ],
-      "caption": "SpaceX is building a 64-foot wall at its data centre while Kenya introduces new data centre licences costing up to Sh15 million. High fees aim to regulate servers powering tech apps.\n\n#TechKenya #KenyaOnRecord",
-      "bg": "usiku",
-      "publish_at": "2026-12-19T14:00:00+03:00",
       "series": "The World Is Building",
-      "angle": "future",
+      "kicker": "The World Is Building",
+      "line": "India and South Korea launched new *government data centres* for public services.",
+      "fact": "India and South Korea launched state centres as IBTC Data Centre Academy expanded into Kenya.",
+      "source": "Data Center Dynamics, 2026-12-18; The Guardian Nigeria News, 2026-09-26",
+      "photo_query": "server room data centre",
+      "message": "Foreign states build their own data centres while Kenya expands tech workforce training.",
+      "action": "Track data centre technical training programmes launched by tech academies in Kenya.",
+      "beats": [
+        "India and South Korea launched new *government data centres* this week.",
+        "Data centres are computer buildings that hold files and *run apps*.",
+        "IBTC Data Centre Academy expanded its training *programme to Kenya*.",
+        "Should Kenya build state data centres or *rent server space* abroad?"
+      ],
+      "caption": "India and South Korea have launched government data centres to manage public data locally. In Kenya, IBTC Data Centre Academy is expanding its workforce training programme. Should Kenya build its own public data centres or keep renting cloud servers abroad?\n\n#TheWorldIsBuilding #KenyaOnRecord",
+      "impact": "",
+      "who": "Governments of India and South Korea",
+      "where": "India",
+      "when": "18 Dec 2026",
       "side": "none",
       "tone": "explainer",
-      "who": "Communications Authority of Kenya",
-      "where": "",
-      "when": "11 Dec 2026",
-      "impact": "",
-      "material": {
-        "kind": "future",
-        "key": "news:https://news.google.com/rss/articles/CBMitwFBVV95cUxOOWpnZFdtd0psY01JOHdBV0JwRFFVUzZFT2QtSU5HY0c5d3E4UUdWZ0ltUkxjaGt2RlY1QWxwX0s1TklORE8wVndTTVU1ajdMdUJ6dWxFTTlKdElWOVFGMlZaTDRtWUU5YURaNmUwbktaYmJGN2RqemdhVUFPWkw5UVhfWW1WanZTeElkRGJzdlhuVWJaWm40cEY2MmpyNDlQVk9yZWY0Zlp5RmZFQUlJMjFEMUZtZFU?oc=5",
-        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-        "outlet": "TechCrunch",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOWpnZFdtd0psY01JOHdBV0JwRFFVUzZFT2QtSU5HY0c5d3E4UUdWZ0ltUkxjaGt2RlY1QWxwX0s1TklORE8wVndTTVU1ajdMdUJ6dWxFTTlKdElWOVFGMlZaTDRtWUU5YURaNmUwbktaYmJGN2RqemdhVUFPWkw5UVhfWW1WanZTeElkRGJzdlhuVWJaWm40cEY2MmpyNDlQVk9yZWY0Zlp5RmZFQUlJMjFEMUZtZFU?oc=5",
-        "published": "2026-12-11",
-        "kenya": {
-          "title": "Kenya's New KES 15 Million Data Center License: What NFP-T1 and NFP-T2 Mean for Operators",
-          "outlet": "Techweez",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwbzJpblcwMjdJYUFfZjZDSi1UR2ZENGdwcFlLcmdOWFZkQ0pUUTdULVdKRTM0b1g1cEI1NzdTQzVCSDJhbmxaeUhFRmFrMzl6d245X2lRcEpwY1pnOWdEMFoyQWswYUxEakNrWjByNzUzSGJTU284amdmbw?oc=5",
-          "published": "2026-08-21"
-        },
-        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMie0FVX3lxTFAwbzJpblcwMjdJYUFfZjZDSi1UR2ZENGdwcFlLcmdOWFZkQ0pUUTdULVdKRTM0b1g1cEI1NzdTQzVCSDJhbmxaeUhFRmFrMzl6d245X2lRcEpwY1pnOWdEMFoyQWswYUxEakNrWjByNzUzSGJTU284amdmbw?oc=5"
-      },
-      "event_query": "SpaceX building 64-foot wall around data center it",
+      "bg": "usiku",
+      "publish_at": "2026-12-19T14:00:00+03:00",
+      "angle": "future",
       "source_links": [
         {
-          "outlet": "TechCrunch",
-          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOWpnZFdtd0psY01JOHdBV0JwRFFVUzZFT2QtSU5HY0c5d3E4UUdWZ0ltUkxjaGt2RlY1QWxwX0s1TklORE8wVndTTVU1ajdMdUJ6dWxFTTlKdElWOVFGMlZaTDRtWUU5YURaNmUwbktaYmJGN2RqemdhVUFPWkw5UVhfWW1WanZTeElkRGJzdlhuVWJaWm40cEY2MmpyNDlQVk9yZWY0Zlp5RmZFQUlJMjFEMUZtZFU?oc=5",
-          "published": "2026-12-11"
+          "outlet": "Data Center Dynamics",
+          "title": "Gov't data centers launch in India and South Korea",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWYxeVhTUlphNlU5bEJnLTFfdm1NQmFyRGJkMEJWODAxSGVCZmhJeVFabEVwTms5ZlpWMTNTQ0Y4dVZCeXdhRTVTOHJTRnVzT3ZMWkt6N1c4eHh0RlEwSlJSTEFrQ2N4NGJUdFV5Nmw4SkhrZjBjLXZQTXU3eHpqWGlLZnJtOXVlUHl2ZlpXZWdocWJZdmRjbw?oc=5",
+          "published": "2026-12-18"
         },
         {
-          "outlet": "Techweez",
-          "title": "Kenya's New KES 15 Million Data Center License: What NFP-T1 and NFP-T2 Mean for Operators",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwbzJpblcwMjdJYUFfZjZDSi1UR2ZENGdwcFlLcmdOWFZkQ0pUUTdULVdKRTM0b1g1cEI1NzdTQzVCSDJhbmxaeUhFRmFrMzl6d245X2lRcEpwY1pnOWdEMFoyQWswYUxEakNrWjByNzUzSGJTU284amdmbw?oc=5",
-          "published": "2026-08-21"
+          "outlet": "The Guardian Nigeria News",
+          "title": "IBTC Data Centre Academy expands workforce programme to Kenya",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1WSUFzT3FpanRiaXM1bU1oVUV6U210empzSDFTdXVoT01nTGFqZ2ZsUHMyVWdQT2M5QjhTSjdmWkp3bjNHUTlzcW1NMUxwZWhGRUxja09qRkpJdnM4aW82ZGhhWVBrOFZxc2t2WlJ4VnhiaFUwTy1yaWdlYkluU2wtSDhjdHdVUDZWM1ZrRXY?oc=5",
+          "published": "2026-09-26"
         }
       ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "material": {
+        "kind": "future",
+        "key": "news:https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWYxeVhTUlphNlU5bEJnLTFfdm1NQmFyRGJkMEJWODAxSGVCZmhJeVFabEVwTms5ZlpWMTNTQ0Y4dVZCeXdhRTVTOHJTRnVzT3ZMWkt6N1c4eHh0RlEwSlJSTEFrQ2N4NGJUdFV5Nmw4SkhrZjBjLXZQTXU3eHpqWGlLZnJtOXVlUHl2ZlpXZWdocWJZdmRjbw?oc=5",
+        "title": "Gov't data centers launch in India and South Korea",
+        "outlet": "Data Center Dynamics",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWYxeVhTUlphNlU5bEJnLTFfdm1NQmFyRGJkMEJWODAxSGVCZmhJeVFabEVwTms5ZlpWMTNTQ0Y4dVZCeXdhRTVTOHJTRnVzT3ZMWkt6N1c4eHh0RlEwSlJSTEFrQ2N4NGJUdFV5Nmw4SkhrZjBjLXZQTXU3eHpqWGlLZnJtOXVlUHl2ZlpXZWdocWJZdmRjbw?oc=5",
+        "published": "2026-12-18",
+        "kenya": {
+          "title": "IBTC Data Centre Academy expands workforce programme to Kenya",
+          "outlet": "The Guardian Nigeria News",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1WSUFzT3FpanRiaXM1bU1oVUV6U210empzSDFTdXVoT01nTGFqZ2ZsUHMyVWdQT2M5QjhTSjdmWkp3bjNHUTlzcW1NMUxwZWhGRUxja09qRkpJdnM4aW82ZGhhWVBrOFZxc2t2WlJ4VnhiaFUwTy1yaWdlYkluU2wtSDhjdHdVUDZWM1ZrRXY?oc=5",
+          "published": "2026-09-26"
+        },
+        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1WSUFzT3FpanRiaXM1bU1oVUV6U210empzSDFTdXVoT01nTGFqZ2ZsUHMyVWdQT2M5QjhTSjdmWkp3bjNHUTlzcW1NMUxwZWhGRUxja09qRkpJdnM4aW82ZGhhWVBrOFZxc2t2WlJ4VnhiaFUwTy1yaWdlYkluU2wtSDhjdHdVUDZWM1ZrRXY?oc=5"
+      },
+      "event_query": "Gov t data centers launch India South Korea",
       "status": "awaiting",
       "guard": {
         "errors": [
-          "no `where`: say where (county, town or national)"
+          "weak: editor scored 3.5/10. This global tech roundup has zero demand in Kenya this week; stick to the top stories Kenyans are actually talking about."
         ],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
@@ -829,38 +831,39 @@
         ]
       },
       "critic": {
-        "hook": 7,
-        "send": 7,
-        "clarity": 8,
-        "fresh": 7,
-        "voice": 8,
-        "craft": 7,
-        "picture": 7,
-        "hold": 7,
-        "demand": 7,
-        "action": 7,
-        "fair": 8,
-        "impact": 7,
-        "human": 8,
-        "avg": 7.3,
-        "note": "Clear tech regulatory hook for digital operators."
+        "hook": 3,
+        "send": 3,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 4,
+        "craft": 4,
+        "picture": 4,
+        "hold": 3,
+        "demand": 2,
+        "action": 2,
+        "fair": 7,
+        "impact": 2,
+        "human": 3,
+        "avg": 3.5,
+        "note": "This global tech roundup has zero demand in Kenya this week; stick to the top stories Kenyans are actually talking about."
       },
-      "drafted_at": "2026-12-14T08:38:53.906183+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d6-sauti-photo.jpg",
-      "photo_credit": "Logo: SpaceX / Wikimedia Commons, Public domain",
+      "drafted_at": "2026-12-19T12:50:11.899416+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d6-sauti-r2-photo.jpg",
+      "photo_credit": "Flags: Wikimedia Commons (public domain)",
       "photo_kind": "mark",
       "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:SpaceX_logo_black.svg",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_India.svg",
       "shot_info": [
         {
-          "credit": "Logo: SpaceX / Wikimedia Commons, Public domain",
+          "credit": "Flags: Wikimedia Commons (public domain)",
           "title": ""
         }
       ],
-      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/videos/2026-w51-d6-sauti-r2-broll.mp4",
+      "broll_credit": "Footage: mignic / Pixabay",
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3155,
-      "fresh_checked": "2026-12-18T08:44:09.198511+03:00"
+      "tg_msg": 3520
     },
     {
       "id": "2026-w51-hot-1214m",
@@ -8767,10 +8770,10 @@
     }
   ],
   "scripts": {
-    "radio": "Habari za wiki hii kutoka Kenya on Record. Mimi ni mtangazaji wako, na leo tunazia mwelekeo wetu kwenye vita dhidi ya mifuko ya plastiki haramu nchini kote.\n\nWiki hii, Mamlaka ya Usimamizi wa Mazingira nchini, NEMA, ilifanya operesheni kali ya kushtukiza. Wafanyabiashara kadhaa walikamatwa katika miji mbalimbali, na shehena kubwa ya mifuko ya plastiki iliyopigwa marufuku ilikamatwa. Hili limekuwa jambo la kusikitisha kwa sababu licha ya sheria kuwepo kwa miaka mingi, baadhi ya watu wangali wanajihusisha na biashara hii haramu.\n\nMifuko hii inaharibu mazingira yetu, inaziba mifereji ya maji, na hata kuharibu mifugo. Sheria iko wazi: utengenezaji, uingizaji, na utumiaji wa mifuko ya plastiki ya kubeba mizigo ni kosa.\n\nKumbuka, jukumu la kulinda mazingira yetu sio la serikali pekee. Kama mfanyabiashara, tafuta njia mbadala halali za kufungia bidhaa zako. Usiruhusu mali yako ishikwe au uishie rumande kwa sababu ya mkoba wa plastiki.\n\nKwa ufupi kwa wale wanaofuatilia kwa Kiswahili: NEMA imekamata wafanyabiashara na kutaifisha mifuko ya plastiki haramu katika msako mkali uliofanyika nchi nzima wiki hii. Linda mazingira na ufuate sheria.",
-    "voice_note": "Wadau, habari za wiki. Hii ni Kenya on Record. Hivi karibuni, NEMA imekuwa kali sana. Katika msako wa nchi nzima wiki hii, maafisa walikamata wafanyabiashara kadhaa na kuteketeza au kutaifisha shehena ya mifuko ya plastiki haramu. Kama wewe ni mfanyabiashara, tafadhali acha kuuza au kutumia mifuko hii iliyopigwa marufuku. Adhabu yake ni kali na hasara ni yako. Tumeshuhudia kukamatwa kwa wengi tu wiki hii. Tumia njia mbadala halali kulinda biashara na mazingira yako. Usiwe mkaidi.",
-    "sms": "NEMA imekamata wafanyabiashara na kutaifisha mifuko ya plastiki haramu kwenye msako wa nchi nzima wiki hii. Tumia njia mbadala halali kulinda mazingira na biashara yako.",
-    "reels": "[Visual: B-roll of NEMA officials confiscating illegal plastic bags from a market stall, traders looking frustrated, and text overlay 'NEMA Crackdown']. \n\n[Voice-over, serious and direct]: Ukifikiri sheria ya plastiki imelala,amka nayo leo! Wiki hii, NEMA imefanya msako mkali nchi nzima, kukamata wafanyabiashara na kutaifisha mifuko haramu. Usiwe mkaidi biashara yako ipotee kwa sababu ya plastiki. Fuata sheria."
+    "radio": "Hamjambo. This is Kenya on Record.\n\nLook closely at the deals currently being signed in Kenya’s digital economy. On one hand, foreign governments and multinational corporations are racing to finance, build, and own massive data centres on Kenyan soil. On the other, our national tech policy is focused almost entirely on workforce training—skilling thousands of young Kenyans in coding, digital marketing, and data annotation.\n\nTraining our youth is commendable, but we must ask an uncomfortable question: what role are we actually carving out for ourselves? While we celebrate preparing our youth for service-level jobs, external actors are securing the critical infrastructure—the physical servers, the high-capacity power allocations, and the pipelines carrying our sovereign data.\n\nHistory teaches us that providing labour without owning the underlying capital turns a country into a tenant. If foreign entities own the compute infrastructure, they dictate the pricing, the security protocols, and the ultimate value created from our digital transition. A real digital powerhouse does not merely supply low-margin tech labour to foreign platforms; it invests in and protects its own strategic hardware.\n\nKwa ufupi: Wakati serikali ikijigamba kuwapa vijana mafunzo ya kidijitali, mataifa ya kigeni yanajenga na kumiliki vituo vikuu vya kuhifadhi data nchini. Ujuzi wa vijana pekee hautoshi; ni lazima Kenya imiliki miundombinu ya teknolojia ili kulinda usalama na uchumi wetu wa kidijitali.",
+    "voice_note": "Habari zenu. Quick thought from Kenya on Record this week. Have you noticed the split in our tech narrative? While the state celebrates training thousands of young people for remote gigs and coding jobs, foreign players are quietly buying up land and power to build and own our data centres. Why does this matter? Because skills make you an employee, but infrastructure gives you sovereignty. Owning data centres means controlling national data, cloud tariffs, and the digital backbone of the country. Training youth is important, but if we don't own the physical servers, we are simply preparing our people to be low-cost digital labour for foreign landlords. We need national investment in compute infrastructure, not just celebrations of gig work.",
+    "sms": "Usiibiwe: Digital skills mean little if foreign firms own all our data infrastructure. Kenya must invest in sovereign compute, not just digital labour.",
+    "reels": "Foreign powers are pouring billions into building and owning data centres on Kenyan soil, while our government’s big tech vision stops at training young people to work for them. Skills matter, but ownership matters more. When external players control the servers, the power grid allocations, and our sovereign data, we aren't building a tech powerhouse—we're just supplying cheap digital labour. Who will truly own Kenya’s digital future?"
   },
   "spend_usd": 0.0
 }
