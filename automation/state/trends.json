@@ -1,10 +1,10 @@
 {
-  "fetched": "2026-12-19T10:59:56.622517+00:00",
+  "fetched": "2026-12-19T11:08:37.745653+00:00",
   "safe": [
     {
       "geo": "KE",
       "title": "traffic congestion",
-      "traffic": "500+",
+      "traffic": "1000+",
       "news": [
         {
           "title": "Travellers stranded overnight as heavy traffic snarl-up hits Nairobi–Nakuru Highway",
@@ -95,7 +95,7 @@
       "traffic": "200+",
       "news": [
         {
-          "title": "Liverpool take on Tottenham as football’s festive season kicks off – matchday live",
+          "title": "Liverpool v Spurs buildup as festive season kicks off; Mourinho closes door on Endrick exit – matchday live",
           "url": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
           "source": "The Guardian"
         },
@@ -132,33 +132,11 @@
           "source": "Flashscore.pt"
         }
       ]
-    },
-    {
-      "geo": "KE",
-      "title": "play store",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "The best Android calendar app isn't on the Play Store. Here's how to install it",
-          "url": "https://www.androidauthority.com/best-android-calendar-app-not-on-play-store-3745874/",
-          "source": "Android Authority"
-        },
-        {
-          "title": "Some Samsung Galaxy phones are crashing when users try to install apps from the Play Store",
-          "url": "https://www.androidauthority.com/samsung-galaxy-app-install-crash-3747709/",
-          "source": "Android Authority"
-        },
-        {
-          "title": "A few Galaxy phones are crashing after downloading apps from the Play Store",
-          "url": "https://www.androidcentral.com/phones/samsung-galaxy/certain-galaxy-phone-users-encounter-device-crashes-and-more-with-play-store-downloads",
-          "source": "Android Central"
-        }
-      ]
     }
   ],
   "dropped": [
     {
-      "title": "venezia vs monza prediction",
+      "title": "roma vs juventus",
       "why": "unsafe: 'Betting'"
     },
     {
@@ -167,6 +145,10 @@
     },
     {
       "title": "brentford vs newcastle",
+      "why": "unsafe: 'Betting'"
+    },
+    {
+      "title": "venezia vs monza",
       "why": "unsafe: 'Betting'"
     }
   ],
