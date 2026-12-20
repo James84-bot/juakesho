@@ -537,7 +537,7 @@
           "published": "2026-12-20"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 3.6/10. Remove textbook template phrasing and ask about concrete electoral issues Kenyans are actually debating."
@@ -564,7 +564,8 @@
       "drafted_at": "2026-12-20T17:47:06.061982+03:00",
       "track_credit": "Music: \"Newer Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3619
+      "tg_msg": 3619,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w51-d1-sauti-r3",
