@@ -501,111 +501,70 @@
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
-      "id": "2026-w51-d7-glasspoll-r2",
+      "id": "2026-w51-d7-glasspoll-r3",
       "template": "glasspoll",
       "lane": "everyone",
-      "hook": "IEBC election tech tender",
-      "question": "Should MPs probe the IEBC tech tender?",
-      "cta": "Vote A or B in the comments",
-      "options": [
-        "Yes, probe the tender",
-        "No, let IEBC decide"
-      ],
-      "message": "Kenyans debate whether Parliament should investigate the IEBC election technology tender.",
-      "action": "Track parliamentary committee statements on election procurement via parliament.go.ke",
+      "message": "Kenyans vote on whether 2027 polls will bring real change or just new faces.",
+      "action": "Comment A or B to cast your vote on the poll.",
       "beats": [
-        "Leaders are clashing over the *IEBC* election technology tender.",
-        "Questions have emerged over the award to Miru Systems.",
-        "Some demand an audit while others defend IEBC independence.",
-        "Should MPs probe the IEBC tender: A or B?"
+        "Will the 2027 election change our *lives*?",
+        "A: Real change in governance.",
+        "B: Just new faces in office.",
+        "Tell us below: A or B?"
       ],
-      "photo_query": "Kenya National Assembly",
-      "caption": "Politicians are disputing the award of the 2027 election technology tender by IEBC.\n\nShould MPs probe the IEBC tech tender?\nA: Yes, probe the tender\nB: No, let IEBC decide\n\nVote A or B in the comments.\n\n#KenyaOnRecord #IEBC",
-      "source": "Capital FM News, 2026-12-20, People Daily, 2026-12-20",
-      "demand": 2,
-      "who": "IEBC and Parliament",
-      "where": "National",
-      "when": "Dec 2026",
-      "side": "both",
-      "tone": "explainer",
-      "impact": "Election technology decisions determine the transparency and credibility of your vote.",
+      "photo_query": "ballot box Kenya",
+      "source": "Daily Nation, 2026-12-20",
+      "caption": "Will the 2027 election change our lives or just bring new faces? Have your say on the record. Vote A or B in the comments.\n\n#KenyaOnRecord",
+      "hook": "2027 Polls: Change or Faces?",
+      "question": "What will the 2027 election bring us?",
+      "cta": "Comment A or B",
+      "options": [
+        "A: Real change",
+        "B: New faces only"
+      ],
       "bg": "usiku",
-      "publish_at": "2026-12-20T18:00:00+03:00",
+      "side": "none",
+      "tone": "explainer",
+      "publish_at": "2026-12-20T18:30:00+03:00",
       "size": "story",
-      "version": 1,
-      "fix": "no collected report or official page behind it",
+      "version": 2,
+      "fix": "failed a guard rule",
       "source_links": [
         {
-          "outlet": "Capital FM News",
-          "title": "Gachagua accuses Murkomen of masterminding Miru Systems tender",
-          "link": "https://capitalfm.africa/gachagua-accuses-murkomen-of-masterminding-miru-systems-tender/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
-          "published": "2026-12-20"
-        },
-        {
-          "outlet": "People Daily",
-          "title": "Gachagua issues fresh warning to Murkomen over IEBC’s Miru Systems tender",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWU1XcmhvZnZDSkt6VEU5YjhtSkVfWGI0N0RSR3Z6R3lVM2dCa09CU2g0VWg3dGdnQko2bE5qd3hnNWlJcVhSWVdfV3dOZHVVMExTQXozVnNldjNQRU5wcl8wYUZjRUxIVkhTUVR3dmlSM3JCdzhJeXJhWmVnM0NjRWJLRVhRUmdLTFZnR1JvNk1ld0FjaElSX0sxeWs5Vm9oMVBidEVpMVduZ19Wa0VraUFTdzFSLVk?oc=5",
+          "outlet": "Daily Nation",
+          "title": "Our destiny is in their hands: The men and women who will make or break Kenya’s 2027 election",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2tPX1lJbFFURjFTUDJEb2tMZ1gzS3Z6emZoY1hPLVl1RnZfYzM3N2hlYlFTa3RPRmd3TU9Wb1BOSGNpckY1Tk9fdno3NzZFNnpqOXZIaUhHY1NyLTJkVFlqM2JvR2Y4YlN0Rk9sY05jS3hHeGE0a0FhYkk3NUFrR0d5YUk5REFVVVgwT0hpTGU0TEswamFjbmVn?oc=5",
           "published": "2026-12-20"
         }
       ],
       "status": "awaiting",
       "guard": {
         "errors": [
-          "weak: editor scored 4.8/10. Remove the machine-tell hashtag and write a concrete hook about the specific Ksh billion figure in the Miru Systems tender."
+          "weak: editor scored 3.6/10. Remove textbook template phrasing and ask about concrete electoral issues Kenyans are actually debating."
         ],
         "warnings": []
       },
       "critic": {
-        "hook": 5,
-        "send": 5,
+        "hook": 4,
+        "send": 3,
         "clarity": 5,
-        "fresh": 5,
-        "voice": 5,
-        "craft": 5,
-        "picture": 5,
-        "hold": 5,
-        "demand": 2,
+        "fresh": 3,
+        "voice": 3,
+        "craft": 4,
+        "picture": 4,
+        "hold": 3,
+        "demand": 3,
         "action": 3,
         "fair": 7,
-        "impact": 6,
-        "human": 4,
-        "avg": 4.8,
-        "note": "Remove the machine-tell hashtag and write a concrete hook about the specific Ksh billion figure in the Miru Systems tender."
+        "impact": 3,
+        "human": 2,
+        "avg": 3.6,
+        "note": "Remove textbook template phrasing and ask about concrete electoral issues Kenyans are actually debating."
       },
-      "drafted_at": "2026-12-20T16:51:42.185170+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d7-glasspoll-r2-photo.jpg",
-      "photo_credit": "Photo: The Standard · File photo: Kenyans.co.ke",
-      "photo_kind": "posted",
-      "photo_outlet": "The Standard",
-      "photo_source": "https://www.standardmedia.co.ke/article/2001564535/court-rejects-bid-to-scrap-iebc-s-2027-manual-voting-orders-technology-reforms",
-      "extra_photos": [
-        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d7-glasspoll-r2-photo-2.jpg",
-        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d7-glasspoll-r2-photo-3.jpg"
-      ],
-      "shot_info": [
-        {
-          "credit": "Photo: The Standard",
-          "title": "Court rejects bid to scrap IEBC's 2027 manual voting, orders technology reforms"
-        },
-        {
-          "credit": "File photo: Kenyans.co.ke",
-          "title": "Govt Reveals What New World Bank-Funded County Assembly Tracker Will Monitor"
-        },
-        {
-          "credit": "File photo: Kenyans.co.ke",
-          "title": "IEBC Suspends By-Election"
-        }
-      ],
-      "tv_clip": {
-        "channel": "NTV Kenya",
-        "title": "Martha Karua cautions IEBC against selective issuance of voter cards",
-        "url": "https://www.youtube.com/watch?v=U74yrVJT7fQ"
-      },
-      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/videos/2026-w51-d7-glasspoll-r2-broll.mp4",
-      "broll_credit": "Footage: Coverr-Free-Footage / Pixabay",
-      "track_credit": "Music: \"Who Likes to Party\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "drafted_at": "2026-12-20T17:47:06.061982+03:00",
+      "track_credit": "Music: \"Newer Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3609
+      "tg_msg": 3619
     },
     {
       "id": "2026-w51-d1-sauti-r3",
@@ -10511,10 +10470,10 @@
     }
   ],
   "scripts": {
-    "radio": "Hamjambo na karibuni kwa Kenya on Record. I’m your host. With the upcoming election season approaching, the conversation around electoral integrity is heating up once again. This week on our Glasspoll, we asked you a critical question: Should Parliament step in and investigate the IEBC’s election technology tender?\n\nThe debate reflects a nation that wants answers early, not after the ballots are cast. Technology in our elections isn't just about servers and biometrics; it’s about public trust and how your hard-earned tax shillings are spent. Every election cycle, billions of shillings are allocated to procure digital kits, yet questions around transparency, vendor selection, and system reliability keep resurfacing.\n\nMany of you argue that parliamentary oversight right now is essential to catch any irregularities before it is too late. Others express concern that political posturing could delay crucial preparations. But one thing remains clear: public funds must be guarded, and the voting infrastructure must be transparent. As citizens, keeping our eyes on the procurement process today is how we safeguard our democratic right tomorrow. We cannot afford to wait for system failures on election day to demand accountability.\n\nKwa ufupi: Wakenya wanataka Bunge ichunguze zabuni ya teknolojia ya IEBC mapema kabla ya uchaguzi. Ni lazima tuhakikishe pesa za umma zimetumika kwa njia halali na mfumo wa kupiga kura utakuwa wa kuaminika.",
-    "voice_note": "Habari yako? Quick update from Kenya on Record this week. You know how every election cycle we start complaining about election technology when it's already too late? This week, Kenyans are debating whether Parliament should audit the IEBC tech tender right now. Billions of our tax shillings go into buying these digital voting kits, yet every time, we're left with questions about suppliers and system capability. Look, asking for transparency early isn't about political games; it’s about protecting public funds and ensuring your vote actually counts securely. If we don't demand accountability during procurement, who will we blame later? Think about it, forward this to your family and friends, and let's keep our leaders accountable.",
-    "sms": "USIIBIWE TIP: Demanding transparency in IEBC tech tenders early protects public funds and secures your vote. Audit starts now, not after results.",
-    "reels": "Should Parliament audit the IEBC election technology tender right now? On this week's Glasspoll, Kenyans are demanding transparency early. Billions of shillings go into election tech every cycle. Without procurement oversight today, we risk system failures and wasted public funds tomorrow. Your vote matters—and so does every shilling spent to protect it. Follow Kenya on Record for more updates."
+    "radio": "Sasa, wasikilizaji wetu wapendwa, karibuni kwenye Kenya on Record. Mimi ni mtangazaji wenu, na leo tunapima joto la mwananchi kuelekea uchaguzi mkuu wa 2027.\n\nWiki hii kwenye mtandao wetu, tuliwauliza swali moja la kushtua: Je, kura ya 2027 italeta mabadiliko ya dhati, ama tutakuwa tu tunabadilisha sura lakini mfumo unabaki ule ule?\n\nMajibu yenu yamekuwa ya ukweli mtupu. Wengi wenu mnasema, 'Bwana, ni sura mpya tu, lakini tabia ni ile ile.' Wengine mnauliza, 'Si ni hawa hawa ambao kila baada ya miaka mitano wanatukumbuka na t-shirt na chumvi?' Wakenya wenzangu, uchaguzi sio mchezo wa kuigiza wa Citizen au NTV. Ni maisha yetu. Ni karo ya watoto, bei ya unga, na dawa katika hospitali za umma.\n\nKumbukeni, mabadiliko ya kweli hayaji kwa kungoja miujiza sandukuni; yanakuja kwa kuwachunguza hawa watu mapema kabla hawajafika debe. Usiuze kura yako kwa mia tano leo halafu ulalamike kwa miaka mitano.\n\n*Na kwa ufupi kwa wenzetu wa Kiswahili:* Kwenye Kenya on Record wiki hii, tunauliza kama kura ya 2027 italeta maendeleo au sura mpya tu za viongozi wale wale. Wakenya wengi wanasema ni sura mpya lakini mfumo ni ule ule. Tujipange mapema na tuchague viongozi kwa msingi wa maendeleo, siyo kabila wala rushwa.",
+    "voice_note": "Mambo vipi mwananchi? Karibu sana Kenya on Record. Hebu tuongee ukweli kidogo leo. Kufikia 2027, ni miezi michache tu imesalia. Swali langu kwako leo ni hili: Je, tukipiga kura mwaka ujao, tutapata mabadiliko ya dhati ya maisha yetu, ama tutakuwa tu tunabadilisha sura za wezi na kuweka zingine?\n\nWengi wetu tumekuwa tukifanya makosa yale yale—kuchagua kwa kufuata kabila au kwa sababu fulani ametupa mia mbili ya supu. Alafu tukishamaliza, tunalalamika eti bei ya mafuta iko juu na hakuna ajira kwa vijana.\n\nSikiza hapa: kura yako ndiyo nguvu yako pekee ya kubadilisha Kenya. Weka kando ushabiki wa vyama naangalia rekodi ya kazi. Sasa nenda kwa mtandao wetu, piga kura kwenye Glasspoll, na utuambie mawazo yako. Usiibiwe kura yako 2027!",
+    "sms": "KENYA ON RECORD: 2027 inakuja. Je, ni mabadiliko ya kweli ama ni sura mpya kwa mfumo ule ule? Pima wagombea kwa kazi, siyo kabila au pesa za kampeni. Usiibiwe!",
+    "reels": "[Visual: Quick cuts of busy Nairobi streets, frustrated wananchi, a ballot box, and close-ups of old campaign posters being torn down]\n\nVoice-over (steady, serious, Kenyan English):\n\n\"2027 inakuja kwa kasi. Lakini swali kuu ni hili... je, tutapata mabadiliko ya kweli, ama ni sura mpya tu kwenye ule ule mfumo wa ufisadi?\n\nKura yako sio zawadi ya kumpa mtu kazi ya kula. Ni mkataba wako wa maisha kwa miaka mitano ijayo.\n\nUsiuze mustakabali wako kwa sababu ya mia tano leo.\n\nTembelea Kenya on Record, piga kura kwenye poll yetu, na useme ukweli. 2027, hatudanganyiki tena!\""
   },
   "spend_usd": 0.0
 }
