@@ -9788,13 +9788,97 @@
       "fb_story_id": "3123991277945835",
       "yt_id": "lfLOmAn4Y2k",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w51-hot-1220",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Holiday travellers",
+      "line": "Kenya Met warns of heavy rainfall across *41 counties* over the next five days.",
+      "fact": "Kenya Met forecasts heavy rainfall across 41 counties through the Christmas travel week.",
+      "message": "Kenya Met forecasts heavy rainfall in 41 counties over the next five days.",
+      "action": "Send this weather alert to anyone travelling upcountry today.",
+      "beats": [
+        "Kenya Met warns of heavy rainfall across *41 counties*.",
+        "Rains cover Rift Valley, Central and the Coast.",
+        "Expect *slippery highways* and holiday travel traffic jams.",
+        "Has heavy rain started in your home county today?"
+      ],
+      "photo_query": "rainy road Kenya",
+      "source": "Capital FM News, 2026-12-20",
+      "caption": "Kenya Met forecasts heavy rainfall across 41 counties as holiday travel begins. Expect wet roads and delays along major highways.\n\nSend this to family travelling upcountry today.\n\nHas rain started in your county?",
+      "who": "Kenya Meteorological Department",
+      "where": "41 counties",
+      "when": "20 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Millions of holiday travellers face severe road delays and wet highways.",
+      "bg": "usiku",
+      "publish_at": "2026-12-20T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Over 600 Kenyan CEOs warn that heavy taxes and costly bank loans threaten private sector jobs."
+      ],
+      "quotes": [],
+      "status": "approved",
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Kenya met forecasts rainfall in 41 counties over next five days",
+          "link": "https://capitalfm.africa/kenya-met-forecasts-rainfall-in-41-counties-over-next-five-days/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-20"
+        }
+      ],
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 8,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 8,
+        "hold": 8,
+        "demand": 8,
+        "action": 8,
+        "fair": 9,
+        "impact": 8,
+        "human": 8,
+        "avg": 8.2,
+        "note": "All elements meet the standard for clear, timely service journalism."
+      },
+      "drafted_at": "2026-12-20T11:34:48.914414+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1220-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129204-kenya-met-lists-nairobi-nakuru-among-counties-receive-rains-over-next-five-days",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Kenya Met Names Counties to Receive Rains Over Next 5 Days"
+        }
+      ],
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/videos/2026-w51-hot-1220-broll.mp4",
+      "broll_credit": "Footage: NickyPe / Pixabay",
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3579,
+      "auto": true,
+      "decided_at": "2026-12-20T11:37:54.881833+03:00"
     }
   ],
   "scripts": {
-    "radio": "Jambo and welcome to Kenya on Record, your regular briefing on civic accountability. I am your host.\n\nThis week, we are looking at a serious warning coming straight from our business boardrooms. Over 600 Kenyan CEOs have sounded the alarm on the state of our economy. In a recent survey, these executive leaders made it clear that heavy taxation and excessively high bank loan rates are directly threatening private sector jobs.\n\nNow, why should every Kenyan care about this? Because the private sector is the backbone of our economy. It is where millions of Kenyans earn their living. When companies face punitive taxes and can't access affordable credit to expand, they enter survival mode. That means frozen hiring, pay cuts, and eventually, mass retrenchments. You cannot tax enterprise into prosperity, nor can you expect businesses to thrive when bank interest rates remain painfully high.\n\nWhile public officials continue to promise job creation on national platforms, their economic policies are doing the exact opposite—choking the very businesses that employ our youth.\n\nKwa ufupi: Zaidi ya Wakuu wa Makampuni mia sita nchini Kenya wametoa onyo kwamba kodi za juu na riba kubwa za mikopo zinahatarisha ajira katika sekta ya kibinafsi. Biashara zikilemewa, kwanza ni wafanyakazi wanaofutwa kazi. Lazima tuwawajibishe viongozi watengeneze sera zinazolinda ajira badala ya kuziangamiza.\n\nThis is Kenya on Record. Stay informed, stay sharp.",
-    "voice_note": "Habari zenu, this is Kenya on Record. Look, when over 600 corporate CEOs raise the alarm at the same time, we all need to pay attention. This week, top business leaders warned that heavy taxation and ridiculously expensive bank loans are choking the private sector and putting thousands of jobs at risk. Think about it: if a business spends all its money paying high taxes and servicing high-interest loans, how will it pay salaries or hire new staff? It can't. We're looking at impending layoffs and frozen opportunities for our youth. Government keeps talking about job creation, but you can't create jobs while punishing employers. Don't think corporate taxes don't affect you—if the company collapses, your paycheck goes with it. Share this with your network, and let's demand economic sanity.",
-    "sms": "Usiibiwe: When heavy taxes and high loan rates choke businesses, ordinary Kenyans lose jobs. Demand fair tax policy and rate caps to protect our hustle.",
-    "reels": "When over 600 Kenyan CEOs issue a joint warning, every worker must listen. Heavy taxes and costly bank loans are crippling the private sector, putting thousands of jobs on the line. If businesses can’t afford to operate, layoffs follow. High taxes don’t just hit companies—they hit your paycheck. Demand fair policies. This is Kenya on Record."
+    "radio": "Hamjambo wasikilizaji, this is Kenya on Record.\n\nThe Kenya Meteorological Department has issued a heavy rainfall advisory covering forty-one counties over the next five days. From the Lake Victoria Basin, the Rift Valley, and the Highlands East of the Rift, to the Coast and Southeastern lowlands, we are looking at significant downpours, potential flash floods, and risks of landslides in steep terrains.\n\nThe forecast is out, which means county governments have no excuse to be caught off guard. Every rainy season, predictable weather turns into a humanitarian crisis simply because stormwater drains are choked with silt, culverts are broken, and disaster preparedness budgets remain unutilized until lives and livelihoods are lost.\n\nWhile citizens must exercise caution—avoiding swollen rivers, not driving through moving water, and relocating from vulnerable slopes—our leaders must do their job. Ward administrators and county disaster management teams need to be active on the ground right now, unclogging drainage and securing emergency response routes.\n\nKwa ufupi: Idara ya Utabiri wa Hali ya Anga imeonya kuwa kaunti 41 zitashuhudia mvua kubwa kwa siku tano zijazo. Huu si wakati wa serikali za kaunti kusubiri maafa ili watoe misaada; mifereji isafishwe na mipango dhabiti ya kukabili mafuriko iwekwe mara moja. Wananchi chukueni tahadhari, epukeni maeneo ya mafuriko, na muwe salama.",
+    "voice_note": "Habari yenu, this is a quick heads-up from Kenya on Record.\n\nKenya Met has flagged 41 counties for heavy rainfall over the next five days. We are expecting heavy downpours, flash floods, and possible mudslides in hilly areas.\n\nPlease check in on family, especially those living in low-lying areas or along riverbanks. Remind everyone not to walk or drive through moving floodwaters—it only takes six inches of water to knock you off your feet.\n\nAt the same time, let’s hold our local leaders accountable. Every county has a disaster management allocation. Storm drains should be cleared, and rapid response teams must be on standby. Rain is a natural occurrence, but flooding caused by uncollected garbage and blocked culverts is a failure of governance. Share this with your estate and family groups, and let’s look out for one another.",
+    "sms": "Usiibiwe: Kenya Met warns of heavy rain in 41 counties. Demand your county clears drains now—don't let disaster funds disappear after predictable floods.",
+    "reels": "Kenya Met has warned that 41 out of 47 counties will face heavy rainfall this week.\n\nThe advisory is out, so what is the excuse?\n\nPredictable weather should never turn into a national crisis if county disaster funds were actually spent unclogging storm drains and securing bridges.\n\nMove to safe ground, stay away from flooded roads, and hold your local leaders accountable. Rain is nature; negligence is leadership."
   },
   "spend_usd": 0.0
 }
