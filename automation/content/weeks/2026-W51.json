@@ -9935,7 +9935,7 @@
           "link": "https://dailysport.co.ke/reline-and-triumph-at-sisibo-marathon/"
         }
       ],
-      "status": "publish_failed",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": [
@@ -9998,7 +9998,14 @@
       "auto": true,
       "decided_at": "2026-12-20T15:27:00.075279+03:00",
       "attempts": 1,
-      "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W51/2026-w51-hot-1220a-r2.mp4. Has GitHub Pages finished deploying?"
+      "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W51/2026-w51-hot-1220a-r2.mp4. Has GitHub Pages finished deploying?",
+      "published_at": "2026-12-20T16:27:29.849988+03:00",
+      "ig_id": "18119281490026538",
+      "fb_id": "1505582425067647",
+      "story_id": "18044386088849518",
+      "fb_story_id": "1713773070417034",
+      "yt_id": "PX6Be8Q-N-U",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w51-hot-1220a",
