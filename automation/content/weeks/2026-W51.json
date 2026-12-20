@@ -10595,6 +10595,93 @@
       },
       "photo_checked": "2026-12-20T19:24:23.553371+03:00",
       "photo_fit": "2026-12-20T19:24:23.553380+03:00"
+    },
+    {
+      "id": "2026-w51-searching-1220",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Sunday 20 December",
+      "rows": [
+        {
+          "query": "al-nassr vs al kholood",
+          "label": "2K+",
+          "title": "Al-Nassr v Al-Kholood Preview: Ronaldo nine goals from 1,000 as Saudi champions chase Super Cup revenge",
+          "source": "101 Great Goals",
+          "url": "https://www.101greatgoals.com/match-previews/al-nassr-al-kholood-preview-cristiano-ronaldo-nine-goals-from-1000-saudi-champions-chase-super-cup-revenge/"
+        },
+        {
+          "query": "freiburg vs vfb stuttgart",
+          "label": "500+",
+          "title": "Freiburg – Stuttgart HIER im Live-Ticker: Freiburg führt! Suzuki-Tor kommt aus dem Nichts",
+          "source": "Sport Bild",
+          "url": "https://sportbild.bild.de/fussball/1-bundesliga/freiburg-stuttgart-hier-im-live-ticker-freiburg-fuehrt-suzuki-tor-kommt-aus-dem-nichts-6b27e226b95cbfb855acd6cb"
+        },
+        {
+          "query": "union berlin vs hoffenheim",
+          "label": "200+",
+          "title": "Gelingt Union gegen Hoffenheim der erste Sieg unter Trainer Thorup?",
+          "source": "rbb24.de",
+          "url": "https://www.rbb24.de/sport/beitrag/2026/12/fussball-bundesliga-union-berlin-tsg-hoffenheim-audiostream-liveticker-spielbericht.html"
+        },
+        {
+          "query": "aldrine kibet",
+          "label": "200+",
+          "title": "Aldrine Kibet Makes History With First Celta Vigo Senior-Team Call-Up Ahead of Atletico Madrid Clash",
+          "source": "Pulse Kenya",
+          "url": "https://www.pulse.co.ke/story/aldrine-kibet-makes-history-with-first-celta-vigo-senior-team-call-up-ahead-of-atletico-madrid-clash-2026122006412070353"
+        },
+        {
+          "query": "monza",
+          "label": "100+",
+          "title": "Venezia vs Monza: Italian Serie A stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/ck205r89zp5nt"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "101 Great Goals",
+          "link": "https://www.101greatgoals.com/match-previews/al-nassr-al-kholood-preview-cristiano-ronaldo-nine-goals-from-1000-saudi-champions-chase-super-cup-revenge/",
+          "title": "Al-Nassr v Al-Kholood Preview: Ronaldo nine goals from 1,000 as Saudi champions chase Super Cup revenge"
+        },
+        {
+          "outlet": "Sport Bild",
+          "link": "https://sportbild.bild.de/fussball/1-bundesliga/freiburg-stuttgart-hier-im-live-ticker-freiburg-fuehrt-suzuki-tor-kommt-aus-dem-nichts-6b27e226b95cbfb855acd6cb",
+          "title": "Freiburg – Stuttgart HIER im Live-Ticker: Freiburg führt! Suzuki-Tor kommt aus dem Nichts"
+        },
+        {
+          "outlet": "rbb24.de",
+          "link": "https://www.rbb24.de/sport/beitrag/2026/12/fussball-bundesliga-union-berlin-tsg-hoffenheim-audiostream-liveticker-spielbericht.html",
+          "title": "Gelingt Union gegen Hoffenheim der erste Sieg unter Trainer Thorup?"
+        },
+        {
+          "outlet": "Pulse Kenya",
+          "link": "https://www.pulse.co.ke/story/aldrine-kibet-makes-history-with-first-celta-vigo-senior-team-call-up-ahead-of-atletico-madrid-clash-2026122006412070353",
+          "title": "Aldrine Kibet Makes History With First Celta Vigo Senior-Team Call-Up Ahead of Atletico Madrid Clash"
+        },
+        {
+          "outlet": "BBC",
+          "link": "https://www.bbc.com/sport/football/live/ck205r89zp5nt",
+          "title": "Venezia vs Monza: Italian Serie A stats & head-to-head"
+        }
+      ],
+      "publish_at": "2026-12-20T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-20T20:03:35+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 3628,
+      "auto": true,
+      "decided_at": "2026-12-20T20:03:39.271001+03:00"
     }
   ],
   "scripts": {
