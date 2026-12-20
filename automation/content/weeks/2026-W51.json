@@ -501,54 +501,111 @@
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
-      "id": "2026-w51-d7-glasspoll",
+      "id": "2026-w51-d7-glasspoll-r2",
       "template": "glasspoll",
       "lane": "everyone",
-      "hook": "IEBC Tech Debate",
-      "question": "Should IEBC scrap the Miru system?",
-      "cta": "Vote A or B in the comments.",
+      "hook": "IEBC election tech tender",
+      "question": "Should MPs probe the IEBC tech tender?",
+      "cta": "Vote A or B in the comments",
       "options": [
-        "A: Scrap the system",
-        "B: Keep the system"
+        "Yes, probe the tender",
+        "No, let IEBC decide"
       ],
-      "message": "Opposition leaders demand IEBC scrap the Miru voting system ahead of the 2027 elections.",
-      "action": "Vote A or B in the comments below.",
-      "caption": "Opposition leaders demand IEBC scrap the Miru electoral system before 2027. What is your view?\n\nVote A or B in the comments.\n\n#KenyaOnRecord",
+      "message": "Kenyans debate whether Parliament should investigate the IEBC election technology tender.",
+      "action": "Track parliamentary committee statements on election procurement via parliament.go.ke",
+      "beats": [
+        "Leaders are clashing over the *IEBC* election technology tender.",
+        "Questions have emerged over the award to Miru Systems.",
+        "Some demand an audit while others defend IEBC independence.",
+        "Should MPs probe the IEBC tender: A or B?"
+      ],
+      "photo_query": "Kenya National Assembly",
+      "caption": "Politicians are disputing the award of the 2027 election technology tender by IEBC.\n\nShould MPs probe the IEBC tech tender?\nA: Yes, probe the tender\nB: No, let IEBC decide\n\nVote A or B in the comments.\n\n#KenyaOnRecord #IEBC",
+      "source": "Capital FM News, 2026-12-20, People Daily, 2026-12-20",
+      "demand": 2,
+      "who": "IEBC and Parliament",
+      "where": "National",
+      "when": "Dec 2026",
+      "side": "both",
+      "tone": "explainer",
+      "impact": "Election technology decisions determine the transparency and credibility of your vote.",
       "bg": "usiku",
       "publish_at": "2026-12-20T18:00:00+03:00",
       "size": "story",
-      "beats": null,
-      "side": "both",
-      "tone": "explainer",
+      "version": 1,
+      "fix": "no collected report or official page behind it",
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Gachagua accuses Murkomen of masterminding Miru Systems tender",
+          "link": "https://capitalfm.africa/gachagua-accuses-murkomen-of-masterminding-miru-systems-tender/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-20"
+        },
+        {
+          "outlet": "People Daily",
+          "title": "Gachagua issues fresh warning to Murkomen over IEBC’s Miru Systems tender",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWU1XcmhvZnZDSkt6VEU5YjhtSkVfWGI0N0RSR3Z6R3lVM2dCa09CU2g0VWg3dGdnQko2bE5qd3hnNWlJcVhSWVdfV3dOZHVVMExTQXozVnNldjNQRU5wcl8wYUZjRUxIVkhTUVR3dmlSM3JCdzhJeXJhWmVnM0NjRWJLRVhRUmdLTFZnR1JvNk1ld0FjaElSX0sxeWs5Vm9oMVBidEVpMVduZ19Wa0VraUFTdzFSLVk?oc=5",
+          "published": "2026-12-20"
+        }
+      ],
       "status": "awaiting",
       "guard": {
-        "errors": [],
-        "warnings": [
-          "contains a year, % or amount with no `source`"
-        ]
+        "errors": [
+          "weak: editor scored 4.8/10. Remove the machine-tell hashtag and write a concrete hook about the specific Ksh billion figure in the Miru Systems tender."
+        ],
+        "warnings": []
       },
       "critic": {
-        "hook": 8,
-        "send": 8,
-        "clarity": 8,
-        "fresh": 8,
-        "voice": 8,
-        "craft": 8,
-        "picture": 7,
-        "hold": 8,
-        "demand": 9,
-        "action": 8,
-        "fair": 8,
-        "impact": 8,
-        "human": 8,
-        "avg": 8.0,
-        "note": "Directly tackles the top political news item."
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 2,
+        "action": 3,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 4.8,
+        "note": "Remove the machine-tell hashtag and write a concrete hook about the specific Ksh billion figure in the Miru Systems tender."
       },
-      "drafted_at": "2026-12-14T08:38:53.906180+03:00",
-      "track_credit": "Music: \"Adventures in Adventureland\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "drafted_at": "2026-12-20T16:51:42.185170+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d7-glasspoll-r2-photo.jpg",
+      "photo_credit": "Photo: The Standard · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "The Standard",
+      "photo_source": "https://www.standardmedia.co.ke/article/2001564535/court-rejects-bid-to-scrap-iebc-s-2027-manual-voting-orders-technology-reforms",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d7-glasspoll-r2-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-d7-glasspoll-r2-photo-3.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: The Standard",
+          "title": "Court rejects bid to scrap IEBC's 2027 manual voting, orders technology reforms"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Govt Reveals What New World Bank-Funded County Assembly Tracker Will Monitor"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "IEBC Suspends By-Election"
+        }
+      ],
+      "tv_clip": {
+        "channel": "NTV Kenya",
+        "title": "Martha Karua cautions IEBC against selective issuance of voter cards",
+        "url": "https://www.youtube.com/watch?v=U74yrVJT7fQ"
+      },
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/videos/2026-w51-d7-glasspoll-r2-broll.mp4",
+      "broll_credit": "Footage: Coverr-Free-Footage / Pixabay",
+      "track_credit": "Music: \"Who Likes to Party\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3154,
-      "fresh_checked": "2026-12-19T12:03:52.925205+03:00"
+      "tg_msg": 3609
     },
     {
       "id": "2026-w51-d1-sauti-r3",
@@ -10454,10 +10511,10 @@
     }
   ],
   "scripts": {
-    "radio": "Mambo vipi, msikilizaji wa Kenya on Record. Mimi ni wako, na leo tunatazama stori iliyotugusa wiki hii. Mwandishi wetu wa Kitanzania—samahani, mwandishi wetu wa Kenya!—ametoka tu kumaliza jaribio la kuvunja rekodi ya dunia ya kusoma kwa saa mia mbili na arubaini bila kusimama. Hiyo si kazi ndogo; ni nidhamu ya kipekee na uvumilivu wa kiwango cha juu.\n\nLakini tukitoka hapo, hebu tuangalie ukweli mkubwa nyuma ya hili. Katika nchi yetu, watu binafsi wanafanya mambo makubwa sana kwa jasho lao wenyewe. Vijana wanajituma, wanapambana na mifumo migumu, na kuweka bendera yetu juu bila msaada mkubwa kutoka kwa serikali au wizara husika. Swali ni je, tunawapa motisha gani hawa mashujaa wetu wa kila siku kabla hawajafika huko?\n\nKumbuka, maendeleo hayaongozwi na maneno matupu kwenye mikutano, bali ni vitendo na juhudi kama hizi za raia wetu. Tuwapongeze, lakini pia tuwakumbushe viongozi wetu kuwa vipaji vinahitaji mazingira rafiki ili viweze kustawi.\n\n*Kwa kifupi: Mwandishi wa Kenya amekamilisha saa 240 za kusoma ili kuweka rekodi ya dunia. Hii inaonyesha nguvu ya vijana wetu, licha ya kukosa uwezo wa kutosha kutoka serikalini. Ni wakati wa viongozi wetu kuwekeza kwa vitendo, si kwa maneno matupu.*",
-    "voice_note": "Acha nikushow kitu, mzee. Wewe unajua mwandishi wetu wa Kenya ametoka kumaliza kusoma kwa saa 240 mfululizo kujaribu kuvunja rekodi ya dunia? Hiyo si mchezo, ni nguvu ya kujituma wenyewe bila kusubiri serikali. Lakini swali langu ni moja: Je, serikali yetu inatambua na kusapoti hizi juhudi ama tunasubiri hadi mtu afanye makubwa ndipo tupige makofi na kupiga picha? Hapa Kenya on Record, tunataka kuona wizara zikisimama na vijana wetu. Pambana kivyako vyako ni mzuri, lakini mfumo ukikusaidia ndio inawamba zaidi. Wewe unaonaje?",
-    "sms": "Kenya on Record: Kusherehekea rekodi za dunia ni sawa, lakini serikali lazima iwekeze kwa vipaji vya vijana wetu kwa vitendo, si kwa sifa za mitandaoni tu.",
-    "reels": "Saa mia mbili na arubaini za kusoma bila kulala! Mwandishi wetu wa Kenya ameonyesha ulimwengu nini maana ya uvumilivu. Lakini ukweli ni huu: vijana wetu wanapambana peke yao bila mfumo wa kuwawezesha. Tunasherehekea ushindi wao, lakini ni lini serikali itaacha siasa na kuanza kuwekeza kikamilifu kwa vipaji vyetu?"
+    "radio": "Hamjambo na karibuni kwa Kenya on Record. I’m your host. With the upcoming election season approaching, the conversation around electoral integrity is heating up once again. This week on our Glasspoll, we asked you a critical question: Should Parliament step in and investigate the IEBC’s election technology tender?\n\nThe debate reflects a nation that wants answers early, not after the ballots are cast. Technology in our elections isn't just about servers and biometrics; it’s about public trust and how your hard-earned tax shillings are spent. Every election cycle, billions of shillings are allocated to procure digital kits, yet questions around transparency, vendor selection, and system reliability keep resurfacing.\n\nMany of you argue that parliamentary oversight right now is essential to catch any irregularities before it is too late. Others express concern that political posturing could delay crucial preparations. But one thing remains clear: public funds must be guarded, and the voting infrastructure must be transparent. As citizens, keeping our eyes on the procurement process today is how we safeguard our democratic right tomorrow. We cannot afford to wait for system failures on election day to demand accountability.\n\nKwa ufupi: Wakenya wanataka Bunge ichunguze zabuni ya teknolojia ya IEBC mapema kabla ya uchaguzi. Ni lazima tuhakikishe pesa za umma zimetumika kwa njia halali na mfumo wa kupiga kura utakuwa wa kuaminika.",
+    "voice_note": "Habari yako? Quick update from Kenya on Record this week. You know how every election cycle we start complaining about election technology when it's already too late? This week, Kenyans are debating whether Parliament should audit the IEBC tech tender right now. Billions of our tax shillings go into buying these digital voting kits, yet every time, we're left with questions about suppliers and system capability. Look, asking for transparency early isn't about political games; it’s about protecting public funds and ensuring your vote actually counts securely. If we don't demand accountability during procurement, who will we blame later? Think about it, forward this to your family and friends, and let's keep our leaders accountable.",
+    "sms": "USIIBIWE TIP: Demanding transparency in IEBC tech tenders early protects public funds and secures your vote. Audit starts now, not after results.",
+    "reels": "Should Parliament audit the IEBC election technology tender right now? On this week's Glasspoll, Kenyans are demanding transparency early. Billions of shillings go into election tech every cycle. Without procurement oversight today, we risk system failures and wasted public funds tomorrow. Your vote matters—and so does every shilling spent to protect it. Follow Kenya on Record for more updates."
   },
   "spend_usd": 0.0
 }
