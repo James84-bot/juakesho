@@ -10065,7 +10065,7 @@
           "published": "2026-12-19"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 5.7/10. Raise demand by tying the topic to a current news event or trending sports story from the top 10 list."
@@ -10107,7 +10107,8 @@
       ],
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3595
+      "tg_msg": 3595,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w51-hot-1220a-r3",
@@ -10153,7 +10154,7 @@
         }
       ],
       "fix": "failed a guard rule",
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 3.7/10. Replace generic match preview with a specific scoreline, stadium detail, or what is actually at stake in the league standings."
@@ -10195,7 +10196,8 @@
       ],
       "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3596
+      "tg_msg": 3596,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w51-hot-1220a-r4",
@@ -10234,7 +10236,7 @@
         "Arsenal and Manchester United meet in a Premier League match."
       ],
       "fix": "failed a guard rule",
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 5.7/10. Add a Kenyan hook – e.g., why Gakpo’s brace matters to Kenyan fans or how the result affects local betting markets."
@@ -10283,7 +10285,8 @@
       ],
       "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3597
+      "tg_msg": 3597,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w51-hot-1220a-r5",
@@ -10338,7 +10341,7 @@
         }
       ],
       "quotes": [],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 6.0/10. Replace textbook phrasing and standard hashtags with specific names, concrete details, and a genuine reader question."
@@ -10380,7 +10383,8 @@
       ],
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3601
+      "tg_msg": 3601,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w51-hot-1220a-r6",
@@ -10428,7 +10432,7 @@
           "published": "2026-12-20"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 4.5/10. Use the author's name, city, and exact book or venue instead of generic phrasing."
@@ -10466,7 +10470,8 @@
       ],
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3602
+      "tg_msg": 3602,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w51-hot-1220e",
@@ -10678,7 +10683,7 @@
         }
       ],
       "publish_at": "2026-12-20T20:30:00+03:00",
-      "status": "approved",
+      "status": "published",
       "drafted_at": "2026-12-20T20:03:35+03:00",
       "guard": {
         "errors": [],
@@ -10688,7 +10693,11 @@
       },
       "tg_msg": 3628,
       "auto": true,
-      "decided_at": "2026-12-20T20:03:39.271001+03:00"
+      "decided_at": "2026-12-20T20:03:39.271001+03:00",
+      "published_at": "2026-12-20T20:33:06.870899+03:00",
+      "ig_id": "17964911868080344",
+      "fb_id": null,
+      "fb_story_id": "2095602977824747"
     }
   ],
   "scripts": {
