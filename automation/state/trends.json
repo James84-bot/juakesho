@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T13:43:58.455326+00:00",
+  "fetched": "2026-12-20T14:05:45.565693+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -13,13 +13,35 @@
         },
         {
           "title": "Fútbol: Sigue las noticias de última hora en directo",
-          "url": "https://www.flashscore.es/noticias/futbol-laliga-ea-sports-futbol-en-directo-l-onces-confirmados-en-el-rayo-malaga/GzDSvkAT/",
+          "url": "https://www.flashscore.es/noticias/futbol-laliga-ea-sports-futbol-en-directo-l-el-rayo-iguala-el-gol-de-adrian-nino-tras-un-fallo-de-alfonso-herrero/GzDSvkAT/",
           "source": "Flashscore.es"
         },
         {
           "title": "DIRECTO | Min 3. ¡GOOOL DEL MÁLAGAAA, MARCA ADRIÁN NIÑO! (0-1)",
           "url": "https://www.merchanendirecto.es/directo-rayo-vallecano-malaga-jornada-2/",
           "source": "Radio Marca Málaga"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "feyenoord vs twente",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "Eredivisie | Zechiël schiet Feyenoord op voorsprong tegen FC Twente",
+          "url": "https://www.nu.nl/voetbal/6420508/eredivisie-zechiel-schiet-feyenoord-op-voorsprong-tegen-fc-twente.html",
+          "source": "NU"
+        },
+        {
+          "title": "\"Ik zie dat Shaqueel dit seizoen ontzettend grote stappen heeft gemaakt\"",
+          "url": "https://www.fr12.nl/nieuws/ik-zie-dat-shaqueel-dit-seizoen-ontzettend-grote-stappen-heeft-gemaakt",
+          "source": "FR12.nl"
+        },
+        {
+          "title": "FC Twente sluit 2026 af in de Kuip: Pjaca verliest basisplaats",
+          "url": "https://www.twentefans.nl/fc-twente-sluit-2026-af-in-de-kuip-van-den-brom-kiest-voor-deze-11/",
+          "source": "Twentefans.nl"
         }
       ]
     },
@@ -88,28 +110,6 @@
           "source": "Hayters"
         }
       ]
-    },
-    {
-      "geo": "KE",
-      "title": "feyenoord vs twente",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "Eredivisie | Feyenoord in Kuip begonnen aan belangrijk duel met Twente",
-          "url": "https://www.nu.nl/voetbal/6420508/eredivisie-feyenoord-in-kuip-begonnen-aan-belangrijk-duel-met-twente.html",
-          "source": "NU"
-        },
-        {
-          "title": "Hulshoff houdt Ferri en Valente op de bank • Debuut voor Groningen-doelman Boevink",
-          "url": "https://nos.nl/liveblog/2644753-hulshoff-houdt-ferri-en-valente-op-de-bank-debuut-voor-groningen-doelman-boevink",
-          "source": "NOS"
-        },
-        {
-          "title": "\"Ik zie dat Shaqueel dit seizoen ontzettend grote stappen heeft gemaakt\"",
-          "url": "https://www.fr12.nl/nieuws/ik-zie-dat-shaqueel-dit-seizoen-ontzettend-grote-stappen-heeft-gemaakt",
-          "source": "FR12.nl"
-        }
-      ]
     }
   ],
   "dropped": [
@@ -119,7 +119,7 @@
     },
     {
       "title": "nottm forest vs everton",
-      "why": "unsafe: 'attack'"
+      "why": "unsafe: 'Betting'"
     },
     {
       "title": "brighton vs ipswich town",
@@ -130,7 +130,7 @@
       "why": "unsafe: 'Odds'"
     },
     {
-      "title": "aberdeen vs celtic",
+      "title": "celtic",
       "why": "unsafe: 'Betting'"
     }
   ],

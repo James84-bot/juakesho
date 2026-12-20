@@ -5,12 +5,104 @@
     {
       "id": "2026-w52-d1-money",
       "template": "money",
-      "bg": "shuka",
       "lane": "hustle",
+      "series": "The Real Price",
+      "hook": "Prices going up",
+      "number": "5",
+      "unit": "commodities listed by CBK",
+      "what": "CBK lists five commodities whose prices are set to increase in coming weeks.",
+      "why": "Household budgets will face more pressure during the festive season.",
+      "check": "Check the Central Bank of Kenya reports on commodity price trends.",
+      "message": "CBK lists five commodities whose prices will rise, putting pressure on budgets.",
+      "action": "Plan your shopping budget early and track price changes.",
+      "beats": [
+        "The Central Bank listed *five* commodities with rising prices.",
+        "Households will feel the pressure on their weekly shopping.",
+        "Plan your spending carefully before buying this month.",
+        "Which commodity price is hurting your budget *the most*?"
+      ],
+      "photo_query": "Kenyan supermarket shelves prices",
+      "source": "Kenyans.co.ke, 2026-12-20",
+      "caption": "CBK lists five commodities whose prices are set to rise in coming weeks. Plan your shopping budget before buying.\n\nWhich commodity price is hurting your budget the most?\n\n#TheRealPrice #KenyaOnRecord",
+      "bg": "shuka",
       "publish_at": "2026-12-21T07:30:00+03:00",
-      "status": "planned",
       "angle": "real_price",
-      "series": "The Real Price"
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Households will spend more money on daily shopping as five key commodity prices rise.",
+      "who": "Central Bank Governor Kamau Thugge",
+      "where": "National",
+      "when": "20 Dec 2026",
+      "material": {
+        "kind": "price",
+        "key": "news:https://news.google.com/rss/articles/CBMitgFBVV95cUxQcUdJeG9YbkR5bFY4SENXVjQtU1U5SFRLWmNpM1VrQmNJRlZTV3NOUWp1TGQ0dUw5QmhEMlVnakRLVnMxeGJRTGtDcUF6dzhNMHgzaGJOcGdyUS13bFBmRGl3b29pU2JiYVFUT2VIRW03alEtb0syZmZCTThPYlpxdlpCRHljRTEzZmswUGU4eFFFU3kyRkJmcV9zYUFFMDdSSVl4VmlXQmJyLWlJVGQwVU9lOXlLZw?oc=5",
+        "title": "CBK Lists 5 Commodities Whose Prices Are Set to Increase in Coming Weeks",
+        "outlet": "Kenyans.co.ke",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcUdJeG9YbkR5bFY4SENXVjQtU1U5SFRLWmNpM1VrQmNJRlZTV3NOUWp1TGQ0dUw5QmhEMlVnakRLVnMxeGJRTGtDcUF6dzhNMHgzaGJOcGdyUS13bFBmRGl3b29pU2JiYVFUT2VIRW03alEtb0syZmZCTThPYlpxdlpCRHljRTEzZmswUGU4eFFFU3kyRkJmcV9zYUFFMDdSSVl4VmlXQmJyLWlJVGQwVU9lOXlLZw?oc=5",
+        "published": "2026-12-20"
+      },
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "CBK Lists 5 Commodities Whose Prices Are Set to Increase in Coming Weeks",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcUdJeG9YbkR5bFY4SENXVjQtU1U5SFRLWmNpM1VrQmNJRlZTV3NOUWp1TGQ0dUw5QmhEMlVnakRLVnMxeGJRTGtDcUF6dzhNMHgzaGJOcGdyUS13bFBmRGl3b29pU2JiYVFUT2VIRW03alEtb0syZmZCTThPYlpxdlpCRHljRTEzZmswUGU4eFFFU3kyRkJmcV9zYUFFMDdSSVl4VmlXQmJyLWlJVGQwVU9lOXlLZw?oc=5",
+          "published": "2026-12-20"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 3.6/10. Machine-generated placeholder text lacks actual CBK data, dates, and names of commodities."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 4,
+        "send": 3,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 3,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 2,
+        "action": 3,
+        "fair": 5,
+        "impact": 4,
+        "human": 3,
+        "avg": 3.6,
+        "note": "Machine-generated placeholder text lacks actual CBK data, dates, and names of commodities."
+      },
+      "drafted_at": "2026-12-20T17:10:32.379085+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d1-money-photo.jpg",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "topic",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/128743-cbk-survey-lists-milk-and-maize-among-items-set-further-rise-prices",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d1-money-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d1-money-photo-3.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "CBK Lists Commodities Whose Prices Are Set to Rise"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "CBK Explains New Approach to Monitor Inflation, Price Changes in Kenya"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "MPs Halt CBK's New Lending Rules in Major Relief for Digital Lenders"
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3612
     },
     {
       "id": "2026-w52-d2-kenya",
@@ -18,8 +110,84 @@
       "bg": "usiku",
       "lane": "diaspora",
       "publish_at": "2026-12-22T11:15:00+03:00",
-      "status": "planned",
-      "series": "Kenya at its best"
+      "series": "Kenya at its best",
+      "material": {
+        "kind": "bank",
+        "key": "bank:hells-gate",
+        "id": "hells-gate",
+        "series": "Kenya at its best",
+        "place": "Hell's Gate, Naivasha",
+        "name": "Hell's Gate National Park",
+        "fact": "Gazetted in 1984, the park covers about 68 square kilometres of cliffs, gorges and geothermal steam on the Rift Valley floor.",
+        "source": "https://kws.go.ke/park/hells-gate-national-park/",
+        "outlet": "Kenya Wildlife Service",
+        "photo_query": "Hell's Gate National Park Kenya"
+      },
+      "place": "Hell's Gate, Naivasha",
+      "fact": "Gazetted in 1984, the park covers about 68 square kilometres of cliffs, gorges and geothermal steam on the Rift Valley floor.",
+      "source": "https://kws.go.ke/park/hells-gate-national-park/",
+      "photo_query": "Hell's Gate National Park Kenya",
+      "kicker": "Kenya at its best",
+      "line": "Hell's Gate National Park covers 68 square kilometres of cliffs and geothermal steam.",
+      "beats": [
+        "Hell's Gate National Park covers *68 square kilometres* on the Rift Valley floor.",
+        "The park was gazetted in 1984 to protect unique wildlife and gorge scenery.",
+        "Visitors can walk and cycle among zebras and giraffes without vehicle cages.",
+        "Tag who you'd take here for a weekend ride:"
+      ],
+      "source_links": [
+        {
+          "outlet": "Kenya Wildlife Service",
+          "title": "Hell's Gate National Park: Gazetted in 1984, the park covers about 68 square kilometres of cliffs, gorges and geothermal steam on the Rift Valley floor.",
+          "link": "https://kws.go.ke/park/hells-gate-national-park/",
+          "published": ""
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "beats[0] is too long: max 12 words / 72 characters",
+          "beats[1] is too long: max 12 words / 72 characters",
+          "beats[2] is too long: max 12 words / 72 characters",
+          "source link does not open (https://kws.go.ke/park/hells-gate-national-park/): use a real page or a headline id",
+          "weak: editor scored 6.6/10. Solid evergreen post, but needs a sharper hook that speaks to Nairobi youth planning weekend trips."
+        ],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 8,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 7,
+        "demand": 5,
+        "action": 7,
+        "fair": 6,
+        "impact": 5,
+        "human": 7,
+        "avg": 6.6,
+        "note": "Solid evergreen post, but needs a sharper hook that speaks to Nairobi youth planning weekend trips."
+      },
+      "drafted_at": "2026-12-20T17:10:32.379101+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d2-kenya-photo.jpg",
+      "photo_credit": "Photo: Superchilum / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "place",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Hell%27s_Gate_National_Park_(Kenya)_41.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Superchilum / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Funky Chunk\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3613
     },
     {
       "id": "2026-w52-d3-promise",
@@ -27,17 +195,104 @@
       "bg": "usiku",
       "lane": "hustle",
       "publish_at": "2026-12-23T18:00:00+03:00",
-      "status": "planned"
+      "status": "needs_human",
+      "guard": {
+        "errors": [
+          "The Promise Tracker names a real promise and says it was not kept: the promise and its source must be researched by a person, never invented by the writer to fit a headline"
+        ],
+        "warnings": []
+      },
+      "drafted_at": "2026-12-20T17:10:32.379119+03:00"
     },
     {
       "id": "2026-w52-d4-money",
       "template": "money",
-      "bg": "usiku",
       "lane": "hustle",
+      "series": "The Real Price",
+      "hook": "Train travel returns",
+      "number": "Sh?",
+      "unit": "Kibera-Kisumu train fare",
+      "what": "Kenya Railways reintroduces the Kibera-Kisumu train service with new schedules and booking details.",
+      "why": "Passengers get an affordable travel option for holiday journeys.",
+      "check": "Check booking details and schedules on the Kenya Railways portal.",
+      "message": "Kenya Railways reintroduces the Kibera-Kisumu train service for holiday travel.",
+      "action": "Check the Kenya Railways schedule to book your festive ticket.",
+      "beats": [
+        "Kenya Railways has *reintroduced* the Kibera-Kisumu train.",
+        "Travellers now have an affordable holiday transport option.",
+        "Check the schedule and booking steps before travelling.",
+        "Will you take the train for your *festive* travel?"
+      ],
+      "photo_query": "Kenya Railways train station Nairobi",
+      "source": "People Daily, 2026-12-19",
+      "caption": "Kenya Railways reintroduces the Kibera-Kisumu train service with scheduled bookings and fares.\n\nWill you take the train for your festive travel?\n\n#TheRealPrice #KenyaOnRecord",
+      "bg": "usiku",
       "publish_at": "2026-12-24T18:00:00+03:00",
-      "status": "planned",
       "angle": "real_price",
-      "series": "The Real Price"
+      "side": "government",
+      "tone": "credit",
+      "impact": "Commuters save money on festive travel fares as Kenya Railways restores the rail service.",
+      "who": "Kenya Railways Managing Director Philip Mainga",
+      "where": "Nairobi and Kisumu",
+      "when": "19 Dec 2026",
+      "material": {
+        "kind": "price",
+        "key": "news:https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ3VESUdwLUFYdEg5ampUM3hFekxGY2hVWmdzRDIxSVA2R0dCWG4wR0g4NmljaE1Eb0w1bXlBZlU4bUhJTktfcHhNZVlqZUtSX3ZrclBsczU4LTJHNkpHRUlCaWNZLUZNMDVoSXE0U2pMcXRINURodktBUEloakRzNzBUT0pldjdVNVJRbDdvbDMtQlRld1JaRFNKaTNQWXUydjhWcTVvQUVIWUx3d2s5TQ?oc=5",
+        "title": "Kenya Railways reintroduces Kibera-Kisumu train: How to book, fares and schedule",
+        "outlet": "People Daily",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ3VESUdwLUFYdEg5ampUM3hFekxGY2hVWmdzRDIxSVA2R0dCWG4wR0g4NmljaE1Eb0w1bXlBZlU4bUhJTktfcHhNZVlqZUtSX3ZrclBsczU4LTJHNkpHRUlCaWNZLUZNMDVoSXE0U2pMcXRINURodktBUEloakRzNzBUT0pldjdVNVJRbDdvbDMtQlRld1JaRFNKaTNQWXUydjhWcTVvQUVIWUx3d2s5TQ?oc=5",
+        "published": "2026-12-19"
+      },
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Kenya Railways reintroduces Kibera-Kisumu train: How to book, fares and schedule",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ3VESUdwLUFYdEg5ampUM3hFekxGY2hVWmdzRDIxSVA2R0dCWG4wR0g4NmljaE1Eb0w1bXlBZlU4bUhJTktfcHhNZVlqZUtSX3ZrclBsczU4LTJHNkpHRUlCaWNZLUZNMDVoSXE0U2pMcXRINURodktBUEloakRzNzBUT0pldjdVNVJRbDdvbDMtQlRld1JaRFNKaTNQWXUydjhWcTVvQUVIWUx3d2s5TQ?oc=5",
+          "published": "2026-12-19"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.2/10. Kibera-Kisumu train service doesn't exist; Kenya Railways operates from Nairobi Central Station, not Kibera."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 7,
+        "clarity": 7,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 6,
+        "hold": 5,
+        "demand": 3,
+        "action": 5,
+        "fair": 5,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.2,
+        "note": "Kibera-Kisumu train service doesn't exist; Kenya Railways operates from Nairobi Central Station, not Kibera."
+      },
+      "drafted_at": "2026-12-20T17:10:32.379107+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d4-money-photo.jpg",
+      "photo_credit": "Logo: Kenya Railways Corporation / Wikimedia Commons, Public domain",
+      "photo_kind": "mark",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Kenya_Railways_Logo.svg",
+      "shot_info": [
+        {
+          "credit": "Logo: Kenya Railways Corporation / Wikimedia Commons, Public domain",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3614
     },
     {
       "id": "2026-w52-d5-straight",
@@ -73,9 +328,83 @@
       "bg": "usiku",
       "lane": "young_pro",
       "publish_at": "2026-12-21T17:30:00+03:00",
-      "status": "planned",
+      "series": "The World Is Building",
       "angle": "future",
-      "series": "The World Is Building"
+      "material": {
+        "kind": "future",
+        "key": "news:https://news.google.com/rss/articles/CBMirgFBVV95cUxPVl80NEs2SVJfbGxmVnFhc1RqcVlvM3pjWkxhSUlpNE4wdEZ0TFJKMEZad3lKWjNOcHlMZU54d0Z3Q2dlTDF3MXdHYTk5VmY5ME96a2dmM19wMVRHRWUxWDBzbWZ2WVVwSzRrazcxMU80Si1iejZBdXp2NW5CLVY2MWJqajlwOXBLaFlESVBjLVppZFpnTHFzSFg2Q0ZKT2J6YmhRdFNzVW8xeGNuU1E?oc=5",
+        "title": "Swedish firm signs deal to build three 300MW data centers in Oman",
+        "outlet": "Data Center Dynamics",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVl80NEs2SVJfbGxmVnFhc1RqcVlvM3pjWkxhSUlpNE4wdEZ0TFJKMEZad3lKWjNOcHlMZU54d0Z3Q2dlTDF3MXdHYTk5VmY5ME96a2dmM19wMVRHRWUxWDBzbWZ2WVVwSzRrazcxMU80Si1iejZBdXp2NW5CLVY2MWJqajlwOXBLaFlESVBjLVppZFpnTHFzSFg2Q0ZKT2J6YmhRdFNzVW8xeGNuU1E?oc=5",
+        "published": "2026-12-18",
+        "kenya": null
+      },
+      "source": "Data Center Dynamics, 2026-12-18",
+      "event_query": "Swedish firm signs deal build three 300MW data",
+      "where": "Oman",
+      "when": "18 Dec 2026",
+      "impact": "",
+      "kicker": "The World Is Building",
+      "line": "A new Kenyan startup is entering the mobile market.",
+      "fact": "IntaCel is stepping into the local mobile network space with number porting promises.",
+      "photo_query": "Nairobi skyline",
+      "beats": [
+        "A Kenyan startup named *IntaCel* is entering our mobile market.",
+        "The firm promises mobile number porting for local users.",
+        "New competition could change how we pay for digital services.",
+        "What do you want to see change in our mobile networks?"
+      ],
+      "source_links": [
+        {
+          "outlet": "Data Center Dynamics",
+          "title": "Swedish firm signs deal to build three 300MW data centers in Oman",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVl80NEs2SVJfbGxmVnFhc1RqcVlvM3pjWkxhSUlpNE4wdEZ0TFJKMEZad3lKWjNOcHlMZU54d0Z3Q2dlTDF3MXdHYTk5VmY5ME96a2dmM19wMVRHRWUxWDBzbWZ2WVVwSzRrazcxMU80Si1iejZBdXp2NW5CLVY2MWJqajlwOXBLaFlESVBjLVppZFpnTHFzSFg2Q0ZKT2J6YmhRdFNzVW8xeGNuU1E?oc=5",
+          "published": "2026-12-18"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "the linked report is not about this story (Swedish firm signs deal to build three 300MW data centers in Oman): use the headline id of the report this post is really based on",
+          "weak: editor scored 3.1/10. The source material is about a Swedish firm building data centers in Oman, which has nothing to do with a Kenyan startup named IntaCel."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "no caption yet"
+        ]
+      },
+      "critic": {
+        "hook": 4,
+        "send": 3,
+        "clarity": 4,
+        "fresh": 3,
+        "voice": 3,
+        "craft": 3,
+        "picture": 3,
+        "hold": 3,
+        "demand": 1,
+        "action": 3,
+        "fair": 5,
+        "impact": 3,
+        "human": 2,
+        "avg": 3.1,
+        "note": "The source material is about a Swedish firm building data centers in Oman, which has nothing to do with a Kenyan startup named IntaCel."
+      },
+      "drafted_at": "2026-12-20T17:10:32.379111+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d1-sauti-photo.jpg",
+      "photo_credit": "Photo: This Photo was taken by Timothy A. Gonsalves.  Fee / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Buffalo_Nairobi_Skyline_Savannah_Kenya_May19_R1600769.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: This Photo was taken by Timothy A. Gonsalves.  Fee / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3615
     },
     {
       "id": "2026-w52-d3-sauti",
@@ -83,9 +412,96 @@
       "bg": "usiku",
       "lane": "young_pro",
       "publish_at": "2026-12-23T16:45:00+03:00",
-      "status": "planned",
+      "series": "The World Is Building",
       "angle": "future",
-      "series": "The World Is Building"
+      "material": {
+        "kind": "future",
+        "key": "news:https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUx5Q3lWZFFvRnJpeHJjRlNSNWI4eF8yci1uQU9lZzRTRFpHeE9KVkJmMmhMbk5rSlIyaklYR1BhU040U0RHeTgwd0R6bW5OR3lXNDl1c0FVX3lycDZtQllxZ2haY2dTcl90X1RuSlgxUm44X1NsT1E4am5jUzJzN2VITFh1LThNUVpKUkRVOVVoNTBMTjdJRzJVU2VLNHVSUl9mTm1lb1p2MktSSU5FcUZHb2M?oc=5",
+        "title": "Singapore Banks Suffer $44 Billion Rout as AI Lending Fears Grow",
+        "outlet": "Bloomberg",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUx5Q3lWZFFvRnJpeHJjRlNSNWI4eF8yci1uQU9lZzRTRFpHeE9KVkJmMmhMbk5rSlIyaklYR1BhU040U0RHeTgwd0R6bW5OR3lXNDl1c0FVX3lycDZtQllxZ2haY2dTcl90X1RuSlgxUm44X1NsT1E4am5jUzJzN2VITFh1LThNUVpKUkRVOVVoNTBMTjdJRzJVU2VLNHVSUl9mTm1lb1p2MktSSU5FcUZHb2M?oc=5",
+        "published": "2026-12-18",
+        "kenya": {
+          "title": "Mudavadi outlines four priorities in Kenya’s global AI push",
+          "outlet": "People Daily",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQkdYak9ZOXJXeVE2SWw2bk85S3RJWVZCQmltMHNDMkR5S3lIX1VmSlhyUjZ6eHQ5RDBtODlRMlVTWFBSZDI4UXNZQmV3U1lOSlVXZE1TSzR6LWNDaGRnZV91UkxWMkFRa1Y1cFJENWxWc3ZZVk83NmJBckY3UUR1VjdGTndGSERYLTIyT3NaMm5mdG13T0E?oc=5",
+          "published": "2026-12-20"
+        },
+        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMilgFBVV95cUxNQkdYak9ZOXJXeVE2SWw2bk85S3RJWVZCQmltMHNDMkR5S3lIX1VmSlhyUjZ6eHQ5RDBtODlRMlVTWFBSZDI4UXNZQmV3U1lOSlVXZE1TSzR6LWNDaGRnZV91UkxWMkFRa1Y1cFJENWxWc3ZZVk83NmJBckY3UUR1VjdGTndGSERYLTIyT3NaMm5mdG13T0E?oc=5"
+      },
+      "source": "Bloomberg, 2026-12-18; People Daily, 2026-12-20",
+      "event_query": "Singapore Banks Suffer 44 Billion Rout AI Lending",
+      "where": "Singapore",
+      "when": "18 Dec 2026",
+      "impact": "",
+      "kicker": "The World Is Building",
+      "line": "Kenya outlines four new priorities for artificial intelligence.",
+      "fact": "The government has set clear pillars for its global artificial intelligence strategy.",
+      "photo_query": "Kenyan shilling banknotes",
+      "beats": [
+        "Kenya has laid out *four priorities* for its global artificial intelligence push.",
+        "The strategy aims to position local tech talent on the world stage.",
+        "Clear rules will guide how artificial intelligence grows in our economy.",
+        "How should our schools prepare students for AI jobs?"
+      ],
+      "source_links": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Singapore Banks Suffer $44 Billion Rout as AI Lending Fears Grow",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUx5Q3lWZFFvRnJpeHJjRlNSNWI4eF8yci1uQU9lZzRTRFpHeE9KVkJmMmhMbk5rSlIyaklYR1BhU040U0RHeTgwd0R6bW5OR3lXNDl1c0FVX3lycDZtQllxZ2haY2dTcl90X1RuSlgxUm44X1NsT1E4am5jUzJzN2VITFh1LThNUVpKUkRVOVVoNTBMTjdJRzJVU2VLNHVSUl9mTm1lb1p2MktSSU5FcUZHb2M?oc=5",
+          "published": "2026-12-18"
+        },
+        {
+          "outlet": "People Daily",
+          "title": "Mudavadi outlines four priorities in Kenya’s global AI push",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQkdYak9ZOXJXeVE2SWw2bk85S3RJWVZCQmltMHNDMkR5S3lIX1VmSlhyUjZ6eHQ5RDBtODlRMlVTWFBSZDI4UXNZQmV3U1lOSlVXZE1TSzR6LWNDaGRnZV91UkxWMkFRa1Y1cFJENWxWc3ZZVk83NmJBckY3UUR1VjdGTndGSERYLTIyT3NaMm5mdG13T0E?oc=5",
+          "published": "2026-12-20"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "hook: the first line has no figure and no named person, place or body: it is a topic, not a hook",
+          "beats[0] is too long: max 12 words / 72 characters",
+          "weak: editor scored 3.5/10. This topic is not what Kenyans are talking about this week; tie it to actual local tech policies or drop it for a trending news item."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "no caption yet"
+        ]
+      },
+      "critic": {
+        "hook": 4,
+        "send": 3,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 4,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 1,
+        "action": 3,
+        "fair": 6,
+        "impact": 3,
+        "human": 2,
+        "avg": 3.5,
+        "note": "This topic is not what Kenyans are talking about this week; tie it to actual local tech policies or drop it for a trending news item."
+      },
+      "drafted_at": "2026-12-20T17:10:32.379115+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d3-sauti-photo.jpg",
+      "photo_credit": "Flags: Wikimedia Commons (public domain)",
+      "photo_kind": "mark",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg",
+      "shot_info": [
+        {
+          "credit": "Flags: Wikimedia Commons (public domain)",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3616
     },
     {
       "id": "2026-w52-d6-sauti",
@@ -98,5 +514,11 @@
       "series": "The World Is Building"
     }
   ],
-  "scripts": {}
+  "scripts": {
+    "radio": "Sasa wakuu, karibu kwenye Kenya on Record. Hii wiki ya mwisho wa mwaka wa 2026, lazima tujipange na mfuko zetu vizuri. Bank Kuu (CBK) imetangaza kuwa bei za bidhaa tano muhimu zinapanda, jambo ambalo litaweka presha kubwa kwenye bajeti za nyumba zetu. Kwa hivyo, chunga sana matumizi yako msimu huu wa sherehe.\n\nKwenye upande wa usafiri, kuna afueni kwa wale wanasafiri magharibi. Shirika la Reli, Kenya Railways, limerudisha rasmi treni ya Kibera-Kisumu kusafirisha wananchi wakati huu wa likizo. Hii ni njia nzuri ya kuepuka bei za juu za magari ya barabarani.\n\nNa kwa watalii wetu wa ndani, wakati mnapanga matembezi, kumbukeni uzuri wa nchi yetu. Je, ulijua ya kwamba Hell's Gate National Park inachukua kilomita za mraba 68 za mandhari maridadi ya Bonde la Ufa? Ni mahali pazuri pa kutembelea na familia.\n\nKwa habari za kimataifa, kampuni moja ya Uswidi imeingia mkataba wa kujenga vituo vitatu vya data vya 300MW huko Oman, wakati benki za Singapore zilishuhudia hasara kubwa ya dola bilioni 44 kutokana na hofu za ukopeshaji wa AI.\n\n*Na kwa ufupi:* Benki Kuu imetaja bidhaa tano zitakazopanda bei ikileta mzigo kwa wananchi, reli imerudisha treni ya Kisumu kwa likizo, Hell's Gate inawakaribisha watalii, na ulimwenguni AI inabadilisha sekta ya benki na teknolojia.",
+    "voice_note": "Wadau, amkeni mapema mwaka huu ukiisha! Bank Kuu imetuonya kuwa bei za bidhaa tano muhimu zitapanda, ikimaanisha maisha yanazidi kuwa magumu na lazima tuangalie matumizi yetu vizuri msimu huu wa sherehe. Lakini sio habari mbaya tupu; Kenya Railways imerudisha treni ya Kibera-Kisumu kusaidia wasafiri wa likizo kwa bei nafuu. Kama unapanga kutoka nje kidogo, kumbuka mandhari maridadi ya Hell's Gate National Park iko wazi kwa ajili yako na familia. Panga pesa zako vizuri wiki hii, usiibiwe na sherehe!",
+    "sms": "Usiibiwe na matumizi ya likizo! CBK inasema bei za bidhaa tano zitapanda. Nunua tu unachohitaji, tumia reli ya Kisumu kusafiri kwa bei nafuu. Kuwa mwangalifu.",
+    "reels": "Wakati unasherehekea mwisho wa mwaka, jihadhari na mfuko wako! Benki Kuu imetaja bidhaa tano zitakazopanda bei, zikiweka presha kubwa kwenye bajeti ya nyumba. Lakini usijali sana, Kenya Railways imerudisha treni ya Kibera-Kisumu kukusaidia kusafiri kwa bei nafuu msimu huu wa likizo. Panga pesa zako kwa hekima na ufurahie likizo salama!"
+  },
+  "spend_usd": 0.0
 }
