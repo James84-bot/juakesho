@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T09:46:34.596123+00:00",
+  "fetched": "2026-12-20T11:02:45.782718+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -42,6 +42,28 @@
           "title": "SGR fully booked ahead of Christmas and New Year celebrations",
           "url": "https://capitalfm.africa/sgr-fully-booked-ahead-of-christmas-and-new-year-celebrations/",
           "source": "Capital FM Africa"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "kai havertz",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "Kai Havertz reaches decision on leaving Arsenal for Bayern Munich in January",
+          "url": "https://www.football365.com/news/kai-havertz-arsenal-bayern-munich-january-transfer-deal-latest-update",
+          "source": "Football365"
+        },
+        {
+          "title": "Arsenal transfer news: Kai Havertz, Jamal Musiala swap question answered amid 'relaxed' contract update",
+          "url": "https://www.sportsmole.co.uk/football/arsenal/transfer-talk/news/havertz-musiala-swap-question-answered-as-arsenal-contract-update-drops_611532.html",
+          "source": "Sports Mole"
+        },
+        {
+          "title": "Arsenal contract update as Sky Sports address Bayern Munich links",
+          "url": "https://www.nowarsenal.com/transfer-news/arsenal-contract-update-as-sky-sports-address-bayern-munich-links/",
+          "source": "now.arsenal"
         }
       ]
     },
@@ -95,18 +117,18 @@
       "traffic": "200+",
       "news": [
         {
-          "title": "KUCCPS expands student support to 17 Huduma Centres and WhatsApp",
-          "url": "https://educationnews.co.ke/news/kuccps-expands-student-support-to-17-huduma-centres-and-whatsapp",
-          "source": "Education News"
-        },
-        {
           "title": "KUCCPS announces major service reforms ahead of 2026 KCSE results",
           "url": "https://peopledaily.digital/news/kuccps-announces-major-service-reforms-ahead-of-2026-kcse-results",
           "source": "People Daily"
         },
         {
-          "title": "KUCCPS placement debate exposes gap between grades and access",
-          "url": "https://educationnews.co.ke/news/kuccps-placement-debate-exposes-gap-between-grades-and-access",
+          "title": "KUCCPS Announces Major Changes Affecting Student Placement",
+          "url": "https://www.kenyans.co.ke/news/130412-kuccps-begins-digital-overhaul-improve-student-placement-follow-ups",
+          "source": "Kenyans.co.ke"
+        },
+        {
+          "title": "KUCCPS expands student support to 17 Huduma Centres and WhatsApp",
+          "url": "https://educationnews.co.ke/news/kuccps-expands-student-support-to-17-huduma-centres-and-whatsapp",
           "source": "Education News"
         }
       ]
@@ -127,9 +149,9 @@
           "source": "Africa.com"
         },
         {
-          "title": "KENYA AIR FORCE EMBRACES ARTIFICIAL INTELLIGENCE FOR FUTURE READINESS",
-          "url": "https://www.mod.go.ke/news/kenya-air-force-embraces-artificial-intelligence-for-future-readiness/",
-          "source": "Ministry of Defence – Kenya"
+          "title": "Kenya Air Force Embraces Artificial Intelligence for Future Readiness",
+          "url": "https://africa.com/apo/kenya-air-force-embraces-artificial-intelligence-for-future-readiness",
+          "source": "Africa.com"
         }
       ]
     },
@@ -157,28 +179,6 @@
     },
     {
       "geo": "KE",
-      "title": "kai havertz",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "Kai Havertz reaches decision on leaving Arsenal for Bayern Munich in January",
-          "url": "https://www.football365.com/news/kai-havertz-arsenal-bayern-munich-january-transfer-deal-latest-update",
-          "source": "Football365"
-        },
-        {
-          "title": "Arsenal transfer news: Kai Havertz, Jamal Musiala swap question answered amid 'relaxed' contract update",
-          "url": "https://www.sportsmole.co.uk/football/arsenal/transfer-talk/news/havertz-musiala-swap-question-answered-as-arsenal-contract-update-drops_611532.html",
-          "source": "Sports Mole"
-        },
-        {
-          "title": "Arsenal contract update as Sky Sports address Bayern Munich links",
-          "url": "https://www.nowarsenal.com/transfer-news/arsenal-contract-update-as-sky-sports-address-bayern-munich-links/",
-          "source": "now.arsenal"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
       "title": "boda boda",
       "traffic": "100+",
       "news": [
@@ -198,31 +198,13 @@
           "source": "Kenyans.co.ke"
         }
       ]
-    },
-    {
-      "geo": "KE",
-      "title": "selections",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "Gachagua says latest opposition meetings meant to pick presidential candidate",
-          "url": "https://citizen.digital/article/gachagua-says-latest-opposition-meetings-meant-to-pick-presidential-candidate-n395890",
-          "source": "Citizen Digital"
-        },
-        {
-          "title": "Gachagua says opposition closing in on Ruto challenger",
-          "url": "https://www.standardmedia.co.ke/politics/article/2001564605/gachagua-says-opposition-closing-in-on-ruto-challenger",
-          "source": "The Standard"
-        },
-        {
-          "title": "What is the right time to name a flagbearer?",
-          "url": "https://nation.africa/kenya/blogs-opinion/blogs/what-is-the-right-time-to-name-a-flagbearer--11251332",
-          "source": "Daily Nation"
-        }
-      ],
-      "civic": true
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "title": "kenya rugby union",
+      "why": "unsafe: 'death'"
+    }
+  ],
   "errors": {}
 }
