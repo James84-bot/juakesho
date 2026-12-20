@@ -9935,7 +9935,7 @@
           "link": "https://dailysport.co.ke/reline-and-triumph-at-sisibo-marathon/"
         }
       ],
-      "status": "approved",
+      "status": "publish_failed",
       "guard": {
         "errors": [],
         "warnings": [
@@ -9996,7 +9996,9 @@
       "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "tg_msg": 3591,
       "auto": true,
-      "decided_at": "2026-12-20T15:27:00.075279+03:00"
+      "decided_at": "2026-12-20T15:27:00.075279+03:00",
+      "attempts": 1,
+      "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W51/2026-w51-hot-1220a-r2.mp4. Has GitHub Pages finished deploying?"
     },
     {
       "id": "2026-w51-hot-1220a",
@@ -10264,12 +10266,30 @@
       "id": "2026-w51-hot-1220a-r5",
       "template": "sauti",
       "lane": "everyone",
+      "kicker": "Football fans",
+      "line": "Aldrine Kibet earns his *first-team call-up* at Spanish club Celta Vigo.",
+      "fact": "Celta Vigo head coach Giráldez promoted Kenyan midfielder Aldrine Kibet to the senior first team.",
+      "source": "K24 Digital, 2026-12-20, K24 Digital, 2026-12-20",
+      "photo_query": "football stadium pitch ball",
+      "message": "Aldrine Kibet earns his maiden first-team call-up at La Liga club Celta Vigo.",
+      "action": "Follow young Kenyan players abroad and support grassroots football academies.",
+      "beats": [
+        "Aldrine Kibet earned his *first-team call-up* at Celta Vigo.",
+        "Head coach Giráldez praised the young Kenyan talent from *Kitale*.",
+        "He joins the Spanish top tier after rising through school football.",
+        "Which Kenyan youngster will be the next *breakout star* in Europe?"
+      ],
+      "caption": "Aldrine Kibet has earned his maiden first-team call-up at Spanish club Celta Vigo.\n\nFrom Kitale to La Liga, Kenya's young talent is proving itself on the global stage.\n\nWhich Kenyan youngster will be the next breakout star abroad?\n\n#AldrineKibet #KenyaOnRecord",
+      "who": "Aldrine Kibet and Celta Vigo",
+      "where": "Kitale",
+      "when": "20 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "A Kenyan academy talent reaches elite European football.",
       "bg": "usiku",
       "publish_at": "2026-12-20T16:30:00+03:00",
       "hot": true,
       "beat": "sport",
-      "version": 3,
-      "status": "planned",
       "avoid": [
         "Over 600 Kenyan CEOs warn that heavy taxes and costly bank loans threaten private sector jobs.",
         "Kenya Met forecasts heavy rainfall in 41 counties over the next five days.",
@@ -10278,14 +10298,159 @@
         "Arsenal and Manchester United meet in a Premier League match.",
         "Liverpool defeated Tottenham 2-1 to stay near the top of the Premier League table."
       ],
-      "fix": "failed a guard rule"
+      "version": 3,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "K24 Digital",
+          "title": "Celta Vigo coach Giráldez praises Kenya’s Aldrine Kibet after earning maiden first-team call-up",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLWUxUlotSTc1d0tuWnJzUVpPa1Q3NEpBbGt4NHNZWnRMc094RlltLWpqeER3LXowMXhoOUkxVE1rVmh4V3FvWWhJTXRTVFF6UVNIODVQam5GOUs2YXVNT0NSWl9GRS1DbWpEUy1fNUFRQ0pLMzFNbTNXMVBxUXNkQkVxYnhZMVl0NWlVbVVIeHlxMFJZYzdLcXo1cDFoZEdIQTB6VmJWZS1ZRGo3enlEQThsSXVCcGlmSjRFYWEzenJGYmtzcWF2bw?oc=5",
+          "published": "2026-12-20"
+        },
+        {
+          "outlet": "K24 Digital",
+          "title": "From Kitale to La Liga: Aldrine Kibet’s remarkable journey to Celta Vigo first-team call-up",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPajFxOGcxbmtWSGFfYXl5YUh5c1FRVlNhUWhfQkl1N2pPR0p3dmN2M1MyYTNOdWRoc3dlSWRLaTQyYVBPc2JfWGxnczE4Q3R5ekFLa0F4LXB3RU9mVHY1NzRwQVZYaHVISE84M092V3I1NTZ4TTFVWGc1QkRNYWNMcDM1ejhxZnpXWlZfNVlYNy1Ic055Yy1hR25oTWhqOWMxZFpsSzdVUjVaeDNIX3ZBTkJUN2ZwWG11X1hsalN0VEg4UQ?oc=5",
+          "published": "2026-12-20"
+        }
+      ],
+      "quotes": [],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.0/10. Replace textbook phrasing and standard hashtags with specific names, concrete details, and a genuine reader question."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 7,
+        "clarity": 7,
+        "fresh": 6,
+        "voice": 6,
+        "craft": 6,
+        "picture": 5,
+        "hold": 6,
+        "demand": 8,
+        "action": 4,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 6.0,
+        "note": "Replace textbook phrasing and standard hashtags with specific names, concrete details, and a genuine reader question."
+      },
+      "drafted_at": "2026-12-20T16:12:31.354384+03:00",
+      "replaced_by": "2026-w51-hot-1220a-r6",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1220a-r5-photo.jpg",
+      "photo_credit": "File photo: Adrián Estévez (Estevoaei) / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "file",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Celta_de_Vigo.jpg",
+      "shot_info": [
+        {
+          "credit": "File photo: Adrián Estévez (Estevoaei) / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3601
+    },
+    {
+      "id": "2026-w51-hot-1220a-r6",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Books",
+      "line": "Kenyan author *completes* a 240-hour reading world record challenge.",
+      "fact": "The author completed 240 hours of reading to set a new record.",
+      "message": "Kenyan author finishes a 240-hour reading world record attempt.",
+      "photo_query": "books in a Kenyan library",
+      "source": "KBC Digital, 2026-12-20",
+      "caption": "A Kenyan author completed 240 hours of reading in a fresh world record attempt. Reading takes discipline.\n\nTag a book lover: who would read for ten days straight?\n\n#KenyaOnRecord",
+      "beats": [
+        "A Kenyan author completed a ten-day continuous reading challenge.",
+        "The challenge pushed local reading limits to 240 hours straight.",
+        "Tag a book lover: who would read for ten days straight?"
+      ],
+      "action": "Support local writers by buying and reading books by Kenyan authors",
+      "who": "Kenyan authors",
+      "where": "National",
+      "when": "20 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Local readers and authors win when literature gains space.",
+      "bg": "usiku",
+      "publish_at": "2026-12-20T16:32:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Over 600 Kenyan CEOs warn that heavy taxes and costly bank loans threaten private sector jobs.",
+        "Kenya Met forecasts heavy rainfall in 41 counties over the next five days.",
+        "Benard Cheruiyot and Catherine Amanang'ole won the first Sisibo Marathon titles in Eldoret.",
+        "Kenyan rugby legend Andy Mwenesi laid to rest after decades of dedication to local and national rugby.",
+        "Arsenal and Manchester United meet in a Premier League match.",
+        "Liverpool defeated Tottenham 2-1 to stay near the top of the Premier League table.",
+        "Aldrine Kibet earns his maiden first-team call-up at La Liga club Celta Vigo."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "KBC Digital",
+          "title": "Kenyan author completes 240-hour reading world record attempt challenge",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWm81N2tjelN4ODNQQXI2Mld5WS1CVW5TSV8zZjhCZTNQdFRlckl0bVdqLUNQU3FrUzJ6c3BOcTdEVVBNbnk0NWRaeFVGdlhZVDNmZDIzUmxWb0FjT3J3ZXFNSGFfbVlTRHdnMmphejNXTEVMSDZ3Yy10OGE3TEttRF8zMU9SOFBaOFZTdVpYRURLYWVVOUk0WGVB?oc=5",
+          "published": "2026-12-20"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.5/10. Use the author's name, city, and exact book or venue instead of generic phrasing."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 6,
+        "clarity": 5,
+        "fresh": 4,
+        "voice": 3,
+        "craft": 4,
+        "picture": 4,
+        "hold": 5,
+        "demand": 4,
+        "action": 3,
+        "fair": 7,
+        "impact": 4,
+        "human": 4,
+        "avg": 4.5,
+        "note": "Use the author's name, city, and exact book or venue instead of generic phrasing."
+      },
+      "drafted_at": "2026-12-20T16:14:55.145865+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1220a-r6-photo.jpg",
+      "photo_credit": "Photo: Henze, Adolf / Wikimedia Commons, Public domain",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Section_6_Henze%27s_Erd-Globus._(IA_dr_section-6-henzes-erd-globus-10681006).jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Henze, Adolf / Wikimedia Commons, Public domain",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3602
     }
   ],
   "scripts": {
-    "radio": "Sasa, wewe mpenzi wa soka wa Kenya on Record, karibu kwenye dokezo letu la michezo wiki hii. Siku ya Jumapili, uwanjani Anfield, Liverpool walionyesha ukakamavu na kuwalaza Tottenham Hotspurs mabao mawili kwa moja. Mchezo huu ulikuwa wa kuvutia kweli kweli, huku kila upande ukipigana kwa jino na ukucha kutafuta alama tatu muhimu.\n\nMatokeo haya yanaiweka Liverpool pazuri sana, wakiwa karibu kabisa na kilele cha jedwali la Ligi Kuu ya Uingereza msimu huu. Ni ishara tosha kwamba mbio za ubingwa mwaka huu zitakuwa za kusisimua hadi dakika za mwisho. Kule mashinani kwetu, kutoka viwanja vya posta hadi maduka ya kahawa hapa Nairobi na kote nchini, mashabiki walikuwa wakijadiliana jinsi safu ya ushambuliaji ya Liverpool ilivyopambana hadi dakika za lala salama kulinda ushindi huo.\n\nKumbuka, soka ni mchezo wa burudani na kuleta jamii pamoja, lakini pia ni muhimu kuweka akili timamu na kutoweka akiba yako yote kwenye kubeti. Furahia mechi, lakini linda mfuko wako!\n\n*Habari kwa ufupi:* Liverpool imewanyuka Tottenham mabao 2-1 na kusalia karibu na kilele cha Ligi Kuu ya Uingereza.",
-    "voice_note": "Sasa wakuu, mkoaje? Wiki hii kwenye soka, Liverpool walionyesha moto mkubwa baada ya kuwatandika Tottenham mabao 2-1. Ushindi huu unawapa nafasi nzuri sana ya kusalia karibu na kilele cha msimamo wa Ligi Kuu ya Uingereza. Ni wazi kwamba msimu huu unazidi kuwa mgumu na wa kusisimua kila wiki inapita. Endelea kufuatilia Kenya on Record tukuletee uhondo zaidi wa michezo na uwajibikaji kila wiki.",
-    "sms": "Usiibiwe: Epuka kutapeliwa na tovuti feki za kubeti ukishangilia ushindi wa Liverpool. Linda pesa zako za dharura, usitumie kila kitu kwenye kamari.",
-    "reels": "Hali ikoje wiki hii kwenye Ligi Kuu ya Uingereza? Liverpool wamefanya kweli baada ya kuwachapa Tottenham mabao mawili kwa moja katika mechi kali iliyowacha mashabiki vinywa wazi. Ushindi huu unawapa nguvu mpya na kuwasukuma karibu kabisa na kilele cha jedwali. Je, wewe unaona nani atachukua kombe hili msimu huu? Dondosha maoni yako hapa chini, na ukumbuke kuweka akili kwenye kubeti. Hii ni Kenya on Record!"
+    "radio": "Mambo vipi, msikilizaji wa Kenya on Record. Mimi ni wako, na leo tunatazama stori iliyotugusa wiki hii. Mwandishi wetu wa Kitanzania—samahani, mwandishi wetu wa Kenya!—ametoka tu kumaliza jaribio la kuvunja rekodi ya dunia ya kusoma kwa saa mia mbili na arubaini bila kusimama. Hiyo si kazi ndogo; ni nidhamu ya kipekee na uvumilivu wa kiwango cha juu.\n\nLakini tukitoka hapo, hebu tuangalie ukweli mkubwa nyuma ya hili. Katika nchi yetu, watu binafsi wanafanya mambo makubwa sana kwa jasho lao wenyewe. Vijana wanajituma, wanapambana na mifumo migumu, na kuweka bendera yetu juu bila msaada mkubwa kutoka kwa serikali au wizara husika. Swali ni je, tunawapa motisha gani hawa mashujaa wetu wa kila siku kabla hawajafika huko?\n\nKumbuka, maendeleo hayaongozwi na maneno matupu kwenye mikutano, bali ni vitendo na juhudi kama hizi za raia wetu. Tuwapongeze, lakini pia tuwakumbushe viongozi wetu kuwa vipaji vinahitaji mazingira rafiki ili viweze kustawi.\n\n*Kwa kifupi: Mwandishi wa Kenya amekamilisha saa 240 za kusoma ili kuweka rekodi ya dunia. Hii inaonyesha nguvu ya vijana wetu, licha ya kukosa uwezo wa kutosha kutoka serikalini. Ni wakati wa viongozi wetu kuwekeza kwa vitendo, si kwa maneno matupu.*",
+    "voice_note": "Acha nikushow kitu, mzee. Wewe unajua mwandishi wetu wa Kenya ametoka kumaliza kusoma kwa saa 240 mfululizo kujaribu kuvunja rekodi ya dunia? Hiyo si mchezo, ni nguvu ya kujituma wenyewe bila kusubiri serikali. Lakini swali langu ni moja: Je, serikali yetu inatambua na kusapoti hizi juhudi ama tunasubiri hadi mtu afanye makubwa ndipo tupige makofi na kupiga picha? Hapa Kenya on Record, tunataka kuona wizara zikisimama na vijana wetu. Pambana kivyako vyako ni mzuri, lakini mfumo ukikusaidia ndio inawamba zaidi. Wewe unaonaje?",
+    "sms": "Kenya on Record: Kusherehekea rekodi za dunia ni sawa, lakini serikali lazima iwekeze kwa vipaji vya vijana wetu kwa vitendo, si kwa sifa za mitandaoni tu.",
+    "reels": "Saa mia mbili na arubaini za kusoma bila kulala! Mwandishi wetu wa Kenya ameonyesha ulimwengu nini maana ya uvumilivu. Lakini ukweli ni huu: vijana wetu wanapambana peke yao bila mfumo wa kuwawezesha. Tunasherehekea ushindi wao, lakini ni lini serikali itaacha siasa na kuanza kuwekeza kikamilifu kwa vipaji vyetu?"
   },
   "spend_usd": 0.0
 }
