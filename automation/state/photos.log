@@ -1,14 +1,13 @@
-feed KBC: 60 items, 60 with an image
+feed KBC failed: <urlopen error _ssl.c:1001: The handshake operation timed out>
 feed Capital FM: 60 items, 60 with an image
 feed Capital FM Politics: 60 items, 60 with an image
 feed Kenyans.co.ke: 20 items, 0 with an image
 feed The Standard: 30 items, 30 with an image
-feed Nation: 25 items, 0 with an image
-posted for 2026-w51-hot-1220: 2 matching reports (person '', names ['meteorological', 'christmas'], words ['forecasts', 'heavy', 'rainfall', 'counties', 'next'])
-Capital FM page not read: HTTP Error 403: Forbidden
-skipped Capital FM image: HTTP Error 403: Forbidden
-skipped Kenyans.co.ke image: HTTP Error 404: Not Found
-picked Kenyans.co.ke (4, detail 0.362, 700x350): Kenya Met Names Counties to Receive Rains Over Next 5 Days
-Capital FM page not read: HTTP Error 403: Forbidden
-skipped Capital FM image: HTTP Error 403: Forbidden
-topic photos for 2026-w51-hot-1220: 0 recent reports on ['rainy']
+feed Nation failed: HTTP Error 404: Not Found
+posted for 2026-w51-hot-1220a: 0 matching reports (person 'cheruiyot', names ['cheruiyot', 'catherine', 'amanang', 'sisibo'], words ['benard', 'catherine', 'amanang', 'first', 'sisibo'])
+news search 'cheruiyot catherine amanang' for 2026-w51-hot-1220a: 5 reports
+skipped The Eastleigh Voice: an edited graphic, not a photo (Two photos joined side by side) (https://publish.eastleighvoice.co.ke/mugera_lock/uploads/202)
+skipped The Eastleigh Voice: an edited graphic, not a photo (Two photos joined side by side) (https://publish.eastleighvoice.co.ke/mugera_lock/uploads/202)
+skipped Mozzart Sport Kenya: an edited graphic, not a photo (Two photos joined side by side) (https://cdn3.mozzartsport.co.ke/upload/825x464/News/Image/20)
+picked The Kenyan Diaspora Media from the news search: Amanang’ole and Cheruiyot carries the day as Eldoret city hosts inaugu
+topic photos for 2026-w51-hot-1220a: 0 recent reports on ['marathon', 'finish', 'line']

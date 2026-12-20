@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T11:09:59.980221+00:00",
+  "fetched": "2026-12-20T11:13:29.202078+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -157,28 +157,6 @@
     },
     {
       "geo": "KE",
-      "title": "joao pedro chelsea aston villa",
-      "traffic": "200+",
-      "news": [
-        {
-          "title": "Xabi Alonso confirms Chelsea team news for Aston Villa | News | Official Site",
-          "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa",
-          "source": "Chelsea Football Club"
-        },
-        {
-          "title": "Chelsea XI vs Aston Villa: Predicted lineup and confirmed team news",
-          "url": "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-aston-villa-predicted-lineup-confirmed-team-news-injury-latest-premier-league-2026-b1309363.html",
-          "source": "London Evening Standard"
-        },
-        {
-          "title": "Chelsea injury, suspension list and return dates vs. Aston Villa: Joao Pedro, Moises Caicedo, Emmanuel Emegha latest",
-          "url": "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/pedro-caicedo-boost-chelsea-injury-suspension-list-vs-aston-villa_611394.html",
-          "source": "Sports Mole"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
       "title": "boda boda",
       "traffic": "100+",
       "news": [
@@ -201,6 +179,10 @@
     }
   ],
   "dropped": [
+    {
+      "title": "fiorentina vs bologna",
+      "why": "unsafe: 'Betting'"
+    },
     {
       "title": "kenya rugby union",
       "why": "unsafe: 'death'"
