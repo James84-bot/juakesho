@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-20T05:29:31.113078+00:00",
+  "fetched": "2026-12-20T05:43:07.923085+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -20,28 +20,6 @@
           "title": "Barcelona vs Real Sociedad Confirmed Lineups",
           "url": "https://www.whoscored.com/news/MEWQgpwDyU6WM8ph3wUFTw/show/cng112-20261219-barcelona-vs-real-sociedad-confirmed-lineup-1797706396",
           "source": "WhoScored.com"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "saint-pierre milizac vs psg",
-      "traffic": "5000+",
-      "news": [
-        {
-          "title": "Saint-Pierre Milizac vs Paris Saint-Germain: Coupe de France stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c933gkgkxmpnt",
-          "source": "BBC"
-        },
-        {
-          "title": "Maghnes Akliouche doubles his goal tally for the season with brace in French Cup",
-          "url": "https://tribuna.com/en/news/2026-12-19-maghnes-akliouche-doubles-his-goal-tally-for-the-season-with-brace-in-french-cup/",
-          "source": "Tribuna.com"
-        },
-        {
-          "title": "Axel Koukaba makes debut at 16 as PSG win 6-0 in French Cup",
-          "url": "https://www.tufutbolero.com/en/news/axel-koukaba-makes-debut-at-16-as-psg-win-6-0-in-french-cup-25b7b7",
-          "source": "Tu Futbolero"
         }
       ]
     },
@@ -95,41 +73,19 @@
       "traffic": "200+",
       "news": [
         {
-          "title": "La Roma sprofonda, la Juve rinasce: tris all'Olimpico, Spalletti respira, Gasp saluta lo scudetto?",
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/19-12-2026/roma-juventus-live-risultato-e-gol-in-diretta-serie-a.shtml",
-          "source": "La Gazzetta dello Sport"
+          "title": "Chi svaligia le case di Roma. Le bande, le loro regole e dove colpiscono",
+          "url": "https://www.romatoday.it/dossier/criminalita/bande-furti-appartamento-chi-sono.html",
+          "source": "RomaToday"
         },
         {
-          "title": "Dybala e la squadra sotto la Sud dopo il ko: cosa è successo",
-          "url": "https://sport.sky.it/calcio/serie-a/video/2026/12/19/roma-juventus-fischi-tifosi-dybala-ricostruzione-1148631",
-          "source": "Sky Sport"
+          "title": "Quel cadavere nel baule a via Frattina: la nascita della “Scientifica” a Roma",
+          "url": "https://www.ilfoglio.it/roma-capoccia/2026/12/20/news/quel-cadavere-nel-baule-a-via-frattina-la-nascita-della-scientifica-a-roma--416887",
+          "source": "Il Foglio"
         },
         {
-          "title": "Roma-Juve 0-3, contestazione per i giallorossi all’Olimpico: tutti i giocatori sotto la Curva",
-          "url": "https://www.egnews.it/roma-juve-0-3-contestazione-per-i-giallorossi-allolimpico-tutti-i-giocatori-sotto-la-curva/",
-          "source": "www.egnews.it"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "nuggets vs lakers",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "Nuggets' newcomers to debut vs. Lakers; Doncic ruled out",
-          "url": "https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers",
-          "source": "ESPN"
-        },
-        {
-          "title": "Rui Hachimura will start in Denver debut",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/rui-hachimura-will-start-in-denver-debut",
-          "source": "NBC Sports"
-        },
-        {
-          "title": "Lakers Player Ratings: Austin Reaves And Quentin Grimes Combine For 52 Points To Beat Nuggets Without Luka Doncic",
-          "url": "https://fadeawayworld.net/nba/lakers-player-ratings-austin-reaves-and-quentin-grimes-combine-for-52-points-to-beat-nuggets-without-luka-doncic",
-          "source": "Fadeaway World"
+          "title": "Luca Cremasco premiato a Roma tra le “10 Eccellenze di Stato”, per il suo supporto psicologico a Crans-Montana",
+          "url": "https://www.qdpnews.it/primo-piano/luca-cremasco-premiato-a-roma-tra-le-10-eccellenze-di-stato-per-il-suo-supporto-psicologico-a-crans-montana/",
+          "source": "Qdpnews"
         }
       ]
     },
@@ -172,14 +128,22 @@
           "source": "bz Basel"
         },
         {
-          "title": "Pfützen statt Heimsieg im St.-Jakob-Park",
-          "url": "https://www.bluewin.ch/de/sport/fussball/pfuetzen-statt-heimsieg-im-st-jakob-park-li.3720675",
-          "source": "blue News"
+          "title": "FCB vs. FCZ – hier gibt es das Super-League-Spiel im Liveticker",
+          "url": "https://www.watson.ch/sport/liveticker/985501967-super-league-im-liveticker-der-fc-basel-empfaengt-den-fc-zuerich",
+          "source": "Watson"
         }
       ]
     }
   ],
   "dropped": [
+    {
+      "title": "nuggets vs lakers",
+      "why": "unsafe: 'odds'"
+    },
+    {
+      "title": "la liga",
+      "why": "unsafe: 'Betting'"
+    },
     {
       "title": "basel vs zurich",
       "why": "unsafe: 'Betting'"
