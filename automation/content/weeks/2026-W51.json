@@ -9881,7 +9881,7 @@
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
-      "id": "2026-w51-hot-1220a",
+      "id": "2026-w51-hot-1220a-r2",
       "template": "sauti",
       "lane": "everyone",
       "kicker": "Athletics fans",
@@ -9960,36 +9960,332 @@
         "note": "Replace the generic hashtag block at the end with clean text."
       },
       "drafted_at": "2026-12-20T14:21:28.820458+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1220a-photo.jpg",
-      "photo_credit": "Photo: The Kenyan Diaspora Media",
-      "photo_kind": "posted",
-      "photo_outlet": "The Kenyan Diaspora Media",
       "photo_source": "https://thekenyandiaspora.com/stories/10246/Amanang%E2%80%99ole-and-Cheruiyot-carries-the-day-as-Eldoret-city-hosts-inaugural-Sisibo-international-marathon",
-      "shot_info": [
-        {
-          "credit": "Photo: The Kenyan Diaspora Media",
-          "title": "Amanang’ole and Cheruiyot carries the day as Eldoret city hosts inaugural Sisibo international marathon"
-        }
-      ],
       "tv_clip": {
         "channel": "NTV Kenya",
         "title": "Catherine Reline and Bernard Chepkwony win Sisibo Marathon held in Eldoret City",
         "url": "https://www.youtube.com/watch?v=vGu1w-Nicvk"
       },
-      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/videos/2026-w51-hot-1220a-broll.mp4",
+      "reel": true,
+      "rephoto_reason": "a picture that does not fit (Checks show Eldoret City Marathon, not Sisibo Marathon.)",
+      "version": 0,
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1220a-r2-photo.jpg",
+      "photo_credit": "Photo: The Kenyan Diaspora Media · Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "The Kenyan Diaspora Media",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1220a-r2-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1220a-r2-photo-3.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: The Kenyan Diaspora Media",
+          "title": "Amanang’ole and Cheruiyot carries the day as Eldoret city hosts inaugural Sisibo international marathon"
+        },
+        {
+          "credit": "Photo: KBC",
+          "title": "Amanang’ole and Chepkwony crowned  Sisibo marathon Champions"
+        },
+        {
+          "credit": "Photo: KBC",
+          "title": "President Ruto flags off inaugural Sisibo Marathon in Eldoret"
+        }
+      ],
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/videos/2026-w51-hot-1220a-r2-broll.mp4",
       "broll_credit": "Footage: aerofotografialincoln / Pixabay",
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "tg_msg": 3591,
+      "auto": true,
+      "decided_at": "2026-12-20T15:27:00.075279+03:00"
+    },
+    {
+      "id": "2026-w51-hot-1220a",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Sports fans",
+      "line": "Kenyan rugby laid legend *Andy Mwenesi* to rest after decades of service to the national team.",
+      "fact": "Former Kenya international Andy Mwenesi was laid to rest after decades serving local and national rugby.",
+      "source": "The Standard, 2026-12-19",
+      "photo_query": "rugby pitch Kenya",
+      "who": "Kenya Rugby Union",
+      "where": "National",
+      "when": "19 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Honours decades of dedication in Kenyan sports and inspires young grassroots rugby talent.",
+      "message": "Kenyan rugby legend Andy Mwenesi laid to rest after decades of dedication to local and national rugby.",
+      "action": "Support your local rugby club youth academy programs.",
+      "beats": [
+        "Kenyan rugby fans laid legend *Andy Mwenesi* to rest this weekend.",
+        "Mwenesi served the national team across decades of top rugby.",
+        "His service inspired generations of players across local clubs.",
+        "Which Kenyan sports legend inspired you most growing up?"
+      ],
+      "caption": "Kenyan rugby laid legend Andy Mwenesi to rest after decades of service to local and national teams.\n\nWhich Kenyan sports legend inspired you most growing up?\n\n#KenyaRugby #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-20T16:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Over 600 Kenyan CEOs warn that heavy taxes and costly bank loans threaten private sector jobs.",
+        "Kenya Met forecasts heavy rainfall in 41 counties over the next five days.",
+        "Benard Cheruiyot and Catherine Amanang'ole won the first Sisibo Marathon titles in Eldoret."
+      ],
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "The Standard",
+          "title": "Andy Mwenesi, Kenyan Rugby legend laid to rest",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdkpuaE54NlNpMk9JRUo0TlNpcjlPTFJxV2szbEFFd3lPRnpiYmxvbFh3Tk9yZHVnZUdCTTZILWhFcUtSNTZ3RWZRU1RtU1BGYzNFSWJncVE3c21xRkE0b3dURDlhU0Nla0Y1cnEwdG54U3M0cEh2REZUWmotNXJQbUxEUkIwM2NkakhfVkkwbWVVWEQ3bEdPWEUxS2hheG5NejNPZGJJNVBJZ3JFYmVR?oc=5",
+          "published": "2026-12-19"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.7/10. Raise demand by tying the topic to a current news event or trending sports story from the top 10 list."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 3,
+        "action": 5,
+        "fair": 7,
+        "impact": 4,
+        "human": 6,
+        "avg": 5.7,
+        "note": "Raise demand by tying the topic to a current news event or trending sports story from the top 10 list."
+      },
+      "drafted_at": "2026-12-20T15:35:55.825488+03:00",
+      "replaced_by": "2026-w51-hot-1220a-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1220a-photo.jpg",
+      "photo_credit": "Photo: SportomatykPL / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Kenya_Barnstar_2nd_variant.png",
+      "shot_info": [
+        {
+          "credit": "Photo: SportomatykPL / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3587,
-      "auto": true,
-      "decided_at": "2026-12-20T14:28:15.901908+03:00"
+      "tg_msg": 3595
+    },
+    {
+      "id": "2026-w51-hot-1220a-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Football fans",
+      "line": "Arsenal face Manchester United in a *Premier League* showdown.",
+      "fact": "Both teams enter the fixture seeking points to advance in the league table.",
+      "source": "TV47 Digital, 2026-12-20",
+      "photo_query": "football stadium floodlights",
+      "message": "Arsenal and Manchester United meet in a Premier League match.",
+      "action": "Check official broadcasting schedules for kickoff times.",
+      "caption": "Arsenal host Manchester United in a major Premier League clash. Both teams need maximum points to strengthen their standings. Who takes all three points today?\n\n#PremierLeague #KenyaOnRecord",
+      "beats": [
+        "Arsenal face Manchester United in a *Premier League* showdown.",
+        "Both sides fight for vital points this weekend.",
+        "Millions of Kenyan supporters tune in to watch.",
+        "Who takes all three points today?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-20T16:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Over 600 Kenyan CEOs warn that heavy taxes and costly bank loans threaten private sector jobs.",
+        "Kenya Met forecasts heavy rainfall in 41 counties over the next five days.",
+        "Benard Cheruiyot and Catherine Amanang'ole won the first Sisibo Marathon titles in Eldoret.",
+        "Kenyan rugby legend Andy Mwenesi laid to rest after decades of dedication to local and national rugby."
+      ],
+      "version": 1,
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Football fans get entertainment during the weekend.",
+      "who": "Premier League",
+      "where": "National",
+      "when": "2026-12-20",
+      "source_links": [
+        {
+          "outlet": "TV47 Digital",
+          "title": "Arsenal and Manchester United Set for Premier League Showdown",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORG5zRXk5cV9laXV0VmoyM0hfMjFJb2NRMnZfUmNFQ2Q2Z1FhbG9YRWM4MTdBN2JVTjd2WHdraTc0R2xLbjhXVFJXdVVxekxiZEQyQU91M0Z3X21MckVVMEgzeFlMOHpoNFZJWVJNUk9EdWtNRkZwZmo4UTJOeHRBN0l6VjVNcC1EOW5oLVJQM1ZqUXhER25sb0VR?oc=5",
+          "published": "2026-12-20"
+        }
+      ],
+      "fix": "failed a guard rule",
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 3.7/10. Replace generic match preview with a specific scoreline, stadium detail, or what is actually at stake in the league standings."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 4,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 3,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 3,
+        "action": 2,
+        "fair": 5,
+        "impact": 3,
+        "human": 3,
+        "avg": 3.7,
+        "note": "Replace generic match preview with a specific scoreline, stadium detail, or what is actually at stake in the league standings."
+      },
+      "drafted_at": "2026-12-20T15:42:39.927696+03:00",
+      "replaced_by": "2026-w51-hot-1220a-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1220a-r3-photo.jpg",
+      "photo_credit": "Photo: Sancos / Wikimedia Commons, CC BY 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Kadriorg_Stadium_floodlights_and_Maakri_high-rises.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Sancos / Wikimedia Commons, CC BY 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3596
+    },
+    {
+      "id": "2026-w51-hot-1220a-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Sports",
+      "line": "Liverpool beat Tottenham *2-1* at Anfield as Cody Gakpo scored two goals.",
+      "fact": "Cody Gakpo scored twice to give Liverpool a 2-1 victory over Tottenham.",
+      "message": "Liverpool defeated Tottenham 2-1 to stay near the top of the Premier League table.",
+      "action": "Check the Premier League standings on skysports.com",
+      "photo_query": "football stadium floodlights England",
+      "source": "Sky Sports, 2026-12-20",
+      "caption": "Cody Gakpo scored two goals as Liverpool beat Tottenham 2-1 at Anfield.\nThe Reds climb to third in the table.\nShare this with a mate who follows the Premier League.\nWho will win the title this year?\n#PremierLeague #KenyaOnRecord",
+      "beats": [
+        "Cody Gakpo scored *two* goals to beat Tottenham 2-1.",
+        "Liverpool earned three points at Anfield, staying near the top.",
+        "Liverpool moved up to *third* place in the league table.",
+        "Who will *win* the Premier League title this year?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-20T16:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "No direct change for ordinary Kenyans as this is an international football match.",
+      "who": "Cody Gakpo, Liverpool Player",
+      "where": "Liverpool",
+      "when": "20 Dec 2026",
+      "version": 2,
+      "avoid": [
+        "Over 600 Kenyan CEOs warn that heavy taxes and costly bank loans threaten private sector jobs.",
+        "Kenya Met forecasts heavy rainfall in 41 counties over the next five days.",
+        "Benard Cheruiyot and Catherine Amanang'ole won the first Sisibo Marathon titles in Eldoret.",
+        "Kenyan rugby legend Andy Mwenesi laid to rest after decades of dedication to local and national rugby.",
+        "Arsenal and Manchester United meet in a Premier League match."
+      ],
+      "fix": "failed a guard rule",
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.7/10. Add a Kenyan hook – e.g., why Gakpo’s brace matters to Kenyan fans or how the result affects local betting markets."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "source_links": [
+        {
+          "outlet": "Sky Sports",
+          "title": "Liverpool 2-1 Tottenham: Cody Gakpo scores twice to haunt Spurs as Reds go third in Premier League",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVFJ2SWd3eXRKaUdRN0g3OVhkZ3NUbEhIYjFqNXJEb3RmblBzSnBuNExLZmVSQ3VBXzJnVUlQUmRCb2ZwejhZd2M5ZFBQSllnNjV4V0x6dDF6aFk1eXlqNmpXcUV4U1NiSTBtbEJ0MmR0UHBVTExEMURoNXVOQjFuSEtHdzMySVR6bFRvRW9xM0tlb0lIcEI4RmlmcGpUd0ZEbDZISExDNXJQeTB4b05raENmbjd0R1pDTndFT3l4T3B3UGdKRGd6UHRwRUZDQ2g3UFZaRERsZWl2aDZZd1RR?oc=5",
+          "published": "2026-12-20"
+        }
+      ],
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 4,
+        "voice": 8,
+        "craft": 6,
+        "picture": 4,
+        "hold": 5,
+        "demand": 5,
+        "action": 5,
+        "fair": 9,
+        "impact": 3,
+        "human": 7,
+        "avg": 5.7,
+        "note": "Add a Kenyan hook – e.g., why Gakpo’s brace matters to Kenyan fans or how the result affects local betting markets."
+      },
+      "drafted_at": "2026-12-20T15:44:40.314455+03:00",
+      "replaced_by": "2026-w51-hot-1220a-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W51/photos/2026-w51-hot-1220a-r4-photo.jpg",
+      "photo_credit": "File photo: User:Zafer / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "file",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Cody_Gakpo_Liverpool_FC_20261103_(2).JPG",
+      "shot_info": [
+        {
+          "credit": "File photo: User:Zafer / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3597
+    },
+    {
+      "id": "2026-w51-hot-1220a-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "bg": "usiku",
+      "publish_at": "2026-12-20T16:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "version": 3,
+      "status": "planned",
+      "avoid": [
+        "Over 600 Kenyan CEOs warn that heavy taxes and costly bank loans threaten private sector jobs.",
+        "Kenya Met forecasts heavy rainfall in 41 counties over the next five days.",
+        "Benard Cheruiyot and Catherine Amanang'ole won the first Sisibo Marathon titles in Eldoret.",
+        "Kenyan rugby legend Andy Mwenesi laid to rest after decades of dedication to local and national rugby.",
+        "Arsenal and Manchester United meet in a Premier League match.",
+        "Liverpool defeated Tottenham 2-1 to stay near the top of the Premier League table."
+      ],
+      "fix": "failed a guard rule"
     }
   ],
   "scripts": {
-    "radio": "Good evening and welcome to Kenya on Record. I am your host, bringing you the stories that shape our communities and the standards we must hold our institutions to.\n\nThis week, the City of Champions lived up to its reputation as Eldoret hosted the inaugural Sisibo Marathon. Over forty-two grueling kilometers under the high-altitude sun, Benard Cheruiyot and Catherine Amanang'ole proved their mettle, claiming the very first titles of what many hope will become a permanent fixture on the Kenyan athletics calendar.\n\nBeyond the podium finishes and the cheers, the birth of a new race carries an important reminder about the economics of Kenyan athletics. Grassroots marathons are the lifeblood of our runners, offering an entry point for undiscovered talent and much-needed earnings. But with every new event comes a duty of care: prompt payment of prize purses, ironclad race logistics, and absolute integrity in anti-doping protocols. As Sisibo joins the national circuit, the bar must remain high. Sweat on the asphalt must translate into genuine empowerment for our athletes, free from bureaucratic delay or broken promises.\n\nCongratulations to Cheruiyot and Amanang'ole for writing their names in the record books.\n\nKwa ufupi: Benard Cheruiyot na Catherine Amanang'ole wameibuka washindi wa mbio za kwanza za Sisibo Marathon zilizofanyika mjini Eldoret. Ushindi huu unasisitiza haja ya waandalizi kulinda maslahi ya wanariadha kwa kutoa zawadi kwa wakati na kuendesha mashindano kwa uwazi.",
-    "voice_note": "Habari zenu. Here is your Kenya on Record weekly update. Over the weekend in Eldoret, the inaugural Sisibo Marathon saw Benard Cheruiyot and Catherine Amanang'ole take top honors in the men’s and women’s categories. It is always a win when new competitions open up for our athletes, especially in the North Rift where so many train without sponsorship. But as new races crop up, we must keep the standard clear: organizers must honor their commitments on prize money, timing accuracy, and athlete care. Our runners put in the discipline; administrators must match it with accountability. Let’s back our talent and hold organizers to their word.",
-    "sms": "Usiibiwe: Before paying for new local marathons, confirm sanctioning with Athletics Kenya to avoid losing entry fees to unverified, rogue events.",
-    "reels": "History made in Eldoret. Benard Cheruiyot and Catherine Amanang'ole have clinched the first-ever Sisibo Marathon titles. In the City of Champions, a new race means fresh opportunity for rising talent. But prestige only endures if accountability leads: timely payouts, clean competition, and dignity for our athletes. Congratulations to the champions—now organizers must deliver on their word."
+    "radio": "Sasa, wewe mpenzi wa soka wa Kenya on Record, karibu kwenye dokezo letu la michezo wiki hii. Siku ya Jumapili, uwanjani Anfield, Liverpool walionyesha ukakamavu na kuwalaza Tottenham Hotspurs mabao mawili kwa moja. Mchezo huu ulikuwa wa kuvutia kweli kweli, huku kila upande ukipigana kwa jino na ukucha kutafuta alama tatu muhimu.\n\nMatokeo haya yanaiweka Liverpool pazuri sana, wakiwa karibu kabisa na kilele cha jedwali la Ligi Kuu ya Uingereza msimu huu. Ni ishara tosha kwamba mbio za ubingwa mwaka huu zitakuwa za kusisimua hadi dakika za mwisho. Kule mashinani kwetu, kutoka viwanja vya posta hadi maduka ya kahawa hapa Nairobi na kote nchini, mashabiki walikuwa wakijadiliana jinsi safu ya ushambuliaji ya Liverpool ilivyopambana hadi dakika za lala salama kulinda ushindi huo.\n\nKumbuka, soka ni mchezo wa burudani na kuleta jamii pamoja, lakini pia ni muhimu kuweka akili timamu na kutoweka akiba yako yote kwenye kubeti. Furahia mechi, lakini linda mfuko wako!\n\n*Habari kwa ufupi:* Liverpool imewanyuka Tottenham mabao 2-1 na kusalia karibu na kilele cha Ligi Kuu ya Uingereza.",
+    "voice_note": "Sasa wakuu, mkoaje? Wiki hii kwenye soka, Liverpool walionyesha moto mkubwa baada ya kuwatandika Tottenham mabao 2-1. Ushindi huu unawapa nafasi nzuri sana ya kusalia karibu na kilele cha msimamo wa Ligi Kuu ya Uingereza. Ni wazi kwamba msimu huu unazidi kuwa mgumu na wa kusisimua kila wiki inapita. Endelea kufuatilia Kenya on Record tukuletee uhondo zaidi wa michezo na uwajibikaji kila wiki.",
+    "sms": "Usiibiwe: Epuka kutapeliwa na tovuti feki za kubeti ukishangilia ushindi wa Liverpool. Linda pesa zako za dharura, usitumie kila kitu kwenye kamari.",
+    "reels": "Hali ikoje wiki hii kwenye Ligi Kuu ya Uingereza? Liverpool wamefanya kweli baada ya kuwachapa Tottenham mabao mawili kwa moja katika mechi kali iliyowacha mashabiki vinywa wazi. Ushindi huu unawapa nguvu mpya na kuwasukuma karibu kabisa na kilele cha jedwali. Je, wewe unaona nani atachukua kombe hili msimu huu? Dondosha maoni yako hapa chini, na ukumbuke kuweka akili kwenye kubeti. Hii ni Kenya on Record!"
   },
   "spend_usd": 0.0
 }
