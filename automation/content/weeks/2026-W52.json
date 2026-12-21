@@ -3,107 +3,104 @@
   "created": "2026-12-14T08:08:04.291174+03:00",
   "posts": [
     {
-      "id": "2026-w52-d1-money-r2",
+      "id": "2026-w52-d1-money-r3",
       "template": "money",
       "lane": "hustle",
       "series": "The Real Price",
+      "hook": "Kisumu holiday train fare",
+      "number": "Sh900",
+      "unit": "Kisumu safari train fare",
+      "what": "Kenya Railways set this festive season fare for passengers travelling to Kisumu.",
+      "why": "Holiday travellers heading to Kisumu pay Sh900 for the holiday safari train.",
+      "check": "Confirm ticket details with Kenya Railways before travel.",
+      "message": "Kenya Railways set the festive season train fare to Kisumu at Sh900.",
+      "action": "Book your festive travel tickets early directly with Kenya Railways.",
+      "beats": [
+        "Kenya Railways set the festive train fare to Kisumu at *Sh900*.",
+        "Holiday travellers can use the safari train to reach *Kisumu*.",
+        "Save this post and share it with someone travelling upcountry."
+      ],
+      "photo_query": "Nairobi railway station platform Kenya",
+      "source": "Capital FM Africa, 2026-12-19",
+      "caption": "Kenya Railways has set the festive season safari train fare to Kisumu at Sh900.\n\nSave this post and share it with someone travelling upcountry.\n\n#TheRealPrice #KenyaOnRecord",
+      "bg": "shuka",
+      "publish_at": "2026-12-21T11:29:00+03:00",
       "angle": "real_price",
+      "version": 2,
+      "fix": "failed a guard rule",
+      "side": "government",
+      "tone": "credit",
+      "impact": "Travellers heading to Kisumu pay Sh900 for the holiday train.",
+      "who": "Kenya Railways",
+      "where": "Kisumu",
+      "when": "19 Dec 2026",
       "material": {
         "kind": "price",
-        "key": "news:https://news.google.com/rss/articles/CBMirwFBVV95cUxOeVhLbkNDQVd2ZnUwTVNxc2xvY3hLaVdzbTJXdDNKOHM1WUUwNllldk1XTEdQTHM1WU9xeDQ0WmdOcE5Nb2h6Zk00ZzdUbDBFaGIyai1OZG9TWkVDVUM4TjF0VExlMWl6SEZwWmVEbDlraW1QQ3lXU3JnMXN4QTVFZ1BvLXJiRjZzNzNmT00yb21tX0F0dzk4d2d6ZEIweHdUZjdpcDQ4am94eDhEWTVJ?oc=5",
-        "title": "Kenyan businesses are struggling to raise prices despite rising costs – CBK",
-        "outlet": "People Daily",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeVhLbkNDQVd2ZnUwTVNxc2xvY3hLaVdzbTJXdDNKOHM1WUUwNllldk1XTEdQTHM1WU9xeDQ0WmdOcE5Nb2h6Zk00ZzdUbDBFaGIyai1OZG9TWkVDVUM4TjF0VExlMWl6SEZwWmVEbDlraW1QQ3lXU3JnMXN4QTVFZ1BvLXJiRjZzNzNmT00yb21tX0F0dzk4d2d6ZEIweHdUZjdpcDQ4am94eDhEWTVJ?oc=5",
-        "published": "2026-12-21"
+        "key": "news:https://news.google.com/rss/articles/CBMimwFBVV95cUxNSXc1UTJXRVdiUWw2VHdCZF9qb0RNNGQ1TmFvc0VtY0dha29Rd0dveGZkQ0d5akk1bHVhQVJqandOcWxXZ2xJMjNLVl9sYzI2WGxiWDNVanVvdUEzek1Ka0wxLTduNklWUDhpWkMtMFdiSHlXZDlEaWVmNll4WXg4NW03UEd2R1EwUVJOY3JkdTg4QU51V0hOOUNZWQ?oc=5",
+        "title": "Kenya Railways sets Sh900 fare for festive season Kisumu safari train",
+        "outlet": "Capital FM Africa",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSXc1UTJXRVdiUWw2VHdCZF9qb0RNNGQ1TmFvc0VtY0dha29Rd0dveGZkQ0d5akk1bHVhQVJqandOcWxXZ2xJMjNLVl9sYzI2WGxiWDNVanVvdUEzek1Ka0wxLTduNklWUDhpWkMtMFdiSHlXZDlEaWVmNll4WXg4NW03UEd2R1EwUVJOY3JkdTg4QU51V0hOOUNZWQ?oc=5",
+        "published": "2026-12-19"
       },
-      "message": "CBK reports Kenyan businesses struggle to raise prices despite higher operating costs.",
-      "action": "Check your local store prices against the official Central Bank inflation data",
-      "beats": [
-        "The Central Bank reports Kenyan businesses *cannot* raise retail prices.",
-        "Operating costs keep climbing across Nairobi markets.",
-        "Consumer wallets remain completely stretched.",
-        "What did unga cost you on 21 Dec?"
-      ],
-      "photo_query": "Kenyan shilling banknotes",
-      "source": "People Daily, 2026-12-21",
-      "hook": "The Central Bank reports Kenyan businesses cannot raise retail prices.",
-      "number": "1",
-      "unit": "report",
-      "what": "CBK notes Kenyan businesses cannot raise retail prices despite rising costs.",
-      "why": "It shows consumer budgets are stretched to the absolute limit right now.",
-      "check": "Check the latest Central Bank economic reports online.",
-      "caption": "The Central Bank reports Kenyan businesses cannot raise retail prices on 21 Dec even as costs rise because wallets are empty. How are you budgeting this week? 👇\n\n#KenyaOnRecord",
-      "side": "none",
-      "tone": "explainer",
-      "impact": "Businesses keep prices flat while surviving on shrinking margins.",
-      "bg": "shuka",
-      "publish_at": "2026-12-21T09:24:00+03:00",
-      "version": 1,
-      "who": "Governor Kamau Thugge",
-      "where": "Nairobi",
-      "when": "21 Dec 2026",
-      "fix": "failed a guard rule",
+      "status": "awaiting",
       "source_links": [
         {
-          "outlet": "People Daily",
-          "title": "Kenyan businesses are struggling to raise prices despite rising costs – CBK",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeVhLbkNDQVd2ZnUwTVNxc2xvY3hLaVdzbTJXdDNKOHM1WUUwNllldk1XTEdQTHM1WU9xeDQ0WmdOcE5Nb2h6Zk00ZzdUbDBFaGIyai1OZG9TWkVDVUM4TjF0VExlMWl6SEZwWmVEbDlraW1QQ3lXU3JnMXN4QTVFZ1BvLXJiRjZzNzNmT00yb21tX0F0dzk4d2d6ZEIweHdUZjdpcDQ4am94eDhEWTVJ?oc=5",
-          "published": "2026-12-21"
+          "outlet": "Capital FM Africa",
+          "title": "Kenya Railways sets Sh900 fare for festive season Kisumu safari train",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSXc1UTJXRVdiUWw2VHdCZF9qb0RNNGQ1TmFvc0VtY0dha29Rd0dveGZkQ0d5akk1bHVhQVJqandOcWxXZ2xJMjNLVl9sYzI2WGxiWDNVanVvdUEzek1Ka0wxLTduNklWUDhpWkMtMFdiSHlXZDlEaWVmNll4WXg4NW03UEd2R1EwUVJOY3JkdTg4QU51V0hOOUNZWQ?oc=5",
+          "published": "2026-12-19"
         }
       ],
-      "status": "awaiting",
       "guard": {
         "errors": [
-          "'hook' is 70 chars (max 40)",
-          "'1' is not in this post's material (Kenyan businesses are struggling to raise prices despite rising costs – CBK): use only the numbers it gives",
-          "weak: editor scored 4.2/10. Remove hashtags, write in natural voice without textbook phrasing, and attach a specific demand or concrete question instead of a generic check."
+          "weak: editor scored 4.8/10. The post lacks a timely hook and reads like generic marketing copy rather than sharp news."
         ],
-        "warnings": [
-          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
-          "caption has no send/share/save call: sends and saves drive reach"
-        ]
+        "warnings": []
       },
       "critic": {
         "hook": 5,
-        "send": 4,
+        "send": 5,
         "clarity": 5,
         "fresh": 5,
-        "voice": 3,
-        "craft": 4,
-        "picture": 4,
-        "hold": 4,
-        "demand": 3,
-        "action": 3,
-        "fair": 7,
-        "impact": 4,
+        "voice": 5,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 5,
+        "action": 5,
+        "fair": 5,
+        "impact": 5,
         "human": 3,
-        "avg": 4.2,
-        "note": "Remove hashtags, write in natural voice without textbook phrasing, and attach a specific demand or concrete question instead of a generic check."
+        "avg": 4.8,
+        "note": "The post lacks a timely hook and reads like generic marketing copy rather than sharp news."
       },
-      "drafted_at": "2026-12-21T08:41:23.763424+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d1-money-r2-photo.jpg",
-      "photo_credit": "Photo: Business Daily / Dr. Kamau Thugge · File photo: Kenyans.co.ke",
+      "drafted_at": "2026-12-21T10:49:52.308397+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d1-money-r3-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke / Kenya Railways · File photo: Kenyans.co.ke",
       "photo_kind": "posted",
-      "photo_outlet": "Business Daily",
-      "photo_source": "https://www.businessdailyafrica.com/bd/economy/cbk-upbeat-on-inflation-cool-off-holds-key-rate-for-fifth-time-11245056",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/130420-kenya-railways-returns-kisumu-safari-train-festive-season",
       "extra_photos": [
-        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d1-money-r2-photo-2.jpg"
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d1-money-r3-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d1-money-r3-photo-3.jpg"
       ],
       "shot_info": [
         {
-          "credit": "Photo: Business Daily / Dr. Kamau Thugge",
-          "title": "CBK upbeat on inflation cool-off, holds key rate for fifth time"
+          "credit": "Photo: Kenyans.co.ke / Kenya Railways",
+          "title": "Kenya Railways Returns Kisumu Safari Train, Sets Fares and Schedule"
         },
         {
           "credit": "File photo: Kenyans.co.ke",
-          "title": "CBK Lists Commodities Whose Prices Are Set to Rise"
+          "title": "Kenya Railways Gives Update on Ksh5 Billion Railway Line Revived After 20 Years"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Kenya Railways Explains New Recruitment Drive for Hundreds of Jobs"
         }
       ],
-      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3644,
-      "photo_checked": "2026-12-21T08:53:01.736022+03:00",
-      "photo_fit": "2026-12-21T08:53:01.736032+03:00"
+      "tg_msg": 3659
     },
     {
       "id": "2026-w52-d2-kenya",
@@ -852,10 +849,10 @@
     }
   ],
   "scripts": {
-    "radio": "Sasa, na karibu kwa Kenya on Record. Mimi ni wako, na leo tunatazama hali halisi ya biashara zetu huku nje.\n\nWiki hii, ripoti mpya kutoka Benki Kuu ya Kenya (CBK) imetudhihirishia kile ambacho kila mwenye duka, muuzaji, na mfanyabiashara mdogo anahisi mfukoni. Gharama za uendeshaji zimepanda—kodi ziko juu, bei za usafiri ni ghali, na hata bidhaa kutoka wholesale zimeongezeka bei. Lakini cha kushangaza, biashara zinashindwa kupandisha bei kwa wateja.\n\nMbona? Sababu kuu ni moja tu: mteja hana pesa. Ukijaribu kuongeza bei hata kwa shilingi mia moja, mteja anapita anaenda kwa jirani, au anaacha kabisa kununua. Hali hii inatufinya kati ya jiwe na nanga. Gharama zinaenda juu, lakini mapato yanabaki pale pale au yanashuka.\n\nHii inamaanisha nini kwetu? Lazima tuwe wabunifu. Badala ya kupiga kelele kuhusu bei, angalia pale unapoweza kupunguza matumizi yasiyo ya lazima, tengeneza uhusiano mzuri na wateja wako, na uwe mpole. Hii si wiki ya kupata faida kubwa; ni wiki ya kulinda mtaji wako ili usizame. Kaza roho, mambo yatatengamaa.\n\n***\n\n*Kwa ufupi (Swahili summary): Ripoti ya CBK inaonyesha wafanyabiashara wanapitia wakati mgumu sana. Gharama za biashara zimepanda, lakini hawawezi kupandisha bei kwa sababu wananchi hawana pesa. Wito ni kulinda mtaji na kuwa wavumilivu.*",
-    "voice_note": "Wadau, mambo yakoje? Hapa ni Kenya on Record. Nataka nikupe stori ya ukweli kuhusu hali ya biashara wiki hii kulingana na ripoti ya CBK. Unajua vile bei ya kila kitu imepanda—kodi, mafuta, na kadhalika? Lakini cha kusikitisha ni kwamba wafanyabiashara wanashindwa kupandisha bei kwa wateja wetu. Sababu ni rahisi sana: mteja hana pesa ya kununua. Ukisukuma bei juu, unapoteza biashara kabisa. Matokeo yake, faida imetoweka na wengi wanalazimika kula mtaji. Kama uko kwa biashara, hii si wakati wa tamaa; ni wakati wa kupunguza matumizi, kushikilia wateja wako, na kuomba Mungu mambo yabadilike. Pambana na hali, usikate tamaa!",
-    "sms": "Usiibiwe Tip: Biashara ngumu leo haimaanishi uibe au kupunguza ubora. Linda mtaji wako kwa kupunguza matumizi yasiyo ya lazima badala ya kupandisha bei ovyo.",
-    "reels": "[Visual: Mwenye duka amesimama mbele ya rafu tupu kidogo, akiangalia daftari la hesabu kwa uso wa wasiwasi]\n\n[Voiceover - Steady, mature Kenyan English]: \nEver wondered why business feels so heavy lately? The Central Bank of Kenya confirms it: operating costs are way up, but traders can’t raise prices. Why? Because customers simply don't have the cash. You hike the price, you lose the sale. Right now, it’s not about making mega profits—it’s about protecting your capital so you survive tomorrow. Tighten your belt, cut waste, and hold on."
+    "radio": "Habari za wiki, mwananchi. Welcome to Kenya on Record, keeping you plugged into what your money is doing. Christmas is behind us, but the festive spirit and movement are still on, and this week we are looking at how our parastatals are treating the mwananchi's wallet.\n\nKwa habari njema, Kenya Railways surprised many this festive season by keeping the train fare to Kisumu at a flat rate of Sh900. Hiyo ni bei ya kuridhisha kabisa wakati huu ambapo kila kitu kimepanda bei. Siku hizi, kusafiri hadi Nyanza hakujafifisha mfuko wa mzazi anayetafuta kupumzika na jamaa zake.\n\nHuu ndio uwajibikaji tunaotaka kuona. When public infrastructure works for the ordinary Kenyan, the impact is felt directly. Let us keep our eyes open and demand such consistency across all transport sectors.\n\n*Swahili summary:* Wiki hii kwa Kenya on Record, tunaangazia nauli ya treni ya Kisumu ambayo iliwekwa kuwa Sh900 pekee na Shirika la Reli la Kenya. Huu ni mfano mzuri wa unafuu unaofaa kwa mwananchi wakati wa sherehe.",
+    "voice_note": "Mambo vipi, mwananchi? Hapa ni Kenya on Record. Siku hizi kila kona inakula pesa, lakini kuna habari njema kutoka kwa reli yetu. Kenya Railways walishusha nauli ya treni kwenda Kisumu hadi Sh900 pekee msimu huu wa sherehe. Huu ni mfano halisi wa huduma ya umma inayojali mfuko wa mwananchi wa kawaida. Share hii na rafiki yako anayesafiri hivi karibuni, na tukutane wiki ijayo kwa udhibiti zaidi wa pesa zetu!",
+    "sms": "Usiibiwe: Panga safari zako kwa busara. Tumia usafiri wa umma wenye bei nafuu na zilizothibitishwa kama reli kuepuka kupigwa bei za juu za msimu.",
+    "reels": "Unasafiri kwenda Kisumu na unalalamika kuhusu bei za mabasi? Hebu sikia hii. Kenya Railways iliweka nauli ya treni kuwa Sh900 pekee msimu huu! Hiyo ndiyo inaitwa nafuu ya kweli kwa mwananchi. Wakati serikali imeweka huduma rafiki kwa mfuko wako, tunasema asante. Fuatilia Kenya on Record ujue pesa zako zinapofanya kazi."
   },
   "spend_usd": 0.0
 }
