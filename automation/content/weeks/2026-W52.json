@@ -187,7 +187,8 @@
       ],
       "track_credit": "Music: \"Funky Chunk\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3613
+      "tg_msg": 3613,
+      "fresh_checked": "2026-12-21T13:22:15.545936+03:00"
     },
     {
       "id": "2026-w52-d3-promise",
@@ -570,7 +571,8 @@
       ],
       "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3615
+      "tg_msg": 3615,
+      "fresh_checked": "2026-12-21T13:31:34.325909+03:00"
     },
     {
       "id": "2026-w52-d3-sauti",
@@ -1268,7 +1270,7 @@
           "published": "2026-12-20"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [
           "weak: editor scored 6.5/10. The action is a weak plea; instead, provide the specific DCI toll-free reporting line or the official recruitment website link to make the post a functional tool for readers."
@@ -1309,7 +1311,14 @@
       "tg_msg": 3668,
       "auto": true,
       "decided_at": "2026-12-21T12:45:26.613126+03:00",
-      "auto_why": "best of 5 version(s): editor 6.5/10, every other check passed"
+      "auto_why": "best of 5 version(s): editor 6.5/10, every other check passed",
+      "published_at": "2026-12-21T13:32:37.814242+03:00",
+      "ig_id": "17919638361657264",
+      "fb_id": "1186513140537967",
+      "story_id": "17912610252599761",
+      "fb_story_id": "3121612921563904",
+      "yt_id": "iSAeEOh7bq0",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
