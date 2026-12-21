@@ -1991,6 +1991,93 @@
       "fb_story_id": "4243691235768264",
       "yt_id": "TAOzhfv_oas",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w52-searching-1221",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Monday 21 December",
+      "rows": [
+        {
+          "query": "trabzonspor vs kocaelispor",
+          "label": "200+",
+          "title": "Trabzonspor’da Salah gelişmesi! Kocaelispor karşısında ilk 11’de",
+          "source": "Bugün Kocaeli Gazetesi",
+          "url": "https://www.bugunkocaeli.com.tr/trabzonsporda-salah-gelismesi-kocaelispor-karsisinda-ilk-11de"
+        },
+        {
+          "query": "kimalel",
+          "label": "200+",
+          "title": "Years of bids, millions for farmers: Kimalel goat auction success story",
+          "source": "Daily Nation",
+          "url": "https://nation.africa/kenya/news/years-of-bids-millions-for-farmers-kimalel-goat-auction-success-story-11256012"
+        },
+        {
+          "query": "qarabag",
+          "label": "200+",
+          "title": "Sabah face Imishli as Qarabag take on Shafa in Azerbaijan Premier League",
+          "source": "AzerNews",
+          "url": "https://www.azernews.az/sports/269586.html"
+        },
+        {
+          "query": "rio ngumoha",
+          "label": "200+",
+          "title": "European giants’ Rio Ngumoha transfer hopes revealed and bid could come in January",
+          "source": "talkSPORT",
+          "url": "https://talksport.com/football/4778435/rio-ngumoha-bayern-munich-transfer-january-liverpool/"
+        },
+        {
+          "query": "share",
+          "label": "200+",
+          "title": "B2 Impact ASA: Share capital increase registered",
+          "source": "TradingView",
+          "url": "https://www.tradingview.com/news/modular_finance:7d04a7621bd2f:0-b2-impact-asa-share-capital-increase-registered/"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "Bugün Kocaeli Gazetesi",
+          "link": "https://www.bugunkocaeli.com.tr/trabzonsporda-salah-gelismesi-kocaelispor-karsisinda-ilk-11de",
+          "title": "Trabzonspor’da Salah gelişmesi! Kocaelispor karşısında ilk 11’de"
+        },
+        {
+          "outlet": "Daily Nation",
+          "link": "https://nation.africa/kenya/news/years-of-bids-millions-for-farmers-kimalel-goat-auction-success-story-11256012",
+          "title": "Years of bids, millions for farmers: Kimalel goat auction success story"
+        },
+        {
+          "outlet": "AzerNews",
+          "link": "https://www.azernews.az/sports/269586.html",
+          "title": "Sabah face Imishli as Qarabag take on Shafa in Azerbaijan Premier League"
+        },
+        {
+          "outlet": "talkSPORT",
+          "link": "https://talksport.com/football/4778435/rio-ngumoha-bayern-munich-transfer-january-liverpool/",
+          "title": "European giants’ Rio Ngumoha transfer hopes revealed and bid could come in January"
+        },
+        {
+          "outlet": "TradingView",
+          "link": "https://www.tradingview.com/news/modular_finance:7d04a7621bd2f:0-b2-impact-asa-share-capital-increase-registered/",
+          "title": "B2 Impact ASA: Share capital increase registered"
+        }
+      ],
+      "publish_at": "2026-12-21T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-21T20:04:12+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 3704,
+      "auto": true,
+      "decided_at": "2026-12-21T20:04:16.144042+03:00"
     }
   ],
   "scripts": {
