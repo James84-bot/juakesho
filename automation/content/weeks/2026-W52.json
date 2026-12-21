@@ -101,7 +101,9 @@
       ],
       "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3644
+      "tg_msg": 3644,
+      "photo_checked": "2026-12-21T08:53:01.736022+03:00",
+      "photo_fit": "2026-12-21T08:53:01.736032+03:00"
     },
     {
       "id": "2026-w52-d2-kenya",
@@ -294,7 +296,7 @@
       "tg_msg": 3614
     },
     {
-      "id": "2026-w52-d5-straight",
+      "id": "2026-w52-d5-straight-r2",
       "template": "straight",
       "lane": "campus",
       "series": "Myth or Fact",
@@ -373,20 +375,22 @@
         "note": "Remove duplicate outlet mentions and avoid textbook phrasing like 'Official public service jobs require zero bribes.'"
       },
       "drafted_at": "2026-12-21T08:39:22.298843+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d5-straight-photo.jpg",
-      "photo_credit": "Photo: Kenyans.co.ke",
-      "photo_kind": "posted",
-      "photo_outlet": "Kenyans.co.ke",
-      "photo_source": "https://www.kenyans.co.ke/news/128838-police-inspector-arrested-connection-murders-lawyer-victoria-mutiso",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Kenya_50_Shilling_bill,_reverse.jpg",
+      "reel": true,
+      "rephoto_reason": "a picture that does not fit (The story is about appointment letters, not a crime scene.)",
+      "version": 0,
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d5-straight-r2-photo.jpg",
+      "photo_credit": "Photo: Jlewistexas / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
       "shot_info": [
         {
-          "credit": "Photo: Kenyans.co.ke",
-          "title": "DCI Arrests Police Inspector in Connection with Lawyer, Victoria Mutiso Murder"
+          "credit": "Photo: Jlewistexas / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
         }
       ],
-      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "reel": true,
-      "tg_msg": 3645
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "tg_msg": 3652
     },
     {
       "id": "2026-w52-d6-kenya",
@@ -481,7 +485,9 @@
       ],
       "track_credit": "Music: \"Aerosol of my Love\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3646
+      "tg_msg": 3646,
+      "photo_checked": "2026-12-21T08:53:52.407973+03:00",
+      "photo_fit": "2026-12-21T08:53:52.407989+03:00"
     },
     {
       "id": "2026-w52-d1-sauti",
@@ -833,7 +839,9 @@
       "reel": true,
       "tg_msg": 3648,
       "auto": true,
-      "decided_at": "2026-12-21T08:49:36.733968+03:00"
+      "decided_at": "2026-12-21T08:49:36.733968+03:00",
+      "photo_checked": "2026-12-21T08:54:49.906760+03:00",
+      "photo_fit": "2026-12-21T08:54:49.906780+03:00"
     }
   ],
   "scripts": {
