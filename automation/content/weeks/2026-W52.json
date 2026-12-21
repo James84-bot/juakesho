@@ -848,13 +848,401 @@
       "fb_story_id": "3834893593318647",
       "yt_id": "LBg-8VHujh4",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w52-hot-1221",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Public health",
+      "line": "Disputes over patient data privacy put *Sh325bn* in health funding at risk.",
+      "fact": "Kenya risks losing Sh325 billion in health support over unresolved data privacy terms.",
+      "source": "The Standard, 2026-12-21",
+      "photo_query": "hospital ward Kenya",
+      "message": "Data privacy disputes threaten Sh325bn in health funds meant for public clinics.",
+      "action": "Ask the Ministry of Health to resolve the data protection terms transparently.",
+      "who": "Ministry of Health",
+      "where": "National",
+      "when": "21 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Public clinics risk losing funds for essential medical supplies.",
+      "beats": [
+        "Disputes over privacy put *Sh325bn* in health funding at risk.",
+        "The aid deal funds *essential medicines* for clinics across Kenya.",
+        "The Ministry of Health must secure *patient data* without losing funds.",
+        "Did your local public clinic have *medicine* on your last visit?"
+      ],
+      "caption": "A Sh325 billion health deal with the United States faces delays over data privacy concerns. Public hospitals need these funds for medicines, but patient records must stay safe. The Ministry of Health must resolve the data terms quickly to protect public care.\n\nDid your local clinic have medicine during your last visit?\n\n#HealthKE #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-21T13:15:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "The anti-graft watchdog deployed investigators to curb road bribery this festive season."
+      ],
+      "source_links": [
+        {
+          "outlet": "The Standard",
+          "title": "Kenya-US health deal: Data privacy fears put Sh325b funding at risk",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSFdsU29uODNxUkpybG5TaUl4b2R2QUpDQWdJUnJRT0sySXVoXzdsWUZCRHdWYkpDYVN0cXAtX3Z5WGlPZlBYaXN4allZOWotNTRFd2R1T1VfbmYtMEZkOHR2RGZzdV9lNV9wa1NFV0t6enRfbHNQa2ZCdHUwWmJXbTlZM3NVMWdGZG1CV0FLNE5BOGdaTU9vbVgyblItLVF1cTdzQXROUF82czRpQW5xNzhKMGRmTEdkY1ZYT0dnZnhBa0pGNDRJejJZYXR4MU5SX212WFZR?oc=5",
+          "published": "2026-12-21"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "that Congress knew exactly how to narrow the law’s attention to video goods or services when it wished.",
+          "speaker": "Gorsuch",
+          "context": "Writing for the court, Gorsuch explained that “the key phrase” in the dispute before the court “is ‘goods or services.’ An individual qualifies as a consumer under the Act if he rents, purchases, or subscribes to ‘goods or services’ from a video tape service provider.” The meaning of the phrase “goods or services,” Gor",
+          "outlet": "SCOTUSblog",
+          "link": "https://www.scotusblog.com/2026/12/supreme-court-allows-suit-over-data-sharing-based-on-decades-old-video-privacy-law-to-proceed/"
+        },
+        {
+          "text": "One mentioned 'keeping a layer between us and the actual network. So no one is motivated to look closely into what we do or how we do it.' Another defendant recommended 'no mention of servicing law firms … we insulate ourselves'",
+          "speaker": "Epic",
+          "context": "\"One mentioned 'keeping a layer between us and the actual network. So no one is motivated to look closely into what we do or how we do it.' Another defendant recommended 'no mention of servicing law firms … we insulate ourselves',\" Epic wrote, citing the lawsuit.",
+          "outlet": "Fierce Healthcare",
+          "link": "https://www.fiercehealthcare.com/health-tech/epic-health-systems-disclose-new-details-patient-data-lawsuit-health-gorilla-dismissed"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.7/10. This is a stale wire report rather than an active news trend; pick a story from the top of WHAT KENYA IS ON."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 4,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 3,
+        "action": 5,
+        "fair": 6,
+        "impact": 5,
+        "human": 3,
+        "avg": 4.7,
+        "note": "This is a stale wire report rather than an active news trend; pick a story from the top of WHAT KENYA IS ON."
+      },
+      "drafted_at": "2026-12-21T11:42:38.504884+03:00",
+      "replaced_by": "2026-w52-hot-1221-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1221-photo.jpg",
+      "photo_credit": "Photo: Moving Mountains Trust / Wikimedia Commons, CC BY 2.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Ward_block,_Dophil_Maternity_and_Nursing_Home.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Moving Mountains Trust / Wikimedia Commons, CC BY 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3662
+    },
+    {
+      "id": "2026-w52-hot-1221-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Record Attempt",
+      "line": "A Nyeri man read *151 books* over 240 continuous hours in a world record attempt.",
+      "fact": "He read non-stop for ten days in Nyeri to break the world record for continuous reading.",
+      "message": "A Nyeri resident completed a 240-hour continuous reading marathon of 151 books.",
+      "action": "Save this post and tag a friend who needs to read more books",
+      "photo_query": "books library Kenya",
+      "source": "Tuko News, 2026-12-21",
+      "who": "Guinness World Record Bidder",
+      "where": "Nyeri",
+      "when": "21 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Kenyans witness local talent pushing literacy boundaries on a national stage.",
+      "beats": [
+        "A Nyeri man read *151 books* over 240 continuous hours.",
+        "He read non-stop for ten days during his marathon attempt.",
+        "The continuous reading challenge took place in Nyeri.",
+        "Which book changed your mind *this year?*"
+      ],
+      "caption": "240 hours of reading. 151 books finished in Nyeri. One reader is pushing for a world record in continuous reading.\n\nWhich book changed your mind this year?\n\n#KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-21T13:15:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "The anti-graft watchdog deployed investigators to curb road bribery this festive season.",
+        "Data privacy disputes threaten Sh325bn in health funds meant for public clinics."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "status": "awaiting",
+      "source_links": [
+        {
+          "outlet": "Tuko News",
+          "title": "240 hours of courage: Nyeri man reads 151 books in 10 days nonstop in GWR bid",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYkVLY3V3eFBEVGdyZWhOYTV2azdsV3ViVEk4dXRkLUNhZjd5dHFpVFVNb1FVeDFveTFpU2dYNTdDaDM0Q1Q2cjBRaE1raGoyNnh4SUtFcng3bTU5WGM4NmFLOVBucUJtcV9tY25rOHY5UEhuT3lYa1g2VFpEZS1pd04yVW5KR1lZYmNhYk5uTHJURlZEVmVybWx5T0p6ajM0Uy1hS2M3Rmoyd1NKc1NGcFd6S1QxbVUzSFB3R2dHbWpGQQ?oc=5",
+          "published": "2026-12-21"
+        }
+      ],
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.9/10. Replace the cliché action beat with a genuine question about personal reading habits to drive comments."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 6,
+        "demand": 5,
+        "action": 3,
+        "fair": 7,
+        "impact": 4,
+        "human": 6,
+        "avg": 5.9,
+        "note": "Replace the cliché action beat with a genuine question about personal reading habits to drive comments."
+      },
+      "drafted_at": "2026-12-21T11:46:08.495336+03:00",
+      "replaced_by": "2026-w52-hot-1221-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1221-r2-photo.jpg",
+      "photo_credit": "Photo: They were provided by spartan photography Kenya / Wikimedia Commons, CC BY 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:CBK_Pension_Towers,_Times_Tower,_and_Co-operative_Bank_House,_Nairobi.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: They were provided by spartan photography Kenya / Wikimedia Commons, CC BY 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3663
+    },
+    {
+      "id": "2026-w52-hot-1221-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Kenyans",
+      "line": "Tea Board opens services at *27* Huduma Centres nationwide.",
+      "fact": "TEFA opened services at 27 Huduma Centres countrywide ahead of the festive season.",
+      "source": "Capital FM News, 2026-12-21",
+      "photo_query": "Huduma Centre Nairobi",
+      "message": "Tea Board opens desks at 27 Huduma Centres for farmers and traders during the holidays.",
+      "action": "Visit your nearest open Huduma Centre branch to complete applications.",
+      "beats": [
+        "Tea Board stations officers at *27* Huduma Centres.",
+        "Farmers access licensing and registration during holidays.",
+        "The State Department kept branches running.",
+        "Did you get your documents sorted?"
+      ],
+      "caption": "Tea Board opens services at 27 Huduma Centres across the country this festive season. Get your paperwork sorted before the year ends. Have you visited any branch this week?\n\n#HudumaCentre #KenyaOnRecord",
+      "who": "Tea Board of Kenya",
+      "where": "National",
+      "when": "21 Dec 2026",
+      "side": "government",
+      "tone": "credit",
+      "impact": "Farmers and traders access public services without long festive delays.",
+      "bg": "usiku",
+      "publish_at": "2026-12-21T13:15:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "The anti-graft watchdog deployed investigators to curb road bribery this festive season.",
+        "Data privacy disputes threaten Sh325bn in health funds meant for public clinics.",
+        "A Nyeri resident completed a 240-hour continuous reading marathon of 151 books."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "status": "awaiting",
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "TEFA opens services at 27 Huduma Centres countrywide ahead of festive season",
+          "link": "https://capitalfm.africa/tefa-opens-services-at-27-huduma-centres-countrywide-ahead-of-festive-season/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-21"
+        }
+      ],
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.4/10. Remove the generic hashtags and generic human tells to ground the post in a real administrative update."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 7,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 3,
+        "action": 4,
+        "fair": 7,
+        "impact": 6,
+        "human": 3,
+        "avg": 5.4,
+        "note": "Remove the generic hashtags and generic human tells to ground the post in a real administrative update."
+      },
+      "drafted_at": "2026-12-21T11:48:02.528579+03:00",
+      "replaced_by": "2026-w52-hot-1221-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1221-r3-photo.jpg",
+      "photo_credit": "Photo: Cut angles / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Maize_and_beans_farm.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Cut angles / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3664
+    },
+    {
+      "id": "2026-w52-hot-1221-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Football Fans",
+      "line": "Arsenal beats Man United 3-2 as Kai Havertz scores the *decisive* goal.",
+      "fact": "Kai Havertz scored the winning goal to leave Manchester United at the bottom of the table.",
+      "source": "Sky Sports, 2026-12-21",
+      "photo_query": "football stadium floodlights Kenya",
+      "message": "Arsenal beat Man United 3-2 with a decisive goal from Kai Havertz.",
+      "action": "Send this to your friend who supports Manchester United.",
+      "beats": [
+        "Arsenal beat Man United *3-2* in a Premier League clash.",
+        "Kai Havertz scored the *decisive* goal that sealed the win.",
+        "Manchester United are at the *bottom* at Christmas.",
+        "Will Manchester United escape *relegation* this season?"
+      ],
+      "caption": "Arsenal 3, Man United 2. Kai Havertz seals it, and United spend Christmas at the bottom of the table.\n\nTell us below: will Manchester United escape the relegation zone this season?\n\n#ARSMUN #KenyaOnRecord",
+      "who": "Premier League",
+      "where": "London",
+      "when": "21 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Football fans across Kenya debate the festive Premier League standings.",
+      "bg": "usiku",
+      "publish_at": "2026-12-21T13:15:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "The anti-graft watchdog deployed investigators to curb road bribery this festive season.",
+        "Data privacy disputes threaten Sh325bn in health funds meant for public clinics.",
+        "A Nyeri resident completed a 240-hour continuous reading marathon of 151 books.",
+        "Tea Board opens desks at 27 Huduma Centres for farmers and traders during the holidays."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "He has not played a lot of football, and he is a bit hit and miss, but I would probably play him against Man City",
+          "speaker": "Merson",
+          "context": "\"He has not played a lot of football, and he is a bit hit and miss, but I would probably play him against Man City,\" Merson said. \"The centre-halves won’t like that hustle and bustle. If you look at Man City, that has been their problem this season, when their defenders have been put under pressure, and there has been ",
+          "outlet": "LiveScore",
+          "link": "https://www.livescore.com/en/news/football/premier-league/arsenal-icon-paul-merson-calls-for-mikel-arteta-to-bench-kai-havertz-and-unleash-viktor-gyokeres-against-manchester-city-goal/"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Sky Sports",
+          "title": "Arsenal 3-2 Man Utd: Kai Havertz goal decisive as Gunners leave Red Devils bottom of Premier League at Christmas",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVjdvVHdaczlZaW12M1BKallBUUQ4eU04ZVlpWV83cEZ4TXVicGZYTGc5bnh2d2I3MXVTOThNcXF1NF9FWkprNkxZRHk4OHQwQnFlaTFCaVpjeWpwdGNfaHdlck8yckgyZXpYRDFYcUFvQWZLYkVfQWRUUjRyOTM1U1dRbHBOSzhUZ0Z2QVNWTDZ2Y25IUXpQaGlaWk1pZGhjaVFOdzMyQWdWLTBJX09SdlpRb0FtOXlQbElrUlhpSkpBb2g1bG5aQ2d4VjVyQk1YUGpnQ19mUVVZSmZJTGplT0ZxS3dDSmFsSHNDRXNDOVoxdw?oc=5",
+          "published": "2026-12-21"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.8/10. Give the story a Kenyan twist – e.g., how many Kenyan fans travelled, local viewing parties, or ticket‑price impact – to make it fresh and more relevant."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 4,
+        "voice": 8,
+        "craft": 6,
+        "picture": 4,
+        "hold": 5,
+        "demand": 3,
+        "action": 7,
+        "fair": 8,
+        "impact": 5,
+        "human": 7,
+        "avg": 5.8,
+        "note": "Give the story a Kenyan twist – e.g., how many Kenyan fans travelled, local viewing parties, or ticket‑price impact – to make it fresh and more relevant."
+      },
+      "drafted_at": "2026-12-21T12:11:08.082652+03:00",
+      "replaced_by": "2026-w52-hot-1221-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1221-r4-photo.jpg",
+      "photo_credit": "Photo: Ninara / Wikimedia Commons, CC BY 2.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Parliament_Buildings_and_Uhuru_Park,_Nairobi.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Ninara / Wikimedia Commons, CC BY 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3665
+    },
+    {
+      "id": "2026-w52-hot-1221-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "bg": "usiku",
+      "publish_at": "2026-12-21T13:15:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "version": 4,
+      "status": "planned",
+      "avoid": [
+        "The anti-graft watchdog deployed investigators to curb road bribery this festive season.",
+        "Data privacy disputes threaten Sh325bn in health funds meant for public clinics.",
+        "A Nyeri resident completed a 240-hour continuous reading marathon of 151 books.",
+        "Tea Board opens desks at 27 Huduma Centres for farmers and traders during the holidays.",
+        "Arsenal beat Man United 3-2 with a decisive goal from Kai Havertz."
+      ],
+      "fix": "failed a guard rule"
     }
   ],
   "scripts": {
-    "radio": "Habari za wiki, mwananchi. Welcome to Kenya on Record, keeping you plugged into what your money is doing. Christmas is behind us, but the festive spirit and movement are still on, and this week we are looking at how our parastatals are treating the mwananchi's wallet.\n\nKwa habari njema, Kenya Railways surprised many this festive season by keeping the train fare to Kisumu at a flat rate of Sh900. Hiyo ni bei ya kuridhisha kabisa wakati huu ambapo kila kitu kimepanda bei. Siku hizi, kusafiri hadi Nyanza hakujafifisha mfuko wa mzazi anayetafuta kupumzika na jamaa zake.\n\nHuu ndio uwajibikaji tunaotaka kuona. When public infrastructure works for the ordinary Kenyan, the impact is felt directly. Let us keep our eyes open and demand such consistency across all transport sectors.\n\n*Swahili summary:* Wiki hii kwa Kenya on Record, tunaangazia nauli ya treni ya Kisumu ambayo iliwekwa kuwa Sh900 pekee na Shirika la Reli la Kenya. Huu ni mfano mzuri wa unafuu unaofaa kwa mwananchi wakati wa sherehe.",
-    "voice_note": "Mambo vipi, mwananchi? Hapa ni Kenya on Record. Siku hizi kila kona inakula pesa, lakini kuna habari njema kutoka kwa reli yetu. Kenya Railways walishusha nauli ya treni kwenda Kisumu hadi Sh900 pekee msimu huu wa sherehe. Huu ni mfano halisi wa huduma ya umma inayojali mfuko wa mwananchi wa kawaida. Share hii na rafiki yako anayesafiri hivi karibuni, na tukutane wiki ijayo kwa udhibiti zaidi wa pesa zetu!",
-    "sms": "Usiibiwe: Panga safari zako kwa busara. Tumia usafiri wa umma wenye bei nafuu na zilizothibitishwa kama reli kuepuka kupigwa bei za juu za msimu.",
-    "reels": "Unasafiri kwenda Kisumu na unalalamika kuhusu bei za mabasi? Hebu sikia hii. Kenya Railways iliweka nauli ya treni kuwa Sh900 pekee msimu huu! Hiyo ndiyo inaitwa nafuu ya kweli kwa mwananchi. Wakati serikali imeweka huduma rafiki kwa mfuko wako, tunasema asante. Fuatilia Kenya on Record ujue pesa zako zinapofanya kazi."
+    "radio": "Good morning, listeners! This is your host, Amina, bringing you a quick wrap‑up of the week’s top sports story on Kenya on Record. Arsenal travelled to Old Trafford and edged out Manchester United 3‑2 in a thrilling encounter. The Gunners took the lead early, but United fought back to level the score before halftime. The decisive moment came in the second half when Kai Havertz, the German midfielder, slipped past the defence and struck a brilliant finish to put Arsenal back in front. That goal proved the match‑winner as United could only muster a late consolation. Havertz’s strike not only secured three points for the Gunners but also highlighted his growing importance in the team after his recent move. Arsenal now sit comfortably in the top four of the Premier League, while United will look to regroup ahead of their next fixtures. For our Kenyan fans, it’s a reminder of how a single moment of brilliance can turn the tide of a game. Stay tuned for more updates on local and international sports right here on Kenya on Record.\n\nMuhtasari: Arsenal ilishinda Manchester United 3‑2, kwa goal ya uamuzi kutoka Kai Havertz. Gunners wapo juu ya jedwali la Premier, United wanatafuta kujirekebisha. Endelea kufuatilia habari za michezo hapa.",
+    "voice_note": "Hey there, it's Amina from Kenya on Record. Quick sports flash: Arsenal pulled off a 3‑2 win at Old Trafford against Manchester United, with Kai Havertz scoring the decisive goal in the second half. That strike sealed the win for the Gunners and pushed them further up the Premier League table. United fought back but couldn’t find another equaliser. That’s your 60‑second update – stay tuned for more sports news on Kenya on Record!",
+    "sms": "Usiibiwe: Kwanza hakikisha habari ya michezo imehakikiwa kabla ya kuisambaza.",
+    "reels": "Arsenal clinched a dramatic 3‑2 victory over Manchester United at Old Trafford, thanks to a decisive goal from Kai Havertz. The German’s strike in the second half turned the tide, securing three points for the Gunners and cementing their place near the top of the Premier League. United fought back but fell short, leaving fans worldwide buzzing about Havertz’s impact."
   },
   "spend_usd": 0.0
 }
