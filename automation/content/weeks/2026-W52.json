@@ -3,56 +3,60 @@
   "created": "2026-12-14T08:08:04.291174+03:00",
   "posts": [
     {
-      "id": "2026-w52-d1-money",
+      "id": "2026-w52-d1-money-r2",
       "template": "money",
       "lane": "hustle",
       "series": "The Real Price",
-      "hook": "Prices going up",
-      "number": "5",
-      "unit": "commodities listed by CBK",
-      "what": "CBK lists five commodities whose prices are set to increase in coming weeks.",
-      "why": "Household budgets will face more pressure during the festive season.",
-      "check": "Check the Central Bank of Kenya reports on commodity price trends.",
-      "message": "CBK lists five commodities whose prices will rise, putting pressure on budgets.",
-      "action": "Plan your shopping budget early and track price changes.",
-      "beats": [
-        "The Central Bank listed *five* commodities with rising prices.",
-        "Households will feel the pressure on their weekly shopping.",
-        "Plan your spending carefully before buying this month.",
-        "Which commodity price is hurting your budget *the most*?"
-      ],
-      "photo_query": "Kenyan supermarket shelves prices",
-      "source": "Kenyans.co.ke, 2026-12-20",
-      "caption": "CBK lists five commodities whose prices are set to rise in coming weeks. Plan your shopping budget before buying.\n\nWhich commodity price is hurting your budget the most?\n\n#TheRealPrice #KenyaOnRecord",
-      "bg": "shuka",
-      "publish_at": "2026-12-21T07:30:00+03:00",
       "angle": "real_price",
-      "side": "government",
-      "tone": "explainer",
-      "impact": "Households will spend more money on daily shopping as five key commodity prices rise.",
-      "who": "Central Bank Governor Kamau Thugge",
-      "where": "National",
-      "when": "20 Dec 2026",
       "material": {
         "kind": "price",
-        "key": "news:https://news.google.com/rss/articles/CBMitgFBVV95cUxQcUdJeG9YbkR5bFY4SENXVjQtU1U5SFRLWmNpM1VrQmNJRlZTV3NOUWp1TGQ0dUw5QmhEMlVnakRLVnMxeGJRTGtDcUF6dzhNMHgzaGJOcGdyUS13bFBmRGl3b29pU2JiYVFUT2VIRW03alEtb0syZmZCTThPYlpxdlpCRHljRTEzZmswUGU4eFFFU3kyRkJmcV9zYUFFMDdSSVl4VmlXQmJyLWlJVGQwVU9lOXlLZw?oc=5",
-        "title": "CBK Lists 5 Commodities Whose Prices Are Set to Increase in Coming Weeks",
-        "outlet": "Kenyans.co.ke",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcUdJeG9YbkR5bFY4SENXVjQtU1U5SFRLWmNpM1VrQmNJRlZTV3NOUWp1TGQ0dUw5QmhEMlVnakRLVnMxeGJRTGtDcUF6dzhNMHgzaGJOcGdyUS13bFBmRGl3b29pU2JiYVFUT2VIRW03alEtb0syZmZCTThPYlpxdlpCRHljRTEzZmswUGU4eFFFU3kyRkJmcV9zYUFFMDdSSVl4VmlXQmJyLWlJVGQwVU9lOXlLZw?oc=5",
-        "published": "2026-12-20"
+        "key": "news:https://news.google.com/rss/articles/CBMirwFBVV95cUxOeVhLbkNDQVd2ZnUwTVNxc2xvY3hLaVdzbTJXdDNKOHM1WUUwNllldk1XTEdQTHM1WU9xeDQ0WmdOcE5Nb2h6Zk00ZzdUbDBFaGIyai1OZG9TWkVDVUM4TjF0VExlMWl6SEZwWmVEbDlraW1QQ3lXU3JnMXN4QTVFZ1BvLXJiRjZzNzNmT00yb21tX0F0dzk4d2d6ZEIweHdUZjdpcDQ4am94eDhEWTVJ?oc=5",
+        "title": "Kenyan businesses are struggling to raise prices despite rising costs – CBK",
+        "outlet": "People Daily",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeVhLbkNDQVd2ZnUwTVNxc2xvY3hLaVdzbTJXdDNKOHM1WUUwNllldk1XTEdQTHM1WU9xeDQ0WmdOcE5Nb2h6Zk00ZzdUbDBFaGIyai1OZG9TWkVDVUM4TjF0VExlMWl6SEZwWmVEbDlraW1QQ3lXU3JnMXN4QTVFZ1BvLXJiRjZzNzNmT00yb21tX0F0dzk4d2d6ZEIweHdUZjdpcDQ4am94eDhEWTVJ?oc=5",
+        "published": "2026-12-21"
       },
+      "message": "CBK reports Kenyan businesses struggle to raise prices despite higher operating costs.",
+      "action": "Check your local store prices against the official Central Bank inflation data",
+      "beats": [
+        "The Central Bank reports Kenyan businesses *cannot* raise retail prices.",
+        "Operating costs keep climbing across Nairobi markets.",
+        "Consumer wallets remain completely stretched.",
+        "What did unga cost you on 21 Dec?"
+      ],
+      "photo_query": "Kenyan shilling banknotes",
+      "source": "People Daily, 2026-12-21",
+      "hook": "The Central Bank reports Kenyan businesses cannot raise retail prices.",
+      "number": "1",
+      "unit": "report",
+      "what": "CBK notes Kenyan businesses cannot raise retail prices despite rising costs.",
+      "why": "It shows consumer budgets are stretched to the absolute limit right now.",
+      "check": "Check the latest Central Bank economic reports online.",
+      "caption": "The Central Bank reports Kenyan businesses cannot raise retail prices on 21 Dec even as costs rise because wallets are empty. How are you budgeting this week? 👇\n\n#KenyaOnRecord",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Businesses keep prices flat while surviving on shrinking margins.",
+      "bg": "shuka",
+      "publish_at": "2026-12-21T09:24:00+03:00",
+      "version": 1,
+      "who": "Governor Kamau Thugge",
+      "where": "Nairobi",
+      "when": "21 Dec 2026",
+      "fix": "failed a guard rule",
       "source_links": [
         {
-          "outlet": "Kenyans.co.ke",
-          "title": "CBK Lists 5 Commodities Whose Prices Are Set to Increase in Coming Weeks",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcUdJeG9YbkR5bFY4SENXVjQtU1U5SFRLWmNpM1VrQmNJRlZTV3NOUWp1TGQ0dUw5QmhEMlVnakRLVnMxeGJRTGtDcUF6dzhNMHgzaGJOcGdyUS13bFBmRGl3b29pU2JiYVFUT2VIRW03alEtb0syZmZCTThPYlpxdlpCRHljRTEzZmswUGU4eFFFU3kyRkJmcV9zYUFFMDdSSVl4VmlXQmJyLWlJVGQwVU9lOXlLZw?oc=5",
-          "published": "2026-12-20"
+          "outlet": "People Daily",
+          "title": "Kenyan businesses are struggling to raise prices despite rising costs – CBK",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeVhLbkNDQVd2ZnUwTVNxc2xvY3hLaVdzbTJXdDNKOHM1WUUwNllldk1XTEdQTHM1WU9xeDQ0WmdOcE5Nb2h6Zk00ZzdUbDBFaGIyai1OZG9TWkVDVUM4TjF0VExlMWl6SEZwWmVEbDlraW1QQ3lXU3JnMXN4QTVFZ1BvLXJiRjZzNzNmT00yb21tX0F0dzk4d2d6ZEIweHdUZjdpcDQ4am94eDhEWTVJ?oc=5",
+          "published": "2026-12-21"
         }
       ],
       "status": "awaiting",
       "guard": {
         "errors": [
-          "weak: editor scored 3.6/10. Machine-generated placeholder text lacks actual CBK data, dates, and names of commodities."
+          "'hook' is 70 chars (max 40)",
+          "'1' is not in this post's material (Kenyan businesses are struggling to raise prices despite rising costs – CBK): use only the numbers it gives",
+          "weak: editor scored 4.2/10. Remove hashtags, write in natural voice without textbook phrasing, and attach a specific demand or concrete question instead of a generic check."
         ],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
@@ -60,51 +64,44 @@
         ]
       },
       "critic": {
-        "hook": 4,
-        "send": 3,
+        "hook": 5,
+        "send": 4,
         "clarity": 5,
-        "fresh": 3,
+        "fresh": 5,
         "voice": 3,
         "craft": 4,
         "picture": 4,
         "hold": 4,
-        "demand": 2,
+        "demand": 3,
         "action": 3,
-        "fair": 5,
+        "fair": 7,
         "impact": 4,
         "human": 3,
-        "avg": 3.6,
-        "note": "Machine-generated placeholder text lacks actual CBK data, dates, and names of commodities."
+        "avg": 4.2,
+        "note": "Remove hashtags, write in natural voice without textbook phrasing, and attach a specific demand or concrete question instead of a generic check."
       },
-      "drafted_at": "2026-12-20T17:10:32.379085+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d1-money-photo.jpg",
-      "photo_credit": "File photo: Kenyans.co.ke",
-      "photo_kind": "topic",
-      "photo_outlet": "Kenyans.co.ke",
-      "photo_source": "https://www.kenyans.co.ke/news/128743-cbk-survey-lists-milk-and-maize-among-items-set-further-rise-prices",
+      "drafted_at": "2026-12-21T08:41:23.763424+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d1-money-r2-photo.jpg",
+      "photo_credit": "Photo: Business Daily / Dr. Kamau Thugge · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Business Daily",
+      "photo_source": "https://www.businessdailyafrica.com/bd/economy/cbk-upbeat-on-inflation-cool-off-holds-key-rate-for-fifth-time-11245056",
       "extra_photos": [
-        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d1-money-photo-2.jpg",
-        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d1-money-photo-3.jpg"
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d1-money-r2-photo-2.jpg"
       ],
       "shot_info": [
         {
+          "credit": "Photo: Business Daily / Dr. Kamau Thugge",
+          "title": "CBK upbeat on inflation cool-off, holds key rate for fifth time"
+        },
+        {
           "credit": "File photo: Kenyans.co.ke",
           "title": "CBK Lists Commodities Whose Prices Are Set to Rise"
-        },
-        {
-          "credit": "File photo: Kenyans.co.ke",
-          "title": "CBK Explains New Approach to Monitor Inflation, Price Changes in Kenya"
-        },
-        {
-          "credit": "File photo: Kenyans.co.ke",
-          "title": "MPs Halt CBK's New Lending Rules in Major Relief for Digital Lenders"
         }
       ],
-      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3612,
-      "photo_checked": "2026-12-20T17:31:26.684093+03:00",
-      "photo_fit": "2026-12-20T17:31:26.684106+03:00"
+      "tg_msg": 3644
     },
     {
       "id": "2026-w52-d2-kenya",
@@ -299,12 +296,97 @@
     {
       "id": "2026-w52-d5-straight",
       "template": "straight",
-      "bg": "usiku",
       "lane": "campus",
+      "series": "Myth or Fact",
+      "claim": "Pay money to secure an official TSC employment letter or police recruitment slot.",
+      "who": "DCI Detectives",
+      "where": "Nairobi",
+      "when": "20 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Job seekers avoid paying money for fake TSC and police recruitment letters.",
+      "claim_source": "Social media alerts offering paid placement in December 2026",
+      "verdict": "false",
+      "truth": "Police arrested 2 suspects running a fake recruitment letter racket.",
+      "proof": [
+        "Detectives recovered counterfeit TSC appointment letters and forged police papers.",
+        "Public service recruitment does not involve cash payments to third parties."
+      ],
+      "pride": "Official public service jobs require zero bribes.",
+      "source": "People Daily, 2026-12-20",
+      "message": "Public service appointment letters cannot be bought through middle agents.",
+      "action": "Report any person selling public job letters to the nearest police station",
+      "photo_query": "Kenya police vehicle",
+      "caption": "Do not pay anyone for government employment letters. Police arrested 2 suspects in Nairobi after uncovering counterfeit TSC and police appointment letters. Official public hiring is free, People Daily reports, People Daily reports.\n\nHave you ever encountered someone selling public job letters?\n\n#MythOrFact #KenyaOnRecord",
+      "beats": [
+        "Detectives in *Nairobi* arrested 2 suspects over fake recruitment letters.",
+        "Scammers forged letters for police and TSC vacancies.",
+        "Government job postings never demand cash from applicants.",
+        "Have you ever seen someone *selling* employment letters?"
+      ],
+      "bg": "usiku",
       "publish_at": "2026-12-25T17:00:00+03:00",
-      "status": "planned",
       "angle": "myth",
-      "series": "Myth or Fact"
+      "material": {
+        "kind": "myth",
+        "key": "news:https://news.google.com/rss/articles/CBMimAFBVV95cUxQa0Q4Nlk0UkpJcXJzV2pMZHhyaFg0bklKU24wd0FKdV9MV0lhd1BVMmR2bC1FYkxQRGg0MlZPbm40Qy1STVpHU3I3WF9nckZpUFhtVlpRd3dsMWtQRjJXdUlrZGNWQUhpM0cxb3lPRktIaEZVTFJPck5DUXd2bU95SEFENXpmUVB2M2VydEgzNEVNR2lZT3ZXVA?oc=5",
+        "title": "Police arrest 2 over fake TSC and police recruitment letters",
+        "outlet": "People Daily",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa0Q4Nlk0UkpJcXJzV2pMZHhyaFg0bklKU24wd0FKdV9MV0lhd1BVMmR2bC1FYkxQRGg0MlZPbm40Qy1STVpHU3I3WF9nckZpUFhtVlpRd3dsMWtQRjJXdUlrZGNWQUhpM0cxb3lPRktIaEZVTFJPck5DUXd2bU95SEFENXpmUVB2M2VydEgzNEVNR2lZT3ZXVA?oc=5",
+        "published": "2026-12-20"
+      },
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Police arrest 2 over fake TSC and police recruitment letters",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa0Q4Nlk0UkpJcXJzV2pMZHhyaFg0bklKU24wd0FKdV9MV0lhd1BVMmR2bC1FYkxQRGg0MlZPbm40Qy1STVpHU3I3WF9nckZpUFhtVlpRd3dsMWtQRjJXdUlrZGNWQUhpM0cxb3lPRktIaEZVTFJPck5DUXd2bU95SEFENXpmUVB2M2VydEgzNEVNR2lZT3ZXVA?oc=5",
+          "published": "2026-12-20"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "'Daily' is not in this post's material (Police arrest 2 over fake TSC and police recruitment letters): say only what it states",
+          "weak: editor scored 6.2/10. Remove duplicate outlet mentions and avoid textbook phrasing like 'Official public service jobs require zero bribes.'"
+        ],
+        "warnings": [
+          "serious allegation words: attribute them to the record ('the Auditor-General found', 'charged with', 'the court ruled') and keep the source in `source`",
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 8,
+        "action": 5,
+        "fair": 7,
+        "impact": 7,
+        "human": 4,
+        "avg": 6.2,
+        "note": "Remove duplicate outlet mentions and avoid textbook phrasing like 'Official public service jobs require zero bribes.'"
+      },
+      "drafted_at": "2026-12-21T08:39:22.298843+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d5-straight-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/128838-police-inspector-arrested-connection-murders-lawyer-victoria-mutiso",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "DCI Arrests Police Inspector in Connection with Lawyer, Victoria Mutiso Murder"
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3645
     },
     {
       "id": "2026-w52-d6-kenya",
@@ -312,17 +394,94 @@
       "bg": "usiku",
       "lane": "hustle",
       "publish_at": "2026-12-26T11:15:00+03:00",
-      "status": "planned",
-      "series": "Built in Kenya"
+      "status": "needs_human",
+      "series": "Built in Kenya",
+      "guard": {
+        "errors": [
+          "no verified fact left in content/facts.json for this series (all used recently): add entries"
+        ],
+        "warnings": []
+      },
+      "drafted_at": "2026-12-21T08:39:22.298873+03:00"
     },
     {
       "id": "2026-w52-d7-glasspoll",
       "template": "glasspoll",
-      "bg": "usiku",
       "lane": "everyone",
+      "who": "President William Ruto",
+      "where": "National",
+      "when": "20 Dec 2026",
+      "side": "opposition",
+      "tone": "explainer",
+      "impact": "Voters track whether opposition parties present a single presidential candidate for 2027.",
+      "hook": "Ruto rejects *unity* talks.",
+      "question": "Will opposition field 1 candidate?",
+      "cta": "Vote A or B in the comments.",
+      "options": [
+        "Yes, they will unite",
+        "No, they will divide"
+      ],
+      "message": "Kenyans debate whether opposition leaders will field one presidential candidate in 2027.",
+      "action": "Cast your vote in the comments and check the results on our page",
+      "photo_query": "ballot box Kenya",
+      "caption": "Opposition leaders are discussing joint plans for the 2027 General Election. President William Ruto dismissed their unity talks this weekend.\n\nWill opposition field 1 candidate? Vote A or B in the comments.\n\n#ElectionsKE #KenyaOnRecord",
+      "beats": [
+        "President William Ruto dismissed *opposition* unity talks for 2027.",
+        "Rival groups disagree on how to pick one flagbearer.",
+        "Martha Karua proposed a public poll to select the candidate.",
+        "Will opposition field *1 candidate*?"
+      ],
+      "bg": "usiku",
       "publish_at": "2026-12-27T18:00:00+03:00",
-      "status": "planned",
-      "size": "story"
+      "size": "story",
+      "source": "Daily Nation, 2026-12-20",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Ruto mocks opposition over 2027 unity talks, tells off IEBC critics",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcE9mMFpNQ0pDdm1mb2I4Z21rZlhlUnRNdjFQTzFTdkJBV0ZoNkJVcVZTbDNyZGJ1SFlMOE40ZEEwczR4U1pnakRzclh5eXJ5cjdWMFVndmdFWWN0MmVSQlFySkR6R3FEWVNNRWUtNi1SX1pBSk8yZTF3ZXc1UDlodHNVMHg0WnZEWFlEMUJMLXdBMjFueGpyUWlLTjd4ajRBNnJuemJjQWZNSEVXaFZLTHNJREdJd0hTVllZ?oc=5",
+          "published": "2026-12-20"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.2/10. Ground the hook in actual public sentiment rather than a generic summary line."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 7,
+        "fresh": 6,
+        "voice": 6,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 9,
+        "action": 6,
+        "fair": 6,
+        "impact": 6,
+        "human": 5,
+        "avg": 6.2,
+        "note": "Ground the hook in actual public sentiment rather than a generic summary line."
+      },
+      "drafted_at": "2026-12-21T08:39:22.298858+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d7-glasspoll-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127825-ppdt-issues-orders-blocking-azimios-ukombozi-alliance-name-change",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Blow to Kalonzo as Tribunal Blocks Azimio’s Change to Ukombozi Alliance"
+        }
+      ],
+      "track_credit": "Music: \"Aerosol of my Love\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3646
     },
     {
       "id": "2026-w52-d1-sauti",
@@ -508,19 +667,180 @@
     {
       "id": "2026-w52-d6-sauti",
       "template": "sauti",
-      "bg": "usiku",
       "lane": "young_pro",
+      "series": "The World Is Building",
+      "kicker": "Young pros",
+      "who": "Samsung Electronics",
+      "where": "",
+      "when": "16 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "",
+      "line": "Samsung will invest *$133 billion* in Texas to build microchip factories.",
+      "fact": "The investment adds three manufacturing plants in Texas to produce advanced microchips.",
+      "source": "Reuters, 2026-12-16",
+      "message": "Global tech firms are pouring billions of shillings into local microchip production.",
+      "action": "Share this with an engineer tracking global tech manufacturing trends",
+      "photo_query": "semiconductor cleanroom manufacturing",
+      "caption": "The World Is Building: Samsung is expanding its microchip investment to $133 billion with three new factories. Microchips power every phone, car and computer network.\n\nShould Kenya build tech hardware locally or import finished parts?\n\n#TheWorldIsBuilding #KenyaOnRecord",
+      "beats": [
+        "Samsung is investing *$133 billion* in Texas microchip plants.",
+        "Microchips are tiny computer parts that run every device.",
+        "Three new factories will manufacture high-end processing hardware.",
+        "Should Kenya build *tech hardware* or import finished parts?"
+      ],
+      "bg": "usiku",
       "publish_at": "2026-12-26T14:00:00+03:00",
-      "status": "planned",
       "angle": "future",
-      "series": "The World Is Building"
+      "material": {
+        "kind": "future",
+        "key": "news:https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5",
+        "title": "Samsung to expand Texas chip investment to $133 billion, add three more plants",
+        "outlet": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5",
+        "published": "2026-12-16",
+        "kenya": null
+      },
+      "event_query": "Samsung expand Texas chip investment 133 billion",
+      "source_links": [
+        {
+          "outlet": "Reuters",
+          "title": "Samsung to expand Texas chip investment to $133 billion, add three more plants",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5",
+          "published": "2026-12-16"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "no `where`: say where (county, town or national)",
+          "weak: editor scored 4.1/10. Foreign tech stories have low demand in Kenya; pick a local tech or business angle instead."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 4,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 5,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 1,
+        "action": 4,
+        "fair": 5,
+        "impact": 3,
+        "human": 4,
+        "avg": 4.1,
+        "note": "Foreign tech stories have low demand in Kenya; pick a local tech or business angle instead."
+      },
+      "drafted_at": "2026-12-21T08:39:22.298863+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d6-sauti-photo.jpg",
+      "photo_credit": "Photo: STMicroelectronics (original work) Una tantum (scr / Wikimedia, CC BY 3.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/w/index.php?curid=162984783",
+      "shot_info": [
+        {
+          "credit": "Photo: STMicroelectronics (original work) Una tantum (scr / Wikimedia, CC BY 3.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3647
+    },
+    {
+      "id": "2026-w52-hot-1221m",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Travellers",
+      "who": "EACC CEO Twalib Mbarak",
+      "where": "National",
+      "when": "20 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Holiday travellers avoid paying illegal cash bribes to traffic police officers on major roads.",
+      "line": "The EACC launched major *road operations* to stop festive bribery by traffic police.",
+      "fact": "The anti-graft agency put motorists and officers on notice against road extortion.",
+      "source": "Kenya News Agency, 2026-12-20",
+      "message": "The anti-graft watchdog deployed investigators to curb road bribery this festive season.",
+      "action": "Report traffic extortion incidents directly to the EACC office",
+      "photo_query": "Kenya police vehicle",
+      "caption": "The EACC is patrolling major roads to catch traffic police officers taking holiday bribes. Extortion on travel routes raises travel costs for ordinary families, Kenya News Agency reports.\n\nDid traffic police stop your vehicle on the road this week?\n\n#TrafficPolice #FestiveTravel #KenyaOnRecord",
+      "beats": [
+        "The EACC deployed teams to stop *festive bribery* on major roads.",
+        "Officers collecting cash from holiday motorists face immediate arrest.",
+        "Bribery on travel corridors makes bus fares rise sharply.",
+        "Did traffic police *stop your vehicle* on the road this week?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-21T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Kenya News Agency",
+          "title": "EACC warns traffic police against festive-season bribery",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVm9CRl9JTloxUWw5VVJHZGNsUTltdDVTXzllUkNncVc4WGdoR0E5YnJiRGVuVElPSk83TzdkYVdzdFI0ZTEyTmQ3aFdTUmg4c1BIQTlhWkYxNjc2eVo4MUtXVnM2VEh5bENPWjIzdGdPdTBxbTBzYWJnMzNUU1dGZTczQm9XS2FYZEFpNW5R?oc=5",
+          "published": "2026-12-20"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "serious allegation words: attribute them to the record ('the Auditor-General found', 'charged with', 'the court ruled') and keep the source in `source`",
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 7,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 7,
+        "demand": 9,
+        "action": 6,
+        "fair": 7,
+        "impact": 8,
+        "human": 6,
+        "avg": 7.2,
+        "note": "Replace the generic action beat with a concrete, lawful demand to the EACC hotline."
+      },
+      "drafted_at": "2026-12-21T08:39:22.298867+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1221m-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/eacc-cautions-traffic-police-against-bribery-as-festive-season-travel-intensifies/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "EACC cautions traffic police against bribery as festive season travel intensifies"
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3648,
+      "auto": true,
+      "decided_at": "2026-12-21T08:49:36.733968+03:00"
     }
   ],
   "scripts": {
-    "radio": "Sasa wakuu, karibu kwenye Kenya on Record. Hii wiki ya mwisho wa mwaka wa 2026, lazima tujipange na mfuko zetu vizuri. Bank Kuu (CBK) imetangaza kuwa bei za bidhaa tano muhimu zinapanda, jambo ambalo litaweka presha kubwa kwenye bajeti za nyumba zetu. Kwa hivyo, chunga sana matumizi yako msimu huu wa sherehe.\n\nKwenye upande wa usafiri, kuna afueni kwa wale wanasafiri magharibi. Shirika la Reli, Kenya Railways, limerudisha rasmi treni ya Kibera-Kisumu kusafirisha wananchi wakati huu wa likizo. Hii ni njia nzuri ya kuepuka bei za juu za magari ya barabarani.\n\nNa kwa watalii wetu wa ndani, wakati mnapanga matembezi, kumbukeni uzuri wa nchi yetu. Je, ulijua ya kwamba Hell's Gate National Park inachukua kilomita za mraba 68 za mandhari maridadi ya Bonde la Ufa? Ni mahali pazuri pa kutembelea na familia.\n\nKwa habari za kimataifa, kampuni moja ya Uswidi imeingia mkataba wa kujenga vituo vitatu vya data vya 300MW huko Oman, wakati benki za Singapore zilishuhudia hasara kubwa ya dola bilioni 44 kutokana na hofu za ukopeshaji wa AI.\n\n*Na kwa ufupi:* Benki Kuu imetaja bidhaa tano zitakazopanda bei ikileta mzigo kwa wananchi, reli imerudisha treni ya Kisumu kwa likizo, Hell's Gate inawakaribisha watalii, na ulimwenguni AI inabadilisha sekta ya benki na teknolojia.",
-    "voice_note": "Wadau, amkeni mapema mwaka huu ukiisha! Bank Kuu imetuonya kuwa bei za bidhaa tano muhimu zitapanda, ikimaanisha maisha yanazidi kuwa magumu na lazima tuangalie matumizi yetu vizuri msimu huu wa sherehe. Lakini sio habari mbaya tupu; Kenya Railways imerudisha treni ya Kibera-Kisumu kusaidia wasafiri wa likizo kwa bei nafuu. Kama unapanga kutoka nje kidogo, kumbuka mandhari maridadi ya Hell's Gate National Park iko wazi kwa ajili yako na familia. Panga pesa zako vizuri wiki hii, usiibiwe na sherehe!",
-    "sms": "Usiibiwe na matumizi ya likizo! CBK inasema bei za bidhaa tano zitapanda. Nunua tu unachohitaji, tumia reli ya Kisumu kusafiri kwa bei nafuu. Kuwa mwangalifu.",
-    "reels": "Wakati unasherehekea mwisho wa mwaka, jihadhari na mfuko wako! Benki Kuu imetaja bidhaa tano zitakazopanda bei, zikiweka presha kubwa kwenye bajeti ya nyumba. Lakini usijali sana, Kenya Railways imerudisha treni ya Kibera-Kisumu kukusaidia kusafiri kwa bei nafuu msimu huu wa likizo. Panga pesa zako kwa hekima na ufurahie likizo salama!"
+    "radio": "Sasa, na karibu kwa Kenya on Record. Mimi ni wako, na leo tunatazama hali halisi ya biashara zetu huku nje.\n\nWiki hii, ripoti mpya kutoka Benki Kuu ya Kenya (CBK) imetudhihirishia kile ambacho kila mwenye duka, muuzaji, na mfanyabiashara mdogo anahisi mfukoni. Gharama za uendeshaji zimepanda—kodi ziko juu, bei za usafiri ni ghali, na hata bidhaa kutoka wholesale zimeongezeka bei. Lakini cha kushangaza, biashara zinashindwa kupandisha bei kwa wateja.\n\nMbona? Sababu kuu ni moja tu: mteja hana pesa. Ukijaribu kuongeza bei hata kwa shilingi mia moja, mteja anapita anaenda kwa jirani, au anaacha kabisa kununua. Hali hii inatufinya kati ya jiwe na nanga. Gharama zinaenda juu, lakini mapato yanabaki pale pale au yanashuka.\n\nHii inamaanisha nini kwetu? Lazima tuwe wabunifu. Badala ya kupiga kelele kuhusu bei, angalia pale unapoweza kupunguza matumizi yasiyo ya lazima, tengeneza uhusiano mzuri na wateja wako, na uwe mpole. Hii si wiki ya kupata faida kubwa; ni wiki ya kulinda mtaji wako ili usizame. Kaza roho, mambo yatatengamaa.\n\n***\n\n*Kwa ufupi (Swahili summary): Ripoti ya CBK inaonyesha wafanyabiashara wanapitia wakati mgumu sana. Gharama za biashara zimepanda, lakini hawawezi kupandisha bei kwa sababu wananchi hawana pesa. Wito ni kulinda mtaji na kuwa wavumilivu.*",
+    "voice_note": "Wadau, mambo yakoje? Hapa ni Kenya on Record. Nataka nikupe stori ya ukweli kuhusu hali ya biashara wiki hii kulingana na ripoti ya CBK. Unajua vile bei ya kila kitu imepanda—kodi, mafuta, na kadhalika? Lakini cha kusikitisha ni kwamba wafanyabiashara wanashindwa kupandisha bei kwa wateja wetu. Sababu ni rahisi sana: mteja hana pesa ya kununua. Ukisukuma bei juu, unapoteza biashara kabisa. Matokeo yake, faida imetoweka na wengi wanalazimika kula mtaji. Kama uko kwa biashara, hii si wakati wa tamaa; ni wakati wa kupunguza matumizi, kushikilia wateja wako, na kuomba Mungu mambo yabadilike. Pambana na hali, usikate tamaa!",
+    "sms": "Usiibiwe Tip: Biashara ngumu leo haimaanishi uibe au kupunguza ubora. Linda mtaji wako kwa kupunguza matumizi yasiyo ya lazima badala ya kupandisha bei ovyo.",
+    "reels": "[Visual: Mwenye duka amesimama mbele ya rafu tupu kidogo, akiangalia daftari la hesabu kwa uso wa wasiwasi]\n\n[Voiceover - Steady, mature Kenyan English]: \nEver wondered why business feels so heavy lately? The Central Bank of Kenya confirms it: operating costs are way up, but traders can’t raise prices. Why? Because customers simply don't have the cash. You hike the price, you lose the sale. Right now, it’s not about making mega profits—it’s about protecting your capital so you survive tomorrow. Tighten your belt, cut waste, and hold on."
   },
   "spend_usd": 0.0
 }
