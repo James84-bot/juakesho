@@ -491,89 +491,101 @@
       "photo_fit": "2026-12-21T08:53:52.407989+03:00"
     },
     {
-      "id": "2026-w52-d1-sauti",
+      "id": "2026-w52-d1-sauti-r2",
       "template": "sauti",
-      "bg": "usiku",
       "lane": "young_pro",
-      "publish_at": "2026-12-21T17:30:00+03:00",
       "series": "The World Is Building",
+      "kicker": "Young Professionals",
+      "line": "Lithuania is building a *€130 million* AI supercomputer to run advanced machine learning.",
+      "fact": "Lithuania announced a €130 million investment for a new artificial intelligence supercomputer.",
+      "source": "Data Center Dynamics, 2026-12-21",
+      "photo_query": "server room computer hardware",
+      "message": "Lithuania is building a €130 million AI supercomputer to run advanced machine learning.",
+      "action": "Share your view on what Kenya needs most for tech growth",
+      "beats": [
+        "Lithuania is building a *€130 million* AI supercomputer.",
+        "A supercomputer is a massive machine that processes huge data sets fast.",
+        "This tech will power research, jobs, and digital services.",
+        "Should Kenya build its own AI data centres, or keep renting others?"
+      ],
+      "caption": "Lithuania puts €130 million into an AI supercomputer. A data centre is a building full of computers that run apps and data.\n\nShould Kenya build its own AI data centres, or keep renting others?\n\n#TheWorldIsBuilding #ForTheRecord #KenyaOnRecord",
+      "side": "none",
+      "tone": "explainer",
+      "bg": "usiku",
+      "publish_at": "2026-12-21T17:30:00+03:00",
       "angle": "future",
+      "version": 1,
+      "fix": "failed a guard rule",
       "material": {
         "kind": "future",
-        "key": "news:https://news.google.com/rss/articles/CBMirgFBVV95cUxPVl80NEs2SVJfbGxmVnFhc1RqcVlvM3pjWkxhSUlpNE4wdEZ0TFJKMEZad3lKWjNOcHlMZU54d0Z3Q2dlTDF3MXdHYTk5VmY5ME96a2dmM19wMVRHRWUxWDBzbWZ2WVVwSzRrazcxMU80Si1iejZBdXp2NW5CLVY2MWJqajlwOXBLaFlESVBjLVppZFpnTHFzSFg2Q0ZKT2J6YmhRdFNzVW8xeGNuU1E?oc=5",
-        "title": "Swedish firm signs deal to build three 300MW data centers in Oman",
+        "key": "news:https://news.google.com/rss/articles/CBMilgFBVV95cUxNZWdpVDNRUFVhUGJ4QU5HeWV5TElaZEFRTzdUTlhZR2VKVU92QVNHemZETmo2eEdnbUFBcFgxYmN2WEt5QmswMlV5Y0lhZUlZaTZmWDgzMi00SzFQS3RUdTQ2aUtYSmJQa2xPTlhNNUY4dTNSVGt3dU0yRVM0c3BMNE1PcXZXMTdMMVVHSFpnU21OLWUtRHc?oc=5",
+        "title": "Lithuania to build €130 million AI supercomputer",
         "outlet": "Data Center Dynamics",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVl80NEs2SVJfbGxmVnFhc1RqcVlvM3pjWkxhSUlpNE4wdEZ0TFJKMEZad3lKWjNOcHlMZU54d0Z3Q2dlTDF3MXdHYTk5VmY5ME96a2dmM19wMVRHRWUxWDBzbWZ2WVVwSzRrazcxMU80Si1iejZBdXp2NW5CLVY2MWJqajlwOXBLaFlESVBjLVppZFpnTHFzSFg2Q0ZKT2J6YmhRdFNzVW8xeGNuU1E?oc=5",
-        "published": "2026-12-18",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZWdpVDNRUFVhUGJ4QU5HeWV5TElaZEFRTzdUTlhZR2VKVU92QVNHemZETmo2eEdnbUFBcFgxYmN2WEt5QmswMlV5Y0lhZUlZaTZmWDgzMi00SzFQS3RUdTQ2aUtYSmJQa2xPTlhNNUY4dTNSVGt3dU0yRVM0c3BMNE1PcXZXMTdMMVVHSFpnU21OLWUtRHc?oc=5",
+        "published": "2026-12-21",
         "kenya": null
       },
-      "source": "Data Center Dynamics, 2026-12-18",
-      "event_query": "Swedish firm signs deal build three 300MW data",
-      "where": "Oman",
-      "when": "18 Dec 2026",
+      "event_query": "Lithuania build 130 million AI supercomputer",
+      "who": "Ministry of Economy and Innovation Lithuania",
+      "where": "Lithuania",
+      "when": "21 Dec 2026",
       "impact": "",
-      "kicker": "The World Is Building",
-      "line": "A new Kenyan startup is entering the mobile market.",
-      "fact": "IntaCel is stepping into the local mobile network space with number porting promises.",
-      "photo_query": "Nairobi skyline",
-      "beats": [
-        "A Kenyan startup named *IntaCel* is entering our mobile market.",
-        "The firm promises mobile number porting for local users.",
-        "New competition could change how we pay for digital services.",
-        "What do you want to see change in our mobile networks?"
-      ],
       "source_links": [
         {
           "outlet": "Data Center Dynamics",
-          "title": "Swedish firm signs deal to build three 300MW data centers in Oman",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVl80NEs2SVJfbGxmVnFhc1RqcVlvM3pjWkxhSUlpNE4wdEZ0TFJKMEZad3lKWjNOcHlMZU54d0Z3Q2dlTDF3MXdHYTk5VmY5ME96a2dmM19wMVRHRWUxWDBzbWZ2WVVwSzRrazcxMU80Si1iejZBdXp2NW5CLVY2MWJqajlwOXBLaFlESVBjLVppZFpnTHFzSFg2Q0ZKT2J6YmhRdFNzVW8xeGNuU1E?oc=5",
-          "published": "2026-12-18"
+          "title": "Lithuania to build €130 million AI supercomputer",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZWdpVDNRUFVhUGJ4QU5HeWV5TElaZEFRTzdUTlhZR2VKVU92QVNHemZETmo2eEdnbUFBcFgxYmN2WEt5QmswMlV5Y0lhZUlZaTZmWDgzMi00SzFQS3RUdTQ2aUtYSmJQa2xPTlhNNUY4dTNSVGt3dU0yRVM0c3BMNE1PcXZXMTdMMVVHSFpnU21OLWUtRHc?oc=5",
+          "published": "2026-12-21"
         }
       ],
       "status": "awaiting",
       "guard": {
         "errors": [
-          "the linked report is not about this story (Swedish firm signs deal to build three 300MW data centers in Oman): use the headline id of the report this post is really based on",
-          "weak: editor scored 3.1/10. The source material is about a Swedish firm building data centers in Oman, which has nothing to do with a Kenyan startup named IntaCel."
+          "weak: editor scored 5.8/10. Ground this in a real news story from Kenya instead of a generic foreign tech brief."
         ],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
-          "no caption yet"
+          "caption has no send/share/save call: sends and saves drive reach"
         ]
       },
       "critic": {
-        "hook": 4,
-        "send": 3,
-        "clarity": 4,
-        "fresh": 3,
-        "voice": 3,
-        "craft": 3,
-        "picture": 3,
-        "hold": 3,
-        "demand": 1,
-        "action": 3,
-        "fair": 5,
-        "impact": 3,
-        "human": 2,
-        "avg": 3.1,
-        "note": "The source material is about a Swedish firm building data centers in Oman, which has nothing to do with a Kenyan startup named IntaCel."
+        "hook": 6,
+        "send": 5,
+        "clarity": 7,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 4,
+        "action": 5,
+        "fair": 7,
+        "impact": 5,
+        "human": 5,
+        "avg": 5.8,
+        "note": "Ground this in a real news story from Kenya instead of a generic foreign tech brief."
       },
-      "drafted_at": "2026-12-20T17:10:32.379111+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d1-sauti-photo.jpg",
-      "photo_credit": "Photo: This Photo was taken by Timothy A. Gonsalves.  Fee / Wikimedia Commons, CC BY-SA 4.0",
-      "photo_kind": "symbolic",
-      "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:Buffalo_Nairobi_Skyline_Savannah_Kenya_May19_R1600769.jpg",
+      "trend": "#ForTheRecord",
+      "drafted_at": "2026-12-21T16:32:32.069104+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d1-sauti-r2-photo.jpg",
+      "photo_credit": "Photo: Data Center Dynamics",
+      "photo_kind": "posted",
+      "photo_outlet": "Data Center Dynamics",
+      "photo_source": "https://www.datacenterdynamics.com/en/news/lithuania-to-build-130-million-ai-supercomputer/",
       "shot_info": [
         {
-          "credit": "Photo: This Photo was taken by Timothy A. Gonsalves.  Fee / Wikimedia Commons, CC BY-SA 4.0",
-          "title": ""
+          "credit": "Photo: Data Center Dynamics",
+          "title": "Lithuania to build €130 million AI supercomputer"
         }
       ],
-      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/videos/2026-w52-d1-sauti-r2-broll.mp4",
+      "broll_credit": "Footage: mignic / Pixabay",
+      "ink": {
+        "2": "#FFFFFF"
+      },
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3615,
-      "fresh_checked": "2026-12-21T13:31:34.325909+03:00"
+      "tg_msg": 3688
     },
     {
       "id": "2026-w52-d3-sauti",
@@ -1787,10 +1799,10 @@
     }
   ],
   "scripts": {
-    "radio": "Good morning, listeners! This is your host, Mary Wanjiku, coming to you from the community radio desk with a quick round‑up of the latest in Kenyan football. In a thrilling encounter at the Kenyatta Stadium, AFC Leopards edged out Mathare United 2‑1, with goals from James Okwiri and a late winner by Peter Odhiambo. The win not only lifts the Leopards up the table but also showcases the growing competitiveness of the FKF Premier League. Meanwhile, Bandari FC continues to struggle, remaining winless after five matches, a stark reminder that the league is not forgiving for teams that lag behind. Their defensive frailties have been exposed, and fans are calling for urgent tactical changes. Overall, these results underline the progress we’re seeing in the league – tighter contests, more goals, and a clear message that every club must step up its game if they want to stay in the hunt. That’s all for now. Stay tuned for more local sports updates, and remember to support your teams responsibly.\n\nKwa kifupi, AFC Leopards wameshinda Mathare United 2‑1, Bandari ikibaki bila ushindi. Hii inaonyesha maendeleo ya Ligi ya FKF, ambapo mashindano yamezidi kuwa ya kiashiria. Endelea kufuatilia habari za michezo hapa kwenye kituo chako cha jamii.",
-    "voice_note": "Hey team, quick update on the league: AFC Leopards just beat Mathare United 2‑1, with a late goal sealing the win. Bandari, on the other hand, are still winless after five games, struggling defensively. These matches highlight the rising competitiveness in the FKF Premier League – every point matters, and clubs need to adapt quickly. Keep an eye on the standings and support your local side responsibly. That's the buzz for today, catch you later!",
-    "sms": "Usiibiwe: Kila mchezo unahesabiwa, omba ripoti wazi na uwazi wa alama kila siku. #TransparencyInFootball",
-    "reels": "This week’s top story: AFC Leopards clinched a 2‑1 victory over Mathare United, while Bandari remains winless after five games. The results spotlight the FKF Premier League’s rising intensity and the need for clubs to up their game. Stay informed, stay accountable."
+    "radio": "Sasa wasikilizaji wa Kenya on Record. Karibu kwenye kipindi cha leo. Mimi ni mtangazaji wako, na leo tunatazama mambo ya teknolojia na mustakabali wa nchi yetu.\n\nHebu fikiria hii: Huko Ulaya, nchi ya Lithuania inajenga supercomputer ya Artificial Intelligence ya Euro milioni mia moja na thelathini — ambayo ni takriban bilioni kumi na nane za pesa za Kenya! Mashine hii kubwa itatumika kuendesha mifumo ya kisasa ya machine learning na uchunguzi wa data kwa kasi ya ajabu.\n\nSasa, swali la kujiuliza kama Wakenya ni hili: Wakati mataifa mengine yanajikita kwenye nguvu za AI, je, viongozi wetu wako wapi? Tunazungumzia kuhusu kupunguza gharama ya maisha, kuunda ajira kwa vijana, na kuboresha uchumi wetu, lakini je, tunawekeza vya kutosha katika teknolojia ya karne hii?\n\nKumbuka, uwekezaji katika teknolojia sio anasa; ni msingi wa maendeleo. Vijana wetu wana ujuzi mkubwa sana, lakini bila miundombinu thabiti kama hii, tunabaki nyuma kwenye ulimwengu wa kidijitali.\n\nTafakari hili leo.\n\n[Kiswahili Summary]\nLeo kwenye Kenya on Record, tumeangazia jinsi Lithuania inavyowekeza Euro milioni 130 katika supercomputer ya AI. Tunajiuliza ikiwa viongozi wetu wamejitolea vya kutosha kuwekeza katika teknolojia na miundombinu ya dijitali itakayosaidia vijana wetu.",
+    "voice_note": "Wadau, mambo vipi? Sikia hii: Huko Lithuania, serikali inajenga supercomputer ya AI ya Euro milioni mia moja na thelathini — pesa nyingi sana ambazo zinatumika kuweka msingi wa teknolojia ya kisasa na machine learning. Sasa, hapa nyumbani, wakati vijana wetu wanapambana kwenye sekta ya teknolojia na ubunifu, je, serikali yetu inawekeza kwenye miundombinu itakayowasaidia kushindana kimataifa, au tunaishia kwenye maneno matupu tu? Kenya on Record. Hebu tuamke.",
+    "sms": "Lithuania inajenga AI supercomputer ya KSh 18B kwa teknolojia ya kisasa. Je, viongozi wetu wanawekeza kiasi gani kwenye miundombinu ya kidijitali kwa vijana wetu? Usiibiwe na ahadi tupu!",
+    "reels": "[Visual: Fast-paced montage of tech hubs in Nairobi, a modern data center, and a thoughtful Kenyan youth looking at a laptop]\n\n[Audio - Confident, mature voice]:\nLithuania inajenga AI supercomputer ya Euro milioni mia moja na thelathini kwa ajili ya teknolojia ya kisasa.\n\n[Beat]\n\nLakini hapa nyumbani, viongozi wetu wangali wanazungumzia mambo ya kimsingi wakati dunia inapiga hatua kubwa kidijitali.\n\n[Beat]\n\nTeknolojia sio anasa. Ni maendeleo. Kenya on Record. Daima tunafuatilia ukweli."
   },
   "spend_usd": 0.0
 }
