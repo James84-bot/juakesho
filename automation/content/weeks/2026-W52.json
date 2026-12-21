@@ -42,7 +42,7 @@
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSXc1UTJXRVdiUWw2VHdCZF9qb0RNNGQ1TmFvc0VtY0dha29Rd0dveGZkQ0d5akk1bHVhQVJqandOcWxXZ2xJMjNLVl9sYzI2WGxiWDNVanVvdUEzek1Ka0wxLTduNklWUDhpWkMtMFdiSHlXZDlEaWVmNll4WXg4NW03UEd2R1EwUVJOY3JkdTg4QU51V0hOOUNZWQ?oc=5",
         "published": "2026-12-19"
       },
-      "status": "awaiting",
+      "status": "dropped",
       "source_links": [
         {
           "outlet": "Capital FM Africa",
@@ -102,7 +102,8 @@
       "reel": true,
       "tg_msg": 3659,
       "photo_checked": "2026-12-21T11:23:16.449776+03:00",
-      "photo_fit": "2026-12-21T11:23:16.449791+03:00"
+      "photo_fit": "2026-12-21T11:23:16.449791+03:00",
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w52-d2-kenya",
@@ -1541,7 +1542,7 @@
           "published": "2026-12-21"
         }
       ],
-      "status": "approved",
+      "status": "publish_failed",
       "guard": {
         "errors": [
           "weak: editor scored 6.7/10. Remove the generic hashtag and replace the cliché action question with one about a specific player or moment."
@@ -1583,7 +1584,9 @@
       "tg_msg": 3678,
       "auto": true,
       "decided_at": "2026-12-21T15:36:40.209051+03:00",
-      "auto_why": "best of 5 version(s): editor 6.7/10, every other check passed"
+      "auto_why": "best of 5 version(s): editor 6.7/10, every other check passed",
+      "attempts": 1,
+      "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W52/2026-w52-hot-1221a-r3.mp4. Has GitHub Pages finished deploying?"
     },
     {
       "id": "2026-w52-hot-1221a-r4",
