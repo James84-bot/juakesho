@@ -580,7 +580,9 @@
       ],
       "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3691
+      "tg_msg": 3691,
+      "photo_checked": "2026-12-21T19:01:07.023793+03:00",
+      "photo_fit": "2026-12-21T19:01:07.023802+03:00"
     },
     {
       "id": "2026-w52-d3-sauti",
@@ -1866,7 +1868,7 @@
       },
       "trend": "#ForTheRecord",
       "drafted_at": "2026-12-21T18:45:46.420646+03:00",
-      "replaced_by": "2026-w52-hot-1221e-r2",
+      "replaced_by": "2026-w52-hot-1221e-r3",
       "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1221e-photo.jpg",
       "photo_credit": "Photo: KBC",
       "photo_kind": "posted",
@@ -1883,7 +1885,7 @@
       }
     },
     {
-      "id": "2026-w52-hot-1221e-r2",
+      "id": "2026-w52-hot-1221e-r3",
       "template": "sauti",
       "lane": "everyone",
       "kicker": "Eldoret Rally",
@@ -1960,27 +1962,28 @@
       },
       "trend": "#ForTheRecord",
       "drafted_at": "2026-12-21T18:48:01.015980+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1221e-r2-photo.jpg",
-      "photo_credit": "Photo: Kenyans.co.ke",
-      "photo_kind": "posted",
-      "photo_outlet": "Kenyans.co.ke",
-      "photo_source": "https://www.kenyans.co.ke/news/130453-linda-mwananchi-leaders-recount-vehicle-attacks-gunshots-and-teargas-during-eldoret",
-      "shot_info": [
-        {
-          "credit": "Photo: Kenyans.co.ke",
-          "title": "Linda Mwananchi Leaders Recount Escaping Attacks, Gunshots in Eldoret Rally"
-        }
-      ],
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Administration_Police_vehicle_at_Mountain_View_Mall,_western_Nairobi,_Kenya,_evening,_9_July_2021.jpg",
       "tv_clip": {
         "channel": "Citizen TV",
         "title": "One killed as goons attack Sifuna-led convoy in Eldoret",
         "url": "https://www.youtube.com/watch?v=Uh2ZmdnZdio"
       },
-      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3692,
+      "rephoto_reason": "Kenyans.co.ke's own edit (Two photos joined side by side)",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1221e-r3-photo.jpg",
+      "photo_credit": "Photo: Nimba-travellor / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "shot_info": [
+        {
+          "credit": "Photo: Nimba-travellor / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "tg_msg": 3696,
       "auto": true,
-      "decided_at": "2026-12-21T18:56:38.987810+03:00"
+      "decided_at": "2026-12-21T19:05:53.740438+03:00"
     }
   ],
   "scripts": {
