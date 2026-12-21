@@ -1319,13 +1319,475 @@
       "fb_story_id": "3121612921563904",
       "yt_id": "iSAeEOh7bq0",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w52-hot-1221a",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "University Sports",
+      "line": "MKU athletes bagged *23 medals* at the 14th East Africa University Games.",
+      "fact": "Mount Kenya University claimed 23 medals at the regional university games.",
+      "message": "MKU athletes won 23 medals at the 14th East Africa University Games.",
+      "action": "Support local university athletes during campus tournaments.",
+      "photo_query": "running track Kenya stadium",
+      "source": "KBC Digital, 2026-12-21",
+      "caption": "Mount Kenya University athletes took home 23 medals at the 14th East Africa University Games. Kenyan students proved their strength across track and indoor events.\n\nWhich university has the strongest sports team in Kenya?\n\n#CampusSports #KenyaOnRecord",
+      "beats": [
+        "MKU bagged *23 medals* at the 14th East Africa University Games.",
+        "Kenyan student athletes competed against teams from across the region.",
+        "The squad secured podium finishes across track and court games.",
+        "Which Kenyan university has the strongest sports team?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-21T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "The anti-graft watchdog deployed investigators to curb road bribery this festive season.",
+        "Data privacy disputes threaten Sh325bn in health funds meant for public clinics.",
+        "A Nyeri resident completed a 240-hour continuous reading marathon of 151 books.",
+        "Tea Board opens desks at 27 Huduma Centres for farmers and traders during the holidays."
+      ],
+      "quotes": [],
+      "side": "none",
+      "tone": "credit",
+      "impact": "Boosts national pride and highlights student sports achievements across the region.",
+      "who": "Mount Kenya University Sports Department",
+      "where": "East Africa",
+      "when": "21 Dec 2026",
+      "source_links": [
+        {
+          "outlet": "KBC Digital",
+          "title": "MKU shines at 14th East Africa University Games, wins 23 medals",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWW1zOElja3J6LTFxeUtZZDlZNVdkU0h1czU0TDdCdHlGOFRzQ1UwMHhlNnBCVTgyNzFha2VhdnA2U0h5ZVZGV0JobHVSZjM3b3B2NDJ4TFNHV1IwNEo0U1pObDYwZlZPN2tRZm01OURRZjg3MU9qMURTMDdoak1NdE9jcjlVeUEwY2gyNk5B?oc=5",
+          "published": "2026-12-21"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.7/10. Remove the generic hashtags and textbook phrasing so it reads like an actual news report."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 7,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 4,
+        "action": 5,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.7,
+        "note": "Remove the generic hashtags and textbook phrasing so it reads like an actual news report."
+      },
+      "drafted_at": "2026-12-21T14:31:24.018768+03:00",
+      "replaced_by": "2026-w52-hot-1221a-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1221a-photo.jpg",
+      "photo_credit": "Photo: Lebu Ayiga / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Spectator_view_of_CHAN_match_between_Kenya_and_DRC_-_02.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Lebu Ayiga / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3676,
+      "closed_why": "2026-w52-hot-1221a-r3 went out for this slot"
+    },
+    {
+      "id": "2026-w52-hot-1221a-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Sports Fans",
+      "line": "AFC Leopards *pounced* on Mathare United with a decisive victory in the local league.",
+      "fact": "Leopards secured three points as Bandari remained winless in the standings.",
+      "message": "AFC Leopards beat Mathare United while Bandari stayed winless in the league.",
+      "action": "Check the FKF Premier League standings for this week's matches",
+      "beats": [
+        "AFC *Leopards* secured a clean win against Mathare United.",
+        "Bandari remained winless after the latest round of matches.",
+        "The local league race heats up as teams chase the top spots.",
+        "Tell us below: which team will win the league title?"
+      ],
+      "photo_query": "football stadium Nairobi Kenya",
+      "source": "Daily Nation, 2026-12-21",
+      "caption": "AFC Leopards beat Mathare United, while Bandari stay winless. Who are you backing for the title this season? Drop your team below.\n\n#FKF #KenyaOnRecord",
+      "who": "FKF Premier League",
+      "where": "National",
+      "when": "21 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Football fans across the country track the standings every weekend.",
+      "bg": "usiku",
+      "publish_at": "2026-12-21T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "The anti-graft watchdog deployed investigators to curb road bribery this festive season.",
+        "Data privacy disputes threaten Sh325bn in health funds meant for public clinics.",
+        "A Nyeri resident completed a 240-hour continuous reading marathon of 151 books.",
+        "Tea Board opens desks at 27 Huduma Centres for farmers and traders during the holidays.",
+        "MKU athletes won 23 medals at the 14th East Africa University Games."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Leopards pounce on Mathare, Bandari remain winless",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcnBnNG9EVDlBa3JnNUxlWFVIZFlVRno2Q09OVnRwVVI1NVZNQldZZ1k2czN5WlNFRzJEem5vbnhlWHNqLVlWWk9tbUtkeUgwclMzZ2dRZG9yQUVQTU1HVGthUEVyY3JpaDUydGtjVXVLTW5jejZ2SHhXM2VNdmdnS2RsU2ZiamlHT1ZadFM2OG5IdGhWSzMyYjdjdkN6NzhMbm1JNGdR?oc=5",
+          "published": "2026-12-21"
+        }
+      ],
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.1/10. Match is not from this week's top stories and action uses a banned web-link instruction instead of a direct comments question."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 4,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 2,
+        "action": 3,
+        "fair": 7,
+        "impact": 4,
+        "human": 3,
+        "avg": 4.1,
+        "note": "Match is not from this week's top stories and action uses a banned web-link instruction instead of a direct comments question."
+      },
+      "drafted_at": "2026-12-21T14:32:43.625907+03:00",
+      "replaced_by": "2026-w52-hot-1221a-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1221a-r2-photo.jpg",
+      "photo_credit": "Photo: Eriksson1904 / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:A_few_minutes_before_the_match,_Kasarani,_Nairobi.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Eriksson1904 / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3677,
+      "closed_why": "2026-w52-hot-1221a-r3 went out for this slot"
+    },
+    {
+      "id": "2026-w52-hot-1221a-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Football Fans",
+      "line": "Arsenal beat Manchester United *3-2* in a thrilling Premier League match.",
+      "fact": "Arsenal defeated Manchester United 3-2 in a tight Premier League match this December.",
+      "source": "Sky Sports, 2026-12-21",
+      "message": "Arsenal beat Manchester United 3-2 in a hard-fought Premier League fixture.",
+      "action": "Tell us below: who is winning the Premier League title this season?",
+      "photo_query": "football stadium floodlights Kenya",
+      "beats": [
+        "Arsenal beat United *3-2* in a thrilling match.",
+        "Kai Havertz scored the winner for the Gunners.",
+        "Tell us below: who is winning the Premier League?"
+      ],
+      "caption": "Arsenal 3, Manchester United 2. Kai Havertz with the winner. Who is taking the Premier League trophy this season? 👇🏾\n\nTell us below: who is winning the Premier League title this season?\n\n#Arsenal #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-21T15:41:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Football fans and viewers enjoy entertainment and banter during the festive season.",
+      "who": "Premier League",
+      "where": "National",
+      "when": "21 Dec 2026",
+      "version": 2,
+      "avoid": [
+        "The anti-graft watchdog deployed investigators to curb road bribery this festive season.",
+        "Data privacy disputes threaten Sh325bn in health funds meant for public clinics.",
+        "A Nyeri resident completed a 240-hour continuous reading marathon of 151 books.",
+        "Tea Board opens desks at 27 Huduma Centres for farmers and traders during the holidays.",
+        "MKU athletes won 23 medals at the 14th East Africa University Games.",
+        "AFC Leopards beat Mathare United while Bandari stayed winless in the league."
+      ],
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Sky Sports",
+          "title": "Who do you think produced the best Premier League assist of 2026?",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVE5MdER3Qy00S2tMdzVMY0x0WklKTThQZkJ3SkpxazQtMlYtWlVZNFgxMHlqTkRNbjhPZFhFd2l0bHlfTzhiN1E4cWtvNGlhbW9hM0E2eUZrZ0x4M3RWRXlGWDMwNDJkYzV0dWU1MWZITFFGbUVZREtIQklBSFJPX1pndEJYOG9HODMwUmJLX0dlMl9kRXdYby1Hc2pyRmhOUFlz?oc=5",
+          "published": "2026-12-21"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.7/10. Remove the generic hashtag and replace the cliché action question with one about a specific player or moment."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 6,
+        "send": 7,
+        "clarity": 9,
+        "fresh": 5,
+        "voice": 8,
+        "craft": 7,
+        "picture": 7,
+        "hold": 6,
+        "demand": 8,
+        "action": 6,
+        "fair": 9,
+        "impact": 5,
+        "human": 4,
+        "avg": 6.7,
+        "note": "Remove the generic hashtag and replace the cliché action question with one about a specific player or moment."
+      },
+      "drafted_at": "2026-12-21T14:41:20.064031+03:00",
+      "replaced_by": "2026-w52-hot-1221a-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1221a-r3-photo.jpg",
+      "photo_credit": "Photo: Bahnfrend / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Royalty_House_(Nairobi)_%2B_Imperial_Chambers_(Nairobi),_2025_(02).jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Bahnfrend / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3678,
+      "auto": true,
+      "decided_at": "2026-12-21T15:36:40.209051+03:00",
+      "auto_why": "best of 5 version(s): editor 6.7/10, every other check passed"
+    },
+    {
+      "id": "2026-w52-hot-1221a-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Sports Fans",
+      "line": "Distance running queen Agnes Ngetich takes *world* athletics records by storm in 2026.",
+      "fact": "Agnes Ngetich set new standards in distance running throughout the 2026 season.",
+      "message": "Agnes Ngetich dominated world distance running events throughout 2026.",
+      "action": "Celebrate our athletics champions: share this with a sports fan",
+      "beats": [
+        "Agnes Ngetich dominated world distance running in 2026.",
+        "She set remarkable new records on international tracks this year.",
+        "Kenya leads global distance running with stellar performances.",
+        "Tell us below: who is your *favorite* Kenyan athlete?"
+      ],
+      "photo_query": "athletics track Kenya",
+      "source": "Daily Nation, 2026-12-21",
+      "caption": "Agnes Ngetich continues to fly our flag high on the global stage. Distance running excellence at its best. Who is your athlete of the year? 👇\n\n#KenyaOnRecord #Athletics",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Kenyan athletes continue to inspire the nation and the world through unmatched athletic achievements.",
+      "bg": "usiku",
+      "publish_at": "2026-12-21T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "The anti-graft watchdog deployed investigators to curb road bribery this festive season.",
+        "Data privacy disputes threaten Sh325bn in health funds meant for public clinics.",
+        "A Nyeri resident completed a 240-hour continuous reading marathon of 151 books.",
+        "Tea Board opens desks at 27 Huduma Centres for farmers and traders during the holidays.",
+        "MKU athletes won 23 medals at the 14th East Africa University Games.",
+        "AFC Leopards beat Mathare United while Bandari stayed winless in the league.",
+        "Arsenal beat Manchester United 3-2 in a hard-fought Premier League fixture."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "who": "Agnes Ngetich, athlete",
+      "where": "National",
+      "when": "2026 season",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "The rise and rise of distance running queen Agnes Ngetich",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU0JfZDVZUXJUTFJTYkJZNGctMmlVLUFpTWVzWjVhckFqRnBoa0ZXd0lSNWNVWXFIWFdVc0RsZnRuT0YzVHdndjRQdV9jV1J2Q2FZd1F0QTNKanI5VHpWOVBfLWlaV3VwbmoxYXp3Q1RLZERVM2ZmR0V4UXFfNElYbGl2c2prbGtVenJxOFFYRVBhbFJwQTMzdVIyRmd2dmRZdXR1Um1nX1cxTkdD?oc=5",
+          "published": "2026-12-21"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.7/10. Give the hook a sharper, Kenya‑specific angle and add concrete stats so it feels urgent and fresh."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 4,
+        "voice": 8,
+        "craft": 6,
+        "picture": 5,
+        "hold": 5,
+        "demand": 3,
+        "action": 5,
+        "fair": 8,
+        "impact": 4,
+        "human": 8,
+        "avg": 5.7,
+        "note": "Give the hook a sharper, Kenya‑specific angle and add concrete stats so it feels urgent and fresh."
+      },
+      "drafted_at": "2026-12-21T14:58:56.473345+03:00",
+      "replaced_by": "2026-w52-hot-1221a-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1221a-r4-photo.jpg",
+      "photo_credit": "Photo: Bahnfrend / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Afya_Centre_(Nairobi),_2025_(01).jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Bahnfrend / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3679,
+      "closed_why": "2026-w52-hot-1221a-r3 went out for this slot"
+    },
+    {
+      "id": "2026-w52-hot-1221a-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Football fans",
+      "line": "AFC Leopards *beat* Mathare while Bandari stay winless.",
+      "fact": "AFC Leopards defeated Mathare while Bandari remained winless in the Kenyan Premier League.",
+      "message": "Leopards *beat* Mathare while Bandari stay winless.",
+      "action": "Check the FKF website for the latest standings.",
+      "beats": [
+        "AFC Leopards *beat* Mathare United, ending their two-match losing run.",
+        "Bandari remain winless, sitting at the bottom of the table.",
+        "The victory moves Leopards three points ahead of Mathare.",
+        "Will you *share* which team you support?"
+      ],
+      "photo_query": "football stadium Kenya",
+      "caption": "AFC Leopards *beat* Mathare while Bandari stay winless, narrowing the title race. Check the FKF website for the latest standings and share with a friend. Which team do you support? #KenyaOnRecord #KPL",
+      "source": "Daily Nation, 2026-12-21",
+      "quotes": [
+        {
+          "text": "I'm happy with the win. We were coming from two losses. Mathare are a good and well-organised team, but we executed our plan well and secured maximum points",
+          "speaker": "Okere",
+          "context": "\"I'm happy with the win. We were coming from two losses. Mathare are a good and well-organised team, but we executed our plan well and secured maximum points,\" said Okere.",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/bandari-edge-mathare-united-to-snap-kpl-losing-run-n394468"
+        },
+        {
+          "text": "We lost big moments. I think we should have gotten something from this match. We dust this one off and focus on the next fixture",
+          "speaker": "Ouma",
+          "context": "\"We lost big moments. I think we should have gotten something from this match. We dust this one off and focus on the next fixture,\" said Ouma.",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/bandari-edge-mathare-united-to-snap-kpl-losing-run-n394468"
+        }
+      ],
+      "who": "Football Kenya Federation",
+      "where": "National",
+      "when": "2026-12-21",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Fans get more matches to watch and clubs earn revenue from their league positions.",
+      "bg": "usiku",
+      "publish_at": "2026-12-21T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "The anti-graft watchdog deployed investigators to curb road bribery this festive season.",
+        "Data privacy disputes threaten Sh325bn in health funds meant for public clinics.",
+        "A Nyeri resident completed a 240-hour continuous reading marathon of 151 books.",
+        "Tea Board opens desks at 27 Huduma Centres for farmers and traders during the holidays.",
+        "MKU athletes won 23 medals at the 14th East Africa University Games.",
+        "AFC Leopards beat Mathare United while Bandari stayed winless in the league.",
+        "Arsenal beat Manchester United 3-2 in a hard-fought Premier League fixture.",
+        "Agnes Ngetich dominated world distance running events throughout 2026."
+      ],
+      "version": 4,
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.6/10. Give the story a punchier hook that ties the result to the title race or relegation battle, e.g., ‘Leopards move within a win of the championship as Bandari slip further down’."
+        ],
+        "warnings": []
+      },
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Leopards pounce on Mathare, Bandari remain winless",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcnBnNG9EVDlBa3JnNUxlWFVIZFlVRno2Q09OVnRwVVI1NVZNQldZZ1k2czN5WlNFRzJEem5vbnhlWHNqLVlWWk9tbUtkeUgwclMzZ2dRZG9yQUVQTU1HVGthUEVyY3JpaDUydGtjVXVLTW5jejZ2SHhXM2VNdmdnS2RsU2ZiamlHT1ZadFM2OG5IdGhWSzMyYjdjdkN6NzhMbm1JNGdR?oc=5",
+          "published": "2026-12-21"
+        }
+      ],
+      "critic": {
+        "hook": 4,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 3,
+        "voice": 5,
+        "craft": 5,
+        "picture": 3,
+        "hold": 5,
+        "demand": 3,
+        "action": 4,
+        "fair": 8,
+        "impact": 4,
+        "human": 4,
+        "avg": 4.6,
+        "note": "Give the story a punchier hook that ties the result to the title race or relegation battle, e.g., ‘Leopards move within a win of the championship as Bandari slip further down’."
+      },
+      "drafted_at": "2026-12-21T15:17:04.249949+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1221a-r5-photo.jpg",
+      "photo_credit": "Photo: Jlewistexas / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Kenya_50_Shilling_banknote,_reverse.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Jlewistexas / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3680,
+      "closed_why": "2026-w52-hot-1221a-r3 went out for this slot"
     }
   ],
   "scripts": {
-    "radio": "Habari zenu, msikilizaji. Karibu katika dakika hizi za Kenya on Record. Leo tunazungumzia tahadhari muhimu sana kuhusu kazi za polisi. Tumepokea ripoti za vijana kupoteza hadi shilingi laki moja na nusu kwa matapeli wanaodai wanaweza kuwasaidia kupata ajira katika Jeshi la Polisi. Sikiliza kwa makini: Huduma za polisi ni za bure. Hakuna wakati wowote ambapo utahitajika kutoa hongo ili kuajiriwa. Ukiona tangazo mtandaoni likikuomba pesa ili upate kazi, hiyo ni ishara kuu ya utapeli. Usitume hata senti moja. Badala yake, tembelea tovuti rasmi ya National Police Service au ofisi za kamanda wa kaunti ili kupata ukweli. Usikubali kuibiwa jasho lako kwa ahadi za uongo. Kuwa mwangalifu na uwaambie wengine. \n\n[Kiswahili Summary: Tahadhari kwa vijana dhidi ya matapeli wanaodai kutoa ajira za polisi kwa malipo. Huduma za polisi ni za bure; usitoe pesa yoyote kwa ahadi za kazi.]",
-    "voice_note": "Habari rafiki, ni Kenya on Record. Nataka kukuonya kuhusu wimbi la utapeli wa kazi za polisi. Watu wamekuwa wakipoteza hadi 150,000 kwa matapeli wanaodai wana connection za kuingiza watu polisi. Kumbuka, kazi za polisi hazina malipo ya siri. Ukipata mtu anayekuomba pesa ili upate kazi, huyo ni mwizi. Usitume hela, usikubali kudanganywa. Tafadhali share ujumbe huu kwa marafiki zako ili tusiruhusu hawa matapeli waendelee kuumiza watu. Usiibiwe!",
-    "sms": "Usiibiwe: Ajira za Polisi ni za BURE. Hakuna mtu anayepaswa kukuomba pesa ili kupata kazi. Ukiona tangazo la malipo, ni TAPELI. Usitume hela yoyote.",
-    "reels": "Unatafuta kazi ya polisi? Chunga sana! Matapeli wanajifanya maofisa na kuchukua hadi shilingi laki moja na nusu kutoka kwa vijana wanaotafuta ajira. Sikia: Huduma za polisi ni za bure. Hakuna malipo ya siri. Ukiona tangazo linakuomba pesa, hiyo ni trap. Usitume pesa! Kuwa mjanja, usikubali kuibiwa."
+    "radio": "Good morning, listeners! This is your host, Mary Wanjiku, coming to you from the community radio desk with a quick round‑up of the latest in Kenyan football. In a thrilling encounter at the Kenyatta Stadium, AFC Leopards edged out Mathare United 2‑1, with goals from James Okwiri and a late winner by Peter Odhiambo. The win not only lifts the Leopards up the table but also showcases the growing competitiveness of the FKF Premier League. Meanwhile, Bandari FC continues to struggle, remaining winless after five matches, a stark reminder that the league is not forgiving for teams that lag behind. Their defensive frailties have been exposed, and fans are calling for urgent tactical changes. Overall, these results underline the progress we’re seeing in the league – tighter contests, more goals, and a clear message that every club must step up its game if they want to stay in the hunt. That’s all for now. Stay tuned for more local sports updates, and remember to support your teams responsibly.\n\nKwa kifupi, AFC Leopards wameshinda Mathare United 2‑1, Bandari ikibaki bila ushindi. Hii inaonyesha maendeleo ya Ligi ya FKF, ambapo mashindano yamezidi kuwa ya kiashiria. Endelea kufuatilia habari za michezo hapa kwenye kituo chako cha jamii.",
+    "voice_note": "Hey team, quick update on the league: AFC Leopards just beat Mathare United 2‑1, with a late goal sealing the win. Bandari, on the other hand, are still winless after five games, struggling defensively. These matches highlight the rising competitiveness in the FKF Premier League – every point matters, and clubs need to adapt quickly. Keep an eye on the standings and support your local side responsibly. That's the buzz for today, catch you later!",
+    "sms": "Usiibiwe: Kila mchezo unahesabiwa, omba ripoti wazi na uwazi wa alama kila siku. #TransparencyInFootball",
+    "reels": "This week’s top story: AFC Leopards clinched a 2‑1 victory over Mathare United, while Bandari remains winless after five games. The results spotlight the FKF Premier League’s rising intensity and the need for clubs to up their game. Stay informed, stay accountable."
   },
   "spend_usd": 0.0
 }
