@@ -106,92 +106,69 @@
       "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
-      "id": "2026-w52-d2-kenya-r2",
+      "id": "2026-w52-d2-kenya-r3",
       "template": "kenya",
-      "lane": "diaspora",
-      "series": "Kenya at its best",
-      "place": "Nairobi National Park",
-      "side": "none",
-      "tone": "credit",
-      "line": "Nairobi National Park became Kenya's *first* national park in 1946.",
-      "fact": "Gazetted in 1946 as Kenya's first national park, it covers 117 square kilometres just outside the city.",
-      "message": "Nairobi National Park preserves 117 square kilometres of open wildlife habitat right beside the capital city.",
-      "action": "Book a morning safari drive with Kenya Wildlife Service when you visit Nairobi.",
-      "source": "https://kws.go.ke/park/nairobi-national-park/",
-      "photo_query": "Nairobi National Park skyline giraffe Kenya",
-      "beats": [
-        "Nairobi National Park covers *117 square kilometres* beside the capital.",
-        "Kenya gazetted this sanctuary in *1946* as its first national park.",
-        "Tag them: who would you take here?"
-      ],
-      "caption": "Nairobi National Park spans 117 square kilometres right beside the city centre. It was gazetted in 1946 as Kenya's first national park. Tag someone you want to take on a morning safari drive.\n\n#KenyaAtItsBest #KenyaOnRecord",
       "bg": "usiku",
-      "publish_at": "2026-12-22T11:35:00+03:00",
-      "version": 1,
-      "material": {
-        "kind": "bank",
-        "key": "bank:nairobi-np",
-        "id": "nairobi-np",
-        "series": "Kenya at its best",
-        "place": "Nairobi National Park",
-        "name": "Nairobi National Park",
-        "fact": "Gazetted in 1946 as Kenya's first national park, it covers 117 square kilometres just outside the city.",
-        "source": "https://kws.go.ke/park/nairobi-national-park/",
-        "outlet": "Kenya Wildlife Service",
-        "photo_query": "Nairobi National Park skyline giraffe Kenya"
-      },
-      "fix": "failed a guard rule",
+      "lane": "diaspora",
+      "publish_at": "2026-12-22T13:12:00+03:00",
+      "series": "Kenya at its best",
       "source_links": [
         {
           "outlet": "Kenya Wildlife Service",
-          "title": "Nairobi National Park: Gazetted in 1946 as Kenya's first national park, it covers 117 square kilometres just outside the city.",
-          "link": "https://kws.go.ke/park/nairobi-national-park/",
+          "title": "Aberdare National Park: Its Mau Mau Post Office tree, a mugumo fig, was a secret message drop for Mau Mau fighters.",
+          "link": "https://kws.go.ke/park/aberdare-national-park/",
           "published": ""
         }
       ],
-      "status": "awaiting",
+      "version": 2,
+      "fix": "failed a guard rule",
+      "material": {
+        "kind": "bank",
+        "key": "bank:aberdare",
+        "id": "aberdare",
+        "series": "Kenya at its best",
+        "place": "Aberdare ranges, Nyeri",
+        "name": "Aberdare National Park",
+        "fact": "Its Mau Mau Post Office tree, a mugumo fig, was a secret message drop for Mau Mau fighters.",
+        "source": "https://kws.go.ke/park/aberdare-national-park/",
+        "outlet": "Kenya Wildlife Service",
+        "photo_query": "Aberdare National Park waterfall Kenya"
+      },
+      "place": "Aberdare ranges, Nyeri",
+      "fact": "Its Mau Mau Post Office tree, a mugumo fig, was a secret message drop for Mau Mau fighters.",
+      "source": "https://kws.go.ke/park/aberdare-national-park/",
+      "photo_query": "Aberdare National Park waterfall Kenya",
+      "beats": null,
+      "status": "needs_human",
       "guard": {
         "errors": [
-          "source link does not open (https://kws.go.ke/park/nairobi-national-park/): use a real page or a headline id",
-          "weak: editor scored 6.4/10. Machine tells and generic travel-brochure framing (\"Tag them: who would you take here?\") fail the human and action criteria."
+          "missing field 'line'",
+          "source link does not open (https://kws.go.ke/park/aberdare-national-park/): use a real page or a headline id",
+          "the linked report is not about this story (Aberdare National Park: Its Mau Mau Post Office tree, a mugumo fig, was a secret): use the headline id of the report this post is really based on"
         ],
-        "warnings": []
+        "warnings": [
+          "no `beats`: the Reel falls back to the animated card (write 3-6 punchy lines)",
+          "no caption yet"
+        ]
       },
       "critic": {
         "hook": 5,
-        "send": 7,
-        "clarity": 9,
+        "send": 4,
+        "clarity": 3,
         "fresh": 6,
-        "voice": 7,
-        "craft": 7,
-        "picture": 7,
-        "hold": 6,
-        "demand": 5,
-        "action": 5,
-        "fair": 9,
-        "impact": 6,
-        "human": 4,
-        "avg": 6.4,
-        "note": "Machine tells and generic travel-brochure framing (\"Tag them: who would you take here?\") fail the human and action criteria."
+        "voice": 6,
+        "craft": 4,
+        "picture": 4,
+        "hold": 3,
+        "demand": 3,
+        "action": 2,
+        "fair": 7,
+        "impact": 2,
+        "human": 3,
+        "avg": 4.0,
+        "note": "Add a punchy headline, clear beats and a specific call‑to‑action; use a photo of the mugumo fig, not a generic waterfall, to make the story instantly recognisable."
       },
-      "drafted_at": "2026-12-22T10:55:53.223589+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d2-kenya-r2-photo.jpg",
-      "photo_credit": "Photo: Alexmbogo / Wikimedia Commons, CC BY-SA 4.0",
-      "photo_kind": "place",
-      "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:A_giraffe_with_a_beautiful_background_of_Nairobi_City_Skyline_(cropped).jpg",
-      "shot_info": [
-        {
-          "credit": "Photo: Alexmbogo / Wikimedia Commons, CC BY-SA 4.0",
-          "title": ""
-        }
-      ],
-      "video_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/videos/2026-w52-d2-kenya-r2-video.mp4",
-      "video_credit": "Footage: ROCKY / Wikimedia Commons, CC BY-SA 4.0",
-      "video_source": "https://commons.wikimedia.org/wiki/File:Safari_at_Nairobi_National_Park,_Aug_2025.webm",
-      "track_credit": "Music: \"Aerosol of my Love\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "reel": true,
-      "tg_msg": 3732
+      "drafted_at": "2026-12-22T12:45:56.117887+03:00"
     },
     {
       "id": "2026-w52-d3-promise",
@@ -2787,13 +2764,488 @@
       "fb_story_id": "1723541366218277",
       "yt_id": "LYbMahnmHJw",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w52-hot-1222",
+      "template": "sauti",
+      "lane": "everyone",
+      "message": "NTSA night crackdowns leave long-distance travellers stuck on highways for hours.",
+      "action": "Check your travel timings and permit compliance before night trips",
+      "photo_query": "Nairobi highway traffic at night Kenya",
+      "source": "Kenyans.co.ke, 2026-12-22",
+      "kicker": "Travellers",
+      "line": "NTSA night roadblocks leave passengers stranded in *traffic* for hours across major highways.",
+      "fact": "Night enforcement actions aim to curb road accidents during the festive holiday season.",
+      "beats": [
+        "NTSA roadblocks stranded *passengers* for hours on December 22.",
+        "NPS: “Eleven cases were detected, including operating a public service vehicle without a Road Service Licence”",
+        "The enforcement aims to curb road crashes during the festive season.",
+        "Tell us below: how long were you stuck in traffic this week?"
+      ],
+      "caption": "Night road crackdowns leave passengers stuck in traffic for hours. Safety matters, but planning saves time.\n\nTell us below: how long were you stuck in traffic this week?\n\n#KenyaOnRecord",
+      "who": "NTSA Director General",
+      "where": "National highways",
+      "when": "22 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Thousands of travellers spend hours stranded on highways during holiday trips.",
+      "bg": "usiku",
+      "publish_at": "2026-12-22T13:15:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Manchester City's appeal hearing over financial rule breaches has concluded.",
+        "KRA will reject business expense deductions without eTIMS invoices, increasing taxable income for firms.",
+        "Parents check senior school placement letters as Grade 9 students transition.",
+        "Geothermal permit speculators now face a strict 5-year limit to develop sites."
+      ],
+      "quotes": [
+        {
+          "text": "Eleven cases were detected, including operating a public service vehicle without a Road Service Licence, driving without valid insurance and driving with an expired licence",
+          "speaker": "NPS",
+          "context": "“Eleven cases were detected, including operating a public service vehicle without a Road Service Licence, driving without valid insurance and driving with an expired licence,” NPS stated.",
+          "outlet": "Nairobi Leo",
+          "link": "https://nairobileo.co.ke/news/article/31922/34-offenders-arrested-in-police-ntsa-crackdowns-across-3-counties"
+        },
+        {
+          "text": "A total of 17 traffic offences were recorded, including driving without insurance, drink-driving, carrying excess passengers, failing to wear a helmet and reflective jacket, driving without a licence and operating without an inspection certificate",
+          "speaker": "NPS",
+          "context": "“A total of 17 traffic offences were recorded, including driving without insurance, drink-driving, carrying excess passengers, failing to wear a helmet and reflective jacket, driving without a licence and operating without an inspection certificate,” NPS stated.",
+          "outlet": "Nairobi Leo",
+          "link": "https://nairobileo.co.ke/news/article/31922/34-offenders-arrested-in-police-ntsa-crackdowns-across-3-counties"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 3.9/10. Machine-style phrasing and generic action beat; use a direct question about someone's specific travel delay."
+        ],
+        "warnings": []
+      },
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "NTSA Night Crackdown Leaves Travellers Stuck in Traffic for Hours",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaUpIdzZyMm5sdWdpQUFXRWY2eFFISk9ZN0NLaENjaUNJN3lJNTQzbklXUUFaQ2lZcGRTaTBnWHFrZlRXa0otbmNKVFJSdkJyYmo5VTV6am1mX1ZPMUJNT3NZVDZpRnRHdFRrZjM5V3ZXRUNrSWRFM1dXU0w5UzZyZ1FLak8zZ0J5RzQzVHE4QkFLcGlkaUVuOEdGeFM?oc=5",
+          "published": "2026-12-22"
+        }
+      ],
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 4,
+        "voice": 4,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 3,
+        "action": 2,
+        "fair": 5,
+        "impact": 4,
+        "human": 3,
+        "avg": 3.9,
+        "note": "Machine-style phrasing and generic action beat; use a direct question about someone's specific travel delay."
+      },
+      "drafted_at": "2026-12-22T11:52:25.748436+03:00",
+      "replaced_by": "2026-w52-hot-1222-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1222-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/130470-ntsa-night-crackdown-leaves-travellers-stuck-traffic-hours",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "NTSA Night Crackdown Leaves Travellers Stuck in Traffic for Hours"
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3745,
+      "closed_why": "2026-w52-hot-1222-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w52-hot-1222-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "DCI appeals for public help tracing two missing sisters in *Nakuru*.",
+      "fact": "The Directorate of Criminal Investigations has appealed for information on two missing Nakuru sisters.",
+      "message": "DCI has appealed for public help to trace two missing sisters in Nakuru.",
+      "action": "Report any information to the nearest police station.",
+      "beats": [
+        "Two sisters have gone missing in *Nakuru* under unclear circumstances.",
+        "DCI: “Further, the suspect admitted to having hired an individual to strangle her two children”",
+        "Families wait anxiously as search efforts continue across the county.",
+        "Have you seen them anywhere in *Nakuru* town this week?"
+      ],
+      "photo_query": "Nakuru town street Kenya",
+      "source": "Capital FM News, 2026-12-22",
+      "caption": "Two sisters missing in Nakuru. DCI asks for any information from the public. Share this to help trace them, Capital FM News reports.\n\nHave you seen them anywhere in Nakuru town this week?\n\n#Nakuru #KenyaOnRecord",
+      "who": "Directorate of Criminal Investigations",
+      "where": "Nakuru",
+      "when": "22 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Families face distress while waiting for updates on missing loved ones.",
+      "bg": "usiku",
+      "publish_at": "2026-12-22T13:15:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Manchester City's appeal hearing over financial rule breaches has concluded.",
+        "KRA will reject business expense deductions without eTIMS invoices, increasing taxable income for firms.",
+        "Parents check senior school placement letters as Grade 9 students transition.",
+        "Geothermal permit speculators now face a strict 5-year limit to develop sites.",
+        "NTSA night crackdowns leave long-distance travellers stuck on highways for hours."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "The lifeless bodies of Caleb Mutinda Mwende and Mary Mwende were discovered on December 9, 2026, lying on the floor of their grandmother’s house, with blood stains and vomit around their mouths",
+          "speaker": "DCI",
+          "context": "\"The lifeless bodies of Caleb Mutinda Mwende and Mary Mwende were discovered on December 9, 2026, lying on the floor of their grandmother’s house, with blood stains and vomit around their mouths,\" DCI stated.",
+          "outlet": "Nairobi Leo",
+          "link": "https://nairobileo.co.ke/news/article/32191/dci-issues-appeal-after-2-sisters-disappear-from-fathers-shop"
+        },
+        {
+          "text": "Further, the suspect admitted to having hired an individual to strangle her two children",
+          "speaker": "DCI",
+          "context": "\"Further, the suspect admitted to having hired an individual to strangle her two children,\" DCI added.",
+          "outlet": "Nairobi Leo",
+          "link": "https://nairobileo.co.ke/news/article/32191/dci-issues-appeal-after-2-sisters-disappear-from-fathers-shop"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "DCI Appeals for Help Tracing Two Missing Sisters in Nakuru",
+          "link": "https://capitalfm.africa/dci-appeals-for-help-tracing-two-missing-sisters-in-nakuru/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-22"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.1/10. The post misses the week's major trending stories and relies on generic missing persons phrasing without specific details to make it urgent."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 7,
+        "clarity": 6,
+        "fresh": 4,
+        "voice": 5,
+        "craft": 5,
+        "picture": 6,
+        "hold": 5,
+        "demand": 3,
+        "action": 5,
+        "fair": 6,
+        "impact": 5,
+        "human": 4,
+        "avg": 5.1,
+        "note": "The post misses the week's major trending stories and relies on generic missing persons phrasing without specific details to make it urgent."
+      },
+      "drafted_at": "2026-12-22T11:55:18.981280+03:00",
+      "replaced_by": "2026-w52-hot-1222-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1222-r2-photo.jpg",
+      "photo_credit": "Photo: Victor Kibiwott / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Pedestrians_crossing_the_a_busy_street.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Victor Kibiwott / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3746,
+      "closed_why": "2026-w52-hot-1222-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w52-hot-1222-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Graft",
+      "line": "Court freezes *Sh1.9 billion* in properties linked to jailed ex-governor Waititu.",
+      "fact": "The court ordered the freeze of 16 properties as proceeds of crime in the Sh1.9 billion graft case.",
+      "source": "Milimani Anti-Corruption Court order, 2026-12-22; Daily Nation, 2026-12-22",
+      "photo_query": "Kenya court building Nairobi",
+      "message": "A court froze Sh1.9 billion in assets tied to former Kiambu Governor Ferdinand Waititu.",
+      "action": "Follow the case on the Judiciary portal for the next hearing date",
+      "beats": [
+        "Court freezes *Sh1.9 billion* in Waititu-linked properties.",
+        "The 16 assets include land and buildings in Kiambu and Nairobi.",
+        "Waititu is serving a 12-year sentence for graft.",
+        "Tell us below: should more corrupt leaders lose their loot?"
+      ],
+      "caption": "Court freezes Sh1.9 billion in properties linked to jailed ex-governor Waititu. The assets are proceeds of the graft case that put him behind bars, Daily Nation reports.\n\nTell us below: should more corrupt leaders lose their loot?\n\n#KenyaOnRecord",
+      "who": "Milimani Anti-Corruption Court",
+      "where": "Nairobi",
+      "when": "22 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Recovered graft assets can fund public services Kenyans need.",
+      "bg": "usiku",
+      "publish_at": "2026-12-22T13:15:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Manchester City's appeal hearing over financial rule breaches has concluded.",
+        "KRA will reject business expense deductions without eTIMS invoices, increasing taxable income for firms.",
+        "Parents check senior school placement letters as Grade 9 students transition.",
+        "Geothermal permit speculators now face a strict 5-year limit to develop sites.",
+        "NTSA night crackdowns leave long-distance travellers stuck on highways for hours.",
+        "DCI has appealed for public help to trace two missing sisters in Nakuru."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Fresh blow as court freezes jailed Waititu’s 16 properties in Sh1.9bn case",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT0ZSX3BHeDN5c0R2aWl1Vko2SzB5RXVQTVpOVHRXNmcwMVBRWC0xWDRTYjM2cFA2cjNDMnh0Qm5VQ3hsaHV6R3pDWjhjaWQ3NFZ5VjBxTXg3X1pxb0tmUVA3S21McU91Uks0ZTd1RUcwYXNkZk9Xc3NBTzhIdmdxeVNlcUNjalBqbjg3aGhkUDVtWHBNbXNDem5BVzVrd0FZMklwek9XbWVKdm5kOVJOd180N0tlcW8?oc=5",
+          "published": "2026-12-22"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "accusation: a named person with an allegation needs two outlets or an official source (court, EACC, DPP, Auditor-General, a .go.ke page)",
+          "source names 'Milimani Anti-Corruption Court order' but no collected report or record backs it: cite its headline id (n3) or its exact web address, or leave it out",
+          "weak: editor scored 5.9/10. Replace the generic court building image with a vivid photo of one of the seized properties to make the story instantly visual and boost the hook."
+        ],
+        "warnings": [
+          "serious allegation words: attribute them to the record ('the Auditor-General found', 'charged with', 'the court ruled') and keep the source in `source`"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 8,
+        "craft": 7,
+        "picture": 4,
+        "hold": 6,
+        "demand": 3,
+        "action": 4,
+        "fair": 8,
+        "impact": 6,
+        "human": 8,
+        "avg": 5.9,
+        "note": "Replace the generic court building image with a vivid photo of one of the seized properties to make the story instantly visual and boost the hook."
+      },
+      "drafted_at": "2026-12-22T12:04:18.604657+03:00",
+      "replaced_by": "2026-w52-hot-1222-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1222-r3-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/128772-waititu-wife-remain-custody-until-november-27-ksh5887-million-graft-case",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Court Issues New Directives in Former Governor Waititu’s Prison Sentencing"
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3747,
+      "closed_why": "2026-w52-hot-1222-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w52-hot-1222-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Sports fans",
+      "line": "K24 lists *5* memorable Kenyan sports moments from 2026.",
+      "fact": "K24 Digital published a year-end list of five memorable sports moments for Kenya in 2026.",
+      "source": "K24 Digital, 2026-12-22",
+      "photo_query": "Nyayo National Stadium Nairobi",
+      "message": "Kenyans can revisit five memorable sports moments from 2026.",
+      "action": "Read the K24 list and name your favourite moment.",
+      "beats": [
+        "K24 lists *5* memorable Kenyan sports moments from 2026.",
+        "The list came out on 22 December 2026.",
+        "Which Kenyan sports moment was your favourite?"
+      ],
+      "caption": "K24's year-end list names five memorable Kenyan sports moments from 2026. Which one tops your list?\n\n#KenyaOnRecord",
+      "who": "K24 Digital",
+      "where": "National",
+      "when": "22 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Sports fans can revisit the year's biggest Kenyan sporting moments.",
+      "bg": "usiku",
+      "publish_at": "2026-12-22T13:15:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Manchester City's appeal hearing over financial rule breaches has concluded.",
+        "KRA will reject business expense deductions without eTIMS invoices, increasing taxable income for firms.",
+        "Parents check senior school placement letters as Grade 9 students transition.",
+        "Geothermal permit speculators now face a strict 5-year limit to develop sites.",
+        "NTSA night crackdowns leave long-distance travellers stuck on highways for hours.",
+        "DCI has appealed for public help to trace two missing sisters in Nakuru.",
+        "A court froze Sh1.9 billion in assets tied to former Kiambu Governor Ferdinand Waititu."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "K24 Digital",
+          "title": "5 most memorable sports moments for Kenya in 2026",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVkk2YjVTUmhwQjU1cTdRdGlvWURoWkFvUlk1c1hHS3FiOWptcnM5alN6QUZwTVduaDhadERKY192SnVzMG9EWkhhdnVsSlFROGdqRWVVb2xCRThucHh2ZEVUNlNCZDhOUTUtRkt6N3ZfREU0SnUtUHdOaVlvQ0VzS3BR?oc=5",
+          "published": "2026-12-22"
+        }
+      ],
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.1/10. Turn the headline into a punchy, current‑angle hook that ties the list to a hot debate or recent event to grab a 22‑year‑old’s attention."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 3,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 4,
+        "voice": 8,
+        "craft": 6,
+        "picture": 4,
+        "hold": 4,
+        "demand": 3,
+        "action": 5,
+        "fair": 8,
+        "impact": 3,
+        "human": 6,
+        "avg": 5.1,
+        "note": "Turn the headline into a punchy, current‑angle hook that ties the list to a hot debate or recent event to grab a 22‑year‑old’s attention."
+      },
+      "drafted_at": "2026-12-22T12:18:44.163357+03:00",
+      "replaced_by": "2026-w52-hot-1222-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1222-r4-photo.jpg",
+      "photo_credit": "Photo: Luckimg2 / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Technical_University_of_Kenya_sports_day_in_Nyayo_Stadium.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Luckimg2 / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3748,
+      "closed_why": "2026-w52-hot-1222-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w52-hot-1222-r5",
+      "template": "sauti",
+      "bg": "usiku",
+      "lane": "everyone",
+      "publish_at": "2026-12-22T13:15:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Manchester City's appeal hearing over financial rule breaches has concluded.",
+        "KRA will reject business expense deductions without eTIMS invoices, increasing taxable income for firms.",
+        "Parents check senior school placement letters as Grade 9 students transition.",
+        "Geothermal permit speculators now face a strict 5-year limit to develop sites.",
+        "NTSA night crackdowns leave long-distance travellers stuck on highways for hours.",
+        "DCI has appealed for public help to trace two missing sisters in Nakuru.",
+        "A court froze Sh1.9 billion in assets tied to former Kiambu Governor Ferdinand Waititu.",
+        "Kenyans can revisit five memorable sports moments from 2026."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "kicker": "*Waititu* assets frozen",
+      "line": "Court freezes Sh1.9bn in Waititu assets",
+      "fact": "The High Court ordered the freeze",
+      "source": "Daily Nation, 2026-12-22",
+      "photo_query": "Nairobi court building",
+      "event_query": "Nairobi High Court hearing",
+      "beats": [
+        "Court freezes Sh1.9bn in Waititu assets.",
+        "The High Court ordered the freeze.",
+        "Sixteen properties are now frozen.",
+        "What should happen to frozen assets?"
+      ],
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Fresh blow as court freezes jailed Waititu’s 16 properties in Sh1.9bn case",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT0ZSX3BHeDN5c0R2aWl1Vko2SzB5RXVQTVpOVHRXNmcwMVBRWC0xWDRTYjM2cFA2cjNDMnh0Qm5VQ3hsaHV6R3pDWjhjaWQ3NFZ5VjBxTXg3X1pxb0tmUVA3S21McU91Uks0ZTd1RUcwYXNkZk9Xc3NBTzhIdmdxeVNlcUNjalBqbjg3aGhkUDVtWHBNbXNDem5BVzVrd0FZMklwek9XbWVKdm5kOVJOd180N0tlcW8?oc=5",
+          "published": "2026-12-22"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.6/10. Start with a punchier hook that shows why ordinary Kenyans should care – e.g., “Sh1.9bn of land could fund schools, but it’s now frozen – what does that mean for you?”"
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "no caption yet"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 8,
+        "craft": 7,
+        "picture": 4,
+        "hold": 4,
+        "demand": 6,
+        "action": 4,
+        "fair": 5,
+        "impact": 5,
+        "human": 8,
+        "avg": 5.6,
+        "note": "Start with a punchier hook that shows why ordinary Kenyans should care – e.g., “Sh1.9bn of land could fund schools, but it’s now frozen – what does that mean for you?”"
+      },
+      "drafted_at": "2026-12-22T12:27:33.703476+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1222-r5-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127854-eacc-recover-ksh170-million-waititu-after-high-court-ruling",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "EACC to Recover Ksh 170M from Waititu After Latest Court Ruling"
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3749,
+      "auto": true,
+      "decided_at": "2026-12-22T13:04:43.994344+03:00",
+      "auto_why": "best of 5 version(s): editor 5.6/10, every other check passed"
     }
   ],
   "scripts": {
-    "radio": "Jambo na karibu to Kenya on Record. I am your host, bringing you the key insights on accountability, governance, and how national decisions impact your daily life.\n\nThis week presents a sharp contrast in how we approach economic growth and innovation. In Baringo, the annual Kimalel Goat Auction raised a staggering Sh112 million in just ten minutes. This demonstrates the immense potential of our livestock sector when local farmers are given structured market access and public visibility. It shows that grounded, real-economy investments directly empower rural communities.\n\nMeanwhile, on the digital front, global nations are teaming up to build sovereign Artificial Intelligence infrastructure together—ensuring they own their data and technological future. In contrast, Kenya's Senate is currently focused on drafting local AI regulations. While safeguarding citizens against tech risks is important, regulating an ecosystem before we actually build and invest in it puts us at a disadvantage. We cannot just be regulators of foreign technology; we must be creators of our own.\n\nAs citizens, we must hold parliament accountable to ensure laws promote local innovation rather than just creating red tape for our youth.\n\nKwa ufupi: Mnada wa Kimalel ulipata shilingi milioni 112 kwa dakika kumi kusaidia wafugaji wa Baringo. Wakati huo huo, Seneti inapanga sheria za AI wakati nchi zingine zinajenga teknolojia yao wenyewe. Ni lazima tuwekeze kwa ubunifu wa vijana wetu badala ya kuweka vizuizi pekee. Stay informed, na Usiibiwe.",
-    "voice_note": "Hujambo, hapa ni Kenya on Record na updates za wiki. Over in Baringo, the Kimalel auction raised Sh112 million in ten minutes for livestock farmers. That shows what happens when local trade gets real support. But on technology, as other countries partner to build sovereign AI infrastructure, our Senate is busy focusing on local AI regulations. Look, regulation is fine, but if we don't invest in building our own AI capacity first, we'll just end up regulating foreign tools while remaining consumers. We need policies that build local capability, not just restrict it. Pass this audio to your network and stay sharp. Usiibiwe!",
-    "sms": "Usiibiwe: Senate is drafting AI laws. Demand public participation to protect Kenyan data and local innovation before restrictions are passed.",
-    "reels": "While global powers are joining forces to build sovereign AI systems together, Kenya’s Senate is busy drafting regulations for a local AI sector we haven't even funded. Regulation without investment only stifles local talent and leaves us reliant on foreign tech. We must build our technological independence, not just legislate it. Senate, let us focus on capacity first."
+    "radio": "Good morning, listeners! This is your host, Aisha Mwangi, bringing you a slice of our shared history on Kenya on Record. Did you know that a towering mugumo fig in Aberdare Park once served as the Mau Mau’s covert post office? During the liberation struggle, the rebels needed a discreet way to exchange messages without attracting colonial eyes. They chose the ancient mugumo – a tree revered by the Kikuyu as a sacred meeting place – and tucked letters inside its hollow trunk. Couriers would slip messages through a small opening, and the tree’s deep roots kept the secrets safe. Today, that same fig still stands, its bark scarred by time but its story alive. It reminds us that even the most unassuming corners of our landscape can hold powerful narratives of resistance and hope. As we walk past it, let’s remember the courage of those who used nature as a shield for freedom. And if you ever spot a historic landmark, take a moment to learn its story – our past shapes our future.\n\nKifupi kwa Kiswahili: Mti wa mugumo Aberdare ulikuwa ofisi ya posta ya Mau Mau. Wapigania uhuru waliutumia kupitisha barua bila kukutana. Tujifunze na kuhifadhi historia yetu.",
+    "voice_note": "Hey there, it’s Aisha from Kenya on Record. Quick story for you: in Aberdare Park, there’s a massive mugumo fig that once served as the Mau Mau’s secret post office. During the fight for independence, rebels used the tree’s hollow trunk to hide and exchange letters, keeping communication safe from colonial surveillance. That humble tree became a lifeline for the movement, showing how everyday places can become symbols of resistance. Next time you’re in the park, pause by that mugumo and think about the brave souls who trusted its branches to carry hope. Remember, our history lives in the roots of our land. Stay curious and keep the stories alive. Talk soon!",
+    "sms": "Usiibiwe: Kila taarifa ya kihistoria, hakikisha uithibitisha kabla ya kuitangaza. Tuma sahihi, usisambaze uvumi.",
+    "reels": "Did you know a mugumo fig in Aberdare Park was once the Mau Mau’s hidden post office? Couriers slipped letters into its trunk, turning a sacred tree into a secret communication hub. Today, that towering tree stands as a living reminder of Kenya’s fight for freedom. Walk by, look up, and remember the brave whispers that once rustled through its leaves."
   },
   "spend_usd": 0.0
 }
