@@ -3814,6 +3814,93 @@
       "fb_story_id": "1709355817521074",
       "yt_id": "52k9uXWtBTE",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w52-searching-1222",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Tuesday 22 December",
+      "rows": [
+        {
+          "query": "julius ogamba grade 10 selection",
+          "label": "1K+",
+          "title": "Grade 10 placement not right? You have until 28th December",
+          "source": "Techish Kenya",
+          "url": "https://tech-ish.com/2026/12/21/grade-10-placement-change-window-december/"
+        },
+        {
+          "query": "sri lanka vs india",
+          "label": "1K+",
+          "title": "India and Sri Lanka meet in Rajkot mismatch",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-1st-t20i-1529238/match-preview"
+        },
+        {
+          "query": "william ruto",
+          "label": "1K+",
+          "title": "Ruto Directs Review of Civil Servants' Allowances, Sets Deadlines",
+          "source": "Kenyans.co.ke",
+          "url": "https://www.kenyans.co.ke/news/130477-ruto-directs-review-civil-servants-house-and-commuter-allowances-march-2027"
+        },
+        {
+          "query": "jérémy doku",
+          "label": "500+",
+          "title": "Man City winger Jeremy Doku ordered to pay £1k over Mercedes speeding",
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/articles/cxnvvylde192o"
+        },
+        {
+          "query": "cristiano ronaldo",
+          "label": "100+",
+          "title": "Guinness deals blow to Ronaldo's 1,000-goal ambitions, stands by Pele | Daily Sabah",
+          "source": "Daily Sabah",
+          "url": "https://www.dailysabah.com/sports/football/guinness-deals-blow-to-ronaldos-1000-goal-ambitions-stands-by-pele"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "Techish Kenya",
+          "link": "https://tech-ish.com/2026/12/21/grade-10-placement-change-window-december/",
+          "title": "Grade 10 placement not right? You have until 28th December"
+        },
+        {
+          "outlet": "Cricinfo",
+          "link": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-1st-t20i-1529238/match-preview",
+          "title": "India and Sri Lanka meet in Rajkot mismatch"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "link": "https://www.kenyans.co.ke/news/130477-ruto-directs-review-civil-servants-house-and-commuter-allowances-march-2027",
+          "title": "Ruto Directs Review of Civil Servants' Allowances, Sets Deadlines"
+        },
+        {
+          "outlet": "BBC",
+          "link": "https://www.bbc.com/news/articles/cxnvvylde192o",
+          "title": "Man City winger Jeremy Doku ordered to pay £1k over Mercedes speeding"
+        },
+        {
+          "outlet": "Daily Sabah",
+          "link": "https://www.dailysabah.com/sports/football/guinness-deals-blow-to-ronaldos-1000-goal-ambitions-stands-by-pele",
+          "title": "Guinness deals blow to Ronaldo's 1,000-goal ambitions, stands by Pele | Daily Sabah"
+        }
+      ],
+      "publish_at": "2026-12-22T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-22T20:05:34+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 3781,
+      "auto": true,
+      "decided_at": "2026-12-22T20:05:38.417994+03:00"
     }
   ],
   "scripts": {
