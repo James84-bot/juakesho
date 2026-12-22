@@ -200,13 +200,14 @@
       "lane": "hustle",
       "publish_at": "2026-12-23T18:00:00+03:00",
       "status": "needs_human",
+      "version": 1,
       "guard": {
         "errors": [
           "The Promise Tracker names a real promise and says it was not kept: the promise and its source must be researched by a person, never invented by the writer to fit a headline"
         ],
         "warnings": []
       },
-      "drafted_at": "2026-12-20T17:10:32.379119+03:00"
+      "drafted_at": "2026-12-22T11:14:15.635569+03:00"
     },
     {
       "id": "2026-w52-d4-money",
@@ -401,15 +402,16 @@
       "bg": "usiku",
       "lane": "hustle",
       "publish_at": "2026-12-26T11:15:00+03:00",
-      "status": "needs_human",
       "series": "Built in Kenya",
+      "status": "needs_human",
+      "version": 1,
       "guard": {
         "errors": [
           "no verified fact left in content/facts.json for this series (all used recently): add entries"
         ],
         "warnings": []
       },
-      "drafted_at": "2026-12-21T08:39:22.298873+03:00"
+      "drafted_at": "2026-12-22T11:14:15.635574+03:00"
     },
     {
       "id": "2026-w52-d7-glasspoll",
@@ -588,101 +590,106 @@
       "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
-      "id": "2026-w52-d3-sauti",
+      "id": "2026-w52-d3-sauti-r2",
       "template": "sauti",
-      "bg": "usiku",
       "lane": "young_pro",
-      "publish_at": "2026-12-23T16:45:00+03:00",
       "series": "The World Is Building",
+      "kicker": "The World Is Building",
+      "line": "The UK joins global allies to build sovereign *AI models* in 2026.",
+      "fact": "The UK seeks allies for sovereign AI as Kenya's Senate debates the AI Bill.",
+      "source": "Financial Times, 2026-12-22; People Daily, 2026-12-16",
+      "photo_query": "data centre server racks",
+      "message": "Countries are building sovereign AI models together while Kenya's Senate considers local AI regulations.",
+      "action": "Read the AI Bill 2026 and share your views during public participation.",
+      "who": "Senate of Kenya",
+      "where": "UK",
+      "when": "22 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "beats": [
+        "The UK joins global allies to build sovereign *AI models* in 2026.",
+        "Sovereign AI keeps national data safe on local computer servers.",
+        "Kenya's Senate is now debating the national *AI Bill*.",
+        "Should Kenya build its own AI or rely on foreign tech giants?"
+      ],
+      "caption": "Governments across the world are investing in sovereign AI systems to keep national data under local control. Meanwhile, Kenya's Senate is reviewing our own Artificial Intelligence Bill. Should Kenya build sovereign AI or rent from foreign tech firms? 👇🏾\n\n#TheWorldIsBuilding #Tech #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-23T16:45:00+03:00",
       "angle": "future",
+      "version": 1,
       "material": {
         "kind": "future",
-        "key": "news:https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUx5Q3lWZFFvRnJpeHJjRlNSNWI4eF8yci1uQU9lZzRTRFpHeE9KVkJmMmhMbk5rSlIyaklYR1BhU040U0RHeTgwd0R6bW5OR3lXNDl1c0FVX3lycDZtQllxZ2haY2dTcl90X1RuSlgxUm44X1NsT1E4am5jUzJzN2VITFh1LThNUVpKUkRVOVVoNTBMTjdJRzJVU2VLNHVSUl9mTm1lb1p2MktSSU5FcUZHb2M?oc=5",
-        "title": "Singapore Banks Suffer $44 Billion Rout as AI Lending Fears Grow",
-        "outlet": "Bloomberg",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUx5Q3lWZFFvRnJpeHJjRlNSNWI4eF8yci1uQU9lZzRTRFpHeE9KVkJmMmhMbk5rSlIyaklYR1BhU040U0RHeTgwd0R6bW5OR3lXNDl1c0FVX3lycDZtQllxZ2haY2dTcl90X1RuSlgxUm44X1NsT1E4am5jUzJzN2VITFh1LThNUVpKUkRVOVVoNTBMTjdJRzJVU2VLNHVSUl9mTm1lb1p2MktSSU5FcUZHb2M?oc=5",
-        "published": "2026-12-18",
+        "key": "news:https://news.google.com/rss/articles/CBMihAFBVV95cUxPSDNrb09yczE2ZG9CUnZIZk9vZmt3YTFSbUtBa1k0WmdkY18xM2FNSnJ0M3AtVlo2QUlqejR4UFlaUUw0RzRKNmo4eWhYMUFsUnpIUzVPZmtSTVVVUzlVMTBnaWY5ZGxyY21hM3lnc0dLQXhFcjRXbVBCdm5Ic0xwOVY4eFA?oc=5",
+        "title": "UK looks to allies to help build sovereign AI models",
+        "outlet": "Financial Times",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSDNrb09yczE2ZG9CUnZIZk9vZmt3YTFSbUtBa1k0WmdkY18xM2FNSnJ0M3AtVlo2QUlqejR4UFlaUUw0RzRKNmo4eWhYMUFsUnpIUzVPZmtSTVVVUzlVMTBnaWY5ZGxyY21hM3lnc0dLQXhFcjRXbVBCdm5Ic0xwOVY4eFA?oc=5",
+        "published": "2026-12-22",
         "kenya": {
-          "title": "Mudavadi outlines four priorities in Kenya’s global AI push",
+          "title": "Senate considers changes to Kenya’s Artificial Intelligence Bill",
           "outlet": "People Daily",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQkdYak9ZOXJXeVE2SWw2bk85S3RJWVZCQmltMHNDMkR5S3lIX1VmSlhyUjZ6eHQ5RDBtODlRMlVTWFBSZDI4UXNZQmV3U1lOSlVXZE1TSzR6LWNDaGRnZV91UkxWMkFRa1Y1cFJENWxWc3ZZVk83NmJBckY3UUR1VjdGTndGSERYLTIyT3NaMm5mdG13T0E?oc=5",
-          "published": "2026-12-20"
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPU2JWUkk3TldkNUkyVVc5RzB4UWFSNXF6M0x4VHNwTzJqdVhIc21xNFV5cUZzMGJNX0ZmU1JNT0JVLUtObmJIaDFzclpzbXFjOXNseVVRY05yb0Y4bjZsbk10ZkRMQzdXM1BhSU9GdzZOeWlYTWRlQlZDSzFMaWdfckVLUWtEenVpZHQ2VVkydEdZcXdIQ0tqRlhUdVQ?oc=5",
+          "published": "2026-12-16"
         },
-        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMilgFBVV95cUxNQkdYak9ZOXJXeVE2SWw2bk85S3RJWVZCQmltMHNDMkR5S3lIX1VmSlhyUjZ6eHQ5RDBtODlRMlVTWFBSZDI4UXNZQmV3U1lOSlVXZE1TSzR6LWNDaGRnZV91UkxWMkFRa1Y1cFJENWxWc3ZZVk83NmJBckY3UUR1VjdGTndGSERYLTIyT3NaMm5mdG13T0E?oc=5"
+        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMinAFBVV95cUxPU2JWUkk3TldkNUkyVVc5RzB4UWFSNXF6M0x4VHNwTzJqdVhIc21xNFV5cUZzMGJNX0ZmU1JNT0JVLUtObmJIaDFzclpzbXFjOXNseVVRY05yb0Y4bjZsbk10ZkRMQzdXM1BhSU9GdzZOeWlYTWRlQlZDSzFMaWdfckVLUWtEenVpZHQ2VVkydEdZcXdIQ0tqRlhUdVQ?oc=5"
       },
-      "source": "Bloomberg, 2026-12-18; People Daily, 2026-12-20",
-      "event_query": "Singapore Banks Suffer 44 Billion Rout AI Lending",
-      "where": "Singapore",
-      "when": "18 Dec 2026",
+      "event_query": "UK looks allies help build sovereign AI models",
       "impact": "",
-      "kicker": "The World Is Building",
-      "line": "Kenya outlines four new priorities for artificial intelligence.",
-      "fact": "The government has set clear pillars for its global artificial intelligence strategy.",
-      "photo_query": "Kenyan shilling banknotes",
-      "beats": [
-        "Kenya has laid out *four priorities* for its global artificial intelligence push.",
-        "The strategy aims to position local tech talent on the world stage.",
-        "Clear rules will guide how artificial intelligence grows in our economy.",
-        "How should our schools prepare students for AI jobs?"
-      ],
       "source_links": [
         {
-          "outlet": "Bloomberg",
-          "title": "Singapore Banks Suffer $44 Billion Rout as AI Lending Fears Grow",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUx5Q3lWZFFvRnJpeHJjRlNSNWI4eF8yci1uQU9lZzRTRFpHeE9KVkJmMmhMbk5rSlIyaklYR1BhU040U0RHeTgwd0R6bW5OR3lXNDl1c0FVX3lycDZtQllxZ2haY2dTcl90X1RuSlgxUm44X1NsT1E4am5jUzJzN2VITFh1LThNUVpKUkRVOVVoNTBMTjdJRzJVU2VLNHVSUl9mTm1lb1p2MktSSU5FcUZHb2M?oc=5",
-          "published": "2026-12-18"
+          "outlet": "Financial Times",
+          "title": "UK looks to allies to help build sovereign AI models",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSDNrb09yczE2ZG9CUnZIZk9vZmt3YTFSbUtBa1k0WmdkY18xM2FNSnJ0M3AtVlo2QUlqejR4UFlaUUw0RzRKNmo4eWhYMUFsUnpIUzVPZmtSTVVVUzlVMTBnaWY5ZGxyY21hM3lnc0dLQXhFcjRXbVBCdm5Ic0xwOVY4eFA?oc=5",
+          "published": "2026-12-22"
         },
         {
           "outlet": "People Daily",
-          "title": "Mudavadi outlines four priorities in Kenya’s global AI push",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQkdYak9ZOXJXeVE2SWw2bk85S3RJWVZCQmltMHNDMkR5S3lIX1VmSlhyUjZ6eHQ5RDBtODlRMlVTWFBSZDI4UXNZQmV3U1lOSlVXZE1TSzR6LWNDaGRnZV91UkxWMkFRa1Y1cFJENWxWc3ZZVk83NmJBckY3UUR1VjdGTndGSERYLTIyT3NaMm5mdG13T0E?oc=5",
-          "published": "2026-12-20"
+          "title": "Senate considers changes to Kenya’s Artificial Intelligence Bill",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPU2JWUkk3TldkNUkyVVc5RzB4UWFSNXF6M0x4VHNwTzJqdVhIc21xNFV5cUZzMGJNX0ZmU1JNT0JVLUtObmJIaDFzclpzbXFjOXNseVVRY05yb0Y4bjZsbk10ZkRMQzdXM1BhSU9GdzZOeWlYTWRlQlZDSzFMaWdfckVLUWtEenVpZHQ2VVkydEdZcXdIQ0tqRlhUdVQ?oc=5",
+          "published": "2026-12-16"
         }
       ],
       "status": "awaiting",
       "guard": {
         "errors": [
-          "hook: the first line has no figure and no named person, place or body: it is a topic, not a hook",
-          "beats[0] is too long: max 12 words / 72 characters",
-          "weak: editor scored 3.5/10. This topic is not what Kenyans are talking about this week; tie it to actual local tech policies or drop it for a trending news item."
+          "weak: editor scored 5.0/10. This topic is not what Kenya is on this week; tie the script directly to a current local debate."
         ],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
-          "no caption yet"
+          "caption has no send/share/save call: sends and saves drive reach"
         ]
       },
       "critic": {
-        "hook": 4,
-        "send": 3,
-        "clarity": 5,
-        "fresh": 3,
-        "voice": 4,
-        "craft": 4,
-        "picture": 4,
-        "hold": 4,
+        "hook": 5,
+        "send": 5,
+        "clarity": 6,
+        "fresh": 6,
+        "voice": 5,
+        "craft": 5,
+        "picture": 6,
+        "hold": 5,
         "demand": 1,
-        "action": 3,
-        "fair": 6,
-        "impact": 3,
-        "human": 2,
-        "avg": 3.5,
-        "note": "This topic is not what Kenyans are talking about this week; tie it to actual local tech policies or drop it for a trending news item."
+        "action": 5,
+        "fair": 7,
+        "impact": 5,
+        "human": 4,
+        "avg": 5.0,
+        "note": "This topic is not what Kenya is on this week; tie the script directly to a current local debate."
       },
-      "drafted_at": "2026-12-20T17:10:32.379115+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d3-sauti-photo.jpg",
-      "photo_credit": "Flags: Wikimedia Commons (public domain)",
-      "photo_kind": "mark",
-      "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg",
+      "drafted_at": "2026-12-22T11:14:15.635388+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d3-sauti-r2-photo.jpg",
+      "photo_credit": "Photo: EU Perspectives",
+      "photo_kind": "posted",
+      "photo_outlet": "EU Perspectives",
+      "photo_source": "https://euperspectives.eu/2026/12/uk-defence-ministry-valarian-startup-ai-sensitive-military-data/",
       "shot_info": [
         {
-          "credit": "Flags: Wikimedia Commons (public domain)",
-          "title": ""
+          "credit": "Photo: EU Perspectives",
+          "title": "How to keep military secrets secret? UK startup may have answers"
         }
       ],
-      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3616
+      "tg_msg": 3736
     },
     {
       "id": "2026-w52-d6-sauti",
@@ -1801,91 +1808,94 @@
       "id": "2026-w52-hot-1221e",
       "template": "sauti",
       "lane": "everyone",
-      "kicker": "Patients",
-      "line": "SHA bars hospitals *without* new contracts from admitting patients from January 2027.",
-      "fact": "The Social Health Authority has issued new contract rules for medical facilities starting January 2027.",
-      "message": "SHA bars hospitals without new contracts from admitting patients from January.",
-      "action": "Check your nearest hospital's SHA contract status before January",
-      "beats": [
-        "The *Social* Health Authority bars uncontracted hospitals from admitting patients.",
-        "The new directive starts in January 2027.",
-        "Patients risk paying cash without a valid agreement.",
-        "Has your local *hospital* signed the contract?"
-      ],
-      "photo_query": "hospital reception desk Kenya",
-      "source": "Capital FM News, 2026-12-21",
-      "who": "Social Health Authority",
-      "where": "National",
+      "kicker": "Public Spending",
+      "line": "President William Ruto led a goat auction at Kimalel that raised *Sh112 million* in 10 minutes.",
+      "fact": "The annual Kimalel Goat Auction in Baringo raised Sh112 million from sales in just ten minutes.",
+      "source": "Daily Nation, 2026-12-21",
+      "photo_query": "goat auction Baringo Kenya",
+      "message": "The annual Kimalel auction raised Sh112 million in 10 minutes to support Baringo livestock farmers.",
+      "action": "Track how county agricultural markets support local farmers in your area.",
+      "who": "President William Ruto",
+      "where": "Baringo",
       "when": "21 Dec 2026",
       "side": "government",
       "tone": "explainer",
-      "impact": "Ordinary Kenyans risk losing access to inpatient care if hospitals fail to sign new SHA contracts.",
-      "caption": "New rules from the Social Health Authority mean hospitals without valid contracts cannot admit patients from January. Check your facility before you need care.\n\nHas your local *hospital* signed the new contract? 👇🏾\n\n#SHAKenya #ForTheRecord #KenyaOnRecord",
+      "demand": "6",
+      "impact": "Baringo livestock farmers gain direct income from public goat sales.",
+      "beats": [
+        "Ruto: “Mimi nitanunua mbuzi 1,000”",
+        "President William Ruto led an auction that raised Sh112 million.",
+        "The Kimalel auction helps Baringo farmers sell their livestock.",
+        "Have you ever attended or bought livestock at a public auction?"
+      ],
+      "caption": "The annual Kimalel Goat Auction in Baringo brought in Sh112 million in just 10 minutes as leaders and traders bought thousands of goats to support local farmers. Tell us below: have you ever bought or sold livestock at a market auction? 👇🏾\n\n#KimalelAuction #Baringo #KenyaOnRecord",
       "bg": "usiku",
       "publish_at": "2026-12-21T19:30:00+03:00",
       "hot": true,
-      "beat": "politics",
-      "avoid": [
-        "The anti-graft watchdog deployed investigators to curb road bribery this festive season.",
-        "Data privacy disputes threaten Sh325bn in health funds meant for public clinics.",
-        "A Nyeri resident completed a 240-hour continuous reading marathon of 151 books.",
-        "Tea Board opens desks at 27 Huduma Centres for farmers and traders during the holidays."
+      "version": 1,
+      "quotes": [
+        {
+          "text": "Unajua niko na watu wengi wananifanyia kazi, nini nini nini. Mimi nitanunua mbuzi 1,000",
+          "speaker": "Ruto",
+          "context": "“Unajua niko na watu wengi wananifanyia kazi, nini nini nini. Mimi nitanunua mbuzi 1,000,” Ruto said, drawing applause from the crowd.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/business/ruto-kindiki-buy-goats-worth-ksh15m-each-at-kimalel-auction"
+        }
       ],
-      "quotes": [],
       "source_links": [
         {
-          "outlet": "Capital FM News",
-          "title": "SHA bars hospitals without new contracts from admitting patients from January",
-          "link": "https://capitalfm.africa/sha-bars-hospitals-without-new-contracts-from-admitting-patients-from-january/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "outlet": "Daily Nation",
+          "title": "Kimalel Auction: Ruto leads Sh112m goat-buying frenzy in 10 minutes",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOczVRUjJFZDBDUTIxQ3VmZHpwRkdjMG4wS09iWk9xWmk1VDZ0WW01OHh3YmdmbHRwZzd5TFJjSWVyd3dKcW1yaXFJa3h3TU1HemsxSkY0YUhtenhST1hpQ3ltTFV0emRYRmdMLUJXZEFRcTJVcm9YNjY5a1VmS2U1TUc4cGRkUklnd3IxZ0hzTnNFdHU4VHdRZFdSOUVHaW9HcDdmdVh0eC1KS1VyWkpKbmFLR0VOLTRmTUlrbQ?oc=5",
           "published": "2026-12-21"
         }
       ],
-      "status": "needs_human",
+      "status": "approved",
       "guard": {
-        "errors": [
-          "beats[0] is too long: max 12 words / 72 characters",
-          "visual QA: low contrast 1.9:1 (needs 3:1) on 'SHA bars hospitals'",
-          "visual QA: low contrast 2.1:1 (needs 3:1) on 'new contracts from admitting p'"
-        ],
+        "errors": [],
         "warnings": [
-          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
-          "caption has no send/share/save call: sends and saves drive reach"
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
         ]
       },
       "critic": {
-        "hook": 9,
+        "hook": 8,
         "send": 8,
         "clarity": 9,
         "fresh": 8,
-        "voice": 9,
-        "craft": 9,
-        "picture": 8,
-        "hold": 9,
-        "demand": 10,
-        "action": 7,
-        "fair": 9,
-        "impact": 9,
-        "human": 9,
-        "avg": 8.7,
-        "note": "Make the final action a direct, lawful demand on the Social Health Authority instead of a prompt to check."
+        "voice": 8,
+        "craft": 8,
+        "picture": 9,
+        "hold": 8,
+        "demand": 6,
+        "action": 8,
+        "fair": 8,
+        "impact": 8,
+        "human": 8,
+        "avg": 8.0,
+        "note": "Strong, clear local news piece with a high-performing visual match."
       },
-      "trend": "#ForTheRecord",
-      "drafted_at": "2026-12-21T18:45:46.420646+03:00",
-      "replaced_by": "2026-w52-hot-1221e-r3",
+      "drafted_at": "2026-12-22T11:14:15.635416+03:00",
       "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1221e-photo.jpg",
-      "photo_credit": "Photo: KBC",
-      "photo_kind": "posted",
-      "photo_outlet": "KBC",
-      "photo_source": "https://www.kbc.co.ke/sha-sets-december-29-deadline-for-patient-transfers-at-non-contracted-facilities/",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "file",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127875-un-under-secretary-general-calls-greater-african-role-global-decision-making",
       "shot_info": [
         {
-          "credit": "Photo: KBC",
-          "title": "SHA sets December 29 deadline for patient transfers at non-contracted facilities"
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "UN Official Makes Appeal to Ruto’s Govt Ahead of Global Summit in Nairobi"
         }
       ],
-      "ink": {
-        "2": "#FFFFFF"
-      }
+      "tv_clip": {
+        "channel": "State House Kenya",
+        "title": "Pres. Ruto: The abattoir in Baringo is now completed, to support local farmers",
+        "url": "https://www.youtube.com/watch?v=gJCOXE6ur18"
+      },
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3737,
+      "auto": true,
+      "decided_at": "2026-12-22T11:18:57.902689+03:00"
     },
     {
       "id": "2026-w52-hot-1221e-r3",
@@ -2771,10 +2781,10 @@
     }
   ],
   "scripts": {
-    "radio": "Habari zenu, and welcome to Kenya on Record.\n\nOne hundred and seventeen square kilometres. That is the exact footprint of Nairobi National Park, sitting right on the doorstep of our capital city. There is nowhere else on earth where wild lions, rhinos, and giraffes roam against a backdrop of office towers.\n\nEstablished in 1946, this park is an ecological miracle. But it is also perpetually under siege. Over the last decade alone, we have watched major infrastructure cut through its core, while private developments, logistics hubs, and fencing steadily strangle the Athi-Kapiti dispersal area. When migratory corridors vanish and buffer zones are swallowed by concrete, the park slowly suffocates.\n\nTrue accountability requires us to ask: why is public conservation land always treated as free real estate whenever a mega-project needs an easy right-of-way? Preserving those 117 square kilometres is not merely about tourism dollars. It is about clean air, climate resilience, and our dignity as custodians of what belongs to every Kenyan, not just tender barons.\n\nDevelopment that destroys our natural heritage is borrowed prosperity. We must hold our planning authorities and leaders to account before the green heart of our city is lost forever.\n\nKwa ufupi: Hifadhi ya Wanyama ya Nairobi inashikilia kilomita za mraba mia moja na kumi na saba karibu na jiji. Ni urithi wetu sote. Lazima tukatae unyakuzi na uharibifu wa ardhi hii ya umma kwa jina la maendeleo yasiyo na mipango thabiti.",
-    "voice_note": "Habari zenu, quick note as we close the year. Think about this: right on the edge of our traffic and concrete, Nairobi National Park covers 117 square kilometres. It is globally unique. But every few years, an agency or private developer eyes a slice of that land for roads, rail, hotels, or housing. Whenever we trade public ecological commons for short-term deals, we never get that land back. Once migratory corridors are choked and boundaries blurred, the ecosystem suffocates. This isn’t just a tourist site—it’s Nairobi’s green lung and collective heritage. Accountability means asking our leaders: what protections are actually binding to keep those 117 square kilometres intact? Share this with a friend, and let’s keep public land public.",
-    "sms": "Usiibiwe: Nairobi National Park's 117 sq km is public heritage. Reject any rezoning or stealth encroachment under the guise of development. Guard public land.",
-    "reels": "One hundred and seventeen square kilometres. That is all that separates Nairobi’s concrete skyline from the wild. Nairobi National Park is irreplaceable, yet constantly under threat from bypasses, rail corridors, and developer appetites. Every acre surrendered sets a precedent we cannot reverse. Protecting public green spaces isn't anti-progress—it's holding the line for our city's future. What belongs to the public must stay intact."
+    "radio": "Jambo na karibu to Kenya on Record. I am your host, bringing you the key insights on accountability, governance, and how national decisions impact your daily life.\n\nThis week presents a sharp contrast in how we approach economic growth and innovation. In Baringo, the annual Kimalel Goat Auction raised a staggering Sh112 million in just ten minutes. This demonstrates the immense potential of our livestock sector when local farmers are given structured market access and public visibility. It shows that grounded, real-economy investments directly empower rural communities.\n\nMeanwhile, on the digital front, global nations are teaming up to build sovereign Artificial Intelligence infrastructure together—ensuring they own their data and technological future. In contrast, Kenya's Senate is currently focused on drafting local AI regulations. While safeguarding citizens against tech risks is important, regulating an ecosystem before we actually build and invest in it puts us at a disadvantage. We cannot just be regulators of foreign technology; we must be creators of our own.\n\nAs citizens, we must hold parliament accountable to ensure laws promote local innovation rather than just creating red tape for our youth.\n\nKwa ufupi: Mnada wa Kimalel ulipata shilingi milioni 112 kwa dakika kumi kusaidia wafugaji wa Baringo. Wakati huo huo, Seneti inapanga sheria za AI wakati nchi zingine zinajenga teknolojia yao wenyewe. Ni lazima tuwekeze kwa ubunifu wa vijana wetu badala ya kuweka vizuizi pekee. Stay informed, na Usiibiwe.",
+    "voice_note": "Hujambo, hapa ni Kenya on Record na updates za wiki. Over in Baringo, the Kimalel auction raised Sh112 million in ten minutes for livestock farmers. That shows what happens when local trade gets real support. But on technology, as other countries partner to build sovereign AI infrastructure, our Senate is busy focusing on local AI regulations. Look, regulation is fine, but if we don't invest in building our own AI capacity first, we'll just end up regulating foreign tools while remaining consumers. We need policies that build local capability, not just restrict it. Pass this audio to your network and stay sharp. Usiibiwe!",
+    "sms": "Usiibiwe: Senate is drafting AI laws. Demand public participation to protect Kenyan data and local innovation before restrictions are passed.",
+    "reels": "While global powers are joining forces to build sovereign AI systems together, Kenya’s Senate is busy drafting regulations for a local AI sector we haven't even funded. Regulation without investment only stifles local talent and leaves us reliant on foreign tech. We must build our technological independence, not just legislate it. Senate, let us focus on capacity first."
   },
   "spend_usd": 0.0
 }
