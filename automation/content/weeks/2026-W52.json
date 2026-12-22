@@ -689,7 +689,9 @@
       ],
       "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3736
+      "tg_msg": 3736,
+      "photo_checked": "2026-12-22T11:23:07.154645+03:00",
+      "photo_fit": "2026-12-22T11:23:07.154656+03:00"
     },
     {
       "id": "2026-w52-d6-sauti",
@@ -1850,7 +1852,7 @@
           "published": "2026-12-21"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": [
@@ -1895,7 +1897,14 @@
       "reel": true,
       "tg_msg": 3737,
       "auto": true,
-      "decided_at": "2026-12-22T11:18:57.902689+03:00"
+      "decided_at": "2026-12-22T11:18:57.902689+03:00",
+      "published_at": "2026-12-22T11:24:25.621494+03:00",
+      "ig_id": "18139241602801213",
+      "fb_id": "1851101882462420",
+      "story_id": "18123502715102776",
+      "fb_story_id": "1463078142703548",
+      "yt_id": "LXDnafnDVvU",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w52-hot-1221e-r3",
