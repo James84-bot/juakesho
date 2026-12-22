@@ -2246,7 +2246,7 @@
           "published": "2026-12-22"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "hook: the first line has no figure and no named person, place or body: it is a topic, not a hook"
@@ -2290,7 +2290,8 @@
       "reel": true,
       "tg_msg": 3716,
       "photo_checked": "2026-12-22T09:23:54.930340+03:00",
-      "photo_fit": "2026-12-22T09:23:54.930355+03:00"
+      "photo_fit": "2026-12-22T09:23:54.930355+03:00",
+      "closed_why": "2026-w52-hot-1222m-r5 went out for this slot"
     },
     {
       "id": "2026-w52-hot-1222m-r2",
@@ -2335,7 +2336,7 @@
           "published": "2026-12-21"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 5.3/10. Use specific names, dates, and figures instead of generic placeholders to sound genuinely human and informed."
@@ -2379,7 +2380,8 @@
       },
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3717
+      "tg_msg": 3717,
+      "closed_why": "2026-w52-hot-1222m-r5 went out for this slot"
     },
     {
       "id": "2026-w52-hot-1222m-r3",
@@ -2425,7 +2427,7 @@
           "published": "2026-12-22"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 3.8/10. Pick a story from the top 10 current news list instead of using an off-list topic, and include specific dates, names, and numbers to avoid machine tells."
@@ -2467,7 +2469,8 @@
       ],
       "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3718
+      "tg_msg": 3718,
+      "closed_why": "2026-w52-hot-1222m-r5 went out for this slot"
     },
     {
       "id": "2026-w52-hot-1222m-r4",
@@ -2514,7 +2517,7 @@
           "published": "2026-12-21"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 6.2/10. Make the hook urgent – stress that patients could be turned away tomorrow if they don’t check their hospital’s contract."
@@ -2561,7 +2564,8 @@
       },
       "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3719
+      "tg_msg": 3719,
+      "closed_why": "2026-w52-hot-1222m-r5 went out for this slot"
     },
     {
       "id": "2026-w52-hot-1222m-r5",
@@ -3201,7 +3205,7 @@
           "published": "2026-12-22"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [
           "weak: editor scored 5.6/10. Start with a punchier hook that shows why ordinary Kenyans should care – e.g., “Sh1.9bn of land could fund schools, but it’s now frozen – what does that mean for you?”"
@@ -3248,7 +3252,14 @@
       "auto_why": "best of 5 version(s): editor 5.6/10, every other check passed",
       "photo_checked": "2026-12-22T13:08:58.455826+03:00",
       "photo_fit": "2026-12-22T13:08:58.455857+03:00",
-      "slot_at": "2026-12-22T13:15:00+03:00"
+      "slot_at": "2026-12-22T13:15:00+03:00",
+      "published_at": "2026-12-22T15:08:37.179166+03:00",
+      "ig_id": "18156280147479567",
+      "fb_id": "2121876788771816",
+      "story_id": "18119341130181553",
+      "fb_story_id": "2463776397694490",
+      "yt_id": "8NH9eD58A8Y",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w52-hot-1222a",
