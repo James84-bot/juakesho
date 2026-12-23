@@ -4637,13 +4637,503 @@
       "fb_story_id": "1191773827135969",
       "yt_id": "wCuPSy88soI",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w52-hot-1223e",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "Former AG *Justin Muturi* requested an ICC field office in Kenya ahead of January protests.",
+      "fact": "Muturi wrote to the ICC citing security concerns over upcoming political demonstrations across Kenya.",
+      "source": "Capital FM News, 2026-12-23",
+      "photo_query": "Supreme Court of Kenya",
+      "message": "Justin Muturi wants international oversight for upcoming political protests.",
+      "action": "Follow official updates from constitutional bodies on protest guidelines",
+      "who": "Former AG Justin Muturi",
+      "where": "National",
+      "when": "23 Dec 2026",
+      "side": "both",
+      "tone": "explainer",
+      "impact": "Kenyans watch international and local bodies respond to protest warnings.",
+      "beats": [
+        "Former AG *Justin Muturi* wrote to the ICC over planned protests.",
+        "He requested a field office in Kenya before *January 2027*.",
+        "The request follows rising political friction over election reforms.",
+        "Do you support *international monitoring* of planned public protests?"
+      ],
+      "caption": "Former AG Justin Muturi has asked the ICC to set up a field office in Kenya ahead of planned January protests.\n\nDo you support international monitoring of planned public protests?\n\n#ICC #JBMuturiWarnsRuto #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-23T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Nairobi County owes suppliers Sh81.16bn, crippling small businesses across the capital.",
+        "KRA is deploying a new tax system to monitor personal income details from January.",
+        "Kenya is Ebola-free after a 42-day countdown.",
+        "CBK licensed seven new credit providers to regulate digital lending."
+      ],
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Muturi asks ICC to establish field office in Kenya ahead of planned January protests",
+          "link": "https://capitalfm.africa/muturi-asks-icc-to-establish-field-office-in-kenya-ahead-of-planned-january-protests/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-23"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.2/10. Remove the generic closing question and replace it with a direct question about whether the ICC should set up shop here."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 6,
+        "fresh": 6,
+        "voice": 5,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 9,
+        "action": 3,
+        "fair": 5,
+        "impact": 5,
+        "human": 4,
+        "avg": 5.2,
+        "note": "Remove the generic closing question and replace it with a direct question about whether the ICC should set up shop here."
+      },
+      "trend": "#JBMuturiWarnsRuto",
+      "drafted_at": "2026-12-23T18:32:30.167040+03:00",
+      "replaced_by": "2026-w52-hot-1223e-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1223e-photo.jpg",
+      "photo_credit": "Photo: Unknown Indian artist / Wikimedia Commons, Public domain",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Turquiose_crossandra_-_Unknown_-_19_1927_2_74.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Unknown Indian artist / Wikimedia Commons, Public domain",
+          "title": ""
+        }
+      ],
+      "tv_clip": {
+        "channel": "KTN News",
+        "title": "Justin Muturi Seeks ICC Intervention Over IEBC's Reaction to Planned January 2027 Demonstrations",
+        "url": "https://www.youtube.com/watch?v=D6xeaKvWrPA"
+      },
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3824,
+      "closed_why": "2026-w52-hot-1223e-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w52-hot-1223e-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "Linda Mwananchi appoints a *5-member* National Elections Board ahead of the 2027 polls.",
+      "fact": "The five-member panel will manage party nominations and local election structures before 2027.",
+      "source": "The Eastleigh Voice, 2026-12-23",
+      "photo_query": "ballot box Kenya",
+      "message": "Linda Mwananchi names a 5-member board to manage party nominations before the 2027 polls.",
+      "action": "Verify your voter registration status with IEBC before party primaries begin.",
+      "who": "Linda Mwananchi",
+      "where": "National",
+      "when": "23 Dec 2026",
+      "side": "opposition",
+      "tone": "explainer",
+      "impact": "Ordinary voters get clarity on how new political outfits prepare for 2027 party primaries.",
+      "beats": [
+        "Linda Mwananchi names a *5-member* elections board for 2027.",
+        "Linda Mwananchi: “assures all members of the Party of a free, fair and credible electioneering process”",
+        "Political outfits are setting up structures ahead of *2027 elections*.",
+        "Will you vote in party primaries before the *2027 polls?*"
+      ],
+      "caption": "Linda Mwananchi has appointed a 5-member National Elections Board to oversee grassroots preparations and nominations ahead of the 2027 General Election. Check your voter registration status early at iebc.or.ke. Will you vote in party primaries before 2027?\n\n#LindaMwananchi #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-23T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Nairobi County owes suppliers Sh81.16bn, crippling small businesses across the capital.",
+        "KRA is deploying a new tax system to monitor personal income details from January.",
+        "Kenya is Ebola-free after a 42-day countdown.",
+        "CBK licensed seven new credit providers to regulate digital lending.",
+        "Justin Muturi wants international oversight for upcoming political protests."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Linda Mwananchi appoints five-member National Elections Board ahead of 2027 polls",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcXh0bnZ0TXYzbTJmSHlQNzYtOU5EY1VjYzByX0N4WDBEN096S3lqekNfWkg1MDlwMUE2VnkyZ090QU00b0Z0NDdoTk1WanNYVFVRcDdYSlBfUE0zZmV3S0pJRkQzU3pTNzBTVm9OM0Y4QjlVeFBPSW95QnQtYndtN1VwUUlIZE5KOGctd1R0NENUa2JldlJCSlNndVZRdl9GWU53U2N1SmZ0YW1qOXNESFJoVXRBT1dzd1Z6MTJjNA?oc=5",
+          "published": "2026-12-23"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "The party wishes the NEB well as they undertake the task bestowed upon them and assures all members of the Party of a free, fair and credible electioneering process",
+          "speaker": "Linda Mwananchi",
+          "context": "Listen \"Linda Mwananchi appoints five-member National Elections Board ahead of 2027 polls. Summary. The appointments come a day after the Independent Electoral and Boundaries Commission (IEBC) issued the movement with a certificate confirming that its nomination rules comply with the legal requirements for the 2027 ele",
+          "outlet": "The Eastleigh Voice",
+          "link": "https://eastleighvoice.co.ke/news/437792/linda-mwananchi-appoints-five-member-national-elections-board-ahead-of-2027-polls"
+        },
+        {
+          "text": "The party wishes the NEB well as they undertake the task bestowed upon them and assures all members of the Party of a free, fair and credible electioneering process",
+          "speaker": "Linda Mwananchi",
+          "context": "Listen \"Linda Mwananchi appoints five-member National Elections Board ahead of 2027 polls. Summary. The appointments come a day after the Independent Electoral and Boundaries Commission (IEBC) issued the movement with a certificate confirming that its nomination rules comply with the legal requirements for the 2027 ele",
+          "outlet": "The Eastleigh Voice",
+          "link": "https://eastleighvoice.co.ke/news/437792/linda-mwananchi-appoints-five-member-national-elections-board-ahead-of-2027-polls"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.9/10. Use a story from the top 5 of What Kenya Is On (such as JB Muturi or Felix Koskei) and replace the vague action with a concrete demand."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 7,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 7,
+        "hold": 6,
+        "demand": 3,
+        "action": 5,
+        "fair": 7,
+        "impact": 5,
+        "human": 6,
+        "avg": 5.9,
+        "note": "Use a story from the top 5 of What Kenya Is On (such as JB Muturi or Felix Koskei) and replace the vague action with a concrete demand."
+      },
+      "drafted_at": "2026-12-23T18:35:46.160228+03:00",
+      "replaced_by": "2026-w52-hot-1223e-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1223e-r2-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129007-sifuna-picks-mwangaza-osotsi-key-linda-mwananchi-movement-party-positions",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Sifuna Unveils Proposed Linda Mwananchi Party Leadership Lineup"
+        }
+      ],
+      "ink": {
+        "2": "#FFFFFF"
+      },
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3825,
+      "closed_why": "2026-w52-hot-1223e-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w52-hot-1223e-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "The KRA is launching a new system to *reveal* your income details starting in January.",
+      "fact": "KRA says taxpayers will see their income records on the portal before filing returns.",
+      "source": "People Daily, 2026-12-23",
+      "photo_query": "Kenya Revenue Authority office Nairobi",
+      "who": "KRA Commissioner Obell",
+      "where": "National",
+      "when": "January 2027",
+      "message": "KRA is launching a new system to reveal your income details starting in January.",
+      "action": "Check your income details on the KRA portal this January.",
+      "beats": [
+        "The KRA is launching a new system for your income records.",
+        "You can now see your income details before filing returns.",
+        "The system goes live for all taxpayers this January.",
+        "Does this new transparency make filing your taxes easier?"
+      ],
+      "caption": "KRA is rolling out a new system this January to let you see your income details before filing. Transparency or more pressure? Tag your accountant.\n\n#KRA #KenyaOnRecord",
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Taxpayers can verify their income records before submitting their annual returns.",
+      "bg": "usiku",
+      "publish_at": "2026-12-23T19:30:00+03:00",
+      "hot": true,
+      "demand": 7,
+      "beat": "politics",
+      "avoid": [
+        "Nairobi County owes suppliers Sh81.16bn, crippling small businesses across the capital.",
+        "KRA is deploying a new tax system to monitor personal income details from January.",
+        "Kenya is Ebola-free after a 42-day countdown.",
+        "CBK licensed seven new credit providers to regulate digital lending.",
+        "Justin Muturi wants international oversight for upcoming political protests.",
+        "Linda Mwananchi names a 5-member board to manage party nominations before the 2027 polls."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "KRA to introduce new tax system allowing Kenyans to check income before filing returns",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTEFfWTRfMGlsNC1aaVZpQmYyV2dmaElrOGI1cVF1c2ZaVzJHMGY0dGRBM3dhSmRPZThQUjQ5Q1paUWxaRE9MWWhZVmNsV3lFTndjdmVnbjVVbWMyTjNaTlRZc2ZXWmdpelpZeTh5S3dRZFAwNldNTU8yWEh6XzFFdklGWlh2c2J5NFRWUGlmSXo0bGxWeVdFSTRCZUtRZ0VNVWZEOTlCbkNZQWU3VmNvUVlLMGUwTlJFVzhiMEpBUks?oc=5",
+          "published": "2026-12-23"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.5/10. Remove the generic hashtag and corporate tone; ask a specific, cynical question about whether this actually fixes the KRA portal's history of errors."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 4,
+        "craft": 5,
+        "picture": 4,
+        "hold": 5,
+        "demand": 9,
+        "action": 3,
+        "fair": 7,
+        "impact": 6,
+        "human": 3,
+        "avg": 5.5,
+        "note": "Remove the generic hashtag and corporate tone; ask a specific, cynical question about whether this actually fixes the KRA portal's history of errors."
+      },
+      "drafted_at": "2026-12-23T18:38:26.625293+03:00",
+      "replaced_by": "2026-w52-hot-1223e-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1223e-r3-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/130493-kra-give-kenyans-access-their-income-records-portal-starting-january",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "KRA Announces New System to Reveal Kenyans' Income Details Starting January"
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3826,
+      "closed_why": "2026-w52-hot-1223e-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w52-hot-1223e-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "Government *security* plans for the upcoming Bayern Munich vs Ajax match restrict access for private cars.",
+      "fact": "Kenyan Police are making security measures for the Bayern Munich vs Ajax match.",
+      "source": "Capital FM News, 2026-12-23",
+      "photo_query": "Talanta Stadium Kenya",
+      "message": "Private cars are banned from the Talanta Stadium vicinity during the upcoming Bayern Munich vs Ajax match.",
+      "action": "Check the official match day transport plan on the Ministry of Sports website.",
+      "beats": [
+        "Government *security* plans restrict private cars at Talanta Stadium.",
+        "Private vehicles will be banned from the match precincts.",
+        "The security plan aims to manage crowds for the big game.",
+        "Will you use a matatu or taxi to get there?"
+      ],
+      "caption": "Planning to watch the match? Talanta Stadium is a no-go zone for private cars on match day. Check the transport plan to avoid being locked out. Will you use public transport for this match?\n\n#KenyaOnRecord #NationalSecurityReImagined",
+      "who": "Ministry of Sports",
+      "where": "Nairobi",
+      "when": "before 23 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Thousands of fans must now plan for alternative transport to the stadium.",
+      "bg": "usiku",
+      "publish_at": "2026-12-23T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Nairobi County owes suppliers Sh81.16bn, crippling small businesses across the capital.",
+        "KRA is deploying a new tax system to monitor personal income details from January.",
+        "Kenya is Ebola-free after a 42-day countdown.",
+        "CBK licensed seven new credit providers to regulate digital lending.",
+        "Justin Muturi wants international oversight for upcoming political protests.",
+        "Linda Mwananchi names a 5-member board to manage party nominations before the 2027 polls.",
+        "KRA is launching a new system to reveal your income details starting in January."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "event_query": "Bayern Munich Ajax match Talanta",
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "DP Kindiki brands Opposition politicians planning demos economic saboteurs",
+          "link": "https://capitalfm.africa/dp-kindiki-brands-opposition-politicians-planning-demos-economic-saboteurs/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-23"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "the linked report is not about this story (DP Kindiki brands Opposition politicians planning demos economic saboteurs): use the headline id of the report this post is really based on",
+          "weak: editor scored 6.2/10. Add a sharper hook with a concrete figure (e.g., \"All 2,500 private cars barred from Talanta on match day\") to grab attention instantly.",
+          "same story as 2026-w52-hot-1223a, already written for today: pick a different story"
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 8,
+        "craft": 6,
+        "picture": 5,
+        "hold": 7,
+        "demand": 2,
+        "action": 7,
+        "fair": 8,
+        "impact": 6,
+        "human": 8,
+        "avg": 6.2,
+        "note": "Add a sharper hook with a concrete figure (e.g., \"All 2,500 private cars barred from Talanta on match day\") to grab attention instantly."
+      },
+      "drafted_at": "2026-12-23T19:36:03.666496+03:00",
+      "replaced_by": "2026-w52-hot-1223e-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1223e-r4-photo.jpg",
+      "photo_credit": "Photo: TresForBe / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_map_of_Kenya_counties.png",
+      "shot_info": [
+        {
+          "credit": "Photo: TresForBe / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "tv_clip": {
+        "channel": "NTV Kenya",
+        "title": "Magari ya kibinafsi hayatakubaliwa ndani ya uga wa Talanta wakati wa mechi ya Bayern v Ajax",
+        "url": "https://www.youtube.com/watch?v=IzO7oT9LT3g"
+      },
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3827,
+      "closed_why": "2026-w52-hot-1223e-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w52-hot-1223e-r5",
+      "template": "sauti",
+      "bg": "usiku",
+      "lane": "everyone",
+      "publish_at": "2026-12-23T20:11:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Nairobi County owes suppliers Sh81.16bn, crippling small businesses across the capital.",
+        "KRA is deploying a new tax system to monitor personal income details from January.",
+        "Kenya is Ebola-free after a 42-day countdown.",
+        "CBK licensed seven new credit providers to regulate digital lending.",
+        "Justin Muturi wants international oversight for upcoming political protests.",
+        "Linda Mwananchi names a 5-member board to manage party nominations before the 2027 polls.",
+        "KRA is launching a new system to reveal your income details starting in January.",
+        "Private cars are banned from the Talanta Stadium vicinity during the upcoming Bayern Munich vs Ajax match."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "kicker": "*ICC* office for Kenya",
+      "line": "Justin Muturi asks the ICC to open a Kenya office before January protests. #KenyaOnRecord",
+      "fact": "Justin Muturi's request follows ICC warnings about upcoming unrest",
+      "source": "Capital FM News article (Capital FM News, 2026-12-23)",
+      "photo_query": "Kenya National Assembly",
+      "event_query": "Muturi ICC press briefing Nairobi",
+      "who": "Justin Muturi, former National Assembly Speaker",
+      "where": "National",
+      "when": "23 Dec 2026",
+      "side": "both",
+      "tone": "explainer",
+      "message": "Justin Muturi wants the ICC to open a Kenya office before January protests.",
+      "impact": "An ICC field office in Kenya would monitor planned January protests and possible violence.",
+      "caption": "Justin Muturi wants the ICC to open a Kenya office before January protests.\nHe says oversight will stop protest violence and keep people safe.\nShould the ICC open an office in Kenya? #JBMuturiWarnsRuto #KenyaOnRecord #ICCKenya",
+      "beats": [
+        "*ICC* office in Kenya before January protests?",
+        "Muturi says oversight will stop *violence* at protests.",
+        "The ICC could open a Kenya office by January.",
+        "Should the ICC open an office in Kenya?"
+      ],
+      "action": "Write to your MP before January: find them at parliament.go.ke",
+      "closer": "Should the ICC open an office in Kenya?",
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.2/10. Replace the generic National Assembly photo with a shot of Muturi at the ICC press briefing and open with a punchier hook that stresses the imminent January protests."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "demand": 1,
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Muturi asks ICC to establish field office in Kenya ahead of planned January protests",
+          "link": "https://capitalfm.africa/muturi-asks-icc-to-establish-field-office-in-kenya-ahead-of-planned-january-protests/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-23"
+        }
+      ],
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 8,
+        "craft": 6,
+        "picture": 4,
+        "hold": 5,
+        "demand": 8,
+        "action": 8,
+        "fair": 8,
+        "impact": 6,
+        "human": 5,
+        "avg": 6.2,
+        "note": "Replace the generic National Assembly photo with a shot of Muturi at the ICC press briefing and open with a punchier hook that stresses the imminent January protests."
+      },
+      "trend": "#JBMuturiWarnsRuto",
+      "drafted_at": "2026-12-23T19:57:27.108577+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1223e-r5-photo.jpg",
+      "photo_credit": "Photo: SportomatykPL / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Kenya_Barnstar.png",
+      "shot_info": [
+        {
+          "credit": "Photo: SportomatykPL / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3828,
+      "auto": true,
+      "decided_at": "2026-12-23T20:06:09.538259+03:00",
+      "auto_why": "best of 5 version(s): editor 6.2/10, every other check passed"
     }
   ],
   "scripts": {
-    "radio": "Sasa, na karibu kwenye Kenya on Record. Mimi ni wako, na leo tunatazama wapi pesa za kaunti zetu zinaenda. Ukiangalia ripoti ya hivi punde kutoka kwa Controller of Budget, mambo si shwari kwa kaunti nyingi. Mamilioni ya pesa za maendeleo bado yanalipwa kwa kampuni za hewa, huku hospitali zetu zikiwa hazina dawa na barabara zikijaa mashimo.\n\nSisi kama wananchi, tunapaswa kuuliza maswali Magavana wetu. Bajeti ya umma sio mfuko wa mtu binafsi. Kazi yako kama mwananchi sio kulalamika tu kijiweni; ni kudai uwazi kupitia kwa wawakilishi wako na kusimamia miradi inayoendelea mtaani kwako. Kumbuka, ukikaa kimya, unawaruhusu wanaoiba kuendelea.\n\nEndelea kufuatilia Kenya on Record kwa ukweli mtupu.\n\n*Ufupi kwa Kiswahili:* Ripoti mpya inaonyesha mamilioni ya kaunti yanapotea kwa miradi ya hewa huku huduma zikidorora. Wananchi wanahimizwa kuuliza maswali na kusimamia matumizi ya bajeti ya umma ili kuleta uwajibikaji mashinani.",
-    "voice_note": "Mazee nimesoma hii ripoti mpya ya bajeti ya kaunti na nimekasirika. Pesa za maendeleo zinapigwa ovyo ovyo huku mitaani hakuna maji wala dawa dispensary. Alafu tunakaa tu kama hakuna kinachotokea. Si tufungue macho jamani? Tuache kupigia wanasiasa makofi bure. Hii pesa ni yetu.",
-    "sms": "Usiibiwe na miradi ya hewa! Kagua bajeti ya kaunti yako, uliza gavana pesa zilienda wapi, na usimamie maendeleo mtaani. Pesa yako, haki yako.",
-    "reels": "[Visual: Flashy text overlay of millions lost in counties, then cut to broken roads and empty hospitals]\n\nVoice-over (steady, serious, Kenyan English):\n\n\"Milioni ngapi za kaunti zinapotea kwa mwaka kabla zifike mtaani kwako? Hii si siasa, ni maisha yetu. Wakati wewe unahangaika na bei ya Unga, pesa za maendeleo zinalipwa kampuni za hewa. Fungua macho. Fuatilia Kenya on Record ujue ukweli.\""
+    "radio": "Good morning, listeners. This is your host, Amina, on Kenya on Record. As we close 2026, three stories demand your attention. First, Kenyans are gearing up for peaceful protests in January 2027, demanding accountability from leaders. The right to assemble is enshrined in our Constitution, and civil society groups are urging authorities to provide safe spaces for demonstrators. Second, our students and youth are calling for a transparent, fair electoral process for the 2027 general elections. They want clear voter registration, unbiased media coverage, and credible vote counting – the foundations of a democracy that works for everyone. Third, a reminder: every Kenyan can exercise peaceful protest rights, but we must do so responsibly, respecting fellow citizens and the rule of law. Together, we can hold power to account while keeping our streets safe. \n\nKiswahili Summary: Wakenya wanajiandaa kwa maandamano ya amani Januari 2027, wakidai uwajibikaji. Wanafunzi na vijana wanataka mchakato wa uchaguzi wa haki na uwazi. Kumbuka, haki ya maandamano ipo, lakini itumike kwa heshima na amani. Stay tuned, stay informed, and keep the conversation going.",
+    "voice_note": "Hey, it’s Amina from Kenya on Record. Quick update: this week we focused on three key issues. First, protests are set for January 2027 – citizens are demanding accountability, and the Constitution protects our right to gather peacefully. Second, students and youth are urging the Independent Electoral and Boundaries Commission to guarantee a transparent, fair election in 2027 – they want clear voter rolls, unbiased media, and trustworthy counting. Third, a reminder that while we all have the right to protest, we must do it responsibly, respecting each other and the law. Stay engaged, know your rights, and let’s keep the pressure on for a better Kenya. Talk soon!",
+    "sms": "Usiibiwe tip: Know your protest rights – peaceful assembly is constitutional. Register, stay informed, and demand accountability responsibly.",
+    "reels": "This week Kenya on Record spotlighted the upcoming January 2027 protests. Citizens are rallying for accountability, while students demand a fair, transparent election. Remember, peaceful protest is your right – use it wisely, stay safe, and keep the pressure on for change."
   },
   "spend_usd": 0.0
 }
