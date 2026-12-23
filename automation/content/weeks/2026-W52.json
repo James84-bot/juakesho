@@ -568,109 +568,23 @@
       "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
-      "id": "2026-w52-d3-sauti-r2",
+      "id": "2026-w52-d3-sauti-r3",
       "template": "sauti",
       "lane": "young_pro",
       "series": "The World Is Building",
-      "kicker": "The World Is Building",
-      "line": "The UK joins global allies to build sovereign *AI models* in 2026.",
-      "fact": "The UK seeks allies for sovereign AI as Kenya's Senate debates the AI Bill.",
-      "source": "Financial Times, 2026-12-22; People Daily, 2026-12-16",
-      "photo_query": "data centre server racks",
-      "message": "Countries are building sovereign AI models together while Kenya's Senate considers local AI regulations.",
-      "action": "Read the AI Bill 2026 and share your views during public participation.",
-      "who": "Senate of Kenya",
-      "where": "UK",
-      "when": "22 Dec 2026",
-      "side": "none",
-      "tone": "explainer",
-      "beats": [
-        "The UK joins global allies to build sovereign *AI models* in 2026.",
-        "Sovereign AI keeps national data safe on local computer servers.",
-        "Kenya's Senate is now debating the national *AI Bill*.",
-        "Should Kenya build its own AI or rely on foreign tech giants?"
-      ],
-      "caption": "Governments across the world are investing in sovereign AI systems to keep national data under local control. Meanwhile, Kenya's Senate is reviewing our own Artificial Intelligence Bill. Should Kenya build sovereign AI or rent from foreign tech firms? 👇🏾\n\n#TheWorldIsBuilding #Tech #KenyaOnRecord",
       "bg": "usiku",
       "publish_at": "2026-12-23T16:45:00+03:00",
       "angle": "future",
-      "version": 1,
-      "material": {
-        "kind": "future",
-        "key": "news:https://news.google.com/rss/articles/CBMihAFBVV95cUxPSDNrb09yczE2ZG9CUnZIZk9vZmt3YTFSbUtBa1k0WmdkY18xM2FNSnJ0M3AtVlo2QUlqejR4UFlaUUw0RzRKNmo4eWhYMUFsUnpIUzVPZmtSTVVVUzlVMTBnaWY5ZGxyY21hM3lnc0dLQXhFcjRXbVBCdm5Ic0xwOVY4eFA?oc=5",
-        "title": "UK looks to allies to help build sovereign AI models",
-        "outlet": "Financial Times",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSDNrb09yczE2ZG9CUnZIZk9vZmt3YTFSbUtBa1k0WmdkY18xM2FNSnJ0M3AtVlo2QUlqejR4UFlaUUw0RzRKNmo4eWhYMUFsUnpIUzVPZmtSTVVVUzlVMTBnaWY5ZGxyY21hM3lnc0dLQXhFcjRXbVBCdm5Ic0xwOVY4eFA?oc=5",
-        "published": "2026-12-22",
-        "kenya": {
-          "title": "Senate considers changes to Kenya’s Artificial Intelligence Bill",
-          "outlet": "People Daily",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPU2JWUkk3TldkNUkyVVc5RzB4UWFSNXF6M0x4VHNwTzJqdVhIc21xNFV5cUZzMGJNX0ZmU1JNT0JVLUtObmJIaDFzclpzbXFjOXNseVVRY05yb0Y4bjZsbk10ZkRMQzdXM1BhSU9GdzZOeWlYTWRlQlZDSzFMaWdfckVLUWtEenVpZHQ2VVkydEdZcXdIQ0tqRlhUdVQ?oc=5",
-          "published": "2026-12-16"
-        },
-        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMinAFBVV95cUxPU2JWUkk3TldkNUkyVVc5RzB4UWFSNXF6M0x4VHNwTzJqdVhIc21xNFV5cUZzMGJNX0ZmU1JNT0JVLUtObmJIaDFzclpzbXFjOXNseVVRY05yb0Y4bjZsbk10ZkRMQzdXM1BhSU9GdzZOeWlYTWRlQlZDSzFMaWdfckVLUWtEenVpZHQ2VVkydEdZcXdIQ0tqRlhUdVQ?oc=5"
-      },
-      "event_query": "UK looks allies help build sovereign AI models",
-      "impact": "",
-      "source_links": [
-        {
-          "outlet": "Financial Times",
-          "title": "UK looks to allies to help build sovereign AI models",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSDNrb09yczE2ZG9CUnZIZk9vZmt3YTFSbUtBa1k0WmdkY18xM2FNSnJ0M3AtVlo2QUlqejR4UFlaUUw0RzRKNmo4eWhYMUFsUnpIUzVPZmtSTVVVUzlVMTBnaWY5ZGxyY21hM3lnc0dLQXhFcjRXbVBCdm5Ic0xwOVY4eFA?oc=5",
-          "published": "2026-12-22"
-        },
-        {
-          "outlet": "People Daily",
-          "title": "Senate considers changes to Kenya’s Artificial Intelligence Bill",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPU2JWUkk3TldkNUkyVVc5RzB4UWFSNXF6M0x4VHNwTzJqdVhIc21xNFV5cUZzMGJNX0ZmU1JNT0JVLUtObmJIaDFzclpzbXFjOXNseVVRY05yb0Y4bjZsbk10ZkRMQzdXM1BhSU9GdzZOeWlYTWRlQlZDSzFMaWdfckVLUWtEenVpZHQ2VVkydEdZcXdIQ0tqRlhUdVQ?oc=5",
-          "published": "2026-12-16"
-        }
-      ],
-      "status": "awaiting",
+      "version": 2,
+      "status": "needs_human",
+      "fix": "failed a guard rule",
       "guard": {
         "errors": [
-          "weak: editor scored 5.0/10. This topic is not what Kenya is on this week; tie the script directly to a current local debate."
+          "no report this week of another country or company building the future (AI, data centres, chips, robots, space), so The World Is Building has nothing real to show"
         ],
-        "warnings": [
-          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
-          "caption has no send/share/save call: sends and saves drive reach"
-        ]
+        "warnings": []
       },
-      "critic": {
-        "hook": 5,
-        "send": 5,
-        "clarity": 6,
-        "fresh": 6,
-        "voice": 5,
-        "craft": 5,
-        "picture": 6,
-        "hold": 5,
-        "demand": 1,
-        "action": 5,
-        "fair": 7,
-        "impact": 5,
-        "human": 4,
-        "avg": 5.0,
-        "note": "This topic is not what Kenya is on this week; tie the script directly to a current local debate."
-      },
-      "drafted_at": "2026-12-22T11:14:15.635388+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d3-sauti-r2-photo.jpg",
-      "photo_credit": "Photo: EU Perspectives",
-      "photo_kind": "posted",
-      "photo_outlet": "EU Perspectives",
-      "photo_source": "https://euperspectives.eu/2026/12/uk-defence-ministry-valarian-startup-ai-sensitive-military-data/",
-      "shot_info": [
-        {
-          "credit": "Photo: EU Perspectives",
-          "title": "How to keep military secrets secret? UK startup may have answers"
-        }
-      ],
-      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "reel": true,
-      "tg_msg": 3736,
-      "photo_checked": "2026-12-22T11:23:07.154645+03:00",
-      "photo_fit": "2026-12-22T11:23:07.154656+03:00",
-      "fresh_checked": "2026-12-23T07:23:51.755060+03:00"
+      "drafted_at": "2026-12-23T15:52:40.282202+03:00"
     },
     {
       "id": "2026-w52-d6-sauti",
@@ -4726,10 +4640,10 @@
     }
   ],
   "scripts": {
-    "radio": "Habari za jioni, mwananchi. Karibu kwenye Kenya on Record. Wiki hii, macho na masikio yote yako Nairobi ambapo usalama umeimarishwa vilivyo. Sababu? Mashabiki wa soka wanajazana kununua tiketi za pambano kubwa la kirafiki kati ya Bayern Munich na Ajax.\n\nSasa, hii sio tu habari ya michezo; ni mtihani mkubwa kwa idara yetu ya usalama na fursa kwa uchumi wetu. Lakini kama kawaida yetu hapa Kenya on Record, tunaposhangilia burudani, lazima tuwe macho na masuala ya uwajibikaji. Tunataka kuona kama pesa za umma zinazoelekezwa kwenye ulinzi na matukio haya makubwa zinasimamiwa kwa uadilifu, na kama usalama wetu unalindwa bila kuathiri haki zetu za kila siku.\n\nTunauliza mamlaka: Je, mji uko tayari kwa msongamano huu? Na je, wananchi wanalindwa dhidi ya wajanja wanaoweza kutumia fursa hii kuchochea uhalifu au kuuza tiketi feki? Usalama sio tu siku ya mechi, bali ni mchakato mzima.\n\nEndelea kufuatilia Kenya on Record tukiendelea kufuatilia mambo haya kwa karibu.\n\n[KISWAHILI SUMMARY]\nUsalama umeimarishwa Nairobi huku mashabiki wakitaka kununua tiketi za mechi ya kirafiki kati ya Bayern Munich na Ajax. Kenya on Record inatilia mkazo uwajibikaji wa matumizi ya umma na usalama wa wananchi wakati wa matukio haya makubwa.",
-    "voice_note": "Niaje, mwananchi? Ni wiki ya mwisho wa mwaka na usalama umezidishwa hapa Nairobi. Sababu kuu ni mashabiki wa soka wanaonunua tiketi za mechi ya kirafiki kati ya Bayern Munich na Ajax. Sawa, burudani safi kabisa, lakini swali letu hapa Kenya on Record ni hili: Je, pesa zinazotumika na usalama uliowekwa unasimamiwa vipi? Tunataka uwajibikaji kamili. Usiruhusu shamrashamra zikupofushe kutoka kuuliza maswali magumu kuhusu jinsi rasilimali zetu zinavyotumika. Kuwa mwangalifu na tiketi feki na endelea kuwa mlinzi wa wenzako. Tuko macho nawe.",
-    "sms": "Usiibiwe: Pambano la Bayern Munich na Ajax likileta shamrashamra Nairobi,kuwa mwangalifu na tiketi feki mtandaoni. Nunua kupitia njia rasmi pekee. Kenya on Record.",
-    "reels": "Nairobi iko on fire wiki hii! Usalama umezidishwa kote huku mashabiki wakikimbia kununua tiketi za mechi kali ya kirafiki kati ya Bayern Munich na Ajax. Lakini wakati tunashangilia soka, swali letu hapa Kenya on Record ni rahisi: Je, rasilimali na usalama huu vinasimamiwa kwa uwazi? Burudani safi inahitaji uwajibikaji safi. Endelea kuwa macho!"
+    "radio": "Sasa, na karibu kwenye Kenya on Record. Mimi ni wako, na leo tunatazama wapi pesa za kaunti zetu zinaenda. Ukiangalia ripoti ya hivi punde kutoka kwa Controller of Budget, mambo si shwari kwa kaunti nyingi. Mamilioni ya pesa za maendeleo bado yanalipwa kwa kampuni za hewa, huku hospitali zetu zikiwa hazina dawa na barabara zikijaa mashimo.\n\nSisi kama wananchi, tunapaswa kuuliza maswali Magavana wetu. Bajeti ya umma sio mfuko wa mtu binafsi. Kazi yako kama mwananchi sio kulalamika tu kijiweni; ni kudai uwazi kupitia kwa wawakilishi wako na kusimamia miradi inayoendelea mtaani kwako. Kumbuka, ukikaa kimya, unawaruhusu wanaoiba kuendelea.\n\nEndelea kufuatilia Kenya on Record kwa ukweli mtupu.\n\n*Ufupi kwa Kiswahili:* Ripoti mpya inaonyesha mamilioni ya kaunti yanapotea kwa miradi ya hewa huku huduma zikidorora. Wananchi wanahimizwa kuuliza maswali na kusimamia matumizi ya bajeti ya umma ili kuleta uwajibikaji mashinani.",
+    "voice_note": "Mazee nimesoma hii ripoti mpya ya bajeti ya kaunti na nimekasirika. Pesa za maendeleo zinapigwa ovyo ovyo huku mitaani hakuna maji wala dawa dispensary. Alafu tunakaa tu kama hakuna kinachotokea. Si tufungue macho jamani? Tuache kupigia wanasiasa makofi bure. Hii pesa ni yetu.",
+    "sms": "Usiibiwe na miradi ya hewa! Kagua bajeti ya kaunti yako, uliza gavana pesa zilienda wapi, na usimamie maendeleo mtaani. Pesa yako, haki yako.",
+    "reels": "[Visual: Flashy text overlay of millions lost in counties, then cut to broken roads and empty hospitals]\n\nVoice-over (steady, serious, Kenyan English):\n\n\"Milioni ngapi za kaunti zinapotea kwa mwaka kabla zifike mtaani kwako? Hii si siasa, ni maisha yetu. Wakati wewe unahangaika na bei ya Unga, pesa za maendeleo zinalipwa kampuni za hewa. Fungua macho. Fuatilia Kenya on Record ujue ukweli.\""
   },
   "spend_usd": 0.0
 }
