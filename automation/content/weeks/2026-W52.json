@@ -5134,6 +5134,93 @@
       "fb_story_id": "1552199830094190",
       "yt_id": "PCovH17FC_E",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w52-searching-1223",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Wednesday 23 December",
+      "rows": [
+        {
+          "query": "al-ahli vs al-nassr",
+          "label": "10K+",
+          "title": "Cristiano loses popularity contest to Al-Nassr, and the proof comes from Kuwait",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/cristiano-loses-popularity-contest-to-al-nassr-and-the-proof-comes-from-kuwait/bltbc5ddbb3be0792c8"
+        },
+        {
+          "query": "bruno fernandes",
+          "label": "500+",
+          "title": "\"Let Bruno Fernandes leave for Madrid or Barca in January\"",
+          "source": "BeSoccer Livescore",
+          "url": "https://www.besoccer.com/new/let-bruno-fernandes-leave-for-madrid-or-barca-in-january-1449094"
+        },
+        {
+          "query": "2026",
+          "label": "500+",
+          "title": "Watch some of WBUR’s top short-form videos of 2026",
+          "source": "WBUR",
+          "url": "https://www.wbur.org/news/2026/12/23/2026-short-form-social-video-instagram-tiktok-youtube"
+        },
+        {
+          "query": "arsenal transfer news",
+          "label": "500+",
+          "title": "Mikel Arteta gave transfer updates on Ethan Nwaneri and Kai Havertz",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13627103/arsenal-transfer-news-mikel-arteta-gives-updates-on-futures-of-kai-havertz-cristhian-mosquera-and-ethan-nwaneri-as-january-window-beckons"
+        },
+        {
+          "query": "grade 10 senior school placement",
+          "label": "500+",
+          "title": "Grade 10 placement not right? You have until 28th December",
+          "source": "Techish Kenya",
+          "url": "https://tech-ish.com/2026/12/21/grade-10-placement-change-window-december/"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "Goal.com",
+          "link": "https://www.goal.com/en/news/cristiano-loses-popularity-contest-to-al-nassr-and-the-proof-comes-from-kuwait/bltbc5ddbb3be0792c8",
+          "title": "Cristiano loses popularity contest to Al-Nassr, and the proof comes from Kuwait"
+        },
+        {
+          "outlet": "BeSoccer Livescore",
+          "link": "https://www.besoccer.com/new/let-bruno-fernandes-leave-for-madrid-or-barca-in-january-1449094",
+          "title": "\"Let Bruno Fernandes leave for Madrid or Barca in January\""
+        },
+        {
+          "outlet": "WBUR",
+          "link": "https://www.wbur.org/news/2026/12/23/2026-short-form-social-video-instagram-tiktok-youtube",
+          "title": "Watch some of WBUR’s top short-form videos of 2026"
+        },
+        {
+          "outlet": "Sky Sports",
+          "link": "https://www.skysports.com/football/news/13627103/arsenal-transfer-news-mikel-arteta-gives-updates-on-futures-of-kai-havertz-cristhian-mosquera-and-ethan-nwaneri-as-january-window-beckons",
+          "title": "Mikel Arteta gave transfer updates on Ethan Nwaneri and Kai Havertz"
+        },
+        {
+          "outlet": "Techish Kenya",
+          "link": "https://tech-ish.com/2026/12/21/grade-10-placement-change-window-december/",
+          "title": "Grade 10 placement not right? You have until 28th December"
+        }
+      ],
+      "publish_at": "2026-12-23T20:40:26.526687+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-23T20:20:26+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 3836,
+      "auto": true,
+      "decided_at": "2026-12-23T20:20:30.280723+03:00"
     }
   ],
   "scripts": {
