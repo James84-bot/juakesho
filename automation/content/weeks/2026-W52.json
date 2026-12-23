@@ -5072,7 +5072,7 @@
       ],
       "action": "Write to your MP before January: find them at parliament.go.ke",
       "closer": "Should the ICC open an office in Kenya?",
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [
           "weak: editor scored 6.2/10. Replace the generic National Assembly photo with a shot of Muturi at the ICC press briefing and open with a punchier hook that stresses the imminent January protests."
@@ -5126,7 +5126,14 @@
       "tg_msg": 3828,
       "auto": true,
       "decided_at": "2026-12-23T20:06:09.538259+03:00",
-      "auto_why": "best of 5 version(s): editor 6.2/10, every other check passed"
+      "auto_why": "best of 5 version(s): editor 6.2/10, every other check passed",
+      "published_at": "2026-12-23T20:14:53.574357+03:00",
+      "ig_id": "18141721819741889",
+      "fb_id": "1183215314183920",
+      "story_id": "18152542588585817",
+      "fb_story_id": "1552199830094190",
+      "yt_id": "PCovH17FC_E",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
