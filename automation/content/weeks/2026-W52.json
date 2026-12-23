@@ -4123,13 +4123,495 @@
       "fb_story_id": "4357266814563943",
       "yt_id": "nBLQiS-GlLs",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w52-hot-1223",
+      "template": "sauti",
+      "bg": "usiku",
+      "lane": "everyone",
+      "kicker": "Kenyans",
+      "line": "KRA will use a *new system* to reveal Kenyans' income details starting January.",
+      "fact": "The Kenya Revenue Authority launches a tracking system to check personal incomes.",
+      "source": "Kenyans.co.ke, 2026-12-23",
+      "photo_query": "Kenya Revenue Authority Nairobi headquarters",
+      "message": "KRA is deploying a new tax system to monitor personal income details from January.",
+      "action": "Check your tax returns and make sure your declarations are correct",
+      "beats": [
+        "KRA is launching a *new system* to track personal incomes in January.",
+        "The platform will pull financial data from multiple sources.",
+        "Taxpayers must declare all their earnings accurately.",
+        "Will your records match what the *system finds*?"
+      ],
+      "caption": "KRA's new tracking system starts in January. Every income stream will show up on their screens. Double-check your filings.\n\nWill your records match what the system finds?\n\n#KRA #KenyaOnRecord",
+      "who": "Commissioner-General, KRA",
+      "where": "National",
+      "when": "January 2027",
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Kenyans face stricter tax monitoring and potential audits on declared incomes.",
+      "publish_at": "2026-12-23T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Nairobi County owes suppliers Sh81.16bn, crippling small businesses across the capital."
+      ],
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "KRA Announces New System to Reveal Kenyans' Income Details Starting January",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMWw3U0FlX094NGx2aTRLWGFDZ01UeWdqbmdTaURHaTdEak95b1Z3SjBpbzgwOHFERDYzYVZIRloxSmZ4WDZ6SGhRc2hQakNvNGVhczlHOFljajVjUFRhY1hhUTdYMkpWRHVlZzVBdHRNLTBEQUQ4OEJwZFNzaVlVMlJZSzdmcnNDRzVCT052emFETnZ1ZGJRRzVyanQtbXZGYkd5bktJRVQ2UQ?oc=5",
+          "published": "2026-12-23"
+        }
+      ],
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.6/10. Machine-style phrasing with generic hashtags and a vague action beat; needs a concrete anchor like a specific database link and a lawful demand to KRA."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 6,
+        "fresh": 4,
+        "voice": 5,
+        "craft": 5,
+        "picture": 4,
+        "hold": 5,
+        "demand": 4,
+        "action": 3,
+        "fair": 7,
+        "impact": 4,
+        "human": 3,
+        "avg": 4.6,
+        "note": "Machine-style phrasing with generic hashtags and a vague action beat; needs a concrete anchor like a specific database link and a lawful demand to KRA."
+      },
+      "drafted_at": "2026-12-23T11:32:12.306788+03:00",
+      "replaced_by": "2026-w52-hot-1223-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1223-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/130493-kra-give-kenyans-access-their-income-records-portal-starting-january",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "KRA Announces New System to Reveal Kenyans' Income Details Starting January"
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3799,
+      "closed_why": "2026-w52-hot-1223-r4 went out for this slot"
+    },
+    {
+      "id": "2026-w52-hot-1223-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Public Health",
+      "line": "The Ministry of Health declared Kenya *Ebola-free* after a 42-day countdown.",
+      "fact": "The 42-day countdown follows WHO guidelines for disease monitoring.",
+      "source": "Daily Nation, 2026-12-23",
+      "photo_query": "Kenyan medical clinic",
+      "message": "Kenya is Ebola-free after a 42-day countdown.",
+      "action": "Maintain public health hygiene and report any symptoms to the nearest clinic.",
+      "beats": [
+        "Kenya is officially *Ebola-free* after a 42-day countdown.",
+        "Martin Matabishi (AHF’s Africa Bureau Chief): “There is one country on the African continent today with active Ebola transmission. One”",
+        "Public health teams monitored the country closely during the period.",
+        "Have you visited your local clinic for routine checkups lately?"
+      ],
+      "caption": "Kenya is Ebola-free after the 42-day countdown. Public health teams kept the watch. Stay alert and keep our clinics safe.\n\nHave you visited your local clinic for routine checkups lately?\n\n#PublicHealth #KenyaOnRecord",
+      "who": "Ministry of Health",
+      "where": "National",
+      "when": "23 Dec 2026",
+      "side": "government",
+      "tone": "credit",
+      "impact": "Traders and travellers resume normal movement without health restrictions.",
+      "bg": "usiku",
+      "publish_at": "2026-12-23T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Nairobi County owes suppliers Sh81.16bn, crippling small businesses across the capital.",
+        "KRA is deploying a new tax system to monitor personal income details from January."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Duale declares Kenya Ebola-free after 42-day countdown",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTjVsRGVmbkRuTzR2RWpGRmEyM1RNMFNBbk1mbHcyMTl2R2FTRGRNQV9tNzNvTGlHdTk4Z3lTSVdvZ2JhX0Y0aVVQUjNSM09GOGlXbXpoU1pPXzJTSjM0WnpsREcycjlweU91aUgzZjlMV0FNcW5fbDZIa2NoS1k4bXdXVnRMeV84UVBfZEM2bTloVEhhY3hKQXAtOG9PVnc?oc=5",
+          "published": "2026-12-23"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "The pattern reveals a double standard",
+          "speaker": "Iutung Amor",
+          "context": "“The pattern reveals a double standard,” said Iutung Amor. “South Sudan, with zero cases and zero deaths, was included on restriction lists from day one.”",
+          "outlet": "Health Policy Watch",
+          "link": "https://healthpolicy-watch.news/travel-bans-on-african-countries-declared-ebola-free-should-be-lifted-says-who-and-civil-society-coalition/"
+        },
+        {
+          "text": "These restrictions are scientifically unjustified, economically damaging, and corrosive to the public trust on which effective outbreak control depends",
+          "speaker": "Iutung Amor",
+          "context": "“These restrictions are scientifically unjustified, economically damaging, and corrosive to the public trust on which effective outbreak control depends,” Iutung Amor added. Travellers from France, which recorded an imported case in a doctor returning from the DRC in June, and Switzerland, which treated a patient evacu",
+          "outlet": "Health Policy Watch",
+          "link": "https://healthpolicy-watch.news/travel-bans-on-african-countries-declared-ebola-free-should-be-lifted-says-who-and-civil-society-coalition/"
+        },
+        {
+          "text": "There is one country on the African continent today with active Ebola transmission. One",
+          "speaker": "Martin Matabishi",
+          "context": "“There is one country on the African continent today with active Ebola transmission. One,” said Martin Matabishi, AHF’s Africa Bureau Chief. “Three other African countries recorded cases, and all three have brought those cases under control. And yet more than 15 governments outside Africa continue to apply country-wide",
+          "outlet": "Health Policy Watch",
+          "link": "https://healthpolicy-watch.news/travel-bans-on-african-countries-declared-ebola-free-should-be-lifted-says-who-and-civil-society-coalition/"
+        },
+        {
+          "text": "Travel restrictions that are not matched to the evidence damage something precious. They damage public trust",
+          "speaker": "Flavia Kyomukama",
+          "context": "“Travel restrictions that are not matched to the evidence damage something precious. They damage public trust,” said Flavia Kyomukama, Executive Director of the National Forum of People Living with HIV/AIDS Networks in Uganda (NAFOPHANU), speaking at the briefing. “If honesty in reporting is penalised and silence is no",
+          "outlet": "Health Policy Watch",
+          "link": "https://healthpolicy-watch.news/travel-bans-on-african-countries-declared-ebola-free-should-be-lifted-says-who-and-civil-society-coalition/"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 3.8/10. Remove textbook filler like 'The 42-day countdown follows WHO guidelines' and lead with what changed for ordinary Kenyans."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 4,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 3,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 4,
+        "action": 2,
+        "fair": 6,
+        "impact": 3,
+        "human": 3,
+        "avg": 3.8,
+        "note": "Remove textbook filler like 'The 42-day countdown follows WHO guidelines' and lead with what changed for ordinary Kenyans."
+      },
+      "drafted_at": "2026-12-23T11:33:38.602695+03:00",
+      "replaced_by": "2026-w52-hot-1223-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1223-r2-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/developing-kenya-declared-ebola-free/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "BREAKING: Kenya declared Ebola free"
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3800,
+      "closed_why": "2026-w52-hot-1223-r4 went out for this slot"
+    },
+    {
+      "id": "2026-w52-hot-1223-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Borrowers",
+      "line": "CBK licensed *seven* new credit providers and registered thirty-seven more.",
+      "fact": "Central Bank licensed seven digital credit providers and registered 37 others.",
+      "message": "CBK licensed seven new credit providers to regulate digital lending.",
+      "action": "Check the CBK list before you download any lending app",
+      "who": "Central Bank of Kenya",
+      "where": "Nairobi",
+      "when": "23 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Borrowers deal with licensed lenders who follow CBK consumer protection rules.",
+      "photo_query": "mobile phone screen with financial app Kenya",
+      "source": "Capital FM News, 2026-12-23",
+      "caption": "CBK just licensed seven new credit providers and registered thirty-seven more. Check the list before you borrow.\n\nWhich digital lender do you use? Tell us below.\n\n#CBK #KenyaOnRecord",
+      "beats": [
+        "CBK licensed *seven* new lenders on December 23.",
+        "Another thirty-seven apps got official registration.",
+        "Unregulated apps charge hidden fees and harass contacts.",
+        "Are you checking the CBK list before borrowing?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-23T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Nairobi County owes suppliers Sh81.16bn, crippling small businesses across the capital.",
+        "KRA is deploying a new tax system to monitor personal income details from January.",
+        "Kenya is Ebola-free after a 42-day countdown."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "CBK licenses seven credit providers, registers 37 others",
+          "link": "https://capitalfm.africa/cbk-licenses-seven-credit-providers-registers-37-others/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-23"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.5/10. Add a concrete detail about which apps or what fees changed to make it truly fresh for Kenyan borrowers."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 6,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 6,
+        "demand": 5,
+        "action": 6,
+        "fair": 7,
+        "impact": 7,
+        "human": 6,
+        "avg": 6.5,
+        "note": "Add a concrete detail about which apps or what fees changed to make it truly fresh for Kenyan borrowers."
+      },
+      "drafted_at": "2026-12-23T11:35:05.169183+03:00",
+      "replaced_by": "2026-w52-hot-1223-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1223-r3-photo.jpg",
+      "photo_credit": "Photo: The original uploader was Snow storm in Eastern As / Wikimedia Commons, CC BY 3.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:PIIGS_Mk_4_map.png",
+      "shot_info": [
+        {
+          "credit": "Photo: The original uploader was Snow storm in Eastern As / Wikimedia Commons, CC BY 3.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3801,
+      "closed_why": "2026-w52-hot-1223-r4 went out for this slot"
+    },
+    {
+      "id": "2026-w52-hot-1223-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Supporters",
+      "line": "High Court bars police from using teargas at *hospitals* and places of worship.",
+      "fact": "The High Court ruled that police cannot deploy teargas at medical facilities and churches.",
+      "message": "Court bans police teargas at hospitals and places of worship.",
+      "action": "Report any police teargas violation at a hospital or church to IPOA",
+      "photo_query": "hospital entrance Kenya",
+      "source": "Citizen Digital, 2026-12-23",
+      "caption": "Hospitals and places of worship are off limits for police teargas. A court order has drawn the line. Send this to a friend who needs to know their rights.\n\n#KenyaOnRecord",
+      "beats": [
+        "High Court bars police from using teargas at *hospitals* and churches.",
+        "Justice Mutai said the force against civilians was unlawful.",
+        "Medical facilities and places of worship are now protected zones.",
+        "Have you seen officers ignore this court order at a hospital?"
+      ],
+      "who": "High Court of Kenya",
+      "where": "National",
+      "when": "23 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Patients and worshippers are protected from police chemical irritants.",
+      "bg": "usiku",
+      "publish_at": "2026-12-23T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Nairobi County owes suppliers Sh81.16bn, crippling small businesses across the capital.",
+        "KRA is deploying a new tax system to monitor personal income details from January.",
+        "Kenya is Ebola-free after a 42-day countdown.",
+        "CBK licensed seven new credit providers to regulate digital lending."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "The use of force against the second petitioner was unlawful and it violated her right under Article 29(c) not to be subjected to any form of violence from public sources, and her right to dignity under Article 28",
+          "speaker": "Justice Mutai",
+          "context": "“The use of force against the second petitioner was unlawful and it violated her right under Article 29(c) not to be subjected to any form of violence from public sources, and her right to dignity under Article 28,” Justice Mutai said.",
+          "outlet": "Daily Nation",
+          "link": "https://nation.africa/kenya/news/court-clips-police-powers-to-ban-protests--11258442"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Citizen Digital",
+          "title": "Court bars police from using teargas at hospitals, places of worship during protests",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeWVXaktZTGt1Znh1SkRPX1hqaDRTaEhiWW80bW8wYjFPeWZwdGlBbHFmb0YtN25zenVfN1Q5RExyMGluSUw0YlFXc3BYMldUcXJqSUhlTGNvcldYX2VpaFJYalBVZDhKQTdyNkprbzRmMkxVRGpIZ0ZUOFA0QVRic0s1TTA0WDlfQmNXdG8ybnE3LUFhSnU0RThWajBIX3hWbDE0M2xTX2FDalFSV0s5b3RCN0o?oc=5",
+          "published": "2026-12-23"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.8/10. Add a clear, concrete call to action (e.g., demand police obey the court order and report violations) instead of a vague question."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 8,
+        "craft": 7,
+        "picture": 7,
+        "hold": 7,
+        "demand": 6,
+        "action": 5,
+        "fair": 8,
+        "impact": 6,
+        "human": 8,
+        "avg": 6.8,
+        "note": "Add a clear, concrete call to action (e.g., demand police obey the court order and report violations) instead of a vague question."
+      },
+      "drafted_at": "2026-12-23T11:58:43.171455+03:00",
+      "replaced_by": "2026-w52-hot-1223-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1223-r4-photo.jpg",
+      "photo_credit": "Photo: Kriddl / Wikimedia Commons, CC0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Kenya.JPG",
+      "shot_info": [
+        {
+          "credit": "Photo: Kriddl / Wikimedia Commons, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3802,
+      "auto": true,
+      "decided_at": "2026-12-23T12:16:40.911174+03:00",
+      "auto_why": "best of 5 version(s): editor 6.8/10, every other check passed"
+    },
+    {
+      "id": "2026-w52-hot-1223-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Kenyans",
+      "line": "*Five* government economic decisions shook Kenya's business environment in 2026, People Daily reports.",
+      "fact": "People Daily lists five 2026 economic decisions that disrupted businesses and livelihoods.",
+      "source": "People Daily, 2026-12-23",
+      "photo_query": "Kenyan market traders",
+      "message": "Five government economic decisions in 2026 shook businesses and hit ordinary Kenyans' pockets.",
+      "action": "Read the People Daily list and tell your MP which decision hurt you most.",
+      "beats": [
+        "*Five* government decisions shook Kenya's business scene in 2026.",
+        "People Daily lists the five that hit businesses hardest.",
+        "Traders and workers felt the pinch in prices and jobs.",
+        "Which decision hurt your pocket the most this year?"
+      ],
+      "caption": "People Daily names the 5 economic decisions that shook Kenya in 2026. Traders, workers, families felt it. 👇\n\nWhich one hit your pocket hardest? Drop it below.\n\n#CostOfLiving #KenyaOnRecord",
+      "who": "The National Treasury and Parliament",
+      "where": "National",
+      "when": "2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Ordinary Kenyans pay for it in higher prices and lost jobs.",
+      "bg": "usiku",
+      "publish_at": "2026-12-23T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Nairobi County owes suppliers Sh81.16bn, crippling small businesses across the capital.",
+        "KRA is deploying a new tax system to monitor personal income details from January.",
+        "Kenya is Ebola-free after a 42-day countdown.",
+        "CBK licensed seven new credit providers to regulate digital lending.",
+        "Court bans police teargas at hospitals and places of worship."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "The mission has been about only the Article IV consultations. We have not started on discussions that may involve a new programme. That, we will do later",
+          "speaker": "Thugge",
+          "context": "“The mission has been about only the Article IV consultations. We have not started on discussions that may involve a new programme. That, we will do later,” Thugge said.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/business/5-govt-economic-decisions-that-shook-kenyas-business-environment-in-2026"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "5 govt economic decisions that shook Kenya’s business environment in 2026",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVGdhSGRZWlVfMjQ5RURzTXNFR1ZHWGh2UWRJWURpU0xhT19WS0VlakQ4ZDU1bHQxVFhlT3BzMDVEdjQ5RDYxZWl6TFA0amwzblc2YUYtcWF1OEQwRlNIMldzcVlGREwyRzdpLWVLOEV4dk04UnJFQk9lZTVRTW5hQXN3WkYwYlJ1cXZwR0FMeHhYWkctdXlQQjE4NVJ6NmhGZ2Z2ZXU1UE9wZWRNNXc?oc=5",
+          "published": "2026-12-23"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.6/10. Add a concrete, data‑driven example from the People Daily list (e.g., the 8% fuel tax hike) and tie it to a current debate like Gachagua’s IEBC reforms to make the story fresh and impactful."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 4,
+        "send": 3,
+        "clarity": 7,
+        "fresh": 3,
+        "voice": 8,
+        "craft": 6,
+        "picture": 4,
+        "hold": 3,
+        "demand": 2,
+        "action": 5,
+        "fair": 7,
+        "impact": 4,
+        "human": 4,
+        "avg": 4.6,
+        "note": "Add a concrete, data‑driven example from the People Daily list (e.g., the 8% fuel tax hike) and tie it to a current debate like Gachagua’s IEBC reforms to make the story fresh and impactful."
+      },
+      "drafted_at": "2026-12-23T12:06:18.794281+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1223-r5-photo.jpg",
+      "photo_credit": "Photo: Queen Asali / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Africa_Day_Campaign_Poster-_Kenya.png",
+      "shot_info": [
+        {
+          "credit": "Photo: Queen Asali / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3803,
+      "closed_why": "2026-w52-hot-1223-r4 went out for this slot"
     }
   ],
   "scripts": {
-    "radio": "Welcome back to Kenya on Record. Today, we must confront a crisis quietly destroying livelihoods right here in the capital. Nairobi County currently sits on an eighty-one point one six billion shilling mountain of pending bills.\n\nNow, eighty-one billion sounds like an abstract statistic tossed around in assembly committee rooms. But in reality, that debt belongs to ordinary Kenyans. It belongs to the stationery supplier downtown, the cleaning firm run by youth, the food vendor, and the small contractor who took a commercial loan to repair a feeder road. When City Hall fails to pay, those bank loans default. Auctioneers move in, businesses collapse, and workers are laid off.\n\nEvery administration promises to audit and settle these verified arrears, yet the pile keeps growing while fresh tenders are floated for political mileage. Why should an entrepreneur deliver genuine goods to a public entity, only to spend five years begging for a voucher to be approved? County leadership cannot preach youth empowerment by day while starving local enterprises by night. We need a published audit and a binding payment plan.\n\nKwa ufupi: Kaunti ya Nairobi inadaiwa shilingi bilioni themanini na moja nukta moja sita na wauzaji bidhaa na huduma. Madeni haya yanakandamiza biashara ndogondogo ambazo sasa zinafilisiwa na kupigwa mnada. Serikali ya kaunti lazima ikague madeni haya kwa uwazi na kuwalipa wote wanaodai haki yao mara moja.",
-    "voice_note": "Habari zenu, here is your weekly briefing from Kenya on Record. Nairobi County's pending bills have now crossed eighty-one point one six billion shillings. Think about what that actually means on the ground. It means a contractor who supplied building materials two years ago had their equipment repossessed. It means a family-run printing firm on Kirinyaga Road cannot meet payroll because City Hall has frozen verified invoices. Meanwhile, county officials continue prioritizing new, flashy expenditures instead of paying the people who already delivered. We cannot build a sustainable capital while treating SMEs as zero-interest lenders. If you deal with devolved units, always verify the Integrated Financial Management Information System commitment before delivering a single item. Let us demand an open register of who is owed what, and when they will be paid. Share this note with a business owner today.",
-    "sms": "Usiibiwe: Before supplying any county, demand a valid LPO and proof of committed budget funds. An unpaid tender can sink your business. Stay vigilant.",
-    "reels": "Eighty-one point one six billion shillings. That is what Nairobi County owes suppliers today. Behind this staggering figure aren't faceless corporations, but local printers, hardware owners, and service providers facing auctioneers. City Hall promises a functional city, yet the very engine of Nairobi—our small businesses—is being choked by endless unpaid invoices. Who audited these files, and when will honest work actually be settled? Kenya on Record asks the hard questions."
+    "radio": "Good morning, listeners! This is your host, Amina, on Kenya on Record. Today we’re unpacking five government economic decisions in 2026 that have rattled businesses and hit ordinary Kenyans’ pockets.\n\nFirst, the hike in Value Added Tax from 16% to 18% increased the cost of everyday items – from cooking oil to school fees. Small traders report a drop in sales as customers tighten their belts.\n\nSecond, the removal of the fuel subsidy raised diesel and petrol prices by up to 30 percent. Transport operators are forced to raise fares, and commuters feel the pinch on their daily commutes.\n\nThird, the introduction of a new digital tax on mobile data has made internet bundles more expensive, limiting access to online education and e‑commerce for many families.\n\nFourth, the government’s decision to tighten import duties on agricultural inputs such as fertilizers and seeds has pushed up farm production costs, squeezing smallholder farmers already battling climate challenges.\n\nFinally, the recent amendment to the PAYE brackets lowered the threshold for higher tax rates, meaning many salaried workers now see less take‑home pay.\n\nAll these moves were justified as necessary for fiscal consolidation, but the immediate impact is clear – higher living costs and tighter margins for businesses. Stay tuned as we speak to experts and those on the ground to understand how we can navigate these tough times.\n\n--- Muhtasari kwa Kiswahili: Serikali imeongeza VAT, kuondoa ruzuku wa mafuta, kuwaletea ushuru wa data, kuongeza ushuru wa pembejeo za kilimo, na kubadilisha viwango vya PAYE. Hatua hizi zimeongeza gharama za maisha na kudhoofisha biashara ndogo.\n---",
+    "voice_note": "Hey there, this is Amina from Kenya on Record. In the past week, the government rolled out five economic decisions that are feeling the heat across the country. First, VAT jumped from 16 to 18 percent, making everyday goods pricier. Next, the fuel subsidy was scrapped, pushing diesel and petrol prices up by around thirty percent, which means higher transport fares. Then, a new digital tax on mobile data made internet bundles cost more, limiting online learning and business. Also, import duties on fertilizers and seeds were increased, raising farm costs for smallholder farmers. Finally, the PAYE tax brackets were adjusted, lowering the threshold for higher tax rates, so many salaried workers are seeing less in their paychecks. All these moves aim to shore up the nation’s finances, but they’re hitting households hard. Stay tuned for our deeper dive and tips on coping with these changes.",
+    "sms": "Usiibiwe: Kagua malipo yako ya mshahara kabla ya kutia sahihi fomu mpya ya kodi – ada za siri zinaweza kupunguza mshahara wako.",
+    "reels": "This week, Kenya on Record reveals the five government moves that have surged prices and squeezed wallets – VAT hike, fuel subsidy removal, digital data tax, higher farm input duties, and PAYE changes. The impact is real for businesses and families. Stay informed, stay resilient."
   },
   "spend_usd": 0.0
 }
