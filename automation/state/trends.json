@@ -1,16 +1,11 @@
 {
-  "fetched": "2026-12-23T09:43:39.662557+00:00",
+  "fetched": "2026-12-23T11:14:31.723298+00:00",
   "safe": [
     {
       "geo": "KE",
       "title": "christmas 2026",
       "traffic": "20000+",
       "news": [
-        {
-          "title": "Blizzard warnings in the Midwest, tornado watches in the South as cross-country storm ramps up",
-          "url": "https://www.cnn.com/2026/12/22/weather/live-news/snow-storm-holiday-travel-climate",
-          "source": "CNN"
-        },
         {
           "title": "Severe storms threaten to disrupt holiday travel; Seattle faces lingering power outages",
           "url": "https://www.king5.com/article/weather/severe-weather/severe-storms-threaten-disrupt-holiday-travel-forecast-christmas/507-4d1ec2f2-5753-48b3-ae05-33a131838512",
@@ -20,35 +15,18 @@
           "title": "Holiday travel hazards begin today. Here’s where the weather will be worst.",
           "url": "https://www.washingtonpost.com/weather/2026/12/22/holiday-travel-hazards-begin-today-heres-where-weather-will-be-worst/",
           "source": "The Washington Post"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "el niño",
-      "traffic": "1000+",
-      "news": [
-        {
-          "title": "El Niño watch: The impacts around the world this week",
-          "url": "https://phys.org/news/2026-12-el-nio-impacts-world-week.html",
-          "source": "Phys.org"
         },
         {
-          "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
-          "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong",
-          "source": "Al Jazeera"
-        },
-        {
-          "title": "El Niño could fuel months of fierce winter storms",
-          "url": "https://www.usatoday.com/story/news/weather/2026/12/21/el-nino-noreaster-winter-storm-forecast/93145334007/",
-          "source": "USA Today"
+          "title": "Delta, United, American and other airlines issue flight waivers ahead of the Christmas week storm",
+          "url": "https://travel.yahoo.com/advice/article/delta-united-american-and-other-airlines-issue-flight-waivers-ahead-of-the-christmas-week-storm-161049828.html",
+          "source": "Yahoo"
         }
       ]
     },
     {
       "geo": "KE",
       "title": "travel visa",
-      "traffic": "500+",
+      "traffic": "1000+",
       "news": [
         {
           "title": "US, Brazil agree to restore ambassadors' visas and boost bilateral ties",
@@ -61,9 +39,31 @@
           "source": "immigration-analytics.com"
         },
         {
-          "title": "US and Brazil agree to resolve diplomatic tensions",
-          "url": "https://report.az/en/other-countries/us-and-brazil-agree-to-resolve-diplomatic-tensions",
-          "source": "Report.az"
+          "title": "Miami Republican Daniel Perez cleared to serve as U.S. ambassador to Brazil",
+          "url": "https://www.miamiherald.com/news/politics-government/article318694404.html",
+          "source": "Miami Herald"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "el niño",
+      "traffic": "1000+",
+      "news": [
+        {
+          "title": "El Niño drought deepens in Pacific islands, prompting Australia, NZ to send aid",
+          "url": "https://www.reuters.com/business/environment/el-nio-drought-deepens-pacific-islands-prompting-australia-nz-send-aid-2026-12-23/",
+          "source": "Reuters"
+        },
+        {
+          "title": "Fiji is facing a water crisis during El Niño, yet Fiji bottled water is still exporting millions of liters to the U.S.",
+          "url": "https://www.fastcompany.com/91661707/fiji-bottled-water-exports-us-el-nino-drought-crisis-pacific-islands",
+          "source": "Fast Company"
+        },
+        {
+          "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+          "url": "https://www.bbc.com/news/articles/cknv4v5pg1leo",
+          "source": "BBC"
         }
       ]
     },
@@ -91,23 +91,46 @@
     },
     {
       "geo": "KE",
-      "title": "caernarfon vs haverfordwest",
+      "title": "nairobi",
       "traffic": "200+",
       "news": [
         {
-          "title": "Caernarfon Town pitch problems months after £1m redevelopment",
-          "url": "https://www.bbc.com/sport/articles/c804w491z2zeo",
+          "title": "Thousands Celebrate Jesus Every Week in Streets of Nairobi as Ex-DJ Launches Gospel Parties",
+          "url": "https://cbn.com/news/world/thousands-celebrate-jesus-every-week-streets-nairobi-ex-dj-launches-gospel-parties",
+          "source": "CBN.com"
+        },
+        {
+          "title": "Police suspend Kubamba Crew crusades at Nairobi’s National Archives over security concerns",
+          "url": "https://capitalfm.africa/police-suspend-kubamba-crew-crusades-at-nairobis-national-archives-over-security-concerns/",
+          "source": "Capital FM Africa"
+        },
+        {
+          "title": "APTOPIX Kenya Street Party",
+          "url": "https://www.telegraphherald.com/upload_photos/image_33e83b65-ff51-51e9-a981-c0f9634eb75f.html",
+          "source": "TelegraphHerald.com"
+        }
+      ],
+      "civic": true
+    },
+    {
+      "geo": "KE",
+      "title": "refugee",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "Qaxootiga Soomaaliyeed ee Mareykanka oo loo qabtay saddex bilood",
+          "url": "https://www.bbc.com/somali/articles/cr788dqzx7p7o",
           "source": "BBC"
         },
         {
-          "title": "Cofis edge into top six despite blank scoresheet",
-          "url": "https://nwsport.co.uk/2026/12/23/cofis-edge-into-top-six-despite-blank-scoresheet/",
-          "source": "Grassroots North Wales"
+          "title": "US Homeland Security gives Somali refugees two months to leave",
+          "url": "https://nation.africa/kenya/news/africa/us-homeland-security-gives-somali-refugees-two-months-to-leave-11258496",
+          "source": "Daily Nation"
         },
         {
-          "title": "Match Centre | Caernarfon Town vs. Haverfordwest County – Novira Cymru Premier MD19",
-          "url": "https://haverfordwestcountyafc.com/2026/12/match-centre-caernarfon-town-vs-haverfordwest-county-novira-cymru-premier-md19-2/",
-          "source": "Haverfordwest County AFC"
+          "title": "Rubio determines Somali refugees without permanent residence can be deported",
+          "url": "https://apnews.com/article/state-department-somali-refugees-deportation-26d2aa3bf6cee21b34cc00b669b15bfb",
+          "source": "AP News"
         }
       ]
     },
@@ -132,32 +155,13 @@
           "source": "Kenyans.co.ke"
         }
       ]
-    },
-    {
-      "geo": "KE",
-      "title": "teodoro obiang nguema mbasogo",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "Equatorial Guinea President son regain freedom from prison afta e repay $235,000 for selling national airline",
-          "url": "https://www.bbc.com/pidgin/articles/ckd66yll357jo",
-          "source": "BBC"
-        },
-        {
-          "title": "Equatorial Guinea frees president’s son after repayment of airline funds",
-          "url": "https://thesun.ng/equatorial-guinea-frees-presidents-son-after-repayment-of-airline-funds/",
-          "source": "The Sun Nigeria"
-        },
-        {
-          "title": "Equatorial Guinea President Obiang’s Son Regains Freedom After Six-Year Jail Sentence",
-          "url": "https://www.naijanews.com/2026/12/21/equatorial-guinea-president-obiangs-son-regains-freedom-after-six-year-jail-sentence/",
-          "source": "Naija News"
-        }
-      ],
-      "civic": true
     }
   ],
   "dropped": [
+    {
+      "title": "teodoro obiang nguema mbasogo",
+      "why": "unsafe: 'scandal'"
+    },
     {
       "title": "drunk driving",
       "why": "unsafe: 'Scandal'"
@@ -165,10 +169,6 @@
     {
       "title": "clint eastwood",
       "why": "unsafe: 'dies'"
-    },
-    {
-      "title": "sporting cp",
-      "why": "unsafe: 'Betting'"
     }
   ],
   "errors": {}
