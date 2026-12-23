@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-23T12:41:49.257587+00:00",
+  "fetched": "2026-12-23T12:56:47.749941+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -25,6 +25,28 @@
     },
     {
       "geo": "KE",
+      "title": "el niño",
+      "traffic": "1000+",
+      "news": [
+        {
+          "title": "El Niño watch: The impacts around the world this week",
+          "url": "https://phys.org/news/2026-12-el-nio-impacts-world-week.html",
+          "source": "Phys.org"
+        },
+        {
+          "title": "El Niño to peak in January and remain ‘very strong’ for months, says UN agency",
+          "url": "https://www.theguardian.com/environment/2026/dec/22/el-nino-to-peak-in-january-and-remain-very-strong-for-months-says-un-agency",
+          "source": "The Guardian"
+        },
+        {
+          "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+          "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
+          "source": "The New York Times"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
       "title": "warriors vs mavericks",
       "traffic": "500+",
       "news": [
@@ -39,9 +61,9 @@
           "source": "NBC Sports"
         },
         {
-          "title": "Warriors get a glimpse of daunting future without Steph Curry in loss to Cooper Flagg’s Mavericks",
-          "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/cooper-flagg-dallas-mavericks-steph-curry/1990403/",
-          "source": "NBC Sports Bay Area & California"
+          "title": "Mavs make season-best 18 treys, sink Stephen Curry-less Warriors",
+          "url": "https://www.reuters.com/sports/basketball/mavs-make-season-best-18-treys-sink-stephen-curry-less-warriors--flm-2026-12-23/",
+          "source": "Reuters"
         }
       ]
     },
@@ -62,8 +84,8 @@
         },
         {
           "title": "Young ballet dancers celebrate Christmas in Nairobi, in photos",
-          "url": "https://www.heraldbulletin.com/news/nation_world/young-ballet-dancers-celebrate-christmas-in-nairobi-in-photos/article_e3ef32c0-795b-5b75-80ce-0174c580a86c.html",
-          "source": "Herald Bulletin"
+          "url": "https://www.gazettextra.com/news/nation_world/young-ballet-dancers-celebrate-christmas-in-nairobi-in-photos/article_ed62e538-1684-5473-84bb-b244fd0192ff.html",
+          "source": "GazetteXtra"
         }
       ]
     },
@@ -78,14 +100,14 @@
           "source": "Al Jazeera"
         },
         {
-          "title": "Qaxootiga Soomaaliyeed ee Mareykanka oo loo qabtay saddex bilood",
-          "url": "https://www.bbc.com/somali/articles/cr788dqzx7p7o",
-          "source": "BBC"
-        },
-        {
           "title": "Rubio determines Somali refugees without permanent residence can be deported",
           "url": "https://apnews.com/article/state-department-somali-refugees-deportation-26d2aa3bf6cee21b34cc00b669b15bfb",
           "source": "AP News"
+        },
+        {
+          "title": "Qaxootiga Soomaaliyeed ee Mareykanka oo loo qabtay saddex bilood",
+          "url": "https://www.bbc.com/somali/articles/cr788dqzx7p7o",
+          "source": "BBC"
         }
       ]
     },
@@ -165,10 +187,6 @@
     {
       "title": "clint eastwood",
       "why": "unsafe: 'Dies'"
-    },
-    {
-      "title": "el niño",
-      "why": "unsafe: 'killed'"
     }
   ],
   "errors": {}
