@@ -6458,7 +6458,7 @@
           "published": "2026-12-24"
         }
       ],
-      "status": "publish_failed",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": [
@@ -6501,7 +6501,14 @@
       "auto": true,
       "decided_at": "2026-12-24T19:23:12.953004+03:00",
       "attempts": 1,
-      "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W52/2026-w52-hot-1224e-r3.mp4. Has GitHub Pages finished deploying?"
+      "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W52/2026-w52-hot-1224e-r3.mp4. Has GitHub Pages finished deploying?",
+      "published_at": "2026-12-24T19:36:17.858048+03:00",
+      "ig_id": "18103868834667872",
+      "fb_id": "1524201533009831",
+      "story_id": "18101000183679888",
+      "fb_story_id": "4101961613443370",
+      "yt_id": "O1SmLbdLbYc",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
