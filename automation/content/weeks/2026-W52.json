@@ -6509,6 +6509,69 @@
       "fb_story_id": "4101961613443370",
       "yt_id": "O1SmLbdLbYc",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w52-searching-1224",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Thursday 24 December",
+      "rows": [
+        {
+          "query": "trabzonspor vs sebat gençlikspor",
+          "label": "500+",
+          "title": "Trabzonspor'da Onana izinli, bu sezon ilk defa forma giyecek!",
+          "source": "61SAAT",
+          "url": "https://www.61saat.com/trabzonsporda-onana-izinli-bu-sezon-ilk-defa-forma-giyecek"
+        },
+        {
+          "query": "christmas traffic rironi nakuru highway",
+          "label": "500+",
+          "title": "Motorists face festive traffic nightmare despite highway upgrade promise",
+          "source": "Daily Nation",
+          "url": "https://nation.africa/kenya/counties/motorists-face-festive-traffic-nightmare-despite-highway-upgrade-promise-11259802"
+        },
+        {
+          "query": "vinicius jr january transfer rumors",
+          "label": "200+",
+          "title": "Arsenal transfer news: Real Madrid forward Vinicius Jr could be targeted again in January window",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13627209/arsenal-transfer-news-real-madrid-forward-vinicius-jr-could-be-targeted-again-in-january"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "61SAAT",
+          "link": "https://www.61saat.com/trabzonsporda-onana-izinli-bu-sezon-ilk-defa-forma-giyecek",
+          "title": "Trabzonspor'da Onana izinli, bu sezon ilk defa forma giyecek!"
+        },
+        {
+          "outlet": "Daily Nation",
+          "link": "https://nation.africa/kenya/counties/motorists-face-festive-traffic-nightmare-despite-highway-upgrade-promise-11259802",
+          "title": "Motorists face festive traffic nightmare despite highway upgrade promise"
+        },
+        {
+          "outlet": "Sky Sports",
+          "link": "https://www.skysports.com/football/news/13627209/arsenal-transfer-news-real-madrid-forward-vinicius-jr-could-be-targeted-again-in-january",
+          "title": "Arsenal transfer news: Real Madrid forward Vinicius Jr could be targeted again in January window"
+        }
+      ],
+      "publish_at": "2026-12-24T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-24T20:04:22+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 3898,
+      "auto": true,
+      "decided_at": "2026-12-24T20:05:11.398377+03:00"
     }
   ],
   "scripts": {
