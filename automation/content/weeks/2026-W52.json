@@ -6184,13 +6184,329 @@
       "fb_story_id": "1047373271041730",
       "yt_id": "yFaWajNG_34",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w52-hot-1224e",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "High Court takes up suit challenging IEBC over its *valid passport* rule.",
+      "fact": "Article 38 gives every adult citizen the right to register and vote using an ID card.",
+      "source": "The Eastleigh Voice, 2026-12-24",
+      "beats": [
+        "High Court takes up petition against *IEBC* voter rules.",
+        "Voters challenge requiring a *valid passport* instead of an ID.",
+        "IEBC must let every citizen register with a *national ID*.",
+        "Do you hold a valid Kenyan passport today?"
+      ],
+      "message": "The High Court agreed to hear a petition challenging IEBC passport voter registration rules.",
+      "action": "Confirm your voter registration status using your national ID card.",
+      "photo_query": "Milimani Law Courts Nairobi",
+      "caption": "The High Court took up a case challenging IEBC passport rules for voter registration. Article 38 protects every citizen's right to register.\n\nIEBC must allow national identity cards for voter registration.\n\nDo you hold a valid Kenyan passport today?\n\n#IEBC #VoterRegistration #KenyaOnRecord",
+      "who": "Independent Electoral and Boundaries Commission",
+      "where": "National",
+      "when": "24 Dec 2026",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Demanding passports locks out millions of citizens who only hold national identity cards.",
+      "bg": "usiku",
+      "publish_at": "2026-12-24T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "KRA proposes a new produce tax on small-scale farmers.",
+        "KRA wants new taxes on small-scale farmers selling their produce.",
+        "Kenyan Prince leaks *tens of millions* transacted on M-Pesa in 2026",
+        "Sabastian Sawe set a sub-two hour marathon record in 2026, a Kenyan first."
+      ],
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "High Court certifies urgent petition challenging IEBC's valid passport requirement",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMEQ0bXFiaWFEZmUtOTdsYTkzTUhTWlpJTGZVMFYtc3lvUndjeFIzT1JRanloSk9UaGFBWGtuVjM2VEd4SzVVWnVlcFBVcmxwRmJ2MlRaU0NjN0VXZWQ3WEhYVktmeHlfeEh4MHQwTmFLNjRrOVlwT0xXZVF3SVR2eVdtUjRZbFZIMUdLZWpnN3pwZWt3ZDVGMkNUZElUSnlWWXFPS051MWk5OGs1TTdFMU5yV1kzX0k2Z2ttazEyZw?oc=5",
+          "published": "2026-12-24"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.3/10. Remove the machine-generated hashtag block and write the final beat as a direct question about voting documents instead of asking about passports."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 6,
+        "voice": 3,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 3,
+        "action": 3,
+        "fair": 7,
+        "impact": 4,
+        "human": 4,
+        "avg": 4.3,
+        "note": "Remove the machine-generated hashtag block and write the final beat as a direct question about voting documents instead of asking about passports."
+      },
+      "drafted_at": "2026-12-24T18:20:12.153209+03:00",
+      "replaced_by": "2026-w52-hot-1224e-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1224e-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129140-gachagua-withdraws-high-court-petition-challenging-dp-impeachment-lawyers-say",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1224e-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1224e-photo-3.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Gachagua Withdraws High Court Case Challenging His DP Impeachment"
+        },
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "IEBC Suffers Fresh Setback as Court Blocks Interviews for New CEO"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "IEBC Suspends By-Election"
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3887
+    },
+    {
+      "id": "2026-w52-hot-1224e-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "CS Kipchumba Murkomen demands *former President Uhuru Kenyatta* explain his recent meeting with Rigathi Gachagua.",
+      "fact": "CS Murkomen questioned the meeting following public comments about retired military generals.",
+      "source": "Capital FM News, 2026-12-24",
+      "photo_query": "Kenya National Assembly",
+      "message": "CS Murkomen asked Uhuru Kenyatta to clarify details of his meeting with former DP Rigathi Gachagua.",
+      "action": "Follow official statements on parliament.go.ke to monitor leader public conduct",
+      "who": "CS Kipchumba Murkomen",
+      "where": "National",
+      "when": "24 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Kenyans demand clear records when political leaders hold high-level meetings.",
+      "caption": "CS Kipchumba Murkomen asked former President Uhuru Kenyatta to clarify his meeting with former DP Rigathi Gachagua following remarks about retired military officers. Leaders owe wananchi full transparency on national issues.\n\nThe Ministry of Information must keep public records accurate and open.\n\nShould political leaders disclose details of their private meetings?\n\n#KenyaOnRecord",
+      "beats": [
+        "Former DP Gachagua: “Over a cup of tea, we reminisced about the good old days”",
+        "*Rigathi Gachagua* met former President *Uhuru Kenyatta* at Ichaweri.",
+        "The meeting raised fresh questions about Mt Kenya *political unity*.",
+        "Should former leaders publish details of their political meetings?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-24T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "KRA proposes a new produce tax on small-scale farmers.",
+        "KRA wants new taxes on small-scale farmers selling their produce.",
+        "Kenyan Prince leaks *tens of millions* transacted on M-Pesa in 2026",
+        "Sabastian Sawe set a sub-two hour marathon record in 2026, a Kenyan first.",
+        "The High Court agreed to hear a petition challenging IEBC passport voter registration rules."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Murkomen demands Uhuru explain Gachagua meeting over ‘retired generals’ remarks",
+          "link": "https://capitalfm.africa/murkomen-demands-uhuru-explain-gachagua-meeting-over-retired-generals-remarks/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-24"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Over a cup of tea, we reminisced about the good old days, spanning over 17 years of friendship, brotherhood and great political alliances",
+          "speaker": "Gachagua",
+          "context": "Listen \"Gachagua and Uhuru close ranks in fresh political push as Ruto combs Mt Kenya for 2027 support. Summary. The former Deputy President meets the former Head of State at Ichaweri as Ruto tours the region, raising fresh questions about political unity and the battle for Mt Kenya votes ahead of the 2027 elections.. ",
+          "outlet": "The Eastleigh Voice",
+          "link": "https://eastleighvoice.co.ke/politics/433765/gachagua-and-uhuru-close-ranks-in-fresh-political-push-as-ruto-combs-mt-kenya-for-2027-support"
+        },
+        {
+          "text": "I was the Minister for Roads. You left us with unfulfilled promises",
+          "speaker": "Murkomen",
+          "context": "“I was the Minister for Roads. You left us with unfulfilled promises,” Murkomen said.",
+          "outlet": "KBC Digital",
+          "link": "https://www.kbc.co.ke/murkomen-to-uhuru-you-left-us-huge-pending-bills-stop-lecturing-us/"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 3.5/10. Use a clear hook from current events and write in plain, natural Kenyan English without textbook phrasing or forced hashtags."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 3,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 3,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 1,
+        "action": 2,
+        "fair": 4,
+        "impact": 3,
+        "human": 3,
+        "avg": 3.5,
+        "note": "Use a clear hook from current events and write in plain, natural Kenyan English without textbook phrasing or forced hashtags."
+      },
+      "drafted_at": "2026-12-24T18:24:21.245187+03:00",
+      "replaced_by": "2026-w52-hot-1224e-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1224e-r2-photo.jpg",
+      "photo_credit": "Photo: Nairobi Leo · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Nairobi Leo",
+      "photo_source": "https://nairobileo.co.ke/news/article/32231/gachagua-lifts-lid-on-discussion-with-uhuru-during-ichaweri-visit",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1224e-r2-photo-2.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: Nairobi Leo",
+          "title": "Gachagua Lifts Lid on Discussion With Uhuru During Ichaweri Visit"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Govt Reveals What New World Bank-Funded County Assembly Tracker Will Monitor"
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3888
+    },
+    {
+      "id": "2026-w52-hot-1224e-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "KRA issued a final reminder as the *tax amnesty* deadline approaches for taxpayers seeking penalty waivers.",
+      "fact": "Taxpayers who clear principal taxes get 100% relief on interest and penalties that added up.",
+      "source": "People Daily, 2026-12-24",
+      "message": "Kenyans must clear principal tax balances before the KRA tax amnesty deadline to write off penalties.",
+      "action": "Log into the iTax portal before the deadline to clear your principal tax balance.",
+      "photo_query": "Kenya Revenue Authority office Nairobi",
+      "who": "Kenya Revenue Authority",
+      "where": "National",
+      "when": "24 Dec 2026",
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Taxpayers who clear principal tax get 100% waiver on penalties and interest.",
+      "caption": "KRA has issued a final reminder for taxpayers to clear principal tax balances before the 31 December deadline. Clearing the main tax waives all penalties and interest that added up.\n\nThe Kenya Revenue Authority must process all pending waiver applications before the deadline.\n\nHave you cleared your KRA tax balance yet?\n\n#KRA #TaxAmnesty #KenyaOnRecord",
+      "beats": [
+        "KRA waives *100%* of penalties if you pay by 31 December.",
+        "Clearing your main tax wipes out interest that *added up*.",
+        "Log into the iTax portal today to clear your balance.",
+        "Have you cleared your *KRA tax balance* yet?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-24T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "KRA proposes a new produce tax on small-scale farmers.",
+        "KRA wants new taxes on small-scale farmers selling their produce.",
+        "Kenyan Prince leaks *tens of millions* transacted on M-Pesa in 2026",
+        "Sabastian Sawe set a sub-two hour marathon record in 2026, a Kenyan first.",
+        "The High Court agreed to hear a petition challenging IEBC passport voter registration rules.",
+        "CS Murkomen asked Uhuru Kenyatta to clarify details of his meeting with former DP Rigathi Gachagua."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "Unfiled returns? Outstanding balances? Old penalties you’ve been putting off? Now is the time to sort them out before the window closes",
+          "speaker": "KRA",
+          "context": "“Unfiled returns? Outstanding balances? Old penalties you’ve been putting off? Now is the time to sort them out before the window closes,” KRA states.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/news/kra-issues-final-reminder-as-tax-amnesty-deadline-approaches"
+        },
+        {
+          "text": "The Tax Amnesty Programme ends on 31st December 2026, and postponing could cost you the opportunity to benefit from a 100% waiver on qualifying penalties and interest relating to tax periods up to 31st December 2025",
+          "speaker": "KRA",
+          "context": "“The Tax Amnesty Programme ends on 31st December 2026, and postponing could cost you the opportunity to benefit from a 100% waiver on qualifying penalties and interest relating to tax periods up to 31st December 2025,” KRA stated.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/news/kra-gives-kenyans-fresh-warning-as-100-tax-penalty-waiver-deadline-approaches"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "KRA issues final reminder as tax amnesty deadline approaches.",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcExXRUpOZV80SDIxakJiUjlCWEJSZ2htTWFTVUcxNkMtREwxd0RjY2xZTXNaci1iRExZUHhvUDVaRndReFdkTzBFbU9oTVd0aDB3eTlEWnl3RWgzdWJqZEdKNjVRY05lZHpUS1NTQ1BZcW1MUDk1Z2lieTNmMm42dXdfQUNsYW5xOWowekFWNnBRSEJ5YzFIaA?oc=5",
+          "published": "2026-12-24"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 7,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 10,
+        "action": 7,
+        "fair": 8,
+        "impact": 8,
+        "human": 7,
+        "avg": 7.7,
+        "note": "Remove the generic hashtags at the end to make it sound entirely human."
+      },
+      "drafted_at": "2026-12-24T18:28:56.946715+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1224e-r3-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129187-kra-issues-9-point-checklist-employers-ahead-november-9-paye-deadline",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "KRA Issues Directive to Employers Ahead of Monday Tax Deadline"
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3889,
+      "auto": true,
+      "decided_at": "2026-12-24T19:23:12.953004+03:00"
     }
   ],
   "scripts": {
-    "radio": "Jambo listener, welcome to Kenya on Record. As we close out 2026, we must look closely at the numbers affecting our daily lives—and right now, the kitchen is where it hurts most.\n\nThis year, retail cooking gas prices increased by 9%. On paper, nine percent might sound like a simple adjustment, but in reality, it is a heavy strain on households already balancing tight budgets. For a family refilling a 13kg cylinder, that means extra hundreds of shillings out of pocket every month.\n\nEven worse, think about our small business owners—the local eateries, bakeries, and food vendors who rely on LPG every single day. When gas prices climb, their operational costs rise immediately, forcing them to either absorb the loss or pass it on to hungry customers.\n\nThe government has repeatedly promised to make clean cooking energy affordable. Yet tax structures and distribution markups continue to push prices upward. Clean energy shouldn't be a luxury.\n\nKwa ufupi: Mwaka huu wa 2026, bei ya gesi ya kupikia imepanda kwa asilimia tisa. Hii imezidisha mzigo wa maisha kwa familia na biashara ndogo za chakula. Ni lazima tudai uwazi na sera za haki kwenye nishati ya kupikia.\n\nThis is Kenya on Record. Track the money, demand accountability.",
-    "voice_note": "Good morning family. As we wrap up 2026, let's talk about what's actually happening in our kitchens. The latest numbers show cooking gas prices went up by 9% this year alone. Think about that for a second. If you're running a household, your monthly bill took a direct hit. If you run a small kibanda or hotel, your margins just got squeezed even tighter. Clean energy is supposed to be accessible, but taxation and market inefficiencies keep driving refill costs up. Track your refilling expenses, insist on weighed cylinders, and let's keep asking why clean cooking is becoming a luxury in Kenya. Share this with your neighborhood group.",
-    "sms": "Usiibiwe: LPG prices rose 9% in 2026. Always insist on having your gas cylinder weighed before paying to ensure you get full value for your money.",
-    "reels": "Take a look at your gas cylinder. As 2026 ends, data shows cooking gas prices went up by 9% this year. That’s money taken straight out of household budgets and small food businesses trying to survive. For a mama lishe, that 9% eats directly into daily survival. We need clear, fair tax policies on clean energy now. Kenya on Record."
+    "radio": "Habari za leo. This is Kenya on Record, keeping us informed and accountable on how our money and public systems work.\n\nToday, we are talking about your taxes and a deadline you cannot afford to miss. The Kenya Revenue Authority tax amnesty program is coming to a close. For many small business owners, freelancers, and employed Kenyans carrying old tax debts, this is a critical window.\n\nHere is how it works: If you have outstanding tax penalties and interest, KRA is willing to forgive those extra charges completely. But there is a catch—a very clear one. To qualify for a 100 percent waiver on penalties and interest, you must clear the full principal tax balance first. You cannot get the penalties written off if the main tax owed remains unpaid.\n\nLog into your iTax portal today. Check your ledger. Do not ignore those old figures thinking they will disappear. If you owe principal tax, make a plan to settle it immediately before the deadline passes. Once this amnesty period closes, KRA will enforce full recovery of both the principal amount and all accrued penalties.\n\nLet us be smart about our finances and avoid unnecessary stress.\n\nKwa ufupi: KRA inapeana msamaha wa adhabu na riba za kodi. Lakini ili upate msamaha huu wa asilimia mia moja, lazima ulipe kodi ya msingi yote kabla ya tarehe ya mwisho kufika. Ingia kwa portal ya iTax leo uangalie hesabu zako na ulipe mapema.",
+    "voice_note": "Hey family, quick financial heads-up from Kenya on Record. If you have any pending issues or old penalties with KRA, pay attention. The tax amnesty deadline is right around the corner.\n\nHere's the deal: KRA is waiving 100% of accrued interest and penalties, but ONLY if you clear your principal tax balance before the deadline hits. If you don't pay the main tax owed in full, those penalties will remain locked on your account, and KRA will come collecting later.\n\nDon't leave money on the table or get hit with enforcement action. Log into your iTax account today, confirm what principal tax you owe, and clear it. Share this with a business owner or colleague who needs to hear it.",
+    "sms": "USIIBIWE: Clear your principal tax balance now to enjoy KRA’s 100% penalty & interest waiver before the amnesty deadline. Check iTax today!",
+    "reels": "Don't let KRA penalties drain your hard-earned money! The tax amnesty deadline is almost here. KRA will write off 100% of your accrued interest and penalties—but only if you pay off your principal tax balance first. Log into your iTax portal right now, check your ledger, and clear your principal debt before time runs out!"
   },
   "spend_usd": 0.0
 }
