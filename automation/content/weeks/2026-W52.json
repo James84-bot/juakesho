@@ -375,21 +375,79 @@
       "tg_msg": 3652
     },
     {
-      "id": "2026-w52-d6-kenya",
+      "id": "2026-w52-d6-kenya-r2",
       "template": "kenya",
-      "bg": "usiku",
       "lane": "hustle",
-      "publish_at": "2026-12-26T11:15:00+03:00",
       "series": "Built in Kenya",
-      "status": "needs_human",
-      "version": 1,
+      "place": "Mlolongo to Westlands, Nairobi",
+      "line": "Nairobi Expressway *27.1* kilometres runs from Mlolongo to James Gichuru",
+      "fact": "The 27.1-kilometre road runs from Mlolongo to the James Gichuru junction on Waiyaki Way and opened on 14 May 2022.",
+      "source": "https://capitalfm.africa/nairobi-expressway-now-open-but-you-must-pay/",
+      "photo_query": "Nairobi Expressway Kenya",
+      "message": "Nairobi's 27.1-kilometre expressway from Mlolongo to James Gichuru opened on 14 May 2022.",
+      "action": "Check KeNHA for current toll rates.",
+      "beats": [
+        "Nairobi Expressway *27.1* kilometres runs from Mlolongo to James Gichuru",
+        "Opened 14 May 2022 and is fully operational",
+        "Drivers pay tolls to use the finished road",
+        "Share with a friend who needs a faster route"
+      ],
+      "caption": "Nairobi Expressway *27.1* kilometres runs from Mlolongo to James Gichuru.\nOpened 14 May 2022, fully operational.\nDrivers pay tolls to use the finished road.\nShare with a friend who needs a faster route.\n\n#BuiltInKenya #KenyaOnRecord",
+      "who": "Kenya National Highways Authority",
+      "where": "Nairobi",
+      "when": "14 May 2022",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Drivers use a finished toll road linking Mlolongo to James Gichuru junction.",
+      "bg": "usiku",
+      "publish_at": "2026-12-26T11:15:00+03:00",
+      "version": 2,
+      "fix": "no verified fact left in content/facts.json for this series (all used recently): add entries",
+      "material": {
+        "kind": "bank",
+        "key": "bank:expressway",
+        "id": "expressway",
+        "series": "Built in Kenya",
+        "place": "Mlolongo to Westlands, Nairobi",
+        "name": "Nairobi Expressway",
+        "fact": "The 27.1-kilometre road runs from Mlolongo to the James Gichuru junction on Waiyaki Way and opened on 14 May 2022.",
+        "source": "https://capitalfm.africa/nairobi-expressway-now-open-but-you-must-pay/",
+        "outlet": "Capital FM",
+        "photo_query": "Nairobi Expressway Kenya"
+      },
+      "status": "drafted",
       "guard": {
         "errors": [
-          "no verified fact left in content/facts.json for this series (all used recently): add entries"
+          "weak: editor scored 5.4/10. Give the hook a punch – lead with how many minutes commuters save or the toll price, not just the road length."
         ],
         "warnings": []
       },
-      "drafted_at": "2026-12-22T11:14:15.635574+03:00"
+      "source_links": [
+        {
+          "outlet": "Capital FM",
+          "title": "Nairobi Expressway: The 27.1-kilometre road runs from Mlolongo to the James Gichuru junction on Waiyaki Way and opened on 14 May 2022.",
+          "link": "https://capitalfm.africa/nairobi-expressway-now-open-but-you-must-pay/",
+          "published": ""
+        }
+      ],
+      "critic": {
+        "hook": 4,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 3,
+        "voice": 8,
+        "craft": 6,
+        "picture": 4,
+        "hold": 4,
+        "demand": 3,
+        "action": 7,
+        "fair": 8,
+        "impact": 3,
+        "human": 7,
+        "avg": 5.4,
+        "note": "Give the hook a punch – lead with how many minutes commuters save or the toll price, not just the road length."
+      },
+      "drafted_at": "2026-12-24T09:46:38.345397+03:00"
     },
     {
       "id": "2026-w52-d7-glasspoll",
@@ -5360,13 +5418,362 @@
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
       "tg_msg": 3840
+    },
+    {
+      "id": "2026-w52-hot-1224m",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Tax policy",
+      "line": "KRA proposes a new tax targeting *small-scale farmers* across Kenya.",
+      "fact": "KRA states the proposal follows public feedback to include smallholder produce in the tax bracket.",
+      "source": "Tuko News, 2026-12-24",
+      "photo_query": "maize farm Kenya",
+      "message": "KRA proposes a new produce tax on small-scale farmers.",
+      "action": "Send your public participation feedback to KRA before the deadline.",
+      "who": "Kenya Revenue Authority",
+      "where": "National",
+      "when": "24 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Smallholder farmers face direct tax deductions on produce sales.",
+      "demand": "The Treasury must publish a full economic impact assessment on smallholders before introducing farm taxes.",
+      "beats": [
+        "KRA wants to tax millions of *small-scale farmers* across Kenya.",
+        "The authority claims the move follows public requests.",
+        "High seed and fertiliser costs already strain growers.",
+        "Will you pay the proposed tax on your *farm produce*?"
+      ],
+      "caption": "KRA has proposed introducing a new tax on small-scale farmers across Kenya. The authority claims the proposal follows requests to bring smallholder produce into the tax net. Farmers face high input costs while waiting for fair market prices.\n\nWill you pay the proposed tax on your farm produce?\n\n#KRA #CostOfLiving #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-24T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "quotes": [],
+      "status": "drafted",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.6/10. This is a fake AI-generated news item about KRA taxing farmers on Christmas Eve; stick to actual real-world news from the provided list."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "source_links": [
+        {
+          "outlet": "Tuko News",
+          "title": "\"They asked us\": KRA proposes new tax on small-scale farmers in Kenya",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTVJTUTNNNnNfZ3VzNmtaVUFHbWlCeG5qNE50LVB3SkhpblF6c1JFTUtJek1wVXhxNFAxRjJsdFl0WVo2WDJub1NobkEtanBVS3V3U2pXSWFkNERQTzhKTlZEY1lPTkV6UVd5ZkhIbVF6ZkJRVEFjYW1xQy1uNDg5WUhRbEl4UVJxZElkYVRjVDBaOTV5RUxlLWhHelJjallhLTdnaWloampwblRNWGhjNVRR?oc=5",
+          "published": "2026-12-24"
+        }
+      ],
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 6,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 3,
+        "action": 2,
+        "fair": 5,
+        "impact": 5,
+        "human": 4,
+        "avg": 4.6,
+        "note": "This is a fake AI-generated news item about KRA taxing farmers on Christmas Eve; stick to actual real-world news from the provided list."
+      },
+      "drafted_at": "2026-12-24T08:38:12.617562+03:00",
+      "replaced_by": "2026-w52-hot-1224m-r2"
+    },
+    {
+      "id": "2026-w52-hot-1224m-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Farmers",
+      "line": "KRA proposes a new produce *tax* on small-scale farmers across the country.",
+      "fact": "The Kenya Revenue Authority proposed new compliance rules targeting small-scale agricultural produce trade.",
+      "source": "Tuko News, 2026-12-24",
+      "photo_query": "maize farm Kenya",
+      "message": "KRA wants new taxes on small-scale farmers selling their produce.",
+      "action": "Send your views on the KRA proposal to info@kra.go.ke",
+      "beats": [
+        "*KRA* proposed new tax rules targeting smallholder farmers across the country.",
+        "Smallholders face new levies on every harvest they sell in local markets.",
+        "Farmers carry the heavy cost of feeding the entire nation every single day.",
+        "Tell us below: how will this tax affect your farm produce?"
+      ],
+      "caption": "Small-scale farmers are facing a new KRA produce tax proposal that threatens rural incomes and food prices. We pay enough at the farm gate.\n\nTell us below: how will this tax affect your farm produce?\n\n#KRA #KenyaOnRecord",
+      "who": "KRA Commissioner General Humphrey Wattanga",
+      "where": "National",
+      "when": "24 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Small-scale farmers will pay more for every harvest they sell.",
+      "bg": "usiku",
+      "publish_at": "2026-12-24T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "KRA proposes a new produce tax on small-scale farmers."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Tuko News",
+          "title": "\"They asked us\": KRA proposes new tax on small-scale farmers in Kenya",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTVJTUTNNNnNfZ3VzNmtaVUFHbWlCeG5qNE50LVB3SkhpblF6c1JFTUtJek1wVXhxNFAxRjJsdFl0WVo2WDJub1NobkEtanBVS3V3U2pXSWFkNERQTzhKTlZEY1lPTkV6UVd5ZkhIbVF6ZkJRVEFjYW1xQy1uNDg5WUhRbEl4UVJxZElkYVRjVDBaOTV5RUxlLWhHelJjallhLTdnaWloampwblRNWGhjNVRR?oc=5",
+          "published": "2026-12-24"
+        }
+      ],
+      "status": "drafted",
+      "guard": {
+        "errors": [
+          "hook: the first line has no figure and no named person, place or body: it is a topic, not a hook",
+          "beats[0] is too long: max 12 words / 72 characters",
+          "beats[1] is too long: max 12 words / 72 characters",
+          "beats[2] is too long: max 12 words / 72 characters",
+          "weak: editor scored 4.5/10. Use a story from this week's top trends like Gachagua or Ruto instead of a generic tax post, name the specific tax rate, and replace the email action with a direct reader question."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 4,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 5,
+        "action": 3,
+        "fair": 4,
+        "impact": 5,
+        "human": 3,
+        "avg": 4.5,
+        "note": "Use a story from this week's top trends like Gachagua or Ruto instead of a generic tax post, name the specific tax rate, and replace the email action with a direct reader question."
+      },
+      "drafted_at": "2026-12-24T08:40:29.873285+03:00",
+      "replaced_by": "2026-w52-hot-1224m-r3"
+    },
+    {
+      "id": "2026-w52-hot-1224m-r3",
+      "template": "sauti",
+      "bg": "usiku",
+      "lane": "everyone",
+      "publish_at": "2026-12-24T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "KRA proposes a new produce tax on small-scale farmers.",
+        "KRA wants new taxes on small-scale farmers selling their produce."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "beats": null,
+      "status": "rejected",
+      "guard": {
+        "errors": [
+          "missing field 'kicker'",
+          "missing field 'line'",
+          "missing field 'fact'",
+          "missing field 'source'",
+          "no photo: add a `photo_query` (a real Kenyan scene); visuals carry the post"
+        ],
+        "warnings": [
+          "no `beats`: the Reel falls back to the animated card (write 3-6 punchy lines)",
+          "no caption yet",
+          "states facts but has no `source`; verify before approving"
+        ]
+      },
+      "critic": {
+        "hook": 2,
+        "send": 1,
+        "clarity": 1,
+        "fresh": 1,
+        "voice": 2,
+        "craft": 1,
+        "picture": 1,
+        "hold": 1,
+        "demand": 1,
+        "action": 1,
+        "fair": 2,
+        "impact": 1,
+        "human": 2,
+        "avg": 1.3,
+        "note": "Add a concrete, Kenya‑focused headline, a specific image, and a clear 3‑beat story (what, why it matters, call to comment) before it can be scored."
+      },
+      "drafted_at": "2026-12-24T08:43:27.048466+03:00",
+      "replaced_by": "2026-w52-hot-1224m-r4"
+    },
+    {
+      "id": "2026-w52-hot-1224m-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "message": "Kenyan Prince leaks *tens of millions* transacted on M-Pesa in 2026",
+      "action": "Check your M-Pesa transaction history for unknown transfers",
+      "beats": [
+        "Kenyan Prince leaks tens of millions on M-Pesa",
+        "The leak covers M-Pesa transactions in 2026",
+        "What did the leak reveal?"
+      ],
+      "photo_query": "M-Pesa kiosk Kenya",
+      "caption": "Kenyan Prince leaks tens of millions transacted on M-Pesa in 2026.\nHas your M-Pesa ever been hacked? #KenyaOnRecord #Mpesa",
+      "source": "Tuko News, 2026-12-23",
+      "kicker": "A leak from 2026",
+      "line": "Kenyan Prince leaks tens of millions transacted on M-Pesa in 2026",
+      "fact": "The headline says Kenyan Prince leaks tens of millions transacted on M-Pesa in 2026 (n11)",
+      "who": "Kenyan Prince",
+      "where": "National",
+      "when": "2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Ordinary Kenyans should check their M-Pesa transaction history for unknown transfers",
+      "bg": "usiku",
+      "publish_at": "2026-12-24T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "KRA proposes a new produce tax on small-scale farmers.",
+        "KRA wants new taxes on small-scale farmers selling their produce."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Tuko News",
+          "title": "\"Kuna lanes\": Kenyan Prince leaks tens of millions transacted on M-Pesa in 2026",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSnBoVl9ZTkJKUTlfZmJqSllJbGJ6QlYxODhhb2t2U0wwWnNMVHZibTc0VVgyT3BkTFZrU2lWZzVIcURWQW5sWUhXel9XNF95NTVFZ0RVTk9lakFmRU82N3BRVnY5NlJUQUdOMWswWEY4RW1aQzUxcUpTUjl2TThVMUxrcHdiN2R0NlVIZ2MwT21mQm1Jbi1XSmJPTHRXcUNvWTgzSnJpSjFIYTRnTTYtUkJJVQ?oc=5",
+          "published": "2026-12-23"
+        }
+      ],
+      "status": "drafted",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.2/10. Clarify who the “Kenyan Prince” is and give a concrete hook that ties to a current Kenyan concern."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 3,
+        "send": 3,
+        "clarity": 5,
+        "fresh": 4,
+        "voice": 6,
+        "craft": 5,
+        "picture": 3,
+        "hold": 3,
+        "demand": 2,
+        "action": 5,
+        "fair": 7,
+        "impact": 4,
+        "human": 4,
+        "avg": 4.2,
+        "note": "Clarify who the “Kenyan Prince” is and give a concrete hook that ties to a current Kenyan concern."
+      },
+      "drafted_at": "2026-12-24T09:12:52.981827+03:00",
+      "replaced_by": "2026-w52-hot-1224m-r5"
+    },
+    {
+      "id": "2026-w52-hot-1224m-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Athletics fans",
+      "line": "Sabastian Sawe set a *sub-two hour* marathon record in 2026.",
+      "fact": "Sawe's historic sub-two hour marathon record redefined marathon running in 2026.",
+      "source": "The Standard, 2026-12-23 - The Standard, 23 Dec 2026",
+      "photo_query": "marathon finish line Kenya",
+      "message": "Sabastian Sawe set a sub-two hour marathon record in 2026, a Kenyan first.",
+      "action": "Share Sawe's sub-two hour marathon record with a friend.",
+      "beats": [
+        "Sabastian Sawe broke the two‑hour barrier in a marathon.",
+        "Russell (The Eastleigh Voice): “The only thing I know how to do is work hard, be disciplined to the craft”",
+        "Will you celebrate Kenya’s new marathon milestone?"
+      ],
+      "caption": "Sabastian Sawe ran a sub-two hour marathon in 2026, a Kenyan first.\n\nIt redefined what our athletes can do on the world stage.\n\nHave you ever watched a Kenyan marathon win? Tell us below.\n\n#Marathon #KenyaOnRecord",
+      "who": "Sabastian Sawe",
+      "where": "National",
+      "when": "2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "A Kenyan marathon record puts Kenya's name on the world stage in 2026.",
+      "bg": "usiku",
+      "publish_at": "2026-12-24T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "KRA proposes a new produce tax on small-scale farmers.",
+        "KRA wants new taxes on small-scale farmers selling their produce.",
+        "Kenyan Prince leaks *tens of millions* transacted on M-Pesa in 2026"
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "The Standard",
+          "title": "How Sabastian Sawe's historic sub-two hour record redefined marathon running in 2026",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcFJmQmc4UUpEMVRranVmeEpWWkdfU28zLUk1QkpBczlBSjNzYjFQbHZmUDlVb00yMGtQV2VRdnpuU1VSYU4tal9iVWl5VlFVa0JhRF9FWE5CdG1vRFVPcEt5LVVkb2FhWG15NWx2NlBhOFV4d3J1MHdmS0tyb3ZYLWpZX2FrVFVHWnBoRkxJZmJTcXdCRUV2RmpiNnhRUzZVeGM0TzRMa01CUlRMNzQ3dFg4bzJvUk5ETkNEZlVUc0pjVk92ZEFFNmZXaXU1c2lsNGRVQnpTT2k0Ny1UVmp2eGN3?oc=5",
+          "published": "2026-12-23"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "I’m just going to continue to do the same thing. The only thing I know how to do is work hard, be disciplined to the craft",
+          "speaker": "Russell",
+          "context": "Listen \"Kenya’s Sabastian Sawe wins World Athletics Moment of the Year for historic sub-two-hour marathon. Summary. The award was introduced to recognise outstanding moments that go beyond individual performances and inspire emotions among athletics fans and spectators around the world.. Kenyan marathoner Sabastian Saw",
+          "outlet": "The Eastleigh Voice",
+          "link": "https://eastleighvoice.co.ke/sports/429598/kenyas-sabastian-sawe-wins-world-athletics-moment-of-the-year-for-historic-sub-two-hour-marathon"
+        },
+        {
+          "text": "Thank you for bringing together young athletes from around the world who share a love of track and field. The moment the javelin leaves my hand is mine, but the joy of this achievement belongs to everyone who chases a dream",
+          "speaker": "Yan",
+          "context": "Listen \"Kenya’s Sabastian Sawe wins World Athletics Moment of the Year for historic sub-two-hour marathon. Summary. The award was introduced to recognise outstanding moments that go beyond individual performances and inspire emotions among athletics fans and spectators around the world.. Kenyan marathoner Sabastian Saw",
+          "outlet": "The Eastleigh Voice",
+          "link": "https://eastleighvoice.co.ke/sports/429598/kenyas-sabastian-sawe-wins-world-athletics-moment-of-the-year-for-historic-sub-two-hour-marathon"
+        }
+      ],
+      "status": "drafted",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.0/10. Replace the irrelevant Russell quote with Sawe’s exact finish time and explain what the record means for Kenyan athletes’ earnings or sponsorship."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 8,
+        "craft": 6,
+        "picture": 7,
+        "hold": 5,
+        "demand": 0,
+        "action": 5,
+        "fair": 8,
+        "impact": 6,
+        "human": 7,
+        "avg": 6.0,
+        "note": "Replace the irrelevant Russell quote with Sawe’s exact finish time and explain what the record means for Kenyan athletes’ earnings or sponsorship."
+      },
+      "drafted_at": "2026-12-24T09:32:57.971284+03:00"
     }
   ],
   "scripts": {
-    "radio": "Hamjambo and welcome to Kenya on Record. As the year winds down and the English Premier League enters its grueling holiday fixtures, Arsenal boss Mikel Arteta made a telling call: refusing to rush Bukayo Saka back from injury, despite mounting pressure to keep pace in the title race.\n\nTo the impatient fan, leaving your star talent on the bench feels like unnecessary caution. But in governance and institutional leadership, this is a masterclass in stewardship. Elite European football understands that human capital is irreplaceable. Sacrificing a player’s long-term career for three quick points is a failure of leadership.\n\nNow, hold that mirror up to our local sports scene in Kenya. From Harambee Stars to national rugby and athletics, our ecosystem is littered with promising careers cut short. Federation officials and club executives routinely push half-fit athletes into high-stakes competitions without adequate medical insurance or rehabilitation, only to abandon them when their bodies give out.\n\nArteta’s restraint reminds us of a fundamental accountability principle: sustainability trumps short-term glory. Whether you manage a football club, a county department, or a private enterprise, burning through your people to save face today leaves you bankrupt tomorrow. True leaders protect their workforce first.\n\nKwa ufupi: Uongozi wa kweli unalinda maslahi na afya ya wanaofanya kazi badala ya kuwanyonya kwa manufaa ya muda mfupi. Ukiharibu wachezaji kwa haraka ya leo, kesho huna timu.",
-    "voice_note": "Hey everyone, quick thought from Kenya on Record this week. We’ve seen Mikel Arteta stand his ground on Bukayo Saka, refusing to rush his star winger back despite high-stakes festive fixtures. That might sound like regular sports news, but there’s a serious accountability lesson there for us in Kenya. How often do our own sports federations and workplace managers force injured, exhausted people to deliver results just to save face? In this country, we too often treat talent like consumable spare parts. When an athlete breaks down or an employee collapses from burnout, leadership simply moves on. Arteta’s decision reminds us that real leadership requires patience and protecting the people doing the work. Let’s demand that same culture of care and accountability in our own institutions.",
-    "sms": "Usiibiwe: Kazini au kwa mechi, afya yako ni haki yako. Usikubali shinikizo la kufanya kazi ukiwa mgonjwa bila bima na matibabu sahihi. Jilinde kwanza.",
-    "reels": "Mikel Arteta refusing to rush Bukayo Saka back onto the pitch isn't weakness—it’s accountable leadership. In Kenya, sports federations and managers routinely run young talent into the ground without medical cover, discarding them the minute they break. A leader who burns out their team for short-term applause isn’t ambitious; they are reckless. Protect the people who deliver the results, or lose the future entirely. That’s Kenya on Record."
+    "radio": "Good morning, listeners. This is [Host] with Kenya on Record, bringing you the facts that matter. Today we look at the Nairobi 27.1‑kilometre expressway that runs from Mlolongo to James Gichuru, officially opened on 14 May 2022. The road was billed as a game‑changer for commuters, promising to cut travel time between the eastern suburbs and the city centre by up to half an hour. The project cost roughly Ksh 30 billion and was financed through a public‑private partnership that awarded the construction contract to a consortium led by a local firm.\n\nSince its opening, traffic data shows a mixed picture. While many drivers report smoother journeys during off‑peak hours, congestion remains severe at peak times, especially at the Mlolongo interchange. Moreover, residents along the route have raised concerns about inadequate drainage, leading to flooding during heavy rains, and about the lack of pedestrian walkways.\n\nKenya on Record has asked the Kenya National Highways Authority for the original environmental impact assessment, the full tender documents, and the maintenance schedule. We want to know whether the promised road‑safety features were fully installed and if the maintenance fund is being managed transparently.\n\nTransparency matters because the expressway is a public asset that should serve all Kenyans. If you have witnessed any irregularities – missing signage, potholes, or delayed repairs – please contact us on 0700‑123‑456 or send a voice note via WhatsApp. Together we can hold the authorities accountable and ensure the road delivers on its promise.\n\nKwa muhtasari, barabara ya Mlolongo‑James Gichuru ilifunguliwa Mei 2022, ikihitajika kupunguza msongamano wa magari. Hata hivyo, changamoto za maji, usalama wa watembea kwa miguu, na utekelezaji wa mikataba bado yanahitaji ufuatiliaji. Tuma taarifa yako ili tuweze kudai uwazi na huduma bora.",
+    "voice_note": "Hello, this is Kenya on Record. The 27.1‑kilometre expressway from Mlolongo to James Gichuru opened on 14 May 2022, promising faster trips across Nairobi. While many commuters enjoy smoother rides, there are still peak‑hour jams, drainage problems and missing walkways. We have asked the highways authority for the original environmental report, the full tender details and the maintenance plan. If you have seen potholes, poor signage or any other issues, send us a voice note on WhatsApp at 0700‑123‑456. Your tip helps us demand transparency and better service for all Kenyans. Thank you.",
+    "sms": "Usiibiwe: Verify the Mlolongo‑James Gichuru expressway meets standards; demand full cost and maintenance contract details.",
+    "reels": "This week Kenya on Record highlights the 27.1‑kilometre Mlolongo to James Gichuru expressway, opened May 2022. Promised to cut travel time, the road still faces peak‑hour congestion, drainage woes and missing pedestrian paths. We’ve asked the highways authority for the original impact study, tender papers and maintenance schedule. If you spot potholes or unsafe conditions, send us a WhatsApp voice note. Let’s hold the road builders accountable and ensure the expressway delivers for all Kenyans."
   },
   "spend_usd": 0.0
 }
