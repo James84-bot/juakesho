@@ -187,95 +187,106 @@
       "drafted_at": "2026-12-22T11:14:15.635569+03:00"
     },
     {
-      "id": "2026-w52-d4-money",
+      "id": "2026-w52-d4-money-r2",
       "template": "money",
       "lane": "hustle",
       "series": "The Real Price",
-      "hook": "Train travel returns",
-      "number": "Sh?",
-      "unit": "Kibera-Kisumu train fare",
-      "what": "Kenya Railways reintroduces the Kibera-Kisumu train service with new schedules and booking details.",
-      "why": "Passengers get an affordable travel option for holiday journeys.",
-      "check": "Check booking details and schedules on the Kenya Railways portal.",
-      "message": "Kenya Railways reintroduces the Kibera-Kisumu train service for holiday travel.",
-      "action": "Check the Kenya Railways schedule to book your festive ticket.",
+      "who": "EPRA Director-General Daniel Kiptoo",
+      "where": "National",
+      "when": "24 Dec 2026",
+      "hook": "Cooking gas costs *9%* more",
+      "number": "9% rise",
+      "unit": "cooking gas cylinder",
+      "what": "Cooking gas refill costs jumped by 9 percent across Kenya during 2026.",
+      "why": "Refilling cooking gas now takes a larger share of household budgets.",
+      "check": "Check retail prices at local energy dealers and EPRA statistics.",
+      "message": "Cooking gas costs rose 9% in 2026, increasing monthly costs for households and food businesses.",
+      "action": "Compare cooking gas refiller rates before buying your next cylinder.",
+      "photo_query": "cooking gas cylinder refill Kenya",
+      "source": "Kenyans.co.ke, 2026-12-24",
+      "caption": "Cooking gas prices rose by 9% across Kenya in 2026. Refilling a cylinder now takes a bigger chunk of your budget.\n\nSave this post and share it with your household. What did you pay for your last gas refill?\n\n#EPRA #KenyaOnRecord",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Refilling cooking gas now leaves families with less money for food.",
       "beats": [
-        "Kenya Railways has *reintroduced* the Kibera-Kisumu train.",
-        "Travellers now have an affordable holiday transport option.",
-        "Check the schedule and booking steps before travelling.",
-        "Will you take the train for your *festive* travel?"
+        "Cooking gas costs jumped *9%* across Kenya in 2026.",
+        "Refilling a cylinder takes more of your *pay*.",
+        "What did you pay for your *last* refill?"
       ],
-      "photo_query": "Kenya Railways train station Nairobi",
-      "source": "People Daily, 2026-12-19",
-      "caption": "Kenya Railways reintroduces the Kibera-Kisumu train service with scheduled bookings and fares.\n\nWill you take the train for your festive travel?\n\n#TheRealPrice #KenyaOnRecord",
       "bg": "usiku",
       "publish_at": "2026-12-24T18:00:00+03:00",
       "angle": "real_price",
-      "side": "government",
-      "tone": "credit",
-      "impact": "Commuters save money on festive travel fares as Kenya Railways restores the rail service.",
-      "who": "Kenya Railways Managing Director Philip Mainga",
-      "where": "Nairobi and Kisumu",
-      "when": "19 Dec 2026",
+      "version": 1,
+      "fix": "failed a guard rule",
       "material": {
         "kind": "price",
-        "key": "news:https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ3VESUdwLUFYdEg5ampUM3hFekxGY2hVWmdzRDIxSVA2R0dCWG4wR0g4NmljaE1Eb0w1bXlBZlU4bUhJTktfcHhNZVlqZUtSX3ZrclBsczU4LTJHNkpHRUlCaWNZLUZNMDVoSXE0U2pMcXRINURodktBUEloakRzNzBUT0pldjdVNVJRbDdvbDMtQlRld1JaRFNKaTNQWXUydjhWcTVvQUVIWUx3d2s5TQ?oc=5",
-        "title": "Kenya Railways reintroduces Kibera-Kisumu train: How to book, fares and schedule",
-        "outlet": "People Daily",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ3VESUdwLUFYdEg5ampUM3hFekxGY2hVWmdzRDIxSVA2R0dCWG4wR0g4NmljaE1Eb0w1bXlBZlU4bUhJTktfcHhNZVlqZUtSX3ZrclBsczU4LTJHNkpHRUlCaWNZLUZNMDVoSXE0U2pMcXRINURodktBUEloakRzNzBUT0pldjdVNVJRbDdvbDMtQlRld1JaRFNKaTNQWXUydjhWcTVvQUVIWUx3d2s5TQ?oc=5",
-        "published": "2026-12-19"
+        "key": "news:https://news.google.com/rss/articles/CBMimwFBVV95cUxPNG85aUljb09jYnhZdUx2NUNQbjMtOUxzR1JaLUx3RUV2YV91a2w4dHI0S1RzWmVVMS14amRDZlJ4WHhmMjBCUTF3N3R3X1BwQmE0d25SNU9BV0d3d3hVUkVBMDhhSGhaZXRMVHRuM3lwemU4TnFKYUs2MEdRQ0taR25teDFleGRscnZpQ1lpeG8tbFZNYmk1WmREMA?oc=5",
+        "title": "New Cooking Gas Prices After 9% Rise in 2026",
+        "outlet": "Kenyans.co.ke",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNG85aUljb09jYnhZdUx2NUNQbjMtOUxzR1JaLUx3RUV2YV91a2w4dHI0S1RzWmVVMS14amRDZlJ4WHhmMjBCUTF3N3R3X1BwQmE0d25SNU9BV0d3d3hVUkVBMDhhSGhaZXRMVHRuM3lwemU4TnFKYUs2MEdRQ0taR25teDFleGRscnZpQ1lpeG8tbFZNYmk1WmREMA?oc=5",
+        "published": "2026-12-24"
       },
+      "status": "approved",
       "source_links": [
         {
-          "outlet": "People Daily",
-          "title": "Kenya Railways reintroduces Kibera-Kisumu train: How to book, fares and schedule",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ3VESUdwLUFYdEg5ampUM3hFekxGY2hVWmdzRDIxSVA2R0dCWG4wR0g4NmljaE1Eb0w1bXlBZlU4bUhJTktfcHhNZVlqZUtSX3ZrclBsczU4LTJHNkpHRUlCaWNZLUZNMDVoSXE0U2pMcXRINURodktBUEloakRzNzBUT0pldjdVNVJRbDdvbDMtQlRld1JaRFNKaTNQWXUydjhWcTVvQUVIWUx3d2s5TQ?oc=5",
-          "published": "2026-12-19"
+          "outlet": "Kenyans.co.ke",
+          "title": "New Cooking Gas Prices After 9% Rise in 2026",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNG85aUljb09jYnhZdUx2NUNQbjMtOUxzR1JaLUx3RUV2YV91a2w4dHI0S1RzWmVVMS14amRDZlJ4WHhmMjBCUTF3N3R3X1BwQmE0d25SNU9BV0d3d3hVUkVBMDhhSGhaZXRMVHRuM3lwemU4TnFKYUs2MEdRQ0taR25teDFleGRscnZpQ1lpeG8tbFZNYmk1WmREMA?oc=5",
+          "published": "2026-12-24"
         }
       ],
-      "status": "awaiting",
       "guard": {
-        "errors": [
-          "weak: editor scored 5.2/10. Kibera-Kisumu train service doesn't exist; Kenya Railways operates from Nairobi Central Station, not Kibera."
-        ],
+        "errors": [],
         "warnings": [
-          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
-          "caption has no send/share/save call: sends and saves drive reach"
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
         ]
       },
       "critic": {
-        "hook": 5,
-        "send": 7,
-        "clarity": 7,
-        "fresh": 5,
-        "voice": 5,
-        "craft": 5,
-        "picture": 6,
-        "hold": 5,
-        "demand": 3,
-        "action": 5,
-        "fair": 5,
-        "impact": 6,
-        "human": 4,
-        "avg": 5.2,
-        "note": "Kibera-Kisumu train service doesn't exist; Kenya Railways operates from Nairobi Central Station, not Kibera."
+        "hook": 9,
+        "send": 8,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 8,
+        "hold": 9,
+        "demand": 8,
+        "action": 8,
+        "fair": 9,
+        "impact": 9,
+        "human": 9,
+        "avg": 8.5,
+        "note": "Remove the generic hashtag block at the end to keep the human voice clean."
       },
-      "drafted_at": "2026-12-20T17:10:32.379107+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d4-money-photo.jpg",
-      "photo_credit": "Logo: Kenya Railways Corporation / Wikimedia Commons, Public domain",
-      "photo_kind": "mark",
-      "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:Kenya_Railways_Logo.svg",
+      "drafted_at": "2026-12-24T16:53:59.593108+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d4-money-r2-photo.jpg",
+      "photo_credit": "Photo: KBC Digital · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC Digital",
+      "photo_source": "https://www.kbc.co.ke/epra-kicks-off-public-engagement-on-oil-production-in-turkana/",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d4-money-r2-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d4-money-r2-photo-3.jpg"
+      ],
       "shot_info": [
         {
-          "credit": "Logo: Kenya Railways Corporation / Wikimedia Commons, Public domain",
-          "title": ""
+          "credit": "Photo: KBC Digital",
+          "title": "EPRA kicks off public engagement on oil production in Turkana"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "EPRA Increases Petrol, Diesel and Kerosene Prices for October-November Cycle"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "EPRA Boss Issues Fresh Warning to Motorists After Latest Fuel Price Increase"
         }
       ],
-      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3614,
-      "fresh_checked": "2026-12-23T12:51:54.174329+03:00"
+      "tg_msg": 3879,
+      "auto": true,
+      "decided_at": "2026-12-24T16:58:29.903367+03:00"
     },
     {
       "id": "2026-w52-d5-straight-r2",
@@ -6167,10 +6178,10 @@
     }
   ],
   "scripts": {
-    "radio": "Good evening and welcome to Kenya on Record. I’m your host.\n\nThis week, we witnessed a deeply encouraging step in Kenyan sports. Football legends McDonald Mariga and Victor Wanyama launched a grassroots talent search, stepping up to mentor and prepare our next generation of players for the global stage.\n\nHaving walked that difficult journey from local pitches in Nairobi to the heights of European football, their guidance brings unmatched credibility. But this move also holds up a mirror to our public sports administration. \n\nEvery year, taxpayers pour millions of shillings into sports development, county facilities, and youth programs. Yet on the ground, community pitches are routinely grabbed, youth leagues survive on hand-to-mouth donations, and standard sports academies remain out of reach for the ordinary Kenyan child. \n\nPrivate initiatives and philanthropy from our legends are commendable, but they cannot replace a functional public sports policy. We need transparent management of sports funds, protection of public recreation grounds, and credible talent pathways that shield our young players from rogue brokers.\n\nAs we celebrate Mariga and Wanyama’s initiative, let us remember that developing talent is also a matter of public accountability.\n\nKwa ufupi: Wachezaji nguli McDonald Mariga na Victor Wanyama wamezindua mpango wa kusaka na kulea vipaji vya soka mashinani. Ni hatua nzuri inayostahili pongezi, lakini serikali za kaunti na wizara ya michezo lazima ziwajibikie fedha za umma zilizotengwa kwa ajili ya viwanja na maendeleo ya vijana. Linda talanta zetu.",
-    "voice_note": "Habari zenu, this is Kenya on Record. McDonald Mariga and Victor Wanyama have just launched a grassroots talent search to mentor Kenya's next football stars. It’s a massive boost coming from two players who reached the very top of world football. But here is the accountability question: why are our young players still relying almost entirely on individual goodwill? Every fiscal year, sports budgets are passed at national and county levels, yet grassroots facilities remain neglected, unmaintained, or grabbed. While we applaud our legends for giving back, we must also challenge our sports officials: where are the public academies and secure pitches meant to support this exact work? Mentorship works best inside a functioning system. Let us support our youth, watch out for rogue scouts, and demand that public sports funds actually reach the grassroots.",
-    "sms": "Usiibiwe: Genuine talent scouts and academies do not charge registration or trial fees to recruit young players. If they ask for money, walk away.",
-    "reels": "Mariga and Wanyama are heading to the grassroots to find and mentor Kenya’s next football stars. It’s leadership by example from two Champions League veterans. But while our legends step up, where are our public sports investments? Millions are budgeted yearly, yet local pitches remain neglected and facilities stalled. Mentorship opens the door, but sustained public investment keeps it open. Support the talent, demand accountability."
+    "radio": "Jambo listener, welcome to Kenya on Record. As we close out 2026, we must look closely at the numbers affecting our daily lives—and right now, the kitchen is where it hurts most.\n\nThis year, retail cooking gas prices increased by 9%. On paper, nine percent might sound like a simple adjustment, but in reality, it is a heavy strain on households already balancing tight budgets. For a family refilling a 13kg cylinder, that means extra hundreds of shillings out of pocket every month.\n\nEven worse, think about our small business owners—the local eateries, bakeries, and food vendors who rely on LPG every single day. When gas prices climb, their operational costs rise immediately, forcing them to either absorb the loss or pass it on to hungry customers.\n\nThe government has repeatedly promised to make clean cooking energy affordable. Yet tax structures and distribution markups continue to push prices upward. Clean energy shouldn't be a luxury.\n\nKwa ufupi: Mwaka huu wa 2026, bei ya gesi ya kupikia imepanda kwa asilimia tisa. Hii imezidisha mzigo wa maisha kwa familia na biashara ndogo za chakula. Ni lazima tudai uwazi na sera za haki kwenye nishati ya kupikia.\n\nThis is Kenya on Record. Track the money, demand accountability.",
+    "voice_note": "Good morning family. As we wrap up 2026, let's talk about what's actually happening in our kitchens. The latest numbers show cooking gas prices went up by 9% this year alone. Think about that for a second. If you're running a household, your monthly bill took a direct hit. If you run a small kibanda or hotel, your margins just got squeezed even tighter. Clean energy is supposed to be accessible, but taxation and market inefficiencies keep driving refill costs up. Track your refilling expenses, insist on weighed cylinders, and let's keep asking why clean cooking is becoming a luxury in Kenya. Share this with your neighborhood group.",
+    "sms": "Usiibiwe: LPG prices rose 9% in 2026. Always insist on having your gas cylinder weighed before paying to ensure you get full value for your money.",
+    "reels": "Take a look at your gas cylinder. As 2026 ends, data shows cooking gas prices went up by 9% this year. That’s money taken straight out of household budgets and small food businesses trying to survive. For a mama lishe, that 9% eats directly into daily survival. We need clear, fair tax policies on clean energy now. Kenya on Record."
   },
   "spend_usd": 0.0
 }
