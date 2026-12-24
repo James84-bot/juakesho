@@ -5465,7 +5465,7 @@
       "hot": true,
       "beat": "life",
       "quotes": [],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 4.6/10. This is a fake AI-generated news item about KRA taxing farmers on Christmas Eve; stick to actual real-world news from the provided list."
@@ -5529,7 +5529,8 @@
       "broll_credit": "Footage: 19168820 / Pixabay",
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3849
+      "tg_msg": 3849,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w52-hot-1224m-r2",
@@ -5573,7 +5574,7 @@
           "published": "2026-12-24"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "hook: the first line has no figure and no named person, place or body: it is a topic, not a hook",
@@ -5616,7 +5617,8 @@
       ],
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3850
+      "tg_msg": 3850,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w52-hot-1224m-r3",
@@ -5710,7 +5712,7 @@
           "published": "2026-12-23"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 4.2/10. Clarify who the “Kenyan Prince” is and give a concrete hook that ties to a current Kenyan concern."
@@ -5752,7 +5754,8 @@
       ],
       "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3851
+      "tg_msg": 3851,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w52-hot-1224m-r5",
@@ -5812,7 +5815,7 @@
           "link": "https://eastleighvoice.co.ke/sports/429598/kenyas-sabastian-sawe-wins-world-athletics-moment-of-the-year-for-historic-sub-two-hour-marathon"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 6.0/10. Replace the irrelevant Russell quote with Sawe’s exact finish time and explain what the record means for Kenyan athletes’ earnings or sponsorship."
@@ -5852,7 +5855,8 @@
       ],
       "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3852
+      "tg_msg": 3852,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w52-hot-1224b1029",
