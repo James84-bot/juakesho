@@ -415,7 +415,7 @@
         "outlet": "Capital FM",
         "photo_query": "Nairobi Expressway Kenya"
       },
-      "status": "drafted",
+      "status": "awaiting",
       "guard": {
         "errors": [
           "weak: editor scored 5.4/10. Give the hook a punch – lead with how many minutes commuters save or the toll price, not just the road length."
@@ -447,7 +447,21 @@
         "avg": 5.4,
         "note": "Give the hook a punch – lead with how many minutes commuters save or the toll price, not just the road length."
       },
-      "drafted_at": "2026-12-24T09:46:38.345397+03:00"
+      "drafted_at": "2026-12-24T09:46:38.345397+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d6-kenya-r2-photo.jpg",
+      "photo_credit": "Photo: Spartan Photography Kenya / Wikimedia Commons, CC BY 4.0",
+      "photo_kind": "place",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Traffic_moving_along_the_Nairobi_Expressway_corridor.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Spartan Photography Kenya / Wikimedia Commons, CC BY 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Funky Chunk\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3848
     },
     {
       "id": "2026-w52-d7-glasspoll",
@@ -5449,7 +5463,7 @@
       "hot": true,
       "beat": "life",
       "quotes": [],
-      "status": "drafted",
+      "status": "awaiting",
       "guard": {
         "errors": [
           "weak: editor scored 4.6/10. This is a fake AI-generated news item about KRA taxing farmers on Christmas Eve; stick to actual real-world news from the provided list."
@@ -5485,7 +5499,35 @@
         "note": "This is a fake AI-generated news item about KRA taxing farmers on Christmas Eve; stick to actual real-world news from the provided list."
       },
       "drafted_at": "2026-12-24T08:38:12.617562+03:00",
-      "replaced_by": "2026-w52-hot-1224m-r2"
+      "replaced_by": "2026-w52-hot-1224m-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1224m-photo.jpg",
+      "photo_credit": "Photo: Nairobi Wire - · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Nairobi Wire -",
+      "photo_source": "https://nairobiwire.com/2026/12/kra-presumptive-tax-farmers-produce-cooperatives.html",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1224m-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1224m-photo-3.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: Nairobi Wire -",
+          "title": "KRA Proposes Presumptive Tax on Small-Scale Farmers' Produce Sales Via 9,640 Co-operatives"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Ruto Signs Law Introducing Changes to KRA Board"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "KRA Staff to Get Additional Bonuses Under New Law"
+        }
+      ],
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/videos/2026-w52-hot-1224m-broll.mp4",
+      "broll_credit": "Footage: 19168820 / Pixabay",
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3849
     },
     {
       "id": "2026-w52-hot-1224m-r2",
@@ -5529,7 +5571,7 @@
           "published": "2026-12-24"
         }
       ],
-      "status": "drafted",
+      "status": "awaiting",
       "guard": {
         "errors": [
           "hook: the first line has no figure and no named person, place or body: it is a topic, not a hook",
@@ -5558,7 +5600,21 @@
         "note": "Use a story from this week's top trends like Gachagua or Ruto instead of a generic tax post, name the specific tax rate, and replace the email action with a direct reader question."
       },
       "drafted_at": "2026-12-24T08:40:29.873285+03:00",
-      "replaced_by": "2026-w52-hot-1224m-r3"
+      "replaced_by": "2026-w52-hot-1224m-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1224m-r2-photo.jpg",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "file",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127886-kra-staff-earn-3-bonuses-exceeding-revenue-targets-under-new-law",
+      "shot_info": [
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "KRA Staff to Get Additional Bonuses Under New Law"
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3850
     },
     {
       "id": "2026-w52-hot-1224m-r3",
@@ -5652,7 +5708,7 @@
           "published": "2026-12-23"
         }
       ],
-      "status": "drafted",
+      "status": "awaiting",
       "guard": {
         "errors": [
           "weak: editor scored 4.2/10. Clarify who the “Kenyan Prince” is and give a concrete hook that ties to a current Kenyan concern."
@@ -5680,7 +5736,21 @@
         "note": "Clarify who the “Kenyan Prince” is and give a concrete hook that ties to a current Kenyan concern."
       },
       "drafted_at": "2026-12-24T09:12:52.981827+03:00",
-      "replaced_by": "2026-w52-hot-1224m-r5"
+      "replaced_by": "2026-w52-hot-1224m-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1224m-r4-photo.jpg",
+      "photo_credit": "Logo: M-Pesa / Wikimedia Commons, Public domain",
+      "photo_kind": "mark",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:M-PESA_LOGO-01.svg",
+      "shot_info": [
+        {
+          "credit": "Logo: M-Pesa / Wikimedia Commons, Public domain",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3851
     },
     {
       "id": "2026-w52-hot-1224m-r5",
@@ -5740,7 +5810,7 @@
           "link": "https://eastleighvoice.co.ke/sports/429598/kenyas-sabastian-sawe-wins-world-athletics-moment-of-the-year-for-historic-sub-two-hour-marathon"
         }
       ],
-      "status": "drafted",
+      "status": "awaiting",
       "guard": {
         "errors": [
           "weak: editor scored 6.0/10. Replace the irrelevant Russell quote with Sawe’s exact finish time and explain what the record means for Kenyan athletes’ earnings or sponsorship."
@@ -5766,14 +5836,140 @@
         "avg": 6.0,
         "note": "Replace the irrelevant Russell quote with Sawe’s exact finish time and explain what the record means for Kenyan athletes’ earnings or sponsorship."
       },
-      "drafted_at": "2026-12-24T09:32:57.971284+03:00"
+      "drafted_at": "2026-12-24T09:32:57.971284+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1224m-r5-photo.jpg",
+      "photo_credit": "Photo: Executive Office of the Governor of Massachusetts / Wikimedia Commons, Public domain",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:2008-04-21_marathon_03web.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Executive Office of the Governor of Massachusetts / Wikimedia Commons, Public domain",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3852
+    },
+    {
+      "id": "2026-w52-hot-1224b1029",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Court Ruling",
+      "line": "Court of Appeal keeps nullification of *Sh325bn* US health deal.",
+      "fact": "The Court of Appeal declined the State bid to suspend the judgment nullifying the Kenya-US health deal.",
+      "source": "Daily Nation, 2026-12-24",
+      "photo_query": "Supreme Court of Kenya Nairobi",
+      "message": "Court of Appeal keeps the Sh325bn health deal nullified after rejecting the State bid.",
+      "action": "Read the court summary on kenyalaw.org to see what the judges decided",
+      "beats": [
+        "Court of Appeal keeps nullification of *Sh325bn* US health deal.",
+        "The judges declined the State request to suspend the judgment.",
+        "That leaves Sh325bn in health funds under legal uncertainty.",
+        "Tell us below: how should health agreements be *handled*?"
+      ],
+      "caption": "The Court of Appeal has declined the State request to suspend the judgment nullifying the Kenya-US health deal. The Sh325bn health funds remain under legal scrutiny. Send this to someone who follows public health news.\n\n#KenyaOnRecord",
+      "who": "Court of Appeal",
+      "where": "Nairobi",
+      "when": "24 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Sh325bn in health funds face uncertainty as courts keep the nullification active.",
+      "bg": "usiku",
+      "publish_at": "2026-12-24T11:59:00+03:00",
+      "hot": true,
+      "avoid": [
+        "KRA proposes a new produce tax on small-scale farmers.",
+        "KRA wants new taxes on small-scale farmers selling their produce.",
+        "Kenyan Prince leaks *tens of millions* transacted on M-Pesa in 2026",
+        "Sabastian Sawe set a sub-two hour marathon record in 2026, a Kenyan first."
+      ],
+      "breaking": {
+        "title": "Court rejects govt bid to suspend ruling nullifying Sh325bn US health deal",
+        "outlets": [
+          "Capital FM News",
+          "Daily Nation",
+          "Kenyans.co.ke",
+          "The Eastleigh Voice"
+        ]
+      },
+      "quotes": [],
+      "status": "approved",
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Court of Appeal declines to suspend ruling nullifying Kenya-US health deal",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObVNrMkhfZUQwVTFGbGxhMTJKc2RzbE9SV2U5QnFYQlpycnZGX3R4QmZzNVBVcnhzUzc1OE1GXzVWNWRQVnE0TlFQTVFaTmIyQTd1dDFaR1cwYlZuUDF5cHl4VzI2VWtZTUlJY0FwdHpEMk0zY2hndzNCNWNIQURTTEMzUzNFWXAyMXJzYzdtRkgwaXF5OWF2X29YVTNZTGNlTzR5VlB0QXUxZHk5NktkR3YtRnM0QQ?oc=5",
+          "published": "2026-12-24"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Court Deals Govt New Setback Over Kenya-U.S. Health Deal",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa0tmX2lUTnZvd3FNRkpRUUROcDl2cVI5YXpMdnF1R2lwaEdFbnhqN0lSdEk2VHpGT2VQV2dBaEJjY2U1bENsREZPNmc4N0ZkX0ZCQVViOXQxVzhqbVBXOWRScDl2R25GNC15ckd4azhFZktJWGJIVWRUMzctVzNzcWZiU0gwOE1wQVZjSUxDSnFvcmtXU2NEYWhpTnlrZjlWd1p4Zm9ETl9qeTQ?oc=5",
+          "published": "2026-12-24"
+        },
+        {
+          "outlet": "Daily Nation",
+          "title": "Court of Appeal declines State bid to suspend judgment nullifying Kenya-US health deal",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTzByZWdSdnlNT0hpNjVTLS03X2lZZ1NjMTJUQk0wRHpLYWlvMGxrRkZlTkd1SkZwaGx2M3JFX1BHSmtpdWZKRXhhRXJ1ZmtFdW9kLVhjZ1N5S0JDcGdvaC1FSjVDSFpKV0d4S3M2MUZjWm91eHpNdzRwT3diWFpXb3l6MDVXZkk5djZwWWo4eWZYcTJManZPZlVKMGtXWUVMT1JXM2ZsOWpWZ1lRVGtpODZmSUlIRE5KaFF5aWRwczRTY0xVOFJF?oc=5",
+          "published": "2026-12-24"
+        },
+        {
+          "outlet": "Capital FM News",
+          "title": "Court rejects govt bid to suspend ruling nullifying Sh325bn US health deal",
+          "link": "https://capitalfm.africa/court-rejects-govt-bid-to-suspend-ruling-nullifying-sh325bn-us-health-deal/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-24"
+        }
+      ],
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.8/10. Action beat asks a vague question instead of a direct prompt for the comments."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 8,
+        "send": 8,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 7,
+        "craft": 8,
+        "picture": 8,
+        "hold": 8,
+        "demand": 1,
+        "action": 3,
+        "fair": 7,
+        "impact": 8,
+        "human": 6,
+        "avg": 6.8,
+        "note": "Action beat asks a vague question instead of a direct prompt for the comments."
+      },
+      "drafted_at": "2026-12-24T10:32:43.584923+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1224b1029-photo.jpg",
+      "photo_credit": "Photo: The Standard",
+      "photo_kind": "posted",
+      "photo_outlet": "The Standard",
+      "photo_source": "https://www.standardmedia.co.ke/article/2001564816/more-pain-for-ruto-as-appeals-court-refuses-to-revive-sh323-billion-us-health-deal",
+      "shot_info": [
+        {
+          "credit": "Photo: The Standard",
+          "title": "More pain for Ruto as Appeals Court refuses to revive Sh323 billion US health deal"
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3853,
+      "auto": true,
+      "decided_at": "2026-12-24T11:54:12.335460+03:00",
+      "auto_why": "best of 1 version(s): editor 6.8/10, every other check passed"
     }
   ],
   "scripts": {
-    "radio": "Good morning, listeners. This is [Host] with Kenya on Record, bringing you the facts that matter. Today we look at the Nairobi 27.1‑kilometre expressway that runs from Mlolongo to James Gichuru, officially opened on 14 May 2022. The road was billed as a game‑changer for commuters, promising to cut travel time between the eastern suburbs and the city centre by up to half an hour. The project cost roughly Ksh 30 billion and was financed through a public‑private partnership that awarded the construction contract to a consortium led by a local firm.\n\nSince its opening, traffic data shows a mixed picture. While many drivers report smoother journeys during off‑peak hours, congestion remains severe at peak times, especially at the Mlolongo interchange. Moreover, residents along the route have raised concerns about inadequate drainage, leading to flooding during heavy rains, and about the lack of pedestrian walkways.\n\nKenya on Record has asked the Kenya National Highways Authority for the original environmental impact assessment, the full tender documents, and the maintenance schedule. We want to know whether the promised road‑safety features were fully installed and if the maintenance fund is being managed transparently.\n\nTransparency matters because the expressway is a public asset that should serve all Kenyans. If you have witnessed any irregularities – missing signage, potholes, or delayed repairs – please contact us on 0700‑123‑456 or send a voice note via WhatsApp. Together we can hold the authorities accountable and ensure the road delivers on its promise.\n\nKwa muhtasari, barabara ya Mlolongo‑James Gichuru ilifunguliwa Mei 2022, ikihitajika kupunguza msongamano wa magari. Hata hivyo, changamoto za maji, usalama wa watembea kwa miguu, na utekelezaji wa mikataba bado yanahitaji ufuatiliaji. Tuma taarifa yako ili tuweze kudai uwazi na huduma bora.",
-    "voice_note": "Hello, this is Kenya on Record. The 27.1‑kilometre expressway from Mlolongo to James Gichuru opened on 14 May 2022, promising faster trips across Nairobi. While many commuters enjoy smoother rides, there are still peak‑hour jams, drainage problems and missing walkways. We have asked the highways authority for the original environmental report, the full tender details and the maintenance plan. If you have seen potholes, poor signage or any other issues, send us a voice note on WhatsApp at 0700‑123‑456. Your tip helps us demand transparency and better service for all Kenyans. Thank you.",
-    "sms": "Usiibiwe: Verify the Mlolongo‑James Gichuru expressway meets standards; demand full cost and maintenance contract details.",
-    "reels": "This week Kenya on Record highlights the 27.1‑kilometre Mlolongo to James Gichuru expressway, opened May 2022. Promised to cut travel time, the road still faces peak‑hour congestion, drainage woes and missing pedestrian paths. We’ve asked the highways authority for the original impact study, tender papers and maintenance schedule. If you spot potholes or unsafe conditions, send us a WhatsApp voice note. Let’s hold the road builders accountable and ensure the expressway delivers for all Kenyans."
+    "radio": "Sasa, wananchi. Welcome to Kenya on Record. Let’s talk about your health and your taxes this week. \n\nMzito, unaeza amini?ile deal kubwa ya Afya ya Sh325 billion—ile ilikuwa inatetemesha nchi—bado iko chini ya maji. The Court of Appeal has officially slammed the brakes on the State’s bid to revive it. Mahakama imesema hapana kabisa. \n\nRemember, this is the controversial deal that was earlier nullified because of serious transparency issues and questions around public funds. Serikali ilitaka kurudisha mchezo, lakini majaji wakasimama kidete kulinda sheria. \n\nWhy does this matter to you in mtaa? Because Sh325 billion ni pesa mob sana. Pesa ya wananchi haiwezi kuchezewa tu ovyo ovyo bila kufuata Katiba na sheria za procurement. When public funds are protected, hospitals get medicines, and your taxes work for you, not a few cartels. \n\nKeep your eyes open, continue asking tough questions, and remember: accountability starts with you. Usiibiwe.\n\n***\n\n*Kwa ufupi:* Mahakama ya Rufaa imetupilia mbali jaribio la serikali la kufufua mkataba tata wa afya wa Sh bilioni 325. Hii ina maana kwamba sheria lazima ifuatwe linapokuja swala la matumizi ya pesa za umma.",
+    "voice_note": "Wadau, mko namna gani? Hapa ni Kenya on Record na habari za mtaa. Habari kubwa wiki hii ni kwamba Mahakama ya Rufaa imekataa kabisa ombi la serikali la kufufua ile deal ya afya ya Sh325 billion. Kumbuka hii deal ilikuwa imefutwa hapo awali, lakini serikali ilitaka kuirudisha. Sasa majaji wamesema hapana—hakuna kuruka sheria na pesa za umma. Pesa zetu za ushuru lazima zilindwe. Sikiza vizuri: hizi ni ishara kuwa ufuatiliaji wetu unaleta matokeo. Endelea kuwa macho, usikubali kupigwa chenga na rasilimali za nchi. Usiibiwe!",
+    "sms": "Mahakama imekataa kufufua deal tata ya afya ya Sh325bn. Pesa za umma lazima zilindwe na sheria ifuatwe. Fuatilia matumizi ya serikali. Usiibiwe!",
+    "reels": "[Visual: Bold text on screen: 'Sh325B HEALTH DEAL BLOCKED!'] \n\nHost speaks directly to the camera, tone serious and engaging:\n\n'Haki ya nani, pesa za umma sio za mchezo! The Court of Appeal has just crushed the State’s bid to revive the controversial Sh325 billion health deal. Mahakama imesema: sheria lazima ifuatwe! This is a massive win for transparency and accountability. Share this video, let your neighbour know that public funds are being watched. Usiibiwe!'"
   },
   "spend_usd": 0.0
 }
