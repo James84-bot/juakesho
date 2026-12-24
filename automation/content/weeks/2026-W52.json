@@ -372,7 +372,8 @@
         }
       ],
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "tg_msg": 3652
+      "tg_msg": 3652,
+      "fresh_checked": "2026-12-24T12:05:06.538887+03:00"
     },
     {
       "id": "2026-w52-d6-kenya-r2",
@@ -3980,7 +3981,7 @@
           "published": "2026-12-22"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 6.0/10. Remove the generic hashtag and make the action prompt a direct question for football fans about WSL matches."
@@ -4023,7 +4024,8 @@
       "broll_credit": "Footage: elprofe642 / Pixabay",
       "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3787
+      "tg_msg": 3787,
+      "closed_why": "38 h past its slot: the story is old"
     },
     {
       "id": "2026-w52-hot-1223m",
@@ -5895,7 +5897,7 @@
         ]
       },
       "quotes": [],
-      "status": "approved",
+      "status": "published",
       "source_links": [
         {
           "outlet": "The Eastleigh Voice",
@@ -5962,14 +5964,107 @@
       "tg_msg": 3853,
       "auto": true,
       "decided_at": "2026-12-24T11:54:12.335460+03:00",
-      "auto_why": "best of 1 version(s): editor 6.8/10, every other check passed"
+      "auto_why": "best of 1 version(s): editor 6.8/10, every other check passed",
+      "published_at": "2026-12-24T12:06:52.200661+03:00",
+      "ig_id": "18107430509555957",
+      "fb_id": "1167453682659151",
+      "story_id": "17935105392180412",
+      "fb_story_id": "1376020494560527",
+      "yt_id": "w6Vt2FsLwMU",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w52-hot-1224",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Drivers",
+      "line": "Commercial drivers threaten a strike over a reported *Sh2,500* licence medical fee.",
+      "fact": "Drivers face mandatory medical tests costing Sh2,500 before renewing driving licences.",
+      "message": "Drivers oppose a new Sh2,500 licence medical fee that increases driving costs.",
+      "action": "NTSA must clarify the Sh2,500 licence medical fee guidelines publicly.",
+      "photo_query": "matatu Kenya",
+      "source": "Capital FM News, 2026-12-24",
+      "who": "NTSA and transport operators",
+      "where": "National",
+      "when": "24 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "A strike threatens public transport and raises renewal costs for drivers.",
+      "beats": [
+        "Drivers threaten a strike over a *Sh2,500* licence medical fee.",
+        "NTSA rules require medical *fitness checks* before licence renewal.",
+        "The extra *Sh2,500* fee raises transport costs for all Kenyans.",
+        "Did you pay for a medical test to renew your licence?"
+      ],
+      "caption": "Drivers threaten a nationwide strike over a new Sh2,500 medical fee for licence renewals.\n\nThe fee adds extra costs for transport operators already facing high fuel prices.\n\nNTSA must clarify the licence medical examination rules immediately.\n\nDid you pay for a medical report to renew your driving licence?\n\n#Matatu #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-24T13:39:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "KRA proposes a new produce tax on small-scale farmers.",
+        "KRA wants new taxes on small-scale farmers selling their produce.",
+        "Kenyan Prince leaks *tens of millions* transacted on M-Pesa in 2026",
+        "Sabastian Sawe set a sub-two hour marathon record in 2026, a Kenyan first."
+      ],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Drivers threaten nationwide strike over reported Sh2,500 licence medical fee",
+          "link": "https://capitalfm.africa/drivers-threaten-nationwide-strike-over-reported-sh2500-licence-medical-fee/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-24"
+        }
+      ],
+      "quotes": [],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 8,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 8,
+        "hold": 8,
+        "demand": 8,
+        "action": 8,
+        "fair": 8,
+        "impact": 8,
+        "human": 8,
+        "avg": 8.0,
+        "note": "All beats read clearly and directly address the transport fee dispute."
+      },
+      "drafted_at": "2026-12-24T12:18:54.658303+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1224-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/130515-drivers-issue-nationwide-strike-threat-over-ntsas-proposed-ksh2500-fee",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Drivers Threaten to Paralyse Transport Over NTSA's 2500 Fee"
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3862,
+      "auto": true,
+      "decided_at": "2026-12-24T12:21:19.010624+03:00"
     }
   ],
   "scripts": {
-    "radio": "Sasa, wananchi. Welcome to Kenya on Record. Let’s talk about your health and your taxes this week. \n\nMzito, unaeza amini?ile deal kubwa ya Afya ya Sh325 billion—ile ilikuwa inatetemesha nchi—bado iko chini ya maji. The Court of Appeal has officially slammed the brakes on the State’s bid to revive it. Mahakama imesema hapana kabisa. \n\nRemember, this is the controversial deal that was earlier nullified because of serious transparency issues and questions around public funds. Serikali ilitaka kurudisha mchezo, lakini majaji wakasimama kidete kulinda sheria. \n\nWhy does this matter to you in mtaa? Because Sh325 billion ni pesa mob sana. Pesa ya wananchi haiwezi kuchezewa tu ovyo ovyo bila kufuata Katiba na sheria za procurement. When public funds are protected, hospitals get medicines, and your taxes work for you, not a few cartels. \n\nKeep your eyes open, continue asking tough questions, and remember: accountability starts with you. Usiibiwe.\n\n***\n\n*Kwa ufupi:* Mahakama ya Rufaa imetupilia mbali jaribio la serikali la kufufua mkataba tata wa afya wa Sh bilioni 325. Hii ina maana kwamba sheria lazima ifuatwe linapokuja swala la matumizi ya pesa za umma.",
-    "voice_note": "Wadau, mko namna gani? Hapa ni Kenya on Record na habari za mtaa. Habari kubwa wiki hii ni kwamba Mahakama ya Rufaa imekataa kabisa ombi la serikali la kufufua ile deal ya afya ya Sh325 billion. Kumbuka hii deal ilikuwa imefutwa hapo awali, lakini serikali ilitaka kuirudisha. Sasa majaji wamesema hapana—hakuna kuruka sheria na pesa za umma. Pesa zetu za ushuru lazima zilindwe. Sikiza vizuri: hizi ni ishara kuwa ufuatiliaji wetu unaleta matokeo. Endelea kuwa macho, usikubali kupigwa chenga na rasilimali za nchi. Usiibiwe!",
-    "sms": "Mahakama imekataa kufufua deal tata ya afya ya Sh325bn. Pesa za umma lazima zilindwe na sheria ifuatwe. Fuatilia matumizi ya serikali. Usiibiwe!",
-    "reels": "[Visual: Bold text on screen: 'Sh325B HEALTH DEAL BLOCKED!'] \n\nHost speaks directly to the camera, tone serious and engaging:\n\n'Haki ya nani, pesa za umma sio za mchezo! The Court of Appeal has just crushed the State’s bid to revive the controversial Sh325 billion health deal. Mahakama imesema: sheria lazima ifuatwe! This is a massive win for transparency and accountability. Share this video, let your neighbour know that public funds are being watched. Usiibiwe!'"
+    "radio": "Good evening listeners, welcome to Kenya on Record. I am your host.\n\nThis week, we are looking at the mounting pressure on Kenyan motorists and transport workers. A new Sh2,500 licence medical fee has sparked widespread outrage among drivers across the country. From long-distance truck drivers to digital taxi operators, workers say this added cost makes an already tough economic environment unbearable.\n\nWhile medical fitness for drivers is important for road safety, the sudden introduction of this Sh2,500 fee feels less like a safety policy and more like an added tax. Drivers are asking critical questions: Who conducted the public participation for this requirement? Why must citizens pay out of pocket for assessments that should be streamlined within public health systems? And where exactly is this revenue going?\n\nWhen government agencies introduce new mandatory payments without transparent engagement, it is the ordinary worker who bears the brunt. As transport unions mobilize to challenge this move, we must keep demanding accountability from regulatory bodies.\n\nKwa ufupi: Madereva nchini kote wanapinga ada mpya ya Sh2,500 ya ukaguzi wa kimatibabu wakati wa kuuhuisha leseni. Wanasema ada hii ni mzigo mkubwa juu ya gharama za juu za maisha. Lazima tuulize: je, ada hii ilipitishwa vipi bila ushirikishwaji wa umma, na pesa hizi zinaenda wapi?\n\nStay informed, keep asking the hard questions, and protect your pocket. Goodnight.",
+    "voice_note": "Hujambo. This is Kenya on Record with your weekly update. Drivers across the country are raising alarm over a new Sh2,500 medical assessment fee required before renewing their driving licences. For a digital taxi driver or a matatu operator already struggling with high fuel costs and daily targets, this extra charge is a heavy blow. What's worse is the lack of clear public participation or explanation on why this fee was introduced now and who benefits from the collections. We must ask: are these public safety measures or just another revenue extraction scheme targeting hardworking citizens? Share this audio with your driver groups and keep your eyes open. Let us demand transparency together.",
+    "sms": "Usiibiwe: Stand firm against unauthorized driving licence renewal charges. Verify all NTSA medical & renewal fees on official eCitizen portals only.",
+    "reels": "Just when Kenyan drivers are battling high fuel costs, a new Sh2,500 licence medical fee has been introduced. Matatu operators, taxi drivers, and private motorists are speaking out against this extra burden. Who approved this charge, and where is the money actually going? We are tracking how new fees silently drain your pocket. Demand transparency and don't pay blind. Follow Kenya on Record for the truth."
   },
   "spend_usd": 0.0
 }

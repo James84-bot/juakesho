@@ -1,6 +1,28 @@
 {
-  "fetched": "2026-12-24T09:00:23.859327+00:00",
+  "fetched": "2026-12-24T09:09:29.130332+00:00",
   "safe": [
+    {
+      "geo": "KE",
+      "title": "ethan nwaneri",
+      "traffic": "1000+",
+      "news": [
+        {
+          "title": "Arsenal handed transfer boost as Arteta says ‘yes’ to January deal",
+          "url": "https://www.standard.co.uk/sport/football/arsenal-fc-transfer-news-arteta-nwaneri-recall-b1310104.html",
+          "source": "London Evening Standard"
+        },
+        {
+          "title": "Arsenal transfer news: January decision on 19-year-old star",
+          "url": "https://www.footballtransfertavern.com/arsenal-transfer-news-january-decision-on-19-year-old-star/",
+          "source": "The Transfer Tavern"
+        },
+        {
+          "title": "Arsenal reportedly close to abruptly ending Nwaneri's loan at Dortmund",
+          "url": "https://onefootball.com/en/news/arsenal-reportedly-close-to-abruptly-ending-nwaneris-loan-at-dortmund-44016839",
+          "source": "OneFootball"
+        }
+      ]
+    },
     {
       "geo": "KE",
       "title": "clippers vs warriors",
@@ -12,36 +34,14 @@
           "source": "Sports Mole"
         },
         {
-          "title": "Aaron Gordon scores 19, dishes five assists in win",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-24/aaron-gordon-scores-19-dishes-five-assists-in-win",
-          "source": "NBC Sports"
-        },
-        {
           "title": "LAC 114, GSW 109: Stephen Curry Postgame Media Availability",
           "url": "https://www.nba.com/watch/video/lac-114-gsw-109-stephen-curry-postgame-media-availability?plsrc=nba&collection=steph-curry",
           "source": "NBA.com"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "safaricom mpesa wrapped",
-      "traffic": "500+",
-      "news": [
-        {
-          "title": "Safaricom now has its own Wrapped, and it counts your M-PESA, data and more",
-          "url": "https://tech-ish.com/2026/12/22/safaricom-my-safari-2026-my-oneapp/",
-          "source": "Techish Kenya"
         },
         {
-          "title": "KRA breaks silence as Kenyans share their 2026 M-Pesa Wrapped statistics",
-          "url": "https://peopledaily.digital/news/kra-breaks-silence-as-kenyans-share-their-2026-m-pesa-wrapped-statistics",
-          "source": "People Daily"
-        },
-        {
-          "title": "Safaricom Turns Your Year of Calls, Data and M-PESA Into a Story to Share",
-          "url": "https://techweez.com/2026/12/22/safaricom-my-safari-2026-recap/",
-          "source": "Techweez"
+          "title": "Aaron Gordon scores 19, dishes five assists in win",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-24/aaron-gordon-scores-19-dishes-five-assists-in-win",
+          "source": "NBC Sports"
         }
       ]
     },
@@ -180,6 +180,28 @@
     },
     {
       "geo": "KE",
+      "title": "aliko dangote",
+      "traffic": "100+",
+      "news": [
+        {
+          "title": "From billionaire Aliko Dangote to Johann Rupert: 10 exclusive private clubs where Africa’s wealthy and powerful pay nearly $70,000 for membership",
+          "url": "https://africa.businessinsider.com/local/lifestyle/from-billionaire-aliko-dangote-to-johann-rupert-10-exclusive-private-clubs-where/xd03z7t",
+          "source": "Business Insider Africa"
+        },
+        {
+          "title": "Dangote exports 1.6bn litres fuel, sustains 107% capacity",
+          "url": "https://punchng.com/dangote-exports-1-6bn-litres-fuel-sustains-107-capacity/",
+          "source": "Punch Newspapers"
+        },
+        {
+          "title": "Nigeria consumed 16.39 billion litres of petrol in 11 months",
+          "url": "https://tribuneonlineng.com/nigeria-consumed-16-39-billion-litres-of-petrol-in-11-months/",
+          "source": "Tribune Online"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
       "title": "olympiacos fc",
       "traffic": "100+",
       "news": [
@@ -201,11 +223,6 @@
       ]
     }
   ],
-  "dropped": [
-    {
-      "title": "pyramids fc",
-      "why": "unsafe: 'betting'"
-    }
-  ],
+  "dropped": [],
   "errors": {}
 }
