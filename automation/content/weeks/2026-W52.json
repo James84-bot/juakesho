@@ -7632,6 +7632,81 @@
       "fb_story_id": "1720818256441400",
       "yt_id": "3hlixEH4LOo",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w52-searching-1225",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Friday 25 December",
+      "rows": [
+        {
+          "query": "benni mccarthy harambee stars exit",
+          "label": "500+",
+          "title": "Harambee Stars need strategic reset, not just a foreign coach",
+          "source": "Daily Nation",
+          "url": "https://nation.africa/kenya/blogs-opinion/blogs/harambee-stars-need-strategic-reset-not-just-a-foreign-coach--11254694"
+        },
+        {
+          "query": "absa",
+          "label": "500+",
+          "title": "Absa Bank Kenya Consumer Banking Director Moses Muthui exits bank",
+          "source": "NTV Kenya",
+          "url": "https://ntvkenya.co.ke/news/absa-bank-kenya-consumer-banking-director-moses-muthui-exits-bank/"
+        },
+        {
+          "query": "train tickets bayern ajax match",
+          "label": "200+",
+          "title": "Bayern vs Ajax: Train option opens for fans travelling to stadium",
+          "source": "Daily Nation",
+          "url": "https://nation.africa/kenya/sports/football/bayern-ajax-train-option-opens-fans-travelling-to-stadium-11260502"
+        },
+        {
+          "query": "victor wanyama",
+          "label": "200+",
+          "title": "Ex-Tottenham star Victor Wanyama and McDonald Mariga launch nationwide search for Kenya's next football gem",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en-ke/news/ex-tottenham-star-victor-wanyama-and-mcdonald-mariga-launch-nationwide-search-for-kenya-s-next-football-gem/blt3cc4909d68e612f7"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "link": "https://nation.africa/kenya/blogs-opinion/blogs/harambee-stars-need-strategic-reset-not-just-a-foreign-coach--11254694",
+          "title": "Harambee Stars need strategic reset, not just a foreign coach"
+        },
+        {
+          "outlet": "NTV Kenya",
+          "link": "https://ntvkenya.co.ke/news/absa-bank-kenya-consumer-banking-director-moses-muthui-exits-bank/",
+          "title": "Absa Bank Kenya Consumer Banking Director Moses Muthui exits bank"
+        },
+        {
+          "outlet": "Daily Nation",
+          "link": "https://nation.africa/kenya/sports/football/bayern-ajax-train-option-opens-fans-travelling-to-stadium-11260502",
+          "title": "Bayern vs Ajax: Train option opens for fans travelling to stadium"
+        },
+        {
+          "outlet": "Goal.com",
+          "link": "https://www.goal.com/en-ke/news/ex-tottenham-star-victor-wanyama-and-mcdonald-mariga-launch-nationwide-search-for-kenya-s-next-football-gem/blt3cc4909d68e612f7",
+          "title": "Ex-Tottenham star Victor Wanyama and McDonald Mariga launch nationwide search for Kenya's next football gem"
+        }
+      ],
+      "publish_at": "2026-12-25T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-25T20:04:42+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 3958,
+      "auto": true,
+      "decided_at": "2026-12-25T20:04:46.451601+03:00"
     }
   ],
   "scripts": {
