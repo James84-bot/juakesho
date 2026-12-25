@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-25T15:44:00.706353+00:00",
+  "fetched": "2026-12-25T15:56:35.028605+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -114,28 +114,6 @@
     },
     {
       "geo": "KE",
-      "title": "donald trump",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
-          "url": "https://www.reuters.com/world/middle-east/israel-open-syria-dialogue-israeli-pm-says-after-meeting-trump-2026-12-23/",
-          "source": "Reuters"
-        },
-        {
-          "title": "Israel rethinks Iran strategy as Eisenkot questions 'regime change'",
-          "url": "https://gulfnews.com/world/mena/israel-rethinks-iran-strategy-as-eisenkot-questions-regime-change-1.500795622",
-          "source": "Gulf News"
-        },
-        {
-          "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
-          "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
-          "source": "The Guardian"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
       "title": "muhoozi kainerugaba",
       "traffic": "100+",
       "news": [
@@ -145,9 +123,9 @@
           "source": "Daily Nation"
         },
         {
-          "title": "Museveni's party NRM endorses son Muhoozi as his successor",
-          "url": "https://citizen.digital/article/musevenis-party-nrm-endorses-son-muhoozi-as-his-successor-n396102",
-          "source": "Citizen Digital"
+          "title": "After nearly 41 years in power, Africa's fourth-longest-serving leader gets party backing for his son to succeed him in 2031",
+          "url": "https://africa.businessinsider.com/local/lifestyle/after-nearly-41-years-in-power-africas-fourth-longest-serving-leader-gets-party/f08zgh8",
+          "source": "Business Insider Africa"
         },
         {
           "title": "How CEC meeting gave Muhoozi the 2031 nod",
@@ -181,6 +159,10 @@
     }
   ],
   "dropped": [
+    {
+      "title": "donald trump",
+      "why": "unsafe: 'War'"
+    },
     {
       "title": "israel",
       "why": "unsafe: 'killed'"
