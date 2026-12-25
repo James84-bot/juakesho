@@ -5414,7 +5414,7 @@
           "link": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 4.2/10. Write in natural complete sentences about a specific player's absence instead of generic sports news filler."
@@ -5455,7 +5455,8 @@
       ],
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3840
+      "tg_msg": 3840,
+      "closed_why": "36 h past its slot: the story is old"
     },
     {
       "id": "2026-w52-hot-1224m",
