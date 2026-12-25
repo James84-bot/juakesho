@@ -298,102 +298,100 @@
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
-      "id": "2026-w52-d5-straight-r2",
+      "id": "2026-w52-d5-straight-r3",
       "template": "straight",
       "lane": "campus",
       "series": "Myth or Fact",
-      "claim": "Pay money to secure an official TSC employment letter or police recruitment slot.",
-      "who": "DCI Detectives",
-      "where": "Nairobi",
-      "when": "20 Dec 2026",
+      "claim": "You have an unpaid NTSA traffic fine, pay immediately via this number.",
+      "who": "Viral SMS alerts, Dec 2026",
+      "claim_source": "Unverified SMS and WhatsApp messages sent to Kenyan motorists in December 2026.",
+      "verdict": "false",
+      "truth": "NTSA does not send fine payment alerts using private numbers.",
+      "proof": [
+        "NTSA warned Kenyans against fake text messages demanding traffic fines.",
+        "Official traffic payments are made strictly through verified state channels."
+      ],
+      "pride": "Always verify fines on official portals.",
+      "source": "People Daily, 2026-12-20",
       "side": "none",
       "tone": "explainer",
-      "impact": "Job seekers avoid paying money for fake TSC and police recruitment letters.",
-      "claim_source": "Social media alerts offering paid placement in December 2026",
-      "verdict": "false",
-      "truth": "Police arrested 2 suspects running a fake recruitment letter racket.",
-      "proof": [
-        "Detectives recovered counterfeit TSC appointment letters and forged police papers.",
-        "Public service recruitment does not involve cash payments to third parties."
-      ],
-      "pride": "Official public service jobs require zero bribes.",
-      "source": "People Daily, 2026-12-20",
-      "message": "Public service appointment letters cannot be bought through middle agents.",
-      "action": "Report any person selling public job letters to the nearest police station",
-      "photo_query": "Kenya police vehicle",
-      "caption": "Do not pay anyone for government employment letters. Police arrested 2 suspects in Nairobi after uncovering counterfeit TSC and police appointment letters. Official public hiring is free, People Daily reports, People Daily reports.\n\nHave you ever encountered someone selling public job letters?\n\n#MythOrFact #KenyaOnRecord",
+      "where": "National",
+      "when": "20 Dec 2026",
+      "impact": "Motorists avoid losing money to fraudsters posing as NTSA officers.",
+      "message": "NTSA warned motorists that text messages demanding traffic fines on private numbers are fake.",
+      "action": "Check your traffic fine status directly on the official eCitizen or NTSA portal",
+      "photo_query": "Kenya police vehicle on highway",
+      "hook": "NTSA collects *0* shillings via private numbers.",
       "beats": [
-        "Detectives in *Nairobi* arrested 2 suspects over fake recruitment letters.",
-        "Scammers forged letters for police and TSC vacancies.",
-        "Government job postings never demand cash from applicants.",
-        "Have you ever seen someone *selling* employment letters?"
+        "NTSA collects *0* shillings through private mobile numbers.",
+        "Scammers text motorists demanding instant cash on personal lines.",
+        "Every genuine traffic fine is settled only on *eCitizen*.",
+        "Did you ever get a fake NTSA text?"
       ],
+      "caption": "NTSA collects 0 shillings in traffic fines through private numbers. Fraudsters are sending fake SMS alerts to motorists across Kenya. Check your fine status directly on the official eCitizen portal, People Daily reports.\n\nDid scammers ever text you a fake fine?\n\n#MythOrFact #KenyaOnRecord",
       "bg": "usiku",
       "publish_at": "2026-12-25T17:00:00+03:00",
       "angle": "myth",
+      "version": 1,
       "material": {
         "kind": "myth",
-        "key": "news:https://news.google.com/rss/articles/CBMimAFBVV95cUxQa0Q4Nlk0UkpJcXJzV2pMZHhyaFg0bklKU24wd0FKdV9MV0lhd1BVMmR2bC1FYkxQRGg0MlZPbm40Qy1STVpHU3I3WF9nckZpUFhtVlpRd3dsMWtQRjJXdUlrZGNWQUhpM0cxb3lPRktIaEZVTFJPck5DUXd2bU95SEFENXpmUVB2M2VydEgzNEVNR2lZT3ZXVA?oc=5",
-        "title": "Police arrest 2 over fake TSC and police recruitment letters",
+        "key": "news:https://news.google.com/rss/articles/CBMiswFBVV95cUxNWnNEYzRBclpmUU1aU3YzUFhMWk5ZMnBkT1NxR0RVRUJqTDVmMl9zX0w4a3RUNWpfSG4tM3pucmhVRlk4NWw4Q3R0V3hBT0x0eldoVHF1VmNfWG9rR3B4SUtIMHR6RW50Uk80bU9KajZ1cnhXYUFOWkh2WW4zb3c0dFBnSlgxTHlFRWR2Y0Q3LWNncDU4Ykh3R1hDUExqOTIxX29SSGdvN1BYSjQ2Xzg2X3VZVQ?oc=5",
+        "title": "NTSA warns Kenyans against fake traffic fine messages, clarifies payment channels",
         "outlet": "People Daily",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa0Q4Nlk0UkpJcXJzV2pMZHhyaFg0bklKU24wd0FKdV9MV0lhd1BVMmR2bC1FYkxQRGg0MlZPbm40Qy1STVpHU3I3WF9nckZpUFhtVlpRd3dsMWtQRjJXdUlrZGNWQUhpM0cxb3lPRktIaEZVTFJPck5DUXd2bU95SEFENXpmUVB2M2VydEgzNEVNR2lZT3ZXVA?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWnNEYzRBclpmUU1aU3YzUFhMWk5ZMnBkT1NxR0RVRUJqTDVmMl9zX0w4a3RUNWpfSG4tM3pucmhVRlk4NWw4Q3R0V3hBT0x0eldoVHF1VmNfWG9rR3B4SUtIMHR6RW50Uk80bU9KajZ1cnhXYUFOWkh2WW4zb3c0dFBnSlgxTHlFRWR2Y0Q3LWNncDU4Ykh3R1hDUExqOTIxX29SSGdvN1BYSjQ2Xzg2X3VZVQ?oc=5",
         "published": "2026-12-20"
       },
       "source_links": [
         {
           "outlet": "People Daily",
-          "title": "Police arrest 2 over fake TSC and police recruitment letters",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa0Q4Nlk0UkpJcXJzV2pMZHhyaFg0bklKU24wd0FKdV9MV0lhd1BVMmR2bC1FYkxQRGg0MlZPbm40Qy1STVpHU3I3WF9nckZpUFhtVlpRd3dsMWtQRjJXdUlrZGNWQUhpM0cxb3lPRktIaEZVTFJPck5DUXd2bU95SEFENXpmUVB2M2VydEgzNEVNR2lZT3ZXVA?oc=5",
+          "title": "NTSA warns Kenyans against fake traffic fine messages, clarifies payment channels",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWnNEYzRBclpmUU1aU3YzUFhMWk5ZMnBkT1NxR0RVRUJqTDVmMl9zX0w4a3RUNWpfSG4tM3pucmhVRlk4NWw4Q3R0V3hBT0x0eldoVHF1VmNfWG9rR3B4SUtIMHR6RW50Uk80bU9KajZ1cnhXYUFOWkh2WW4zb3c0dFBnSlgxTHlFRWR2Y0Q3LWNncDU4Ykh3R1hDUExqOTIxX29SSGdvN1BYSjQ2Xzg2X3VZVQ?oc=5",
           "published": "2026-12-20"
         }
       ],
+      "fix": "failed a guard rule",
       "status": "awaiting",
       "guard": {
         "errors": [
-          "'Daily' is not in this post's material (Police arrest 2 over fake TSC and police recruitment letters): say only what it states",
-          "weak: editor scored 6.2/10. Remove duplicate outlet mentions and avoid textbook phrasing like 'Official public service jobs require zero bribes.'"
+          "'Daily' is not in this post's material (NTSA warns Kenyans against fake traffic fine messages, clarifies payment channels): say only what it states"
         ],
         "warnings": [
-          "serious allegation words: attribute them to the record ('the Auditor-General found', 'charged with', 'the court ruled') and keep the source in `source`",
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
           "caption has no send/share/save call: sends and saves drive reach"
         ]
       },
       "critic": {
-        "hook": 5,
-        "send": 6,
+        "hook": 8,
+        "send": 7,
         "clarity": 8,
-        "fresh": 6,
-        "voice": 7,
-        "craft": 6,
-        "picture": 6,
-        "hold": 6,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
         "demand": 8,
-        "action": 5,
-        "fair": 7,
-        "impact": 7,
-        "human": 4,
-        "avg": 6.2,
-        "note": "Remove duplicate outlet mentions and avoid textbook phrasing like 'Official public service jobs require zero bribes.'"
+        "action": 8,
+        "fair": 9,
+        "impact": 8,
+        "human": 8,
+        "avg": 7.9,
+        "note": "Clear, direct myth-busting format with a precise action step."
       },
-      "drafted_at": "2026-12-21T08:39:22.298843+03:00",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:Kenya_50_Shilling_bill,_reverse.jpg",
-      "reel": true,
-      "rephoto_reason": "a picture that does not fit (The story is about appointment letters, not a crime scene.)",
-      "version": 0,
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d5-straight-r2-photo.jpg",
-      "photo_credit": "Photo: Jlewistexas / Wikimedia Commons, CC BY-SA 4.0",
+      "drafted_at": "2026-12-25T15:56:16.993536+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d5-straight-r3-photo.jpg",
+      "photo_credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
       "photo_kind": "symbolic",
       "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:KES0200r.jpg",
       "shot_info": [
         {
-          "credit": "Photo: Jlewistexas / Wikimedia Commons, CC BY-SA 4.0",
+          "credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
           "title": ""
         }
       ],
-      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "tg_msg": 3652,
-      "fresh_checked": "2026-12-24T12:05:06.538887+03:00"
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3940
     },
     {
       "id": "2026-w52-d6-kenya-r2",
@@ -7511,10 +7509,10 @@
     }
   ],
   "scripts": {
-    "radio": "Good morning, listeners! This is your host, Amina, on Kenya on Record. Today we’re talking about a piece of streetwear that’s turning heads across Nairobi – a pair of jeans with Senator Sifuna’s name embroidered on the back. It started as a small design by a local tailor who wanted to capture the festive spirit and the buzz around the senator’s recent push for youth empowerment. The jeans have become a must‑have Christmas gift, especially among university students and young professionals who see it as a statement of both style and political awareness.\n\nWhat’s intriguing is how quickly the trend spread. Social media feeds are filled with photos of people flaunting the denim, tagging the senator, and debating whether it’s a clever marketing move or a cheap gimmick. Some argue it blurs the line between fashion and political endorsement, while others simply love the bold design and the comfort of a good pair of jeans.\n\nWe spoke to the tailor, who says the idea was born out of a desire to support local businesses during the festive season and to give the senator a platform that reaches beyond parliament. He also mentioned that all proceeds go to a youth scholarship fund, adding a charitable twist to the trend.\n\nSo, whether you’re thinking of buying a pair for yourself or as a gift, remember to check the quality, verify the source, and consider the message you’re sending when you wear political merchandise.\n\nKumbuka, ni muhimu kuchunguza bidhaa kabla ya kununua, hasa zile zenye alama za kisiasa. Tunakushukuru kwa kusikiliza, na usisahau kutupa maoni wako kuhusu jeans hizi. Kwaheri na siku njema! (Summary in Kiswahili: Jeans zenye jina la Senator Sifuna zimefanyika maarufu kama zawadi ya Krismasi. Zina changamoto ya kuchanganya mtindo na siasa. Tunapendekeza utafiti wa ubora na chanzo kabla ya kununua.)",
-    "voice_note": "Hey, this is Amina from Kenya on Record. Quick update: the new denim trend – jeans with Senator Sifuna’s name – is everywhere this Christmas. A local tailor designed them to celebrate the season and support a youth scholarship fund. People love the bold look, but there’s debate: is it fashion or political endorsement? If you’re thinking of buying, check the quality and confirm the seller. Remember, wearing political merch sends a message, so choose wisely. That’s all for now – stay stylish and informed!",
-    "sms": "Usiibiwe: Usichukue uamuzi wa kununua nguo za kisiasa bila kuthibitisha ubora na uhalali wa bidhaa.",
-    "reels": "This week’s hottest story: a pair of jeans emblazoned with Senator Sifuna’s name is the must‑have Christmas streetwear. Designed by a local tailor, the denim blends style with a political statement, sparking debate across social media. Are you buying in? Check the quality, verify the source, and think about the message you wear. Stay sharp, stay informed."
+    "radio": "Good day, listeners. This is Kenya on Record.\n\nAs the year winds down, our roads are busy with families travelling upcountry and motorists navigating festive traffic. Unfortunately, opportunists are also working overtime. The National Transport and Safety Authority, NTSA, has issued an urgent advisory warning motorists against a surge of text messages demanding traffic fines on private numbers.\n\nHere is how the scheme works: you receive an SMS claiming you committed a traffic violation, complete with an urgent deadline and a private phone number or unregistered till to send the money. Fearing immediate arrest or trouble at police roadblocks, many drivers panic and transfer cash.\n\nDo not fall for this trap. NTSA does not issue traffic penalties through personal mobile numbers, nor does government revenue collection happen through informal lines. Genuine traffic enforcement is integrated into the official eCitizen platform. If you receive an alarming notification, do not call the number back and do not pay. Instead, log into your eCitizen portal directly and verify your driving records. Accountability begins with refusing to let fear bypass due process.\n\nKwa ufupi kwa lugha ya Taifa: NTSA imetangaza kuwa ujumbe wowote wa SMS unaodai faini ya trafiki na kukuagiza utume pesa kwa nambari ya kibinafsi ni utapeli mtupu. Malipo yote halali ya faini za serikali yanapatikana na kulipwa kupitia mfumo wa eCitizen pekee. Kuwa mwangalifu barabarani na usikubali kuibiwa.",
+    "voice_note": "Habari zenu. Quick heads-up if you are on the road this festive week. If you receive an SMS claiming your vehicle was caught on camera committing a traffic offence and demanding you pay a fine immediately to a private M-Pesa number—do not send that money. NTSA has issued a public warning confirming these messages are completely fake. Fraudsters are preying on holiday travellers, hoping fear will make you panic-pay before checking the facts. Government fines are never routed to personal Safaricom lines or unverified private paybills. Everything genuine sits inside your official eCitizen portal. If you get such a text, ignore the intimidation, do not reply, and verify your records on eCitizen yourself. Please share this note with anyone driving upcountry right now. Let's look out for one another.",
+    "sms": "USIIBIWE: NTSA traffic fines are never sent from personal numbers or paid to personal paybills. Check your genuine penalties on eCitizen. Do not get conned.",
+    "reels": "Got a text claiming you have an instant traffic fine, demanding money sent to a private M-Pesa line? Stop. NTSA has confirmed those messages are entirely fake. Scammers are targeting holiday motorists, using fear of roadblocks to rush you into paying phantom penalties. Legitimate fines only reflect on the verified eCitizen platform—never on private numbers. Don’t panic-pay. Open your official eCitizen portal, verify your records, and don't fund extortion."
   },
   "spend_usd": 0.0
 }
