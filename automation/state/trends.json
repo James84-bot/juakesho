@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-25T13:02:27.955969+00:00",
+  "fetched": "2026-12-25T13:43:34.241187+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -26,6 +26,28 @@
     },
     {
       "geo": "KE",
+      "title": "kenya national highways authority",
+      "traffic": "500+",
+      "news": [
+        {
+          "title": "KeNHA announces eight-hour traffic disruption on Kisumu-Kakamega Highway",
+          "url": "https://www.the-star.co.ke/news/2026-12-24-kenha-announces-8-hour-traffic-disruption-on-kisumu-kakamega-highway",
+          "source": "The Star, Kenya"
+        },
+        {
+          "title": "KeNHA sets eight-hour Vihiga traffic disruption for December 30",
+          "url": "https://5050markets.com/ke/news/kenha-vihiga-traffic-disruption-marathon",
+          "source": "5050 Markets Kenya"
+        },
+        {
+          "title": "KeNHA announces temporary traffic disruptions along Kisumu-Kakamega highway",
+          "url": "https://www.kbc.co.ke/kenha-announces-temporary-traffic-disruptions-along-kisumu-kakamega-highway/",
+          "source": "KBC Digital"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
       "title": "mugisha muntu",
       "traffic": "500+",
       "news": [
@@ -43,6 +65,28 @@
           "title": "The year of arrests, detention and exile",
           "url": "https://observer.ug/news/the-year-of-arrests-detention-and-exile/",
           "source": "Uganda Observer"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "absa",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "Absa Bank Kenya Consumer Banking Director Moses Muthui exits bank",
+          "url": "https://ntvkenya.co.ke/news/absa-bank-kenya-consumer-banking-director-moses-muthui-exits-bank/",
+          "source": "NTV Kenya"
+        },
+        {
+          "title": "Moses Muthui Exits Absa Kenya After Twenty Years",
+          "url": "https://khusoko.com/2026/12/24/moses-muthui-exits-absa-bank-kenya-after-twenty-years/",
+          "source": "Khusoko"
+        },
+        {
+          "title": "Moses Muthui exits Absa after helping shape its consumer banking business in Kenya",
+          "url": "https://techtrendske.co.ke/2026/12/24/moses-muthui-exits-absa/",
+          "source": "TechTrendsKE"
         }
       ]
     },
@@ -70,6 +114,29 @@
     },
     {
       "geo": "KE",
+      "title": "david nandwa",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "HoneyCoin founder David Nandwa is being held by police, his friend says",
+          "url": "https://tech-ish.com/2026/12/25/honeycoin-founder-david-nandwa-held-by-police/",
+          "source": "Techish Kenya"
+        },
+        {
+          "title": "HoneyCoin CEO David Nandwa located in police custody following abduction",
+          "url": "https://hapakenya.com/2026/12/25/honeycoin-ceo-david-nandwa-located-in-police-custody-following-abduction/",
+          "source": "HapaKenya -"
+        },
+        {
+          "title": "Family of HoneyCoin CEO David Nandwa cries foul after Thika Road ‘abduction’",
+          "url": "https://www.tv47.digital/family-of-honeycoin-ceo-david-nandwa-cries-foul-after-thika-road-abduction-173019/",
+          "source": "TV47 Digital"
+        }
+      ],
+      "civic": true
+    },
+    {
+      "geo": "KE",
       "title": "somalia",
       "traffic": "200+",
       "news": [
@@ -92,47 +159,26 @@
     },
     {
       "geo": "KE",
-      "title": "kenya national highways authority",
-      "traffic": "200+",
-      "news": [
-        {
-          "title": "KeNHA announces eight-hour traffic disruption on Kisumu-Kakamega Highway",
-          "url": "https://www.the-star.co.ke/news/2026-12-24-kenha-announces-8-hour-traffic-disruption-on-kisumu-kakamega-highway",
-          "source": "The Star, Kenya"
-        },
-        {
-          "title": "KeNHA sets eight-hour Vihiga traffic disruption for December 30",
-          "url": "https://5050markets.com/ke/news/kenha-vihiga-traffic-disruption-marathon",
-          "source": "5050 Markets Kenya"
-        },
-        {
-          "title": "KeNHA announces temporary traffic disruptions along Kisumu-Kakamega highway",
-          "url": "https://www.kbc.co.ke/kenha-announces-temporary-traffic-disruptions-along-kisumu-kakamega-highway/",
-          "source": "KBC Digital"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "absa",
+      "title": "iraq",
       "traffic": "100+",
       "news": [
         {
-          "title": "Absa Bank Kenya Consumer Banking Director Moses Muthui exits bank",
-          "url": "https://ntvkenya.co.ke/news/absa-bank-kenya-consumer-banking-director-moses-muthui-exits-bank/",
-          "source": "NTV Kenya"
+          "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+          "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+          "source": "Al Jazeera"
         },
         {
-          "title": "Moses Muthui Exits Absa Kenya After Twenty Years",
-          "url": "https://khusoko.com/2026/12/24/moses-muthui-exits-absa-bank-kenya-after-twenty-years/",
-          "source": "Khusoko"
+          "title": "Iraqis call for protest at Iran's embassy in Baghdad over oil tanker attacks",
+          "url": "https://www.iranintl.com/en/202612255901",
+          "source": "Iran International"
         },
         {
-          "title": "Moses Muthui exits Absa after helping shape its consumer banking business in Kenya",
-          "url": "https://techtrendske.co.ke/2026/12/24/moses-muthui-exits-absa/",
-          "source": "TechTrendsKE"
+          "title": "Attacks Target Iraqi Oil Tankers",
+          "url": "https://alhurra.com/en/64020",
+          "source": "الحرة"
         }
-      ]
+      ],
+      "civic": true
     },
     {
       "geo": "KE",
@@ -153,24 +199,6 @@
           "title": "Harambee Stars coach: FKF reveals when Benni McCarthy’s successor will be unveiled amid links to Belgian tactician",
           "url": "https://www.pulse.co.ke/story/harambee-stars-coach-fkf-reveals-when-benni-mccarthys-successor-will-be-unveiled-amid-links-to-belgian-tactician-2026122420582474238",
           "source": "Pulse Kenya"
-        }
-      ],
-      "civic": true
-    },
-    {
-      "geo": "KE",
-      "title": "david nandwa",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "HoneyCoin founder David Nandwa is being held by police, his friend says",
-          "url": "https://tech-ish.com/2026/12/25/honeycoin-founder-david-nandwa-held-by-police/",
-          "source": "Techish Kenya"
-        },
-        {
-          "title": "HoneyCoin CEO David Nandwa located in police custody following abduction",
-          "url": "https://hapakenya.com/2026/12/25/honeycoin-ceo-david-nandwa-located-in-police-custody-following-abduction/",
-          "source": "HapaKenya -"
         }
       ],
       "civic": true
@@ -198,11 +226,6 @@
       ]
     }
   ],
-  "dropped": [
-    {
-      "title": "tottenham vs bournemouth",
-      "why": "unsafe: 'Betting'"
-    }
-  ],
+  "dropped": [],
   "errors": {}
 }

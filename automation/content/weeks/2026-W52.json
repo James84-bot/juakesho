@@ -298,62 +298,62 @@
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
-      "id": "2026-w52-d5-straight-r3",
+      "id": "2026-w52-d5-straight-r4",
       "template": "straight",
       "lane": "campus",
       "series": "Myth or Fact",
-      "claim": "You have an unpaid NTSA traffic fine, pay immediately via this number.",
-      "who": "Viral SMS alerts, Dec 2026",
-      "claim_source": "Unverified SMS and WhatsApp messages sent to Kenyan motorists in December 2026.",
-      "verdict": "false",
-      "truth": "NTSA does not send fine payment alerts using private numbers.",
-      "proof": [
-        "NTSA warned Kenyans against fake text messages demanding traffic fines.",
-        "Official traffic payments are made strictly through verified state channels."
-      ],
-      "pride": "Always verify fines on official portals.",
-      "source": "People Daily, 2026-12-20",
       "side": "none",
       "tone": "explainer",
+      "impact": "Clicking fake NTSA links leads to losing money to scammers.",
       "where": "National",
-      "when": "20 Dec 2026",
-      "impact": "Motorists avoid losing money to fraudsters posing as NTSA officers.",
-      "message": "NTSA warned motorists that text messages demanding traffic fines on private numbers are fake.",
-      "action": "Check your traffic fine status directly on the official eCitizen or NTSA portal",
-      "photo_query": "Kenya police vehicle on highway",
-      "hook": "NTSA collects *0* shillings via private numbers.",
-      "beats": [
-        "NTSA collects *0* shillings through private mobile numbers.",
-        "Scammers text motorists demanding instant cash on personal lines.",
-        "Every genuine traffic fine is settled only on *eCitizen*.",
-        "Did you ever get a fake NTSA text?"
+      "when": "19 Dec 2026",
+      "claim": "Drivers must clear unpaid NTSA instant fines via SMS links.",
+      "who": "SMS fraudsters",
+      "claim_source": "SMS messages sent to Kenyan drivers, December 2026",
+      "verdict": "false",
+      "truth": "NTSA does not send instant fines via SMS links.",
+      "proof": [
+        "Fraudsters send fake SMS alerts directing drivers to bogus payment links.",
+        "Official traffic fine notices appear only on verified government portals."
       ],
-      "caption": "NTSA collects 0 shillings in traffic fines through private numbers. Fraudsters are sending fake SMS alerts to motorists across Kenya. Check your fine status directly on the official eCitizen portal, People Daily reports.\n\nDid scammers ever text you a fake fine?\n\n#MythOrFact #KenyaOnRecord",
+      "pride": "Always verify fines on official portals.",
+      "source": "People Daily, 2026-12-19",
+      "message": "Scammers are using fake NTSA instant fine text messages to con Kenyan drivers.",
+      "action": "Never click payment links in SMS alerts; check fines on official portals.",
+      "beats": [
+        "Scammers send fake *NTSA* instant fine messages to con drivers.",
+        "The text messages direct drivers to bogus payment links.",
+        "Official traffic fines appear only on verified government *portals*.",
+        "Have you received a fake *NTSA* fine message this month?"
+      ],
+      "photo_query": "Kenya police vehicle",
+      "caption": "Scammers are targeting drivers with fake NTSA instant fine text messages. Never click payment links sent by text. Always verify traffic fines on official portals, People Daily reports.\n\nHave you received a fake fine text?\n\n#MythOrFact #Usiibiwe #KenyaOnRecord",
       "bg": "usiku",
-      "publish_at": "2026-12-25T17:00:00+03:00",
+      "publish_at": "2026-12-25T17:28:00+03:00",
       "angle": "myth",
-      "version": 1,
+      "version": 2,
+      "fix": "failed a guard rule",
       "material": {
         "kind": "myth",
-        "key": "news:https://news.google.com/rss/articles/CBMiswFBVV95cUxNWnNEYzRBclpmUU1aU3YzUFhMWk5ZMnBkT1NxR0RVRUJqTDVmMl9zX0w4a3RUNWpfSG4tM3pucmhVRlk4NWw4Q3R0V3hBT0x0eldoVHF1VmNfWG9rR3B4SUtIMHR6RW50Uk80bU9KajZ1cnhXYUFOWkh2WW4zb3c0dFBnSlgxTHlFRWR2Y0Q3LWNncDU4Ykh3R1hDUExqOTIxX29SSGdvN1BYSjQ2Xzg2X3VZVQ?oc=5",
-        "title": "NTSA warns Kenyans against fake traffic fine messages, clarifies payment channels",
+        "key": "news:https://news.google.com/rss/articles/CBMipgFBVV95cUxPUTc2Snd3OUxPczRqZHhCTUhOWklRR2w5VC05ek15UktsZmtkdGUtcXJtX2hSaDJEVXRYZU9LcHVNeWc1Wlp5Y0VYdkdwOXowSWxfb0JrSldHMmRGSklkTGJGOUFQODliQ1h0RlhwTWZ3dDRQMDJpMWZZQVoweVJZWmlPdU5ONHlQbHBsN01fUHJGbm9CUVRhMUw3cTNCWjliNWd1YW5B?oc=5",
+        "title": "How fraudsters are using fake NTSA instant fine message to con drivers",
         "outlet": "People Daily",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWnNEYzRBclpmUU1aU3YzUFhMWk5ZMnBkT1NxR0RVRUJqTDVmMl9zX0w4a3RUNWpfSG4tM3pucmhVRlk4NWw4Q3R0V3hBT0x0eldoVHF1VmNfWG9rR3B4SUtIMHR6RW50Uk80bU9KajZ1cnhXYUFOWkh2WW4zb3c0dFBnSlgxTHlFRWR2Y0Q3LWNncDU4Ykh3R1hDUExqOTIxX29SSGdvN1BYSjQ2Xzg2X3VZVQ?oc=5",
-        "published": "2026-12-20"
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUTc2Snd3OUxPczRqZHhCTUhOWklRR2w5VC05ek15UktsZmtkdGUtcXJtX2hSaDJEVXRYZU9LcHVNeWc1Wlp5Y0VYdkdwOXowSWxfb0JrSldHMmRGSklkTGJGOUFQODliQ1h0RlhwTWZ3dDRQMDJpMWZZQVoweVJZWmlPdU5ONHlQbHBsN01fUHJGbm9CUVRhMUw3cTNCWjliNWd1YW5B?oc=5",
+        "published": "2026-12-19"
       },
       "source_links": [
         {
           "outlet": "People Daily",
-          "title": "NTSA warns Kenyans against fake traffic fine messages, clarifies payment channels",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWnNEYzRBclpmUU1aU3YzUFhMWk5ZMnBkT1NxR0RVRUJqTDVmMl9zX0w4a3RUNWpfSG4tM3pucmhVRlk4NWw4Q3R0V3hBT0x0eldoVHF1VmNfWG9rR3B4SUtIMHR6RW50Uk80bU9KajZ1cnhXYUFOWkh2WW4zb3c0dFBnSlgxTHlFRWR2Y0Q3LWNncDU4Ykh3R1hDUExqOTIxX29SSGdvN1BYSjQ2Xzg2X3VZVQ?oc=5",
-          "published": "2026-12-20"
+          "title": "How fraudsters are using fake NTSA instant fine message to con drivers",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUTc2Snd3OUxPczRqZHhCTUhOWklRR2w5VC05ek15UktsZmtkdGUtcXJtX2hSaDJEVXRYZU9LcHVNeWc1Wlp5Y0VYdkdwOXowSWxfb0JrSldHMmRGSklkTGJGOUFQODliQ1h0RlhwTWZ3dDRQMDJpMWZZQVoweVJZWmlPdU5ONHlQbHBsN01fUHJGbm9CUVRhMUw3cTNCWjliNWd1YW5B?oc=5",
+          "published": "2026-12-19"
         }
       ],
-      "fix": "failed a guard rule",
       "status": "awaiting",
       "guard": {
         "errors": [
-          "'Daily' is not in this post's material (NTSA warns Kenyans against fake traffic fine messages, clarifies payment channels): say only what it states"
+          "'Daily' is not in this post's material (How fraudsters are using fake NTSA instant fine message to con drivers): say only what it states",
+          "weak: editor scored 4.8/10. Use an active news hook from this week's top stories instead of evergreen scam alerts."
         ],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
@@ -361,37 +361,52 @@
         ]
       },
       "critic": {
-        "hook": 8,
-        "send": 7,
-        "clarity": 8,
-        "fresh": 8,
-        "voice": 8,
-        "craft": 8,
-        "picture": 7,
-        "hold": 8,
-        "demand": 8,
-        "action": 8,
-        "fair": 9,
-        "impact": 8,
-        "human": 8,
-        "avg": 7.9,
-        "note": "Clear, direct myth-busting format with a precise action step."
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 4,
+        "craft": 5,
+        "picture": 4,
+        "hold": 5,
+        "demand": 3,
+        "action": 5,
+        "fair": 7,
+        "impact": 5,
+        "human": 4,
+        "avg": 4.8,
+        "note": "Use an active news hook from this week's top stories instead of evergreen scam alerts."
       },
-      "drafted_at": "2026-12-25T15:56:16.993536+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d5-straight-r3-photo.jpg",
-      "photo_credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
-      "photo_kind": "symbolic",
-      "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:KES0200r.jpg",
+      "drafted_at": "2026-12-25T16:53:28.779587+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d5-straight-r4-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/128881-ntsa-issues-safety-checklist-psv-drivers-ahead-festive-season",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d5-straight-r4-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d5-straight-r4-photo-3.jpg"
+      ],
       "shot_info": [
         {
-          "credit": "Photo: Ahandrich / Wikimedia Commons, CC0",
-          "title": ""
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "NTSA Releases Mandatory Road Safety Checklist Targeting Night Drivers"
+        },
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "NTSA Issues Fresh Directives to Long-Distance PSV Drivers, Operators"
+        },
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Drivers Threaten to Paralyse Transport Over NTSA's 2500 Fee"
         }
       ],
-      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "ink": {
+        "3/2": "#F8F7F6"
+      },
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3940
+      "tg_msg": 3947
     },
     {
       "id": "2026-w52-d6-kenya-r2",
@@ -7516,10 +7531,10 @@
     }
   ],
   "scripts": {
-    "radio": "Good day, listeners. This is Kenya on Record.\n\nAs the year winds down, our roads are busy with families travelling upcountry and motorists navigating festive traffic. Unfortunately, opportunists are also working overtime. The National Transport and Safety Authority, NTSA, has issued an urgent advisory warning motorists against a surge of text messages demanding traffic fines on private numbers.\n\nHere is how the scheme works: you receive an SMS claiming you committed a traffic violation, complete with an urgent deadline and a private phone number or unregistered till to send the money. Fearing immediate arrest or trouble at police roadblocks, many drivers panic and transfer cash.\n\nDo not fall for this trap. NTSA does not issue traffic penalties through personal mobile numbers, nor does government revenue collection happen through informal lines. Genuine traffic enforcement is integrated into the official eCitizen platform. If you receive an alarming notification, do not call the number back and do not pay. Instead, log into your eCitizen portal directly and verify your driving records. Accountability begins with refusing to let fear bypass due process.\n\nKwa ufupi kwa lugha ya Taifa: NTSA imetangaza kuwa ujumbe wowote wa SMS unaodai faini ya trafiki na kukuagiza utume pesa kwa nambari ya kibinafsi ni utapeli mtupu. Malipo yote halali ya faini za serikali yanapatikana na kulipwa kupitia mfumo wa eCitizen pekee. Kuwa mwangalifu barabarani na usikubali kuibiwa.",
-    "voice_note": "Habari zenu. Quick heads-up if you are on the road this festive week. If you receive an SMS claiming your vehicle was caught on camera committing a traffic offence and demanding you pay a fine immediately to a private M-Pesa number—do not send that money. NTSA has issued a public warning confirming these messages are completely fake. Fraudsters are preying on holiday travellers, hoping fear will make you panic-pay before checking the facts. Government fines are never routed to personal Safaricom lines or unverified private paybills. Everything genuine sits inside your official eCitizen portal. If you get such a text, ignore the intimidation, do not reply, and verify your records on eCitizen yourself. Please share this note with anyone driving upcountry right now. Let's look out for one another.",
-    "sms": "USIIBIWE: NTSA traffic fines are never sent from personal numbers or paid to personal paybills. Check your genuine penalties on eCitizen. Do not get conned.",
-    "reels": "Got a text claiming you have an instant traffic fine, demanding money sent to a private M-Pesa line? Stop. NTSA has confirmed those messages are entirely fake. Scammers are targeting holiday motorists, using fear of roadblocks to rush you into paying phantom penalties. Legitimate fines only reflect on the verified eCitizen platform—never on private numbers. Don’t panic-pay. Open your official eCitizen portal, verify your records, and don't fund extortion."
+    "radio": "Habari za uzima na karibu kwa Kenya on Record. Today, we are issuing an urgent accountability alert to every motorist and rider across the country.\n\nFraudsters are currently targeting drivers with fake SMS messages claiming to be from the National Transport and Safety Authority, NTSA. The text typically claims that your vehicle was captured committing a traffic violation and demands an immediate 'instant fine' payment via an embedded link or a personal Paybill number. The message often threatens swift license suspension or impoundment if you do not comply right away.\n\nDo not panic, and do not pay. NTSA does not demand instant traffic fines through random SMS links or personal Paybill numbers. Official government traffic fines and statutory fees in Kenya are processed securely through legitimate channels like the eCitizen platform. Clicking suspicious links puts your mobile banking details and personal data at severe risk.\n\nIf you receive one of these messages, do not engage. Verify your vehicle status directly through official government portals. Let us hold fraudsters accountable by staying informed and sharing accurate information.\n\nKwa ufupi: Watapeli wanatuma ujumbe wa uongo wa SMS wakidai kutoka NTSA kuhusu faini za papo hapo za barabarani. NTSA haitumi kiunganishi au Paybill ya kibinafsi kulipisha faini. Faini zote halali zinalipwa kupitia mfumo wa eCitizen pekee. Usibonyeze link yoyote na usitume pesa. Hii ni Kenya on Record.",
+    "voice_note": "Hapa ni Kenya on Record na hii ni alert muhimu sana kwa madereva wote. Kuna utapeli mpya unatrend. Scammers wanatuma SMS za uongo zikionekana kama zimetoka NTSA, wakidai gari au pikipiki yako imeshikwa na kosa la barabarani na unastahili kulipa 'instant fine' mara moja.\n\nWanakutumia link au Paybill namba wakikutishia kuwa usipolipa sasa hivi utachukuliwa hatua. Usiingie kwa hiyo trap! NTSA haitumi SMS za kukuitisha pesa haraka-haraka kupitia nambari ngeni au links za ajabu. Faini zote halali za serikali zinalipwa kupitia portal ya eCitizen.\n\nUkipata SMS kama hiyo, usiclick link na usitume pesa hata sarafu moja. Share voice note hii kwa WhatsApp groups za madereva ndio wenzetu wasiibiwe. Tuwe macho!",
+    "sms": "USIIBIWE: NTSA haitumi SMS za instant fine zikiwa na links au Paybills za kibinafsi. Lipa faini halali kupitia eCitizen pekee. Usitume pesa!",
+    "reels": "Got an SMS claiming NTSA has charged you an instant traffic fine? Stop right there! Scammers are targeting Kenyan drivers with fake text messages demanding urgent payments via suspicious links. Remember: NTSA will never ask for payment through personal Paybills or unverified links. All legitimate fines are handled through eCitizen. Don't panic, don't click, and don't send money. Follow Kenya on Record to stay safe."
   },
   "spend_usd": 0.0
 }
