@@ -7530,13 +7530,106 @@
       "fb_story_id": "3059662397705984",
       "yt_id": "BDyuC_3_d_s",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w52-hot-1225e",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Pastoralists",
+      "line": "Government spokesman Charles Owino admitted police killed *over 100 cattle* while chasing rustlers.",
+      "fact": "Government Spokesman Charles Owino confirmed police shot the livestock during an operation in West Pokot.",
+      "source": "Tuko News, 2026-12-25",
+      "photo_query": "cattle grazing Kenya",
+      "message": "Police killed over 100 livestock in West Pokot during a security operation, wiping out family livelihoods.",
+      "action": "Report illegal destruction of property to KNCHR via info@knchr.org.",
+      "beats": [
+        "Police killed *over 100 cattle* during an operation in West Pokot.",
+        "Government Spokesman Charles Owino called the killings regrettable.",
+        "Pastoralist families lost their entire income in one afternoon.",
+        "Should police compensate the affected farmers for their livestock?"
+      ],
+      "who": "National Police Service",
+      "where": "West Pokot",
+      "when": "25 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Pastoralist families in West Pokot lost their herds and main source of income.",
+      "caption": "Government Spokesman Charles Owino confirmed that police killed over 100 cattle while chasing rustlers in West Pokot. Families lost their livelihoods in one afternoon. Report illegal destruction of property to KNCHR via info@knchr.org.\n\n#WestPokot #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-25T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Kajiado hospital closures left patients stranded on Christmas Day without care.",
+        "The People's Coalition challenged IEBC over past results and demanded reforms before 2027.",
+        "Two suspects were arrested in Nairobi over a Sh91.8 million M-Pesa fraud syndicate.",
+        "IEBC faces opposition pressure to drop Miru Systems or risk nationwide election protests."
+      ],
+      "quotes": [],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "source_links": [
+        {
+          "outlet": "Tuko News",
+          "title": "\"It's regrettable\": Owino admits police killed 100+ cattle chasing rustlers",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWXdsVThZdnNvUFBrdHUzbTlFWm5IbjRCbkgzbWQteVdEZXlldGFXZHJ6YUUyaXdscXpyWFJlRzNGTVdSYmZKWDgybkJVb21RaG1MZHdHaE1DYkxLMzRRVnFuVHgyM3pTMFRlUERLOWVJX1o2V21lSU5tSW1wVmZKUEF1RE5Tcm0xUF9LV2pzM25YUlBJaUllUFRPSUhTVTFLN2x3?oc=5",
+          "published": "2026-12-25"
+        }
+      ],
+      "critic": {
+        "hook": 9,
+        "send": 8,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 9,
+        "craft": 9,
+        "picture": 9,
+        "hold": 9,
+        "demand": 8,
+        "action": 9,
+        "fair": 9,
+        "impact": 9,
+        "human": 9,
+        "avg": 8.8,
+        "note": "Strong, direct reporting on a major local loss with a clear accountability demand."
+      },
+      "drafted_at": "2026-12-25T18:17:19.483394+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1225e-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129236-govt-compensates-samburu-residents-over-cattle-killed-during-security-operation",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "County Govt Begins Compensation After Police Killed Hundreds of Cattle in Samburu"
+        }
+      ],
+      "tv_clip": {
+        "channel": "Citizen TV",
+        "title": "Government spokesman Charles Owino confirms police killed livestock in West Pokot",
+        "url": "https://www.youtube.com/watch?v=v-YcNhze6b0"
+      },
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/videos/2026-w52-hot-1225e-broll.mp4",
+      "broll_credit": "Footage: NickyPe / Pixabay",
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3950,
+      "auto": true,
+      "decided_at": "2026-12-25T18:22:34.868717+03:00"
     }
   ],
   "scripts": {
-    "radio": "Habari za uzima na karibu kwa Kenya on Record. Today, we are issuing an urgent accountability alert to every motorist and rider across the country.\n\nFraudsters are currently targeting drivers with fake SMS messages claiming to be from the National Transport and Safety Authority, NTSA. The text typically claims that your vehicle was captured committing a traffic violation and demands an immediate 'instant fine' payment via an embedded link or a personal Paybill number. The message often threatens swift license suspension or impoundment if you do not comply right away.\n\nDo not panic, and do not pay. NTSA does not demand instant traffic fines through random SMS links or personal Paybill numbers. Official government traffic fines and statutory fees in Kenya are processed securely through legitimate channels like the eCitizen platform. Clicking suspicious links puts your mobile banking details and personal data at severe risk.\n\nIf you receive one of these messages, do not engage. Verify your vehicle status directly through official government portals. Let us hold fraudsters accountable by staying informed and sharing accurate information.\n\nKwa ufupi: Watapeli wanatuma ujumbe wa uongo wa SMS wakidai kutoka NTSA kuhusu faini za papo hapo za barabarani. NTSA haitumi kiunganishi au Paybill ya kibinafsi kulipisha faini. Faini zote halali zinalipwa kupitia mfumo wa eCitizen pekee. Usibonyeze link yoyote na usitume pesa. Hii ni Kenya on Record.",
-    "voice_note": "Hapa ni Kenya on Record na hii ni alert muhimu sana kwa madereva wote. Kuna utapeli mpya unatrend. Scammers wanatuma SMS za uongo zikionekana kama zimetoka NTSA, wakidai gari au pikipiki yako imeshikwa na kosa la barabarani na unastahili kulipa 'instant fine' mara moja.\n\nWanakutumia link au Paybill namba wakikutishia kuwa usipolipa sasa hivi utachukuliwa hatua. Usiingie kwa hiyo trap! NTSA haitumi SMS za kukuitisha pesa haraka-haraka kupitia nambari ngeni au links za ajabu. Faini zote halali za serikali zinalipwa kupitia portal ya eCitizen.\n\nUkipata SMS kama hiyo, usiclick link na usitume pesa hata sarafu moja. Share voice note hii kwa WhatsApp groups za madereva ndio wenzetu wasiibiwe. Tuwe macho!",
-    "sms": "USIIBIWE: NTSA haitumi SMS za instant fine zikiwa na links au Paybills za kibinafsi. Lipa faini halali kupitia eCitizen pekee. Usitume pesa!",
-    "reels": "Got an SMS claiming NTSA has charged you an instant traffic fine? Stop right there! Scammers are targeting Kenyan drivers with fake text messages demanding urgent payments via suspicious links. Remember: NTSA will never ask for payment through personal Paybills or unverified links. All legitimate fines are handled through eCitizen. Don't panic, don't click, and don't send money. Follow Kenya on Record to stay safe."
+    "radio": "Welcome back to Kenya on Record. Today, we bring you a troubling update from West Pokot, where a recent security operation has left families completely devastated—not by criminals, but by the actions of law enforcement officers. Reports confirm that police killed over one hundred livestock during the operation. For pastoralist communities, livestock is not just animals; it represents family savings, school fees, daily sustenance, and economic survival. Wiping out these herds in a single sweep destroys generations of livelihood and leaves innocent citizens destitute. While security operations aim to restore order, collective punishment and destruction of private property violate the law. Article 40 of the Kenyan Constitution protects the right to property, and the National Police Service Act demands professionalism and accountability from every officer. We call upon the Independent Policing Oversight Authority to investigate this matter urgently and ensure the affected families are compensated. \n\nKwa ufupi: Katika kaunti ya West Pokot, polisi wamewauwa zaidi ya mifugo mia moja wakati wa operesheni ya usalama, na kuharibu kabisa maisha ya familia nyingi. Operesheni za usalama hazipaswi kuwa adhabu kwa wananchi wasio na hatia. Serikali lazima ichukue hatua za kisheria dhidi ya waliotekeleza kitendo hiki na kuwafidia waathiriwa mara moja.",
+    "voice_note": "Habari zenu. This is Kenya on Record with a critical update from West Pokot. During a recent security operation, police officers shot and killed over one hundred livestock, wiping out family livelihoods in an instant. In pastoralist households, cattle and goats are life—they pay school fees, buy food, and guarantee survival. Security operations are meant to disarm criminals and keep peace, not inflict collective punishment on innocent families. Destroying citizen property violates Article 40 of our Constitution and the Police Service Act. We need answers. IPOA must investigate this destruction immediately, and the government must compensate these families. Please share this message so this injustice is not swept under the rug.",
+    "sms": "Usiibiwe Tip: Police cannot lawfully destroy your property or livestock during ops. Article 40 protects you. Report officer misconduct to IPOA on 1559.",
+    "reels": "Over 100 livestock killed in West Pokot—not by bandits, but by police during a security operation. In pastoralist communities, livestock is everything: food, education, and savings. Wiping them out is not law enforcement; it is collective punishment. Security ops must respect citizen rights and property. Who will compensate these families? We demand full accountability now."
   },
   "spend_usd": 0.0
 }
