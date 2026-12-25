@@ -6843,7 +6843,7 @@
         }
       ],
       "quotes": [],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": [
@@ -6884,7 +6884,14 @@
       "reel": true,
       "tg_msg": 3916,
       "auto": true,
-      "decided_at": "2026-12-25T11:46:47.194542+03:00"
+      "decided_at": "2026-12-25T11:46:47.194542+03:00",
+      "published_at": "2026-12-25T13:04:00.071892+03:00",
+      "ig_id": "18141107665708445",
+      "fb_id": "1869504840953161",
+      "story_id": "18140062720676227",
+      "fb_story_id": "1867316597933649",
+      "yt_id": "cnGJIfN11qI",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w52-hot-1225b1243",
@@ -6969,7 +6976,7 @@
           "link": "https://peopledaily.digital/inside-politics/gachagua-welcomes-iebc-response-to-opposition-demands"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [
           "weak: editor scored 6.8/10. Remove hashtags from caption to fix the machine-like formatting."
@@ -7024,7 +7031,16 @@
       "tg_msg": 3920,
       "auto": true,
       "decided_at": "2026-12-25T12:56:47.411499+03:00",
-      "auto_why": "best of 1 version(s): editor 6.8/10, every other check passed"
+      "auto_why": "best of 1 version(s): editor 6.8/10, every other check passed",
+      "photo_checked": "2026-12-25T13:03:15.509365+03:00",
+      "photo_fit": "2026-12-25T13:03:15.509381+03:00",
+      "published_at": "2026-12-25T13:05:50.300773+03:00",
+      "ig_id": "18108046247653954",
+      "fb_id": "1843097643609566",
+      "story_id": "18090053366705960",
+      "fb_story_id": "1071769905965403",
+      "yt_id": "9FjuSfFLug4",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
