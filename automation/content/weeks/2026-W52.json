@@ -349,7 +349,7 @@
           "published": "2026-12-19"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "'Daily' is not in this post's material (How fraudsters are using fake NTSA instant fine message to con drivers): say only what it states",
@@ -408,7 +408,8 @@
       "reel": true,
       "tg_msg": 3947,
       "photo_checked": "2026-12-25T17:00:25.347982+03:00",
-      "photo_fit": "2026-12-25T17:00:25.347995+03:00"
+      "photo_fit": "2026-12-25T17:00:25.347995+03:00",
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w52-d6-kenya-r2",
