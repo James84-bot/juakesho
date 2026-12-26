@@ -8586,13 +8586,249 @@
       "tg_msg": 3997,
       "auto": true,
       "decided_at": "2026-12-26T17:59:40.403807+03:00"
+    },
+    {
+      "id": "2026-w52-hot-1226e",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Western Leaders",
+      "line": "Western Kenya leaders *endorsed* President Ruto for 2027 at the Bukhungu III rally in Kakamega.",
+      "fact": "Prime CS Musalia Mudavadi and COTU boss Francis Atwoli led the Bukhungu rally on Boxing Day.",
+      "source": "Daily Nation, 2026-12-26, Capital FM News, 2026-12-26",
+      "photo_query": "Bukhungu Stadium Kakamega",
+      "message": "Western Kenya leaders endorsed President Ruto's 2027 re-election bid at the Bukhungu III rally in Kakamega.",
+      "action": "Track project promises made by elected leaders in your region ahead of 2027",
+      "who": "Prime CS Musalia Mudavadi",
+      "where": "Kakamega",
+      "when": "26 Dec 2026",
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Voters judge political alignments against development progress and public service delivery.",
+      "caption": "Western Kenya leaders gathered at Bukhungu Stadium in Kakamega to endorse President Ruto's 2027 re-election bid. Prime CS Musalia Mudavadi rallied the region to back the administration's agenda.\n\nWill political endorsements shape how you vote in 2027?\n\n#BukhunguIII #KenyaOnRecord",
+      "beats": [
+        "Western leaders endorsed President Ruto for 2027 at Bukhungu Stadium.",
+        "Mudavadi: “We resolve to unite Western region behind a common political development agenda”",
+        "Leaders promised a united political bloc ahead of the election.",
+        "Will political endorsements change *how you vote* in 2027?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-26T20:00:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "M-Pesa cannot automatically recover money already withdrawn by a wrong recipient.",
+        "KRA has reminded taxpayers to prepare and file their individual income tax returns ahead of the 2027 deadline.",
+        "Vivian Cheruiyot headlines the elite women field at the Houston Marathon.",
+        "Kenya is sending beach volleyball squads to compete in the regional Zone 5 tour in Tanzania."
+      ],
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Bukhungu 3: Mudavadi seeks Luhya unity as Western leaders pledge loyalty to Ruto",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQTdBemNoeDZjelJjd1JMWWJqRVRobjJJbm5rWno0UEh1ODlFWi1qMDM4RjlReG9tc1dYZFNab1lFM3pVOEtMc3RHSDZET213NUliUXg1Rmxsd2h1N1FtZjV3V2FzRjFmYU1jekl1Z3ladi1Qd2E1RUx4OEVtdDZLV1Vhb3BVOFJESkJaRFg1Y1U4ODVjLTdMVkhQT0NCd0pBM1lIRjV1YU9RZ05CcGNPSEs5ME9mbFlTMjBBdmVjdzhEOWhUc2JRSHVyZGlKams?oc=5",
+          "published": "2026-12-26"
+        },
+        {
+          "outlet": "Capital FM News",
+          "title": "Bukhungu III endorses Ruto’s 2027 re-election, seeks united Luhya political bloc",
+          "link": "https://capitalfm.africa/bukhungu-iii-endorses-rutos-2027-re-election-seeks-united-luhya-political-bloc/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-26"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "And political organization. We resolve to unite Western region behind a common political development agenda. We refuse to remain numerically strong but politically fragmented. Our strength must translate into a united voice, better bargaining power and meaningful influence in national decision making",
+          "speaker": "Mudavadi",
+          "context": "“And political organization. We resolve to unite Western region behind a common political development agenda. We refuse to remain numerically strong but politically fragmented. Our strength must translate into a united voice, better bargaining power and meaningful influence in national decision making,” Mudavadi declar",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/inside-politics/bukhungu-iii-mudavadi-announces-2-key-resolutions-on-luhyas-political-future"
+        },
+        {
+          "text": "Hatuwezi kupangiwa kiongozi. Sisi wenyewe tutachagua kiongozi wetu",
+          "speaker": "Atwoli",
+          "context": "Listen \"Bukhungu III: Western Kenya leaders back President Ruto as Sifuna allies plan rival rally. Summary. Atwoli, alongside Prime Cabinet Secretary (PCS) Musalia Mudavadi and National Assembly Speaker Moses Wetangula, told the gathering, dubbed Bukhungu III, that the region had the right to determine its political le",
+          "outlet": "The Eastleigh Voice",
+          "link": "https://eastleighvoice.co.ke/news/438525/bukhungu-iii-western-kenya-leaders-back-president-ruto-as-sifuna-allies-plan-rival-rally"
+        },
+        {
+          "text": "And political organisation. We resolve to unite the Western region behind a common political development agenda. We refuse to remain numerically strong but politically fragmented. Our strength must translate into a united voice, better bargaining power and meaningful influence in national decision-making",
+          "speaker": "Mudavadi",
+          "context": "Listen \"Bukhungu III: Western Kenya leaders back President Ruto as Sifuna allies plan rival rally. Summary. Atwoli, alongside Prime Cabinet Secretary (PCS) Musalia Mudavadi and National Assembly Speaker Moses Wetangula, told the gathering, dubbed Bukhungu III, that the region had the right to determine its political le",
+          "outlet": "The Eastleigh Voice",
+          "link": "https://eastleighvoice.co.ke/news/438525/bukhungu-iii-western-kenya-leaders-back-president-ruto-as-sifuna-allies-plan-rival-rally"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.2/10. Remove the generic closing question and textbook hashtags, and state concretely what numbers or seats Mudavadi is chasing."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 9,
+        "action": 5,
+        "fair": 5,
+        "impact": 5,
+        "human": 4,
+        "avg": 5.2,
+        "note": "Remove the generic closing question and textbook hashtags, and state concretely what numbers or seats Mudavadi is chasing."
+      },
+      "drafted_at": "2026-12-26T18:30:17.185837+03:00",
+      "replaced_by": "2026-w52-hot-1226e-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1226e-photo.jpg",
+      "photo_credit": "Photo: KBC · Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/luhya-leaders-back-rutos-re-election-bid-at-bukhungu-iii-meeting/",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1226e-photo-2.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "Luhya leaders back Ruto’s re-election bid at Bukhungu III meeting"
+        },
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Mudavadi Reveals Key Decisions Reached at Bukhungu III"
+        }
+      ],
+      "tv_clip": {
+        "channel": "NTV Kenya",
+        "title": "Western Kenya leaders endorse Ruto's re-election at Bukhungu III",
+        "url": "https://www.youtube.com/watch?v=TqEd2plxjUw"
+      },
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4009
+    },
+    {
+      "id": "2026-w52-hot-1226e-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Bukhungu Rally",
+      "line": "Western Kenya leaders endorsed President Ruto's *re-election* bid for 2027.",
+      "fact": "COTU Secretary-General Francis Atwoli hosted Western leaders in Kakamega for Bukhungu III.",
+      "message": "Western leaders endorsed Ruto's 2027 bid at Bukhungu III while rivals planned rival rallies.",
+      "action": "Check your voter registration details at the IEBC portal.",
+      "photo_query": "Kakamega town street Kenya",
+      "source": "Daily Nation, 2026-12-26, Capital FM News, 2026-12-26",
+      "beats": [
+        "Western leaders backed Ruto's 2027 *re-election* at Bukhungu III.",
+        "Atwoli: “Hatuwezi kupangiwa kiongozi. Sisi wenyewe tutachagua kiongozi wetu”",
+        "Rival leaders have announced plans for opposing rallies in the region.",
+        "Tell us below: will this push unite voters in Western Kenya?"
+      ],
+      "caption": "Western leaders backed Ruto's 2027 re-election bid at Bukhungu III in Kakamega, while rival camps plan their own meetings.\n\nTell us below: will this push unite voters in Western Kenya?\n\n#Bukhungu #KenyaOnRecord",
+      "who": "COTU Secretary-General Francis Atwoli",
+      "where": "Kakamega",
+      "when": "26 Dec 2026",
+      "side": "both",
+      "tone": "explainer",
+      "impact": "Political realignments in Western Kenya shape the 2027 presidential race and local campaigns.",
+      "bg": "usiku",
+      "publish_at": "2026-12-26T20:00:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "M-Pesa cannot automatically recover money already withdrawn by a wrong recipient.",
+        "KRA has reminded taxpayers to prepare and file their individual income tax returns ahead of the 2027 deadline.",
+        "Vivian Cheruiyot headlines the elite women field at the Houston Marathon.",
+        "Kenya is sending beach volleyball squads to compete in the regional Zone 5 tour in Tanzania.",
+        "Western Kenya leaders endorsed President Ruto's 2027 re-election bid at the Bukhungu III rally in Kakamega."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "Hatuwezi kupangiwa kiongozi. Sisi wenyewe tutachagua kiongozi wetu",
+          "speaker": "Atwoli",
+          "context": "Listen \"Bukhungu III: Western Kenya leaders back President Ruto as Sifuna allies plan rival rally. Summary. Atwoli, alongside Prime Cabinet Secretary (PCS) Musalia Mudavadi and National Assembly Speaker Moses Wetangula, told the gathering, dubbed Bukhungu III, that the region had the right to determine its political le",
+          "outlet": "The Eastleigh Voice",
+          "link": "https://eastleighvoice.co.ke/news/438525/bukhungu-iii-western-kenya-leaders-back-president-ruto-as-sifuna-allies-plan-rival-rally"
+        },
+        {
+          "text": "And political organisation. We resolve to unite the Western region behind a common political development agenda. We refuse to remain numerically strong but politically fragmented. Our strength must translate into a united voice, better bargaining power and meaningful influence in national decision-making",
+          "speaker": "Mudavadi",
+          "context": "Listen \"Bukhungu III: Western Kenya leaders back President Ruto as Sifuna allies plan rival rally. Summary. Atwoli, alongside Prime Cabinet Secretary (PCS) Musalia Mudavadi and National Assembly Speaker Moses Wetangula, told the gathering, dubbed Bukhungu III, that the region had the right to determine its political le",
+          "outlet": "The Eastleigh Voice",
+          "link": "https://eastleighvoice.co.ke/news/438525/bukhungu-iii-western-kenya-leaders-back-president-ruto-as-sifuna-allies-plan-rival-rally"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Bukhungu 3: Mudavadi seeks Luhya unity as Western leaders pledge loyalty to Ruto",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQTdBemNoeDZjelJjd1JMWWJqRVRobjJJbm5rWno0UEh1ODlFWi1qMDM4RjlReG9tc1dYZFNab1lFM3pVOEtMc3RHSDZET213NUliUXg1Rmxsd2h1N1FtZjV3V2FzRjFmYU1jekl1Z3ladi1Qd2E1RUx4OEVtdDZLV1Vhb3BVOFJESkJaRFg1Y1U4ODVjLTdMVkhQT0NCd0pBM1lIRjV1YU9RZ05CcGNPSEs5ME9mbFlTMjBBdmVjdzhEOWhUc2JRSHVyZGlKams?oc=5",
+          "published": "2026-12-26"
+        },
+        {
+          "outlet": "Capital FM News",
+          "title": "Bukhungu III endorses Ruto’s 2027 re-election, seeks united Luhya political bloc",
+          "link": "https://capitalfm.africa/bukhungu-iii-endorses-rutos-2027-re-election-seeks-united-luhya-political-bloc/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-26"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 9,
+        "send": 8,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 9,
+        "craft": 9,
+        "picture": 7,
+        "hold": 9,
+        "demand": 10,
+        "action": 6,
+        "fair": 9,
+        "impact": 8,
+        "human": 9,
+        "avg": 8.5,
+        "note": "Replace the generic voter registration prompt with a specific, lawful demand or question about the Bukhungu declaration."
+      },
+      "drafted_at": "2026-12-26T18:32:23.835036+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1226e-r2-photo.jpg",
+      "photo_credit": "Photo: The Eastleigh Voice / Moses Wetangula",
+      "photo_kind": "posted",
+      "photo_outlet": "The Eastleigh Voice",
+      "photo_source": "https://eastleighvoice.co.ke/news/438525/bukhungu-iii-western-kenya-leaders-back-president-ruto-as-sifuna-allies-plan-rival-rally",
+      "shot_info": [
+        {
+          "credit": "Photo: The Eastleigh Voice / Moses Wetangula",
+          "title": "Bukhungu III: Western Kenya leaders back President Ruto as Sifuna allies plan rival rally"
+        }
+      ],
+      "tv_clip": {
+        "channel": "KTN News",
+        "title": "Western leaders converge in Kakamega for Bukhungu 3 meeting convened by  COTU SG Francis Atwoli",
+        "url": "https://www.youtube.com/watch?v=vwcPQzk3J1c"
+      },
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4010,
+      "auto": true,
+      "decided_at": "2026-12-26T18:36:26.178356+03:00"
     }
   ],
   "scripts": {
-    "radio": "Good evening listeners, welcome to Kenya on Record. This week, we look beyond our borders—all the way into outer space. While industrial giants like Japan are building advanced space surveillance satellites, Kenya is quietly taking a crucial leadership role on our continent. Right now, Kenya is guiding 16 African nations in formulating space laws and regulatory frameworks.\n\nNow, it is easy to hear the word 'space' and think it has nothing to do with everyday life in Nairobi, Kisumu, or Kilifi. But think about it: satellite data powers your daily weather forecasts, agricultural planning, GPS mapping, and internet infrastructure. Space technology involves massive public investments and international security partnerships. If African nations do not participate in setting global space policy, we risk becoming passive consumers of foreign technology under rules we had no say in creating.\n\nLeading 16 countries shows what Kenya is capable of when we focus on strategic policy. But as our leaders write laws for orbit, we must also ensure public tech expenditure back home remains transparent and accountable to citizens.\n\nKwa ufupi: Kenya inaongoza nchi 16 za Afrika kutengeneza sheria za anga za juu wakati mataifa kama Japan yakizindua satelaiti za usalama. Anga si ya roketi tu; inahusu data yetu, kilimo, na fedha za umma. Ni muhimu tuhakikishe rasilimali na haki zetu zinalindwa vyema.",
-    "voice_note": "Habari yenu. Here’s something you might have missed this week. While Japan is busy launching high-tech space surveillance satellites, Kenya is actually stepping up on the continental stage. We are currently leading 16 African nations to draft and shape international space laws.\n\nNow, you might ask: why does space law matter when we have everyday challenges on the ground? It matters because satellite technology controls everything from climate monitoring and farming data to telecommunications and national security. Billions of shillings go into tech partnerships globally. If Africa doesn't have a seat at the table to govern outer space, we end up consuming foreign technologies on terms set entirely by others.\n\nKenya leading this conversation is a big deal, but governance requires accountability back home too. Share this with a friend and let’s keep our leadership accountable, on earth and in orbit.",
-    "sms": "Usiibiwe tip: Space policy affects your privacy & public tech budgets. Demand transparency on how Kenya funds & uses satellite data. #KenyaOnRecord",
-    "reels": "While global powers like Japan race to build space surveillance satellites, Kenya is quietly taking the lead for 16 African nations to shape global space laws. But why should this matter to you? Because space isn't just about rockets—it’s about data privacy, satellite tracking, and public spending. If we don't write the rules now, others will write them for us. Stay informed with Kenya on Record."
+    "radio": "Habari za wiki hii kutoka Kenya on Record. Mimi ni mtangazaji wako, na leo tunaangazia siasa za ardhini. Siasa za 2027 zimeanza kupasha moto mapema, na wiki hii joto lilikuwa juu huko Kakamega wakati wa mkutano wa Bukhungu III.\n\nWakati viongozi wa Magharibi mwa Kenya walipokuwa wakitumia jukwaa hilo kutoa baraka zao kwa azma ya Rais William Ruto ya kuwania muhula wa pili mwaka 2027, upande wa pili mambo yalikuwa tofauti. Wanasiasa pinzani walikuwa wanapanga mikakati ya mikutano pinzani ili kupima nguvu na kuonyesha kwamba eneo hilo halijafungwa kwenye kapu moja la kisiasa.\n\nKama kawaida yetu hapa Kenya on Record, tunakukumbusha mwananchi: wakati wanasiasa wanapanga mikakati yao ya uchaguzi na kutafuta miungano, wewe unapaswa kuangalia masilahi yako ya kimsingi. Usikubali kutumiwa kama ngazi ya kisiasa bila kuuliza maswali kuhusu maendeleo, gharama ya maisha, na huduma za msingi.\n\nHii ndiyo Kenya on Record, tunalinda uwajibikaji.\n\n***\n\n*Ufupi kwa Kiswahili:* Huko Bukhungu III, viongozi wa Magharibi walimuidhinisha Ruto kwa 2027 huku wapinzani wakipanga mikutano pinzani ya kisiasa.",
+    "voice_note": "Wadau, mambo vipi? Hapa ni Kenya on Record na dondoo ya wiki. Wiki hii Bukhungu III ndiyo ilikuwa habari ya mjini. Wakati viongozi wa Magharibi walipokuwa wakipiga mhuri na kuidhinisha azma ya Rais Ruto ya 2027, upande wa pili wapinzani walikuwa wanapanga mikutano pinzani kuonyesha nguvu zao. Siasa za 2027 zimeanza mapema sana. Sasa swali ni hili: katikati ya hii mivutano yote ya kisiasa, je, masilahi yako kama mwananchi yanasikika? Tukumbuke kujiandikisha na kufuatilia rekodi za viongozi wetu badala ya kufuata tu mikurupuko ya kisiasa. Tuwe macho!",
+    "sms": "Usiibiwe na siasa za 2027 mapema! Viongozi wanapopanga miungano huko Bukhungu na kwingineko, angalia maendeleo yako kwanza. Kenya on Record.",
+    "reels": "[Visual: Picha ya Bukhungu III ikifuatiwa na picha ya viongozi wakifanya mikutano pinzani]\n\nSiasa za 2027 zimewaka moto! Wiki hii huko Kakamega, Bukhungu III ilikuwa uwanja wa vita vya kisiasa. Wakati viongozi wa Magharibi walipomuidhinisha Rais Ruto kwa muhula wa pili, upande wa pili ulifanya mikutano pinzani kuonyesha nguvu. Je, huu ni mwanzo wa ushindani mkali au ni michezo ya kisiasa tu? Fuatilia ukweli hapa Kenya on Record."
   },
   "spend_usd": 0.0
 }

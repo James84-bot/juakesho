@@ -1,6 +1,28 @@
 {
-  "fetched": "2026-12-26T15:11:57.980955+00:00",
+  "fetched": "2026-12-26T15:23:20.858114+00:00",
   "safe": [
+    {
+      "geo": "KE",
+      "title": "talanta sport city stadium tickets",
+      "traffic": "100+",
+      "news": [
+        {
+          "title": "Sale of tickets for Bayern vs Ajax friendly match resumes",
+          "url": "https://nation.africa/kenya/sports/football/sale-of-tickets-for-bayern-v-ajax-friendly-match-resumes--11258410",
+          "source": "Daily Nation"
+        },
+        {
+          "title": "Kenyans snap up tickets for January Bayern-Ajax friendly",
+          "url": "https://ntvkenya.co.ke/news/kenyans-snap-up-tickets-for-january-bayern-ajax-friendly/",
+          "source": "NTV Kenya"
+        },
+        {
+          "title": "Despite raking in millions, Bayern face fierce criticism over Africa trip",
+          "url": "https://www.goal.com/en/news/despite-raking-in-millions-bayern-face-fierce-criticism-over-africa-trip/bltbbbc50332f5a6919",
+          "source": "Goal.com"
+        }
+      ]
+    },
     {
       "geo": "KE",
       "title": "el niño–southern oscillation",
@@ -22,49 +44,13 @@
           "source": "Financial Times"
         }
       ]
-    },
-    {
-      "geo": "KE",
-      "title": "bus",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "After DTC rampage, private bus runs over several people in Delhi's Kalkaji; 3 injured | India News",
-          "url": "https://www.hindustantimes.com/india-news/after-dtc-rampage-private-bus-runs-over-several-people-in-delhis-kalkaji-3-injured-101798273506317.html",
-          "source": "Hindustan Times"
-        },
-        {
-          "title": "Speeding bus crashes into police outpost and pedestrians near South Delhi temples injuring four - India Today",
-          "url": "https://www.indiatoday.in/india/video/speeding-bus-hits-police-outpost-and-pedestrians-near-delhi-temples-ytvd-3069084-2026-12-26",
-          "source": "India Today"
-        },
-        {
-          "title": "Three injured as bus rams into several motorcycles in southeast Delhi's Kalkaji",
-          "url": "https://www.theweek.in/wire-updates/national/2026/12/26/three-injured-as-bus-rams-into-several-motorcycles-in-southeast-delhi-s-kalkaji.html",
-          "source": "The Week"
-        }
-      ],
-      "civic": true
-    },
-    {
-      "geo": "KE",
-      "title": "kai wayne rooney",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "Kai Rooney to make Man Utd debut and Wayne has ban permanently overturned in dream 2027",
-          "url": "https://www.mirror.co.uk/sport/football/news/manchester-united-kai-rooney-wayne-38002181",
-          "source": "The Mirror"
-        },
-        {
-          "title": "Kai Rooney Targets Manchester United Progress in 2027",
-          "url": "https://beritajejaring.co.id/en/kai-rooney-united-progress",
-          "source": "BeritaJejaring.co.id"
-        }
-      ]
     }
   ],
   "dropped": [
+    {
+      "title": "leicester city vs afc wimbledon",
+      "why": "unsafe: 'Betting'"
+    },
     {
       "title": "clarence munyai",
       "why": "unsafe: 'dies'"
