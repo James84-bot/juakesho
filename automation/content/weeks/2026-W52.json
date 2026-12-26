@@ -7758,7 +7758,7 @@
           "published": "2026-12-25"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": [
@@ -7803,7 +7803,14 @@
       "auto": true,
       "decided_at": "2026-12-26T08:44:22.267296+03:00",
       "photo_checked": "2026-12-26T09:01:11.830265+03:00",
-      "photo_fit": "2026-12-26T09:01:11.830275+03:00"
+      "photo_fit": "2026-12-26T09:01:11.830275+03:00",
+      "published_at": "2026-12-26T09:48:35.696320+03:00",
+      "ig_id": "18204393700405297",
+      "fb_id": "2303528693872478",
+      "story_id": "18114765287250162",
+      "fb_story_id": "1182574494382399",
+      "yt_id": "2K0mI_5z_SA",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
