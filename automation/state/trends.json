@@ -1,83 +1,65 @@
 {
-  "fetched": "2026-12-26T10:36:30.952586+00:00",
+  "fetched": "2026-12-26T12:37:43.509746+00:00",
   "safe": [
     {
       "geo": "KE",
-      "title": "artificial intelligence",
-      "traffic": "500+",
+      "title": "dj kabila",
+      "traffic": "200+",
       "news": [
         {
-          "title": "A Sonnet for Another Machine",
-          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-          "source": "OpenAI"
+          "title": "DJ Kabila passes away",
+          "url": "https://www.snl24.com/celebs/dj-kabila-passes-away-20261224/",
+          "source": "Daily Sun"
         },
         {
-          "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-          "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
-          "source": "The New York Times"
+          "title": "South African House Music Mourns DJ Kabila, International DJ and Disability Rights Activist",
+          "url": "https://centralnews.co.za/south-african-house-music-mourns-dj-kabila-international-dj-and-disability-rights-activist/",
+          "source": "Central News South Africa"
         },
         {
-          "title": "OpenAI’s rogue model must do better, just like me | Brief letters",
-          "url": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
-          "source": "The Guardian"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "cuba",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "US warship spotted off Cuban coast as fears of a strike grow",
-          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
-          "source": "Al Jazeera"
-        },
-        {
-          "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
-          "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Trump downplays immediate Cuba operation",
-          "url": "https://www.politico.com/news/2026/12/22/trump-downplays-immediate-cuba-operation-01225535",
-          "source": "Politico"
+          "title": "‘A true music icon who loved what he did’: Oskido pays tribute to DJ Kabila",
+          "url": "https://www.citizen.co.za/lifestyle/entertainment/celebrity-news/a-true-music-icon-who-loved-what-he-did-oskido-pays-tribute-to-dj-kabila/",
+          "source": "The Citizen"
         }
       ]
     }
   ],
   "dropped": [
     {
+      "title": "exeter vs newport prediction",
+      "why": "unsafe: 'Betting'"
+    },
+    {
+      "title": "dundee vs st mirren prediction",
+      "why": "unsafe: 'Betting'"
+    },
+    {
+      "title": "sheffield united vs middlesbrough",
+      "why": "unsafe: 'Betting'"
+    },
+    {
+      "title": "chelsea transfer news",
+      "why": "unsafe: 'Betting'"
+    },
+    {
+      "title": "bolton vs burnley",
+      "why": "unsafe: 'Betting'"
+    },
+    {
       "title": "hull city vs liverpool",
       "why": "unsafe: 'Betting'"
     },
     {
-      "title": "dj kabila",
-      "why": "unsafe: 'dies'"
+      "title": "bristol rovers vs walsall prediction",
+      "why": "unsafe: 'Betting'"
     },
     {
       "title": "crawley vs gillingham",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "peter kigia",
-      "why": "unsafe: 'Dies'"
-    },
-    {
-      "title": "newcastle vs man city",
       "why": "unsafe: 'Odds'"
     },
     {
-      "title": "salford city vs grimsby town",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "oldham vs york city",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "peterborough vs wycombe",
-      "why": "unsafe: 'Betting'"
+      "title": "peter kigia",
+      "why": "unsafe: 'dies'"
     }
   ],
   "errors": {}
