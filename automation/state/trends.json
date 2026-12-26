@@ -1,10 +1,10 @@
 {
-  "fetched": "2026-12-26T15:56:38.431440+00:00",
+  "fetched": "2026-12-26T16:54:26.201864+00:00",
   "safe": [
     {
       "geo": "KE",
       "title": "talanta sport city stadium tickets",
-      "traffic": "200+",
+      "traffic": "500+",
       "news": [
         {
           "title": "Sale of tickets for Bayern vs Ajax friendly match resumes",
@@ -26,7 +26,7 @@
     {
       "geo": "KE",
       "title": "el niño–southern oscillation",
-      "traffic": "100+",
+      "traffic": "200+",
       "news": [
         {
           "title": "Global Seasonal Climate Update for January - March 2027",
@@ -44,11 +44,45 @@
           "source": "Financial Times"
         }
       ]
+    },
+    {
+      "geo": "KE",
+      "title": "larne fc",
+      "traffic": "100+",
+      "news": [
+        {
+          "title": "Invermen earn late Limavady win",
+          "url": "https://larnefc.com/news/invermen-earn-late-limavady-win",
+          "source": "Larne Football Club"
+        },
+        {
+          "title": "'It can come back to bite you': Gary Haveron calls for Larne to show ruthless edge",
+          "url": "https://www.newsletter.co.uk/sport/football/northern-ireland/it-can-come-back-to-bite-you-gary-haveron-calls-for-larne-to-show-ruthless-edge-9517960",
+          "source": "Belfast News Letter"
+        },
+        {
+          "title": "Irish Premiership: Larne edge out Limavady in hard-fought encounter",
+          "url": "https://www.bbc.com/sport/football/live/cm5y1e1en4jlt",
+          "source": "BBC"
+        }
+      ]
     }
   ],
   "dropped": [
     {
+      "title": "hull vs liverpool",
+      "why": "unsafe: 'Betting'"
+    },
+    {
+      "title": "preston north end",
+      "why": "unsafe: 'Betting'"
+    },
+    {
       "title": "leicester city vs afc wimbledon",
+      "why": "unsafe: 'Betting'"
+    },
+    {
+      "title": "celtic vs motherwell",
       "why": "unsafe: 'Betting'"
     },
     {
@@ -56,27 +90,11 @@
       "why": "unsafe: 'dies'"
     },
     {
-      "title": "celtic vs motherwell",
-      "why": "unsafe: 'Betting'"
-    },
-    {
       "title": "west ham vs norwich city",
       "why": "unsafe: 'Betting'"
     },
     {
       "title": "charlton vs southampton",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "ipswich town vs brentford",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "wolves vs swansea",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "spurs vs bournemouth",
       "why": "unsafe: 'Betting'"
     }
   ],
