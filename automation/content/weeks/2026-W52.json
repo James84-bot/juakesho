@@ -8526,7 +8526,7 @@
       ],
       "caption": "Former Harambee Stars head coach Benni McCarthy is linked with South African club Durban City just weeks after his exit from Kenya. Who should FKF hire next to take charge of the national team?\n\n#HarambeeStars #FKF #KenyaOnRecord",
       "bg": "usiku",
-      "publish_at": "2026-12-26T18:30:00+03:00",
+      "publish_at": "2026-12-27T07:00:00+03:00",
       "hot": true,
       "beat": "sport",
       "avoid": [
@@ -8585,10 +8585,11 @@
       "reel": true,
       "tg_msg": 3997,
       "auto": true,
-      "decided_at": "2026-12-26T17:59:40.403807+03:00"
+      "decided_at": "2026-12-26T17:59:40.403807+03:00",
+      "slot_at": "2026-12-26T18:30:00+03:00"
     },
     {
-      "id": "2026-w52-hot-1226e",
+      "id": "2026-w52-hot-1226e-r3",
       "template": "sauti",
       "lane": "everyone",
       "kicker": "Western Leaders",
@@ -8684,13 +8685,21 @@
       },
       "drafted_at": "2026-12-26T18:30:17.185837+03:00",
       "replaced_by": "2026-w52-hot-1226e-r2",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1226e-photo.jpg",
+      "photo_source": "https://www.kbc.co.ke/luhya-leaders-back-rutos-re-election-bid-at-bukhungu-iii-meeting/",
+      "tv_clip": {
+        "channel": "NTV Kenya",
+        "title": "Western Kenya leaders endorse Ruto's re-election at Bukhungu III",
+        "url": "https://www.youtube.com/watch?v=TqEd2plxjUw"
+      },
+      "reel": true,
+      "rephoto_reason": "a picture that does not fit (The photo shows opposition leader Raila Odinga, not President Ruto.)",
+      "version": 0,
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1226e-r3-photo.jpg",
       "photo_credit": "Photo: KBC · Photo: Kenyans.co.ke",
       "photo_kind": "posted",
       "photo_outlet": "KBC",
-      "photo_source": "https://www.kbc.co.ke/luhya-leaders-back-rutos-re-election-bid-at-bukhungu-iii-meeting/",
       "extra_photos": [
-        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1226e-photo-2.jpg"
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1226e-r3-photo-2.jpg"
       ],
       "shot_info": [
         {
@@ -8702,14 +8711,12 @@
           "title": "Mudavadi Reveals Key Decisions Reached at Bukhungu III"
         }
       ],
-      "tv_clip": {
-        "channel": "NTV Kenya",
-        "title": "Western Kenya leaders endorse Ruto's re-election at Bukhungu III",
-        "url": "https://www.youtube.com/watch?v=TqEd2plxjUw"
-      },
-      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "reel": true,
-      "tg_msg": 4009
+      "speaker_shot": [
+        1,
+        0
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "tg_msg": 4014
     },
     {
       "id": "2026-w52-hot-1226e-r2",
@@ -8821,7 +8828,9 @@
       "reel": true,
       "tg_msg": 4010,
       "auto": true,
-      "decided_at": "2026-12-26T18:36:26.178356+03:00"
+      "decided_at": "2026-12-26T18:36:26.178356+03:00",
+      "photo_checked": "2026-12-26T18:40:59.436352+03:00",
+      "photo_fit": "2026-12-26T18:40:59.436381+03:00"
     }
   ],
   "scripts": {
