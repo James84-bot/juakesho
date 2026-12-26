@@ -798,7 +798,9 @@
       ],
       "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3996
+      "tg_msg": 3996,
+      "photo_checked": "2026-12-26T18:15:32.603375+03:00",
+      "photo_fit": "2026-12-26T18:15:32.603385+03:00"
     },
     {
       "id": "2026-w52-hot-1221m",
@@ -8377,7 +8379,7 @@
           "published": "2026-12-26"
         }
       ],
-      "status": "publish_failed",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": [
@@ -8422,7 +8424,14 @@
       "auto": true,
       "decided_at": "2026-12-26T17:24:29.988332+03:00",
       "attempts": 1,
-      "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W52/2026-w52-hot-1226b1336.mp4. Has GitHub Pages finished deploying?"
+      "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W52/2026-w52-hot-1226b1336.mp4. Has GitHub Pages finished deploying?",
+      "published_at": "2026-12-26T18:17:57.362242+03:00",
+      "ig_id": "18103197986108689",
+      "fb_id": "1029269503586503",
+      "story_id": "18104580998666392",
+      "fb_story_id": "2504938103646087",
+      "yt_id": "KZnbfUEMD80",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w52-whosaid-1226",
