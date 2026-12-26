@@ -1,6 +1,72 @@
 {
-  "fetched": "2026-12-26T16:54:26.201864+00:00",
+  "fetched": "2026-12-26T17:43:58.293911+00:00",
   "safe": [
+    {
+      "geo": "KE",
+      "title": "hull vs liverpool",
+      "traffic": "20000+",
+      "news": [
+        {
+          "title": "Andoni Iraola explains Barcola, Gakpo and Van Dijk absences at Hull City",
+          "url": "https://www.liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city",
+          "source": "Liverpool FC"
+        },
+        {
+          "title": "Hull City vs Liverpool LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "url": "https://www.skysports.com/football/live-blog/13626771/hull-city-vs-liverpool-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Preview: Hull City vs Liverpool - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-liverpool-prediction-team-news-lineups_611771.html",
+          "source": "Sports Mole"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "celtic",
+      "traffic": "1000+",
+      "news": [
+        {
+          "title": "Celtic vs Motherwell: Scottish Premiership radio commentary, updates & report",
+          "url": "https://www.bbc.com/sport/football/live/cx622r4mje7yt",
+          "source": "BBC"
+        },
+        {
+          "title": "Celtic 1-1 Motherwell: Colby Donovan's first Hoops goal rescues point for Scottish Premiership champions",
+          "url": "https://www.skysports.com/football/news/13621235/celtic-1-1-motherwell-colby-donovans-first-hoops-goal-rescues-point-for-scottish-premiership-champions",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Preview: Celtic vs Motherwell - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/celtic/preview/celtic-vs-motherwell-prediction-team-news-lineups_611759.html",
+          "source": "Sports Mole"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "leicester city vs afc wimbledon",
+      "traffic": "500+",
+      "news": [
+        {
+          "title": "Leicester City v AFC Wimbledon: League One stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cqgllk27kle6t",
+          "source": "BBC"
+        },
+        {
+          "title": "Leicester 4-1 AFC Wimbledon",
+          "url": "https://www.skysports.com/football/news/13627242/leicester-vs-wimbledon",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Preview: Leicester City vs AFC Wimbledon - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/leicester-city/preview/leicester-vs-afc-wimbledon-prediction-team-news-lineups_611747.html",
+          "source": "Sports Mole"
+        }
+      ]
+    },
     {
       "geo": "KE",
       "title": "talanta sport city stadium tickets",
@@ -51,38 +117,38 @@
       "traffic": "100+",
       "news": [
         {
-          "title": "Invermen earn late Limavady win",
-          "url": "https://larnefc.com/news/invermen-earn-late-limavady-win",
-          "source": "Larne Football Club"
-        },
+          "title": "Portadown FC - Larne FC prediction & tips 29.12.2026",
+          "url": "https://www.transfermarkt.co.uk/betting/tips-today/portadown-fc-vs-larne-fc-prediction-29-12-2026/",
+          "source": "Transfermarkt"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "gianluigi donnarumma",
+      "traffic": "100+",
+      "news": [
         {
-          "title": "'It can come back to bite you': Gary Haveron calls for Larne to show ruthless edge",
-          "url": "https://www.newsletter.co.uk/sport/football/northern-ireland/it-can-come-back-to-bite-you-gary-haveron-calls-for-larne-to-show-ruthless-edge-9517960",
-          "source": "Belfast News Letter"
-        },
-        {
-          "title": "Irish Premiership: Larne edge out Limavady in hard-fought encounter",
-          "url": "https://www.bbc.com/sport/football/live/cm5y1e1en4jlt",
+          "title": "Tony Pulis column: Manchester City's Donnarumma problem",
+          "url": "https://www.bbc.com/sport/football/articles/cm4gg503g18yo",
           "source": "BBC"
+        },
+        {
+          "title": "Gianluigi Donnarumma: Should Man City goalkeeper be replaced after several high-profile mistakes?",
+          "url": "https://www.skysports.com/football/news/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "After Donnarumma sale: does Maresca regret selling Trafford?",
+          "url": "https://onefootball.com/en/news/after-donnarumma-sale-does-maresca-regret-selling-trafford-44019620",
+          "source": "OneFootball"
         }
       ]
     }
   ],
   "dropped": [
     {
-      "title": "hull vs liverpool",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "preston north end",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "leicester city vs afc wimbledon",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "celtic vs motherwell",
+      "title": "stoke city vs wrexham",
       "why": "unsafe: 'Betting'"
     },
     {
@@ -91,10 +157,6 @@
     },
     {
       "title": "west ham vs norwich city",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "charlton vs southampton",
       "why": "unsafe: 'Betting'"
     }
   ],
