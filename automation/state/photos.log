@@ -1,17 +1,21 @@
-feed KBC: 60 items, 60 with an image
+feed KBC failed: <urlopen error timed out>
 feed Capital FM: 60 items, 60 with an image
 feed Capital FM Politics: 60 items, 60 with an image
 feed Kenyans.co.ke: 20 items, 0 with an image
 feed The Standard: 30 items, 30 with an image
 feed Nation: 25 items, 0 with an image
+posted for 2026-w52-d6-sauti-r2: 0 matching reports (person '', names ['space', 'starlink', 'lamu', 'malindi'], words ['amazon', 'falls', 'further', 'behind', 'starlink'])
+news search 'Amazon falls further behind Starlink satellite' for 2026-w52-d6-sauti-r2: 2 reports
+Financial Times page not read: HTTP Error 403: Forbidden
+picked shattered.io from the news search: Amazon Leo Invests Nearly $2B to Triple Satellite Output
 posted for 2026-w52-hot-1226: 1 matching reports (person '', names ['kra'], words ['reminded', 'taxpayers', 'prepare', 'file', 'individual'])
 skipped Kenyans.co.ke image: HTTP Error 404: Not Found
 picked Kenyans.co.ke (4, detail 0.545, 700x350): KRA Announces Major Changes to Individual Tax Filing from 2027
 topic photos for 2026-w52-hot-1226: 29 recent reports on ['offices', 'kra']
 skipped Kenyans.co.ke image: HTTP Error 404: Not Found
-not Kenyans.co.ke: not looked at (KRA Surpasses September Revenue Target as Imports Surge)
+skipped Kenyans.co.ke: an edited graphic, not a photo (Computer-generated 3D interior design render.) (https://www.kenyans.co.ke/files/styles/article_style/public/)
 skipped Kenyans.co.ke image: HTTP Error 404: Not Found
-not Kenyans.co.ke: not looked at (KRA Explains Invoice Rules for Businesses Seeking Government)
+skipped Kenyans.co.ke: an edited graphic, not a photo (computer-generated rendering) (https://www.kenyans.co.ke/files/styles/article_style/public/)
 skipped Kenyans.co.ke image: HTTP Error 404: Not Found
 not Kenyans.co.ke: not looked at (Ruto Signs Law Introducing Changes to KRA Board)
 skipped Kenyans.co.ke image: HTTP Error 404: Not Found
@@ -29,25 +33,16 @@ not Kenyans.co.ke: not looked at (KRA to Block Some Imports as New Rules Take Ef
 skipped Kenyans.co.ke image: HTTP Error 404: Not Found
 not Kenyans.co.ke: not looked at (KRA Announces New Requirement for Kenyans Importing Goods in)
 posted for 2026-w52-hot-1226-r2: 0 matching reports (person 'cheruiyot', names ['cheruiyot', 'houston', 'vivian'], words ['vivian', 'headlines', 'elite', 'women', 'field'])
+news search 'cheruiyot houston texas' for 2026-w52-hot-1226-r2: 0 reports
 file photo for 2026-w52-hot-1226-r2: 0 recent reports name 'cheruiyot'
 portrait "Vivian Cheruiyot" for 2026-w52-hot-1226-r2: 0 found, 0 usable so far, dropped {'title': 0, 'size': 0, 'licence': 0}
 topic photos for 2026-w52-hot-1226-r2: 0 recent reports on ['running', 'track']
 commons 'running track Kenya' for 2026-w52-hot-1226-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-commons 'running track' for 2026-w52-hot-1226-r2: 25 found, 0 usable, dropped {'size': 1, 'licence': 0, 'place': 24, 'subject': 0}
-commons 'running track Kenya' for 2026-w52-hot-1226-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
 commons 'running track' for 2026-w52-hot-1226-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-photo source openverse failed for 2026-w52-hot-1226-r2: HTTP Error 429: Too Many Requests
-commons 'road construction Kenya' for 2026-w52-hot-1226-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-commons 'road construction' for 2026-w52-hot-1226-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-commons 'construction site Nairobi' for 2026-w52-hot-1226-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-commons 'construction site' for 2026-w52-hot-1226-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-commons 'Parliament Buildings Nairobi' for 2026-w52-hot-1226-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-commons 'Buildings Nairobi Parliament' for 2026-w52-hot-1226-r2: 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'place': 0, 'subject': 0}
-commons 'Buildings Nairobi' for 2026-w52-hot-1226-r2: 25 found, 19 usable, dropped {'size': 2, 'licence': 0, 'place': 4, 'subject': 0}
-photo for 2026-w52-hot-1226-r2: nothing for 'running track Kenya', used 'Parliament Buildings Nairobi'
+commons 'running track Kenya' for 2026-w52-hot-1226-r2: 20 found, 4 usable, dropped {'size': 3, 'licence': 1, 'place': 0, 'subject': 2, 'unfit': 10}
 posted for 2026-w52-hot-1226-r3: 0 matching reports (person '', names ['volleyball', 'zone', 'tanzania', 'beach'], words ['sending', 'beach', 'volleyball', 'squads', 'compete'])
-news search: left out 4 about another story (CECAFA FOOTBALL: Tanzania, Uganda, Kenya to host separate opening c; The Citizen: Celline Mollel crowned Miss Tanzania 2026, wins Sh; Mongabay: Magenta orchid discovery highlights rich biodivers; Health Policy Watch: As Donor Funding Shrinks, Rural Tanzanian Women St)
-not Citizen Digital: not looked at (Kenya set for CAVB Zone V Beach Volleyball Tour in Tanzania)
+news search 'zone tanzania' failed: HTTP Error 429: Too Many Requests
+news search 'zone tanzania' for 2026-w52-hot-1226-r3: 0 reports
 flags for 2026-w52-hot-1226-r3: Kenya, Tanzania
 posted for 2026-w52-hot-1226-r4: 5 matching reports (person '', names ['criminal', 'investigations', 'homa', 'dci'], words ['four', 'suspects', 'held', 'homa', 'lawyer'])
 skipped Kenyans.co.ke image: HTTP Error 404: Not Found
@@ -62,23 +57,46 @@ not Kenyans.co.ke: not looked at (Kenyans Warned as DCI Arrests Suspect for Spen
 Nation page not read: HTTP Error 403: Forbidden
 posted for 2026-w52-hot-1226-r5: 5 matching reports (person '', names ['petroleum', 'regulatory', 'epra'], words ['energy', 'regulator', 'raised', 'fuel', 'prices'])
 skipped Kenyans.co.ke image: HTTP Error 404: Not Found
-picked Kenyans.co.ke (6, detail 0.457, 700x350): Fresh Hope for Fuel Supply After Drone Strikes on Kenya-Bound Oil Tank
+skipped Kenyans.co.ke: an edited graphic, not a photo (Red-bordered circular inset photo overlaid on ship image) (https://www.kenyans.co.ke/files/styles/article_style/public/)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+skipped Kenyans.co.ke: an edited graphic, not a photo (A red circular inset showing a fuel pump graphic.) (https://www.kenyans.co.ke/files/styles/article_style/public/)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+skipped Kenyans.co.ke: an edited graphic, not a photo (Two red circles, inset photo, EPRA logo) (https://www.kenyans.co.ke/files/styles/article_style/public/)
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+picked Kenyans.co.ke (5, detail 0.57, 700x350): Motorists Threaten Protests Over EPRA Fuel Price Hikes
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (Fresh Hope for Fuel Supply After Drone Strikes on Kenya-Boun)
 skipped Kenyans.co.ke image: HTTP Error 404: Not Found
 skipped Kenyans.co.ke: an edited graphic, not a photo (A red circular inset showing a fuel pump graphic.) (https://www.kenyans.co.ke/files/styles/article_style/public/)
 skipped Kenyans.co.ke image: HTTP Error 404: Not Found
 not Kenyans.co.ke: soft picture (detail 0.29, 700x350) (EPRA Addresses Claims of External Player Influencing Fuel Pr)
 skipped Kenyans.co.ke image: HTTP Error 404: Not Found
-not Kenyans.co.ke: not looked at (Motorists Threaten Protests Over EPRA Fuel Price Hikes)
-skipped Kenyans.co.ke image: HTTP Error 404: Not Found
-not Kenyans.co.ke: not looked at (EPRA Boss Issues Fresh Warning to Motorists After Latest Fue)
-topic photos for 2026-w52-hot-1226-r5: 12 recent reports on ['fuel', 'pumps', 'epra']
+also Kenyans.co.ke (5, detail 0.391, 700x350): EPRA Boss Issues Fresh Warning to Motorists After Latest Fuel Price In
+topic photos for 2026-w52-hot-1226-r5: 10 recent reports on ['fuel', 'pumps', 'epra']
 skipped Kenyans.co.ke image: HTTP Error 404: Not Found
 not Kenyans.co.ke: not looked at (IMF Makes Fresh Oil Price Forecast Ahead of EPRA Review)
 skipped Kenyans.co.ke image: HTTP Error 404: Not Found
 not Kenyans.co.ke: not looked at (EPRA Increases Petrol, Diesel and Kerosene Prices for Octobe)
 skipped Kenyans.co.ke image: HTTP Error 404: Not Found
-not Kenyans.co.ke: not looked at (Motorists Threaten Protests Over EPRA Fuel Price Hikes)
-skipped Kenyans.co.ke image: HTTP Error 404: Not Found
 topic photo from Kenyans.co.ke: Parliament Okays Bill to Reduce Tax on Fuel After EPRA Hike
+event 'Khalwale Kakamega' for 2026-w52-hot-1226b1336 (22 Dec-27 Dec): 0 found, 0 usable, dropped {'size': 0, 'licence': 0, 'date': 0, 'subject': 0}
+posted for 2026-w52-hot-1226b1336: 1 matching reports (person 'khalwale', names ['boni', 'khalwale', 'kakamega', 'malinya'], words ['kakamega'])
+Capital FM page not read: HTTP Error 403: Forbidden
+skipped Capital FM image: HTTP Error 403: Forbidden
+news search 'khalwale malinya land' for 2026-w52-hot-1226b1336: 5 reports
+not People Daily: not looked at (Khalwale raises alarm over police barricading his Malinya ho)
 skipped Kenyans.co.ke image: HTTP Error 404: Not Found
-topic photo from Kenyans.co.ke: EPRA Boss Issues Fresh Warning to Motorists After Latest Fuel Price In
+not Kenyans.co.ke: not looked at (Drama as Khalwale Raises Alarm Over Police Presence Outside )
+not Citizen Digital: not looked at (Senator Khalwale's home barricaded by police ahead of bullfi)
+file photo for 2026-w52-hot-1226b1336: 2 recent reports name 'khalwale'
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+not Kenyans.co.ke: not looked at (Drama as Khalwale Raises Alarm Over Police Presence Outside )
+Capital FM page not read: HTTP Error 403: Forbidden
+skipped Capital FM image: HTTP Error 403: Forbidden
+own posts for 2026-w52-hot-1226b1336: a report not read (HTTP Error 403: Forbidden)
+portrait "Boni Khalwale" for 2026-w52-hot-1226b1336: 0 found, 0 usable so far, dropped {'title': 0, 'size': 0, 'licence': 0}
+portrait Kakamega Boni Khalwale for 2026-w52-hot-1226b1336: 0 found, 0 usable so far, dropped {'title': 0, 'size': 0, 'licence': 0}
+topic photos for 2026-w52-hot-1226b1336: 1 recent reports on ['police', 'vehicle']
+skipped Kenyans.co.ke image: HTTP Error 404: Not Found
+skipped Kenyans.co.ke: an edited graphic, not a photo (Added circular NTSA logo overlay) (https://www.kenyans.co.ke/files/styles/article_style/public/)
+commons 'Kenya police vehicle' for 2026-w52-hot-1226b1336: 25 found, 6 usable, dropped {'size': 0, 'licence': 0, 'place': 8, 'subject': 0, 'unfit': 11}

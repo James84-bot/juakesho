@@ -1,32 +1,10 @@
 {
-  "fetched": "2026-12-26T08:28:28.775033+00:00",
+  "fetched": "2026-12-26T10:36:30.952586+00:00",
   "safe": [
     {
       "geo": "KE",
-      "title": "business daily africa",
-      "traffic": "500+",
-      "news": [
-        {
-          "title": "African billionaires pick Kenya as new investment battleground",
-          "url": "https://www.businessdailyafrica.com/bd/corporate/companies/african-billionaires-pick-kenya-as-new-investment-ground-11260534",
-          "source": "Business Daily"
-        },
-        {
-          "title": "Uchumi refuses to die after two brushes with collapse",
-          "url": "https://www.businessdailyafrica.com/bd/corporate/companies/uchumi-refuses-to-die-after-two-brushes-with-collapse-11260720",
-          "source": "Business Daily"
-        },
-        {
-          "title": "Uchumi Supermarkets profit jumps fivefold to Sh51m",
-          "url": "https://nation.africa/kenya/business/companies/uchumi-supermarkets-profit-jumps-fivefold-to-sh51m--11258302",
-          "source": "Daily Nation"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
       "title": "artificial intelligence",
-      "traffic": "200+",
+      "traffic": "500+",
       "news": [
         {
           "title": "A Sonnet for Another Machine",
@@ -39,9 +17,9 @@
           "source": "The New York Times"
         },
         {
-          "title": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work",
-          "url": "https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a",
-          "source": "WSJ"
+          "title": "OpenAI’s rogue model must do better, just like me | Brief letters",
+          "url": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
+          "source": "The Guardian"
         }
       ]
     },
@@ -51,7 +29,7 @@
       "traffic": "100+",
       "news": [
         {
-          "title": "US warship spotted off Cuban coast as fears of strike grow",
+          "title": "US warship spotted off Cuban coast as fears of a strike grow",
           "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
           "source": "Al Jazeera"
         },
@@ -70,7 +48,15 @@
   ],
   "dropped": [
     {
-      "title": "football prediction",
+      "title": "hull city vs liverpool",
+      "why": "unsafe: 'Betting'"
+    },
+    {
+      "title": "dj kabila",
+      "why": "unsafe: 'dies'"
+    },
+    {
+      "title": "crawley vs gillingham",
       "why": "unsafe: 'Betting'"
     },
     {
@@ -78,23 +64,19 @@
       "why": "unsafe: 'Dies'"
     },
     {
+      "title": "newcastle vs man city",
+      "why": "unsafe: 'Odds'"
+    },
+    {
+      "title": "salford city vs grimsby town",
+      "why": "unsafe: 'Betting'"
+    },
+    {
+      "title": "oldham vs york city",
+      "why": "unsafe: 'Betting'"
+    },
+    {
       "title": "peterborough vs wycombe",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "preston vs derby prediction",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "tottenham vs bournemouth",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "dundee vs st mirren",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "fulham vs brighton",
       "why": "unsafe: 'Betting'"
     }
   ],

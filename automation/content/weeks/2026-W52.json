@@ -698,56 +698,70 @@
       "drafted_at": "2026-12-23T15:52:40.282202+03:00"
     },
     {
-      "id": "2026-w52-d6-sauti",
+      "id": "2026-w52-d6-sauti-r2",
       "template": "sauti",
       "lane": "young_pro",
       "series": "The World Is Building",
-      "kicker": "Young pros",
-      "who": "Samsung Electronics",
-      "where": "",
-      "when": "16 Dec 2026",
-      "side": "none",
-      "tone": "explainer",
-      "impact": "",
-      "line": "Samsung will invest *$133 billion* in Texas to build microchip factories.",
-      "fact": "The investment adds three manufacturing plants in Texas to produce advanced microchips.",
-      "source": "Reuters, 2026-12-16",
-      "message": "Global tech firms are pouring billions of shillings into local microchip production.",
-      "action": "Share this with an engineer tracking global tech manufacturing trends",
-      "photo_query": "semiconductor cleanroom manufacturing",
-      "caption": "The World Is Building: Samsung is expanding its microchip investment to $133 billion with three new factories. Microchips power every phone, car and computer network.\n\nShould Kenya build tech hardware locally or import finished parts?\n\n#TheWorldIsBuilding #KenyaOnRecord",
+      "kicker": "The World Is Building",
+      "line": "Amazon falls behind *Starlink* in satellite internet while Kenya plans a Lamu-Malindi spaceport.",
+      "fact": "Kenya plans to build a spaceport in the Lamu-Malindi area as global firms race on satellites.",
+      "source": "Financial Times, 2026-12-26; Kenyans.co.ke, 2026-10-01",
+      "photo_query": "satellite launchpad",
+      "message": "Kenya plans a spaceport in Lamu-Malindi as the global race for satellite internet expands.",
+      "action": "Read about Kenya's spaceport plans on kenyans.co.ke",
       "beats": [
-        "Samsung is investing *$133 billion* in Texas microchip plants.",
-        "Microchips are tiny computer parts that run every device.",
-        "Three new factories will manufacture high-end processing hardware.",
-        "Should Kenya build *tech hardware* or import finished parts?"
+        "Amazon fell behind *Starlink* in satellite internet race.",
+        "Kenya plans a spaceport along the *Lamu-Malindi* coast.",
+        "Global firms race for space while Kenya plans *infrastructure*.",
+        "Should Kenya build a *spaceport* or use foreign networks?"
       ],
+      "caption": "Amazon is trailing Starlink in the satellite internet race while Kenya pursues plans for a Lamu-Malindi spaceport. Space technology shapes jobs and connectivity for the continent.\n\nShould Kenya build its own spaceport or rely on foreign networks?\n\n#TheWorldIsBuilding #KenyaOnRecord",
       "bg": "usiku",
-      "publish_at": "2026-12-26T14:00:00+03:00",
+      "publish_at": "2026-12-26T14:35:00+03:00",
       "angle": "future",
+      "version": 1,
       "material": {
         "kind": "future",
-        "key": "news:https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5",
-        "title": "Samsung to expand Texas chip investment to $133 billion, add three more plants",
-        "outlet": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5",
-        "published": "2026-12-16",
-        "kenya": null
+        "key": "news:https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRROThHaTJSRWhLTjQxcklIWWxjdzJFVEtITmpHUDh4YXF6RjdpWHpEb1F4QzBoODgwVGZPVy1YVmk1N1FsSXBfM0NGOG9YVkY3X0ZoSVU3cW9rWktVOWJ0Ukx1UVFHYnFYTXBYdFVIZFgtZ0dwSUlySUFkWGlfVGg3c1g?oc=5",
+        "title": "Amazon falls further behind Starlink in satellite internet race",
+        "outlet": "Financial Times",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRROThHaTJSRWhLTjQxcklIWWxjdzJFVEtITmpHUDh4YXF6RjdpWHpEb1F4QzBoODgwVGZPVy1YVmk1N1FsSXBfM0NGOG9YVkY3X0ZoSVU3cW9rWktVOWJ0Ukx1UVFHYnFYTXBYdFVIZFgtZ0dwSUlySUFkWGlfVGg3c1g?oc=5",
+        "published": "2026-12-26",
+        "kenya": {
+          "title": "Kenya Gets Boost in Plans to Build Spaceport in Lamu-Malindi Area",
+          "outlet": "Kenyans.co.ke",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTW5IYTlLT1lHY2V3OV82TG9STVZZMzZlUzdfOXRlN3AxQkprUnppTUNLR2NEcV9Vekk3VFdNSGlSV1NQMmVndWJuem9FZXFTVFNjTmMyZGVTUWx2Y2hOVEdPSmtqV2hxZVNSaHJJNGpvd0V3UHM2T25zOXZFSno1VGhOckpTYk5SdndXekc0cUNsT3BrMVpublh2Y3p0SE9YRE1UVTJR?oc=5",
+          "published": "2026-10-01"
+        },
+        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMipgFBVV95cUxPTW5IYTlLT1lHY2V3OV82TG9STVZZMzZlUzdfOXRlN3AxQkprUnppTUNLR2NEcV9Vekk3VFdNSGlSV1NQMmVndWJuem9FZXFTVFNjTmMyZGVTUWx2Y2hOVEdPSmtqV2hxZVNSaHJJNGpvd0V3UHM2T25zOXZFSno1VGhOckpTYk5SdndXekc0cUNsT3BrMVpublh2Y3p0SE9YRE1UVTJR?oc=5"
       },
-      "event_query": "Samsung expand Texas chip investment 133 billion",
+      "event_query": "Amazon falls further behind Starlink satellite",
+      "side": "none",
+      "tone": "explainer",
+      "who": "Kenya Space Agency",
+      "where": "",
+      "when": "26 Dec 2026",
+      "impact": "",
+      "fix": "failed a guard rule",
       "source_links": [
         {
-          "outlet": "Reuters",
-          "title": "Samsung to expand Texas chip investment to $133 billion, add three more plants",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5",
-          "published": "2026-12-16"
+          "outlet": "Financial Times",
+          "title": "Amazon falls further behind Starlink in satellite internet race",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRROThHaTJSRWhLTjQxcklIWWxjdzJFVEtITmpHUDh4YXF6RjdpWHpEb1F4QzBoODgwVGZPVy1YVmk1N1FsSXBfM0NGOG9YVkY3X0ZoSVU3cW9rWktVOWJ0Ukx1UVFHYnFYTXBYdFVIZFgtZ0dwSUlySUFkWGlfVGg3c1g?oc=5",
+          "published": "2026-12-26"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Kenya Gets Boost in Plans to Build Spaceport in Lamu-Malindi Area",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTW5IYTlLT1lHY2V3OV82TG9STVZZMzZlUzdfOXRlN3AxQkprUnppTUNLR2NEcV9Vekk3VFdNSGlSV1NQMmVndWJuem9FZXFTVFNjTmMyZGVTUWx2Y2hOVEdPSmtqV2hxZVNSaHJJNGpvd0V3UHM2T25zOXZFSno1VGhOckpTYk5SdndXekc0cUNsT3BrMVpublh2Y3p0SE9YRE1UVTJR?oc=5",
+          "published": "2026-10-01"
         }
       ],
-      "status": "awaiting",
+      "status": "drafted",
       "guard": {
         "errors": [
           "no `where`: say where (county, town or national)",
-          "weak: editor scored 4.1/10. Foreign tech stories have low demand in Kenya; pick a local tech or business angle instead."
+          "weak: editor scored 4.5/10. Use a story Kenyans are actively talking about today, such as the Bukhungu III resolutions or the IEBC security disputes, instead of a global tech roundup."
         ],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
@@ -755,38 +769,23 @@
         ]
       },
       "critic": {
-        "hook": 4,
+        "hook": 5,
         "send": 4,
         "clarity": 5,
-        "fresh": 3,
+        "fresh": 6,
         "voice": 5,
-        "craft": 5,
-        "picture": 5,
+        "craft": 4,
+        "picture": 4,
         "hold": 5,
-        "demand": 1,
-        "action": 4,
-        "fair": 5,
-        "impact": 3,
+        "demand": 3,
+        "action": 3,
+        "fair": 7,
+        "impact": 4,
         "human": 4,
-        "avg": 4.1,
-        "note": "Foreign tech stories have low demand in Kenya; pick a local tech or business angle instead."
+        "avg": 4.5,
+        "note": "Use a story Kenyans are actively talking about today, such as the Bukhungu III resolutions or the IEBC security disputes, instead of a global tech roundup."
       },
-      "drafted_at": "2026-12-21T08:39:22.298863+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d6-sauti-photo.jpg",
-      "photo_credit": "Photo: STMicroelectronics (original work) Una tantum (scr / Wikimedia, CC BY 3.0",
-      "photo_kind": "symbolic",
-      "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/w/index.php?curid=162984783",
-      "shot_info": [
-        {
-          "credit": "Photo: STMicroelectronics (original work) Una tantum (scr / Wikimedia, CC BY 3.0",
-          "title": ""
-        }
-      ],
-      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "reel": true,
-      "tg_msg": 3647,
-      "fresh_checked": "2026-12-25T08:09:39.258786+03:00"
+      "drafted_at": "2026-12-26T14:11:47.086422+03:00"
     },
     {
       "id": "2026-w52-hot-1221m",
@@ -8180,13 +8179,118 @@
         "note": "Check the arithmetic before publishing: Sh32 on a roughly Sh180 litre is nearer 18 percent than 9, and a reader who does the maths will bin the whole post; also replace the generic 'fuel pumps Kenya' photo_query with a concrete scene (a matatu queue at a pump, a receipt) that carries the Sh32 hit."
       },
       "drafted_at": "2026-12-26T12:20:21.488398+03:00"
+    },
+    {
+      "id": "2026-w52-hot-1226b1336",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Kakamega residents",
+      "line": "Kakamega Senator Boni Khalwale says *police barricaded* his Malinya home with vehicles.",
+      "fact": "Police vehicles blocked the gate at Senator Khalwale's Malinya home on Friday morning.",
+      "source": "Capital FM News, Kenyans.co.ke, Tuko News",
+      "message": "Police vehicles barricaded Kakamega Senator Boni Khalwale's home ahead of regional political meetings.",
+      "action": "The Inspector-General of Police must state why officers were sent to a senator's home.",
+      "beats": [
+        "Khalwale: “The police have barricaded my home in Malinya.”",
+        "Four police Land Cruisers blocked his gate in Kakamega.",
+        "The *Inspector-General* must explain why officers blocked his home.",
+        "Should police *deploy officers* to politicians' private homes?"
+      ],
+      "photo_query": "Kenya police vehicle",
+      "event_query": "Khalwale Kakamega",
+      "caption": "Police barricaded Kakamega Senator Boni Khalwale's home in Malinya with patrol vehicles on Friday morning.\n\nThe Inspector-General of Police must explain why armed officers sealed off an elected leader's residence.\n\nShould police deploy officers to politicians' homes?\n\n#BukhunguMeeting2026 #KenyaOnRecord",
+      "who": "Kakamega Senator Boni Khalwale and National Police Service",
+      "where": "Kakamega",
+      "when": "26 Dec 2026",
+      "side": "both",
+      "tone": "criticism",
+      "impact": "Security deployments at politicians' residences signal growing political tension ahead of 2027.",
+      "bg": "usiku",
+      "publish_at": "2026-12-26T13:56:00+03:00",
+      "hot": true,
+      "avoid": [
+        "M-Pesa cannot automatically recover money already withdrawn by a wrong recipient.",
+        "KRA has reminded taxpayers to prepare and file their individual income tax returns ahead of the 2027 deadline.",
+        "Vivian Cheruiyot headlines the elite women field at the Houston Marathon.",
+        "Kenya is sending beach volleyball squads to compete in the regional Zone 5 tour in Tanzania."
+      ],
+      "breaking": {
+        "title": "Khalwale raises alarm over police presence at his Malinya home",
+        "outlets": [
+          "Capital FM News",
+          "Kenyans.co.ke",
+          "Tuko News"
+        ]
+      },
+      "quotes": [
+        {
+          "text": "The police have barricaded my home in Malinya. 4 police Land Cruisers are currently stationed outside my gate!",
+          "speaker": "Khalwale",
+          "context": "\"The police have barricaded my home in Malinya. 4 police Land Cruisers are currently stationed outside my gate!\" Khalwale stated.",
+          "outlet": "Kenyans.co.ke",
+          "link": "https://www.kenyans.co.ke/news/130532-khalwale-raises-alarm-over-four-police-land-cruisers-outside-his-gate"
+        },
+        {
+          "text": "The police have barricaded my home in Malinya. 4 police Land Cruisers are currently stationed outside my gate!",
+          "speaker": "Khalwale",
+          "context": "\"The police have barricaded my home in Malinya. 4 police Land Cruisers are currently stationed outside my gate!\" Khalwale stated.",
+          "outlet": "Kenyans.co.ke",
+          "link": "https://www.kenyans.co.ke/news/130532-khalwale-raises-alarm-over-four-police-land-cruisers-outside-his-gate"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Drama as Khalwale Raises Alarm Over Police Presence Outside Kakamega Home",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV1VSZVZaVDBEYUlWU0RrLXB5azlkdXpON1YxQnBHRVBaUDloQ0w1eU5ybU9oZFg5OGNqMjMyVlJoTGlkUHhCTUpNWVM4Um9jTzZ5bXVWc1BqYUVJeVg1aFUyQjdiTV9DalZmQUVVMzhxX0J1akoxVG1aLUlFbVpYTEZJa3JRdjJLZmtHb0RKbzZlc180QzNlc2dVTlBsbWZ6Ykh5TmhGYnZTYjA?oc=5",
+          "published": "2026-12-26"
+        },
+        {
+          "outlet": "Tuko News",
+          "title": "Boni Khalwale Claims Police Have Raided His Home, Barricaded Gate with Their Vehicles",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR2w3aERjNTRzM1dubkVrZVhnNTZxejNRUDZ6cUplOFhneWlIMy1laEF5cFpCOEZGVVk2WGdBa1FoUG5yZHlNZS1uUUJzdUtFaVR1bmdDemxfRXdhWklPeGdRd2hSdGVvZXpic2JuUjFwaVJ6M2lxQUR4NEc2UWRJOXd0NmNOcVNvd2FiVmpPSzI4T05EOE41WUJiRFB4LVc3TzV2TldOdW9yaWxtaTdZ?oc=5",
+          "published": "2026-12-26"
+        },
+        {
+          "outlet": "Capital FM News",
+          "title": "Khalwale raises alarm over police presence at his Malinya home",
+          "link": "https://capitalfm.africa/khalwale-raises-alarm-over-police-presence-at-his-malinya-home/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-26"
+        }
+      ],
+      "status": "drafted",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 9,
+        "send": 8,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 9,
+        "craft": 9,
+        "picture": 9,
+        "hold": 9,
+        "demand": 10,
+        "action": 9,
+        "fair": 9,
+        "impact": 9,
+        "human": 9,
+        "avg": 8.9,
+        "note": "all scores solid"
+      },
+      "drafted_at": "2026-12-26T13:50:18.543740+03:00"
     }
   ],
   "scripts": {
-    "radio": "Good morning, listeners! This is your host, Aisha, on Kenya on Record. Today we’re looking at a sharp rise in cooking gas prices – a 9 percent jump in 2026 that’s costing households an extra Sh32 per litre. \n\nThat may sound like a small number, but for families already stretching tight budgets, it adds up fast. Many rely on LPG for daily meals, and an extra Sh32 per litre can mean the difference between a hot dinner and a cold one. The increase has been blamed on higher global oil prices and a tighter supply chain, but we need answers: why are we paying more? Who set the new tariffs? Are there any subsidies or relief measures in the pipeline?\n\nWe’re calling on the Energy and Petroleum Regulatory Authority to explain the price hike and to ensure that the increase is justified and not inflated. We also urge the Ministry of Energy to consider targeted subsidies for low‑income households and to explore alternative, affordable cooking solutions.\n\nWhat can you do? Keep your receipts, compare prices at different stations, and report any suspicious overcharging. Share your experiences on our social media using #GasPriceRise so we can hold the authorities accountable together.\n\nNow, a quick Kiswahili summary: \n\nWapendwa wasikilizaji, bei ya gesi ya kupikia imepanda 9 % mwaka 2026, ikiongeza Sh32 kwa lita. Hii inadhuru familia nyingi. Tunaomba Mamlaka ya Nguvu na Petroli itufafanulie sababu za ongezeko hili na kutupatia suluhisho. Hifadhi risiti zako, shirikisha uzoefu wako, na tumia hashtag #GasPriceRise. Asanteni kwa kusikiliza, na kumbuka, usituchelewe – tuchukue hatua pamoja.",
-    "voice_note": "Hi, this is Kenya on Record. In 2026 cooking gas prices jumped nine percent, adding Sh32 per litre to your bill. That may not sound huge, but it hits families already struggling. We’re asking the Energy Regulator to explain why and to look at relief for low‑income households. Keep your receipts, compare prices, and report any overcharging. Share your story with #GasPriceRise so we can hold the authorities to account. Stay informed, stay vocal, and let’s push for fair prices together.",
-    "sms": "Usiibiwe: Kula gas ya kupikia kwa bei ya Sh32 zaidi kwa lita, omba baraza la viwango, hakikisha unalipa bei sahihi.",
-    "reels": "Cooking gas prices have surged by nine percent this year, costing you an extra Sh32 per litre. That’s a heavy blow to households across Kenya. We need answers from the Energy Regulator – why the hike and what relief is coming? Keep your receipts, compare prices, and report any overcharging. Share your story with #GasPriceRise. Together we can demand fair pricing and protect our families."
+    "radio": "Hamjambo msikilizaji, this is Kenya on Record.\n\nThe government has unveiled plans to set up an equatorial spaceport along the Lamu-Malindi coastline, aiming to cash in on the surging global race for satellite internet. Scientifically, it makes complete sense. Launching rockets near the equator gives payloads a natural boost from Earth's rotation, saving massive fuel costs. \n\nOn paper, it sounds like visionary progress. But coastal communities have seen this script play out before. We remember the grand promises of LAPSSET, resort cities, and special economic zones. Too often, what follows an ambitious masterplan is aggressive land speculation, displacement of artisanal fishers, and opaque deals cut in Nairobi boardrooms while local residents are left holding empty promises.\n\nA commercial spaceport is a massive public interest project. Which specific parcels of land have been marked out for the launch corridor and safety buffer zones? Are ancestral land rights being secured, or are speculators already registering titles? Above all, what sovereign guarantees are tied up in these public-private partnerships?\n\nIf Kenya is stepping onto the global aerospace stage, it must do so with clean hands. Public participation, environmental assessments, and contract terms must be laid bare before ground is broken.\n\nKwa ufupi: Serikali inapanga kujenga kituo cha kurushia vyombo vya anga katika ukanda wa Lamu na Malindi. Mradi huu mkubwa unaleta maswali mazito kuhusu unyakuzi wa ardhi na ushirikishwaji wa jamii za pwani. Ni lazima mikataba na fidia za ardhi ziwe wazi kwa wananchi.",
+    "voice_note": "Habari zenu. Kenya on Record here with something you need to track.\n\nThe government is floating plans for a commercial spaceport between Lamu and Malindi to tap into the global satellite launch boom. The physics makes sense—launches from the equator are cheaper and faster. But governance is where the rubber meets the road.\n\nEvery time a mega-project is announced at the coast, speculative land cartels move in first. Before anyone starts talking about rocket science, let's demand answers on basic accountability: Exactly which land has been demarcated? What happens to the families and fishers living along that corridor? And what private entities are negotiating these concessions?\n\nWe cannot allow national pride to mask another coastal land grab. Keep your eyes on the land registries in Lamu and Kilifi. Forward this to anyone tracking land rights.",
+    "sms": "Usiibiwe: Beware of land brokers selling plots near the planned Lamu-Malindi spaceport. Verify all titles at the land registry before paying. Stay alert.",
+    "reels": "Kenya is planning a commercial spaceport along the Lamu-Malindi coastline. \n\nWhy? Because launching rockets from the equator saves fuel, and the global satellite internet race is heating up.\n\nIt sounds like high-tech ambition, but the ground reality is all about land.\n\nCoastal mega-projects too often mean displaced fishers, speculative land grabs, and sealed procurement deals.\n\nBefore any rocket takes off, who owns the launch site? Demand the records."
   },
   "spend_usd": 0.0
 }
