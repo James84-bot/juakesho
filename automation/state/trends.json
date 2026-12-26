@@ -1,28 +1,6 @@
 {
-  "fetched": "2026-12-26T17:43:58.293911+00:00",
+  "fetched": "2026-12-26T18:29:13.272356+00:00",
   "safe": [
-    {
-      "geo": "KE",
-      "title": "hull vs liverpool",
-      "traffic": "20000+",
-      "news": [
-        {
-          "title": "Andoni Iraola explains Barcola, Gakpo and Van Dijk absences at Hull City",
-          "url": "https://www.liverpoolfc.com/news/andoni-iraola-explains-barcola-gakpo-and-van-dijk-absences-at-hull-city",
-          "source": "Liverpool FC"
-        },
-        {
-          "title": "Hull City vs Liverpool LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-          "url": "https://www.skysports.com/football/live-blog/13626771/hull-city-vs-liverpool-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Preview: Hull City vs Liverpool - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-liverpool-prediction-team-news-lineups_611771.html",
-          "source": "Sports Mole"
-        }
-      ]
-    },
     {
       "geo": "KE",
       "title": "celtic",
@@ -41,28 +19,6 @@
         {
           "title": "Preview: Celtic vs Motherwell - prediction, team news, lineups",
           "url": "https://www.sportsmole.co.uk/football/celtic/preview/celtic-vs-motherwell-prediction-team-news-lineups_611759.html",
-          "source": "Sports Mole"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "leicester city vs afc wimbledon",
-      "traffic": "500+",
-      "news": [
-        {
-          "title": "Leicester City v AFC Wimbledon: League One stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cqgllk27kle6t",
-          "source": "BBC"
-        },
-        {
-          "title": "Leicester 4-1 AFC Wimbledon",
-          "url": "https://www.skysports.com/football/news/13627242/leicester-vs-wimbledon",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Preview: Leicester City vs AFC Wimbledon - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/leicester-city/preview/leicester-vs-afc-wimbledon-prediction-team-news-lineups_611747.html",
           "source": "Sports Mole"
         }
       ]
@@ -148,16 +104,24 @@
   ],
   "dropped": [
     {
+      "title": "weather tomorrow",
+      "why": "unsafe: 'bomb'"
+    },
+    {
+      "title": "hull vs liverpool",
+      "why": "unsafe: 'Betting'"
+    },
+    {
       "title": "stoke city vs wrexham",
       "why": "unsafe: 'Betting'"
     },
     {
-      "title": "clarence munyai",
-      "why": "unsafe: 'dies'"
+      "title": "leicester city vs afc wimbledon",
+      "why": "unsafe: 'Odds'"
     },
     {
-      "title": "west ham vs norwich city",
-      "why": "unsafe: 'Betting'"
+      "title": "clarence munyai",
+      "why": "unsafe: 'dies'"
     }
   ],
   "errors": {}
