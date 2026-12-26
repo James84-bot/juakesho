@@ -744,7 +744,7 @@
         "kenya_key": "kenya:https://news.google.com/rss/articles/CBMilgFBVV95cUxOSmJKa2VhMllvbkRhaGk4RkNyVENLam9FRHZLUlJNWGFTMVJtR1FJNXJEWFE3Vldrd2dGNHlkNnFyU2p1SWV4Sjk4WmoxUWdVaFpJVHBad3doVTFncTNfQjlCNDhIVGdZcTI1YmRuSlFPbkpfNEtRSzNpLXpxREo3ZUhpSlhLZTgxd1FZRlRBa0I4cFE1bnc?oc=5"
       },
       "event_query": "Japan launch first space surveillance satellite",
-      "status": "awaiting",
+      "status": "dropped",
       "source_links": [
         {
           "outlet": "The Star",
@@ -800,7 +800,8 @@
       "reel": true,
       "tg_msg": 3996,
       "photo_checked": "2026-12-26T18:15:32.603375+03:00",
-      "photo_fit": "2026-12-26T18:15:32.603385+03:00"
+      "photo_fit": "2026-12-26T18:15:32.603385+03:00",
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w52-hot-1221m",
