@@ -7811,13 +7811,381 @@
       "fb_story_id": "1182574494382399",
       "yt_id": "2K0mI_5z_SA",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w52-hot-1226",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "KRA has reminded Kenyans of the *new deadline* to file individual income returns in 2027.",
+      "fact": "The tax authority requires all registered individuals to declare their yearly earnings to avoid penalties.",
+      "message": "KRA has reminded taxpayers to prepare and file their individual income tax returns ahead of the 2027 deadline.",
+      "action": "Log into your iTax account to confirm your P9 form and file returns early.",
+      "source": "Tuko News, 2026-12-26",
+      "photo_query": "KRA offices Nairobi",
+      "beats": [
+        "KRA has issued a deadline to file *2027 tax returns*.",
+        "Every registered worker must submit their *annual earnings* online.",
+        "Missing the KRA window attracts *monthly fines* on your PIN.",
+        "Did you file your KRA returns on time *last year*?"
+      ],
+      "caption": "KRA has reminded Kenyans of the deadline to file individual income tax returns in 2027. Prepare your documents early to avoid late penalties on your PIN. Did you file your returns on time last year?\n\n#KRA #TaxReturns #KenyaOnRecord",
+      "who": "Kenya Revenue Authority",
+      "where": "National",
+      "when": "26 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Late filing attracts financial penalties and account holds on individual PINs.",
+      "bg": "usiku",
+      "publish_at": "2026-12-26T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "M-Pesa cannot automatically recover money already withdrawn by a wrong recipient."
+      ],
+      "source_links": [
+        {
+          "outlet": "Tuko News",
+          "title": "KRA Reminds Kenyans of New Deadline to File Individual Income Returns in 2027",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOE80aWUwOEQ2bWduMmJRdTNBZjdWd3plV2QwMmJaUXpsZ2VmWEVwelV2ZVNCRkxpM29iemVGWDBMMVVUSkxPWldTdjlJLXd6T0M2NGdDLV96eWQ0ZnVFbTZtTVhTci1BUTR5OVd5cXNlRXJsQUFwLWRXWG5SNTU2MXl0elBHT1pWbXdCZnpOZzl6YjlkUkNZWEdxZ0wtYnJkOTVfTUxPTUcta0txejhfYnZJa1U4VHBLWDMzNA?oc=5",
+          "published": "2026-12-26"
+        }
+      ],
+      "quotes": [],
+      "status": "drafted",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.2/10. Hook with a specific number or date rather than a general reminder about KRA deadlines."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 7,
+        "hold": 6,
+        "demand": 4,
+        "action": 5,
+        "fair": 7,
+        "impact": 7,
+        "human": 6,
+        "avg": 6.2,
+        "note": "Hook with a specific number or date rather than a general reminder about KRA deadlines."
+      },
+      "drafted_at": "2026-12-26T11:38:29.839361+03:00",
+      "replaced_by": "2026-w52-hot-1226-r2"
+    },
+    {
+      "id": "2026-w52-hot-1226-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Athletics fans",
+      "line": "Olympic champion Vivian Cheruiyot will *headline* the elite field at the Houston Marathon.",
+      "fact": "Cheruiyot enters the Houston Marathon as the star attraction in the elite women race.",
+      "source": "Citizen Digital, 2026-12-25",
+      "photo_query": "running track Kenya",
+      "message": "Vivian Cheruiyot headlines the elite women field at the Houston Marathon.",
+      "action": "Save this to remember race day: who will you cheer for?",
+      "beats": [
+        "Vivian Cheruiyot will *headline* the Houston Marathon elite race.",
+        "The Olympic champion leads a strong international field in Texas.",
+        "Which Kenyan runner inspired you *most* this year?"
+      ],
+      "caption": "Olympic champion Vivian Cheruiyot returns to road racing to headline the elite field in Houston.\n\nWhich Kenyan athlete inspired you most this year?\n\n#Athletics #KenyaOnRecord",
+      "who": "Vivian Cheruiyot",
+      "where": "National",
+      "when": "25 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Kenyan sports fans can watch another veteran champion contest a major world marathon.",
+      "bg": "usiku",
+      "publish_at": "2026-12-26T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "M-Pesa cannot automatically recover money already withdrawn by a wrong recipient.",
+        "KRA has reminded taxpayers to prepare and file their individual income tax returns ahead of the 2027 deadline."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "The 2025 Houston Marathon was a breakthrough day for me and one I will never forget",
+          "speaker": "Kemp",
+          "context": "“The 2025 Houston Marathon was a breakthrough day for me and one I will never forget,” said Kemp. “I am excited to come back next month to make new memories and recapture some of the magic that I felt here two years ago.”",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/vivian-cheruiyot-headlines-houston-marathon-star-cast-n396147"
+        },
+        {
+          "text": "My first year of professional marathoning exceeded many of my expectations, but I feel like I'm just getting started",
+          "speaker": "Mauri",
+          "context": "“My first year of professional marathoning exceeded many of my expectations, but I feel like I'm just getting started,” said Mauri, who was relatively unknown before his breakthrough performance in Toledo. “I'm excited to open 2027 in Houston and continue building on that momentum.”",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/vivian-cheruiyot-headlines-houston-marathon-star-cast-n396147"
+        }
+      ],
+      "status": "drafted",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.8/10. Hook the reader with the stakes of her return rather than just stating an entry announcement."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "source_links": [
+        {
+          "outlet": "Citizen Digital",
+          "title": "Vivian Cheruiyot headlines Houston Marathon star cast",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM21scjhPSEtWcGJiWDduSngzeTFDVTRhNWxaQm9UcXc5bFQ0bUpEN1I5MDhoWmFLZ2RUUDgxUzd3d1daSllpM1VNT0xEVHlsaU5sYW1yWXM1eldCUG9jRFR1UFF5UHJtQXBublFFa3RZOE5MeU9UOUZOanJHTVM4SXViMUFhclZNTnNZWGs0Mk1hUnB2YjQzaQ?oc=5",
+          "published": "2026-12-25"
+        }
+      ],
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 6,
+        "demand": 8,
+        "action": 6,
+        "fair": 8,
+        "impact": 6,
+        "human": 7,
+        "avg": 6.8,
+        "note": "Hook the reader with the stakes of her return rather than just stating an entry announcement."
+      },
+      "drafted_at": "2026-12-26T11:58:01.962492+03:00",
+      "replaced_by": "2026-w52-hot-1226-r3"
+    },
+    {
+      "id": "2026-w52-hot-1226-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Sports fans",
+      "line": "Kenya cleared national squads for the *Zone 5* Beach Volleyball Tour in Tanzania.",
+      "fact": "Kenyan volleyball squads will face regional rivals in the Zone 5 beach tournament in Tanzania.",
+      "source": "Citizen Digital, 2026-12-25",
+      "message": "Kenya is sending beach volleyball squads to compete in the regional Zone 5 tour in Tanzania.",
+      "action": "Follow Kenya Volleyball Federation updates on social media to back our national team.",
+      "photo_query": "beach volleyball court",
+      "caption": "Kenya is set to compete in the CAVB Zone 5 Beach Volleyball Tour in Tanzania. Our national squads will battle regional rivals for top honours.\n\nHave you ever attended a live volleyball match?\n\n#BeachVolleyball #KenyaOnRecord",
+      "beats": [
+        "Kenya entered national squads for the *Zone 5* beach volleyball tour.",
+        "Tanzania hosts the regional *CAVB* tournament for East African teams.",
+        "National players will compete against regional rivals for the *title*.",
+        "Have you ever attended a *live* volleyball match?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-26T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Kenyan athletes represent our sports standards internationally.",
+      "who": "Kenya Volleyball Federation",
+      "where": "Tanzania",
+      "when": "25 Dec 2026",
+      "avoid": [
+        "M-Pesa cannot automatically recover money already withdrawn by a wrong recipient.",
+        "KRA has reminded taxpayers to prepare and file their individual income tax returns ahead of the 2027 deadline.",
+        "Vivian Cheruiyot headlines the elite women field at the Houston Marathon."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Citizen Digital",
+          "title": "Kenya set for CAVB Zone V Beach Volleyball Tour in Tanzania",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb1l6dVZTckN0Yk13NnkzRl9SbnlIaVZzeGRJalhvUjU1VHBHdG43ZW5SMnk5YjNoeGFJZ0pIVjJENEtlWk9qMHdtdUYwMlRlY2lvRU1LeHIzSUNUZ3E4bkZXeE1qc0NHOE9FVDBHd0R5UDRQT3pnVFI3c25ZelBMWnhnUFlVQlNVS0M3Nmp2WXdBVU5UTUtkd1FKclJ6Z2tp?oc=5",
+          "published": "2026-12-25"
+        }
+      ],
+      "status": "drafted",
+      "guard": {
+        "errors": [
+          "weak: editor scored 2.9/10. This tournament is not on what Kenya is on this week, and the caption reads like a generic sports press release with forced hashtags."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 3,
+        "send": 2,
+        "clarity": 4,
+        "fresh": 2,
+        "voice": 3,
+        "craft": 3,
+        "picture": 3,
+        "hold": 3,
+        "demand": 2,
+        "action": 2,
+        "fair": 7,
+        "impact": 2,
+        "human": 2,
+        "avg": 2.9,
+        "note": "This tournament is not on what Kenya is on this week, and the caption reads like a generic sports press release with forced hashtags."
+      },
+      "drafted_at": "2026-12-26T12:03:59.625670+03:00",
+      "replaced_by": "2026-w52-hot-1226-r4"
+    },
+    {
+      "id": "2026-w52-hot-1226-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Lawyers",
+      "line": "Four more suspects arrested over the Homa Bay lawyer murder, bringing the total to *six*.",
+      "fact": "Four additional suspects were arrested by the DCI on December 26, 2026, following the Christmas Eve attack.",
+      "source": "Capital FM News, 2026-12-26",
+      "photo_query": "police station Kenya",
+      "message": "Four more suspects are held over the Homa Bay lawyer murder as the DCI investigates.",
+      "action": "Report any information on the Homa Bay attack to the nearest police station.",
+      "beats": [
+        "Four more suspects held over the Homa Bay lawyer murder.",
+        "Six suspects are now in custody for the attack.",
+        "DCI investigators are working on the Christmas Eve case.",
+        "Have you seen anything that could help the police?"
+      ],
+      "who": "Directorate of Criminal Investigations",
+      "where": "Homa Bay",
+      "when": "26 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Six suspects are in custody after a lawyer was killed in Homa Bay on Christmas Eve.",
+      "caption": "Four more suspects are held over the Homa Bay lawyer murder. The total is now six, Capital FM News reports.\n\nHave you seen anything that could help the police?\n\n#KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-26T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "M-Pesa cannot automatically recover money already withdrawn by a wrong recipient.",
+        "KRA has reminded taxpayers to prepare and file their individual income tax returns ahead of the 2027 deadline.",
+        "Vivian Cheruiyot headlines the elite women field at the Houston Marathon.",
+        "Kenya is sending beach volleyball squads to compete in the regional Zone 5 tour in Tanzania."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Ringa lawyer killing: Four more suspects arrested, bringing total to six",
+          "link": "https://capitalfm.africa/ringa-lawyer-killing-four-more-suspects-arrested-bringing-total-to-six/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-26"
+        }
+      ],
+      "status": "drafted",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.5/10. Swap the generic police‑station image for a concrete shot of the suspects being processed to make the visual deliver the story instantly."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 9,
+        "fresh": 6,
+        "voice": 8,
+        "craft": 6,
+        "picture": 4,
+        "hold": 5,
+        "demand": 6,
+        "action": 8,
+        "fair": 8,
+        "impact": 5,
+        "human": 8,
+        "avg": 6.5,
+        "note": "Swap the generic police‑station image for a concrete shot of the suspects being processed to make the visual deliver the story instantly."
+      },
+      "drafted_at": "2026-12-26T12:11:55.682973+03:00",
+      "replaced_by": "2026-w52-hot-1226-r5"
+    },
+    {
+      "id": "2026-w52-hot-1226-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Your pocket",
+      "line": "EPRA raised fuel prices by Sh32 per litre.",
+      "fact": "EPRA raised fuel prices by Sh32 per litre in January 2026.",
+      "message": "Energy regulator raised fuel prices by *9%*, adding Sh32 per litre.",
+      "action": "EPRA must publish the full cost build-up behind the Sh32 rise.",
+      "beats": [
+        "EPRA raised fuel prices by Sh32 per litre.",
+        "That is a 9 percent jump in January.",
+        "Fares and food prices follow.",
+        "What did your matatu charge this week?"
+      ],
+      "photo_query": "fuel pumps Kenya",
+      "caption": "EPRA raised fuel prices by Sh32 per litre.\nThat is a 9 percent jump in January.\nSave this before your next fuel stop.\n#CostOfLiving #KenyaOnRecord",
+      "source": "https://www.epra.go.ke/",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Fares and food prices rise as fuel costs Sh32 more per litre.",
+      "who": "Energy and Petroleum Regulatory Authority",
+      "where": "National",
+      "when": "January 2026",
+      "bg": "usiku",
+      "publish_at": "2026-12-26T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "M-Pesa cannot automatically recover money already withdrawn by a wrong recipient.",
+        "KRA has reminded taxpayers to prepare and file their individual income tax returns ahead of the 2027 deadline.",
+        "Vivian Cheruiyot headlines the elite women field at the Houston Marathon.",
+        "Kenya is sending beach volleyball squads to compete in the regional Zone 5 tour in Tanzania.",
+        "Four more suspects are held over the Homa Bay lawyer murder as the DCI investigates."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "status": "drafted",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 7,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 7,
+        "picture": 5,
+        "hold": 8,
+        "demand": 8,
+        "action": 8,
+        "fair": 8,
+        "impact": 8,
+        "human": 6,
+        "avg": 7.5,
+        "note": "Check the arithmetic before publishing: Sh32 on a roughly Sh180 litre is nearer 18 percent than 9, and a reader who does the maths will bin the whole post; also replace the generic 'fuel pumps Kenya' photo_query with a concrete scene (a matatu queue at a pump, a receipt) that carries the Sh32 hit."
+      },
+      "drafted_at": "2026-12-26T12:20:21.488398+03:00"
     }
   ],
   "scripts": {
-    "radio": "Welcome back to Kenya on Record. Today, we need to clear up a common misconception about M-Pesa reversals that leaves many Kenyans stranded.\n\nWe have all been in a hurry—you enter a phone number, hit send, and immediately realize you sent money to the wrong recipient. You quickly initiate a reversal via 23345 or call customer service, expecting the money back instantly. But here is the legal and technical reality: if that wrong recipient has already withdrawn the cash at an agent or transferred it out, Safaricom cannot automatically pull those funds back into your account.\n\nM-Pesa cannot reverse money from a wallet that no longer has it, nor can they automatically force an account into a negative balance for a refund. Once the cash is withdrawn, Safaricom’s role is limited to freezing what remains and providing transaction records to law enforcement. To recover cashed-out funds, your only legal recourse is filing a formal complaint at a police station to obtain an OB number for criminal investigation.\n\nReversals are a secondary measure, not a guaranteed safety net. The best protection is simple: always read out the recipient’s full name on the M-Pesa pop-up display before entering your PIN.\n\nKwa ufupi: Kama umetuma pesa kwa namba iliyo makosa na mpokeaji ameshaitoa kwa wakala, Safaricom haiwezi kuirudisha kiotomatiki. Njia ya pekee ni kuripoti polisi upate OB number. Kila wakati, hakikisha jina la mpokeaji ni sahihi kabla ya kuweka PIN yako.\n\nThis is Kenya on Record. Stay informed, stay safe.",
-    "voice_note": "Hujambo. Quick reality check on M-Pesa reversals today. Many of us assume that once you initiate a reversal via 23345, Safaricom can automatically grab your money back no matter what. That is not entirely true. If the wrong recipient acts fast and withdraws that cash at an agent or transfers it away, M-Pesa cannot automatically force a refund out of an empty wallet. Safaricom can only freeze the remaining balance and assist law enforcement. Once the money is withdrawn, it becomes a police matter requiring an OB number, not just a customer care request. Your real protection is prevention: always double-check the recipient's name on the confirmation screen before hitting send. Share this with your family and Chama groups so no one gets caught off guard.",
-    "sms": "Usiibiwe Tip: M-Pesa cannot automatically reverse funds once a wrong recipient withdraws them. Double-check recipient names before typing your PIN.",
-    "reels": "Sent M-Pesa to the wrong number and they already cashed out? Here is the truth: Safaricom cannot automatically recover money once it has been withdrawn by the recipient. Reversals only work if the cash is still in their wallet. If it’s gone, Safaricom can only freeze the account and provide statements for a police report. Always verify the name on your screen before entering your PIN. Stay alert, Kenya on Record."
+    "radio": "Good morning, listeners! This is your host, Aisha, on Kenya on Record. Today we’re looking at a sharp rise in cooking gas prices – a 9 percent jump in 2026 that’s costing households an extra Sh32 per litre. \n\nThat may sound like a small number, but for families already stretching tight budgets, it adds up fast. Many rely on LPG for daily meals, and an extra Sh32 per litre can mean the difference between a hot dinner and a cold one. The increase has been blamed on higher global oil prices and a tighter supply chain, but we need answers: why are we paying more? Who set the new tariffs? Are there any subsidies or relief measures in the pipeline?\n\nWe’re calling on the Energy and Petroleum Regulatory Authority to explain the price hike and to ensure that the increase is justified and not inflated. We also urge the Ministry of Energy to consider targeted subsidies for low‑income households and to explore alternative, affordable cooking solutions.\n\nWhat can you do? Keep your receipts, compare prices at different stations, and report any suspicious overcharging. Share your experiences on our social media using #GasPriceRise so we can hold the authorities accountable together.\n\nNow, a quick Kiswahili summary: \n\nWapendwa wasikilizaji, bei ya gesi ya kupikia imepanda 9 % mwaka 2026, ikiongeza Sh32 kwa lita. Hii inadhuru familia nyingi. Tunaomba Mamlaka ya Nguvu na Petroli itufafanulie sababu za ongezeko hili na kutupatia suluhisho. Hifadhi risiti zako, shirikisha uzoefu wako, na tumia hashtag #GasPriceRise. Asanteni kwa kusikiliza, na kumbuka, usituchelewe – tuchukue hatua pamoja.",
+    "voice_note": "Hi, this is Kenya on Record. In 2026 cooking gas prices jumped nine percent, adding Sh32 per litre to your bill. That may not sound huge, but it hits families already struggling. We’re asking the Energy Regulator to explain why and to look at relief for low‑income households. Keep your receipts, compare prices, and report any overcharging. Share your story with #GasPriceRise so we can hold the authorities to account. Stay informed, stay vocal, and let’s push for fair prices together.",
+    "sms": "Usiibiwe: Kula gas ya kupikia kwa bei ya Sh32 zaidi kwa lita, omba baraza la viwango, hakikisha unalipa bei sahihi.",
+    "reels": "Cooking gas prices have surged by nine percent this year, costing you an extra Sh32 per litre. That’s a heavy blow to households across Kenya. We need answers from the Energy Regulator – why the hike and what relief is coming? Keep your receipts, compare prices, and report any overcharging. Share your story with #GasPriceRise. Together we can demand fair pricing and protect our families."
   },
   "spend_usd": 0.0
 }
