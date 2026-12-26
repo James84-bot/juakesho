@@ -1,30 +1,72 @@
 {
-  "fetched": "2026-12-26T12:37:43.509746+00:00",
+  "fetched": "2026-12-26T14:28:36.773570+00:00",
   "safe": [
     {
       "geo": "KE",
-      "title": "dj kabila",
+      "title": "club brugge",
       "traffic": "200+",
       "news": [
         {
-          "title": "DJ Kabila passes away",
-          "url": "https://www.snl24.com/celebs/dj-kabila-passes-away-20261224/",
-          "source": "Daily Sun"
+          "title": "LIVE. Match beslist op Jan Breydel? Seys zet Club Brugge meteen na de rust op een dubbele voorsprong",
+          "url": "https://www.hln.be/jupiler-pro-league/live-tweede-helft-begonnen-op-jan-breydel-diept-club-brugge-voorsprong-uit-tegen-charleroi~aec226ce/",
+          "source": "HLN"
         },
         {
-          "title": "South African House Music Mourns DJ Kabila, International DJ and Disability Rights Activist",
-          "url": "https://centralnews.co.za/south-african-house-music-mourns-dj-kabila-international-dj-and-disability-rights-activist/",
-          "source": "Central News South Africa"
+          "title": "LIVE: Ivan Leko rekent op Jan Virgili om het jaar met een overwinning af te sluiten",
+          "url": "https://www.voetbalkrant.com/belgie/jupiler-pro-league/2026-2027/kalender/speeldag-16/club-brugge/charleroi/live-ivan-leko-rekent-op-jan-virgili-om-het-jaar-met-een-overwinning-af-te-sluiten",
+          "source": "Voetbalkrant.com"
         },
         {
-          "title": "‘A true music icon who loved what he did’: Oskido pays tribute to DJ Kabila",
-          "url": "https://www.citizen.co.za/lifestyle/entertainment/celebrity-news/a-true-music-icon-who-loved-what-he-did-oskido-pays-tribute-to-dj-kabila/",
-          "source": "The Citizen"
+          "title": "Club - Charleroi: de selectie",
+          "url": "https://www.clubbrugge.be/en/news/club-charleroi-de-selectie-6",
+          "source": "Club Brugge"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "oppo a7",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "Oppo's latest mid-ranger is precisely two leaps ahead of the Galaxy S27 Ultra",
+          "url": "https://www.phonearena.com/news/oppo-latest-mid-ranger-is-precisely-two-leaps-ahead-of-the-galaxy-s27-ultra_id185784",
+          "source": "PhoneArena"
+        },
+        {
+          "title": "Oppo A7 Ultra goes official with a 12,000mAh battery - GSMArena.com news",
+          "url": "https://www.gsmarena.com/oppo_a7_ultra_goes_official_with_a_12000mah_battery-news-76051.php",
+          "source": "GSMArena.com"
+        },
+        {
+          "title": "Oppo 5G phone with 12,000 mAh battery, up to 12 GB RAM and 512 GB storage revealed",
+          "url": "https://www.notebookcheck.net/Oppo-5G-phone-with-12-000-mAh-battery-up-to-12-GB-RAM-and-512-GB-storage-revealed.1484977.0.html",
+          "source": "Notebookcheck"
         }
       ]
     }
   ],
   "dropped": [
+    {
+      "title": "ipswich town vs brentford",
+      "why": "unsafe: 'Betting'"
+    },
+    {
+      "title": "wolves vs swansea",
+      "why": "unsafe: 'Betting'"
+    },
+    {
+      "title": "spurs vs bournemouth",
+      "why": "unsafe: 'Betting'"
+    },
+    {
+      "title": "bus",
+      "why": "unsafe: 'crash'"
+    },
+    {
+      "title": "club brugge vs charleroi",
+      "why": "unsafe: 'Betting'"
+    },
     {
       "title": "exeter vs newport prediction",
       "why": "unsafe: 'Betting'"
@@ -36,30 +78,6 @@
     {
       "title": "sheffield united vs middlesbrough",
       "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "chelsea transfer news",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "bolton vs burnley",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "hull city vs liverpool",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "bristol rovers vs walsall prediction",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "crawley vs gillingham",
-      "why": "unsafe: 'Odds'"
-    },
-    {
-      "title": "peter kigia",
-      "why": "unsafe: 'dies'"
     }
   ],
   "errors": {}

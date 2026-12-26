@@ -452,7 +452,7 @@
         "outlet": "Capital FM",
         "photo_query": "Nairobi Expressway Kenya"
       },
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 5.4/10. Give the hook a punch – lead with how many minutes commuters save or the toll price, not just the road length."
@@ -499,7 +499,8 @@
       "track_credit": "Music: \"Funky Chunk\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
       "tg_msg": 3848,
-      "fresh_checked": "2026-12-25T07:23:49.752889+03:00"
+      "fresh_checked": "2026-12-25T07:23:49.752889+03:00",
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w52-d7-glasspoll",
@@ -698,108 +699,106 @@
       "drafted_at": "2026-12-23T15:52:40.282202+03:00"
     },
     {
-      "id": "2026-w52-d6-sauti-r2",
+      "id": "2026-w52-d6-sauti-r3",
       "template": "sauti",
       "lane": "young_pro",
       "series": "The World Is Building",
       "kicker": "The World Is Building",
-      "line": "Amazon falls behind *Starlink* in satellite internet while Kenya plans a Lamu-Malindi spaceport.",
-      "fact": "Kenya plans to build a spaceport in the Lamu-Malindi area as global firms race on satellites.",
-      "source": "Financial Times, 2026-12-26; Kenyans.co.ke, 2026-10-01",
-      "photo_query": "satellite launchpad",
-      "message": "Kenya plans a spaceport in Lamu-Malindi as the global race for satellite internet expands.",
-      "action": "Read about Kenya's spaceport plans on kenyans.co.ke",
+      "line": "Kenya hosted *16* African nations to shape space laws as Japan launches satellites.",
+      "fact": "Japan launches space surveillance satellites while Kenya leads 16 African nations on space laws.",
+      "message": "Kenya leads 16 African nations on space policy as Japan launches surveillance satellites.",
+      "action": "Would you work in space tech if Kenya started building hardware locally?",
+      "photo_query": "satellite in earth orbit",
+      "source": "The Star, 2026-12-23; People Daily, 2026-11-10",
       "beats": [
-        "Amazon fell behind *Starlink* in satellite internet race.",
-        "Kenya plans a spaceport along the *Lamu-Malindi* coast.",
-        "Global firms race for space while Kenya plans *infrastructure*.",
-        "Should Kenya build a *spaceport* or use foreign networks?"
+        "Kenya hosted *16* nations to shape global space laws.",
+        "Japan is launching space surveillance satellites.",
+        "Hardware costs billions while policy protects space assets.",
+        "Would you work in space tech if Kenya built hardware locally?"
       ],
-      "caption": "Amazon is trailing Starlink in the satellite internet race while Kenya pursues plans for a Lamu-Malindi spaceport. Space technology shapes jobs and connectivity for the continent.\n\nShould Kenya build its own spaceport or rely on foreign networks?\n\n#TheWorldIsBuilding #KenyaOnRecord",
-      "bg": "usiku",
-      "publish_at": "2026-12-26T14:35:00+03:00",
-      "angle": "future",
-      "version": 1,
-      "material": {
-        "kind": "future",
-        "key": "news:https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRROThHaTJSRWhLTjQxcklIWWxjdzJFVEtITmpHUDh4YXF6RjdpWHpEb1F4QzBoODgwVGZPVy1YVmk1N1FsSXBfM0NGOG9YVkY3X0ZoSVU3cW9rWktVOWJ0Ukx1UVFHYnFYTXBYdFVIZFgtZ0dwSUlySUFkWGlfVGg3c1g?oc=5",
-        "title": "Amazon falls further behind Starlink in satellite internet race",
-        "outlet": "Financial Times",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRROThHaTJSRWhLTjQxcklIWWxjdzJFVEtITmpHUDh4YXF6RjdpWHpEb1F4QzBoODgwVGZPVy1YVmk1N1FsSXBfM0NGOG9YVkY3X0ZoSVU3cW9rWktVOWJ0Ukx1UVFHYnFYTXBYdFVIZFgtZ0dwSUlySUFkWGlfVGg3c1g?oc=5",
-        "published": "2026-12-26",
-        "kenya": {
-          "title": "Kenya Gets Boost in Plans to Build Spaceport in Lamu-Malindi Area",
-          "outlet": "Kenyans.co.ke",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTW5IYTlLT1lHY2V3OV82TG9STVZZMzZlUzdfOXRlN3AxQkprUnppTUNLR2NEcV9Vekk3VFdNSGlSV1NQMmVndWJuem9FZXFTVFNjTmMyZGVTUWx2Y2hOVEdPSmtqV2hxZVNSaHJJNGpvd0V3UHM2T25zOXZFSno1VGhOckpTYk5SdndXekc0cUNsT3BrMVpublh2Y3p0SE9YRE1UVTJR?oc=5",
-          "published": "2026-10-01"
-        },
-        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMipgFBVV95cUxPTW5IYTlLT1lHY2V3OV82TG9STVZZMzZlUzdfOXRlN3AxQkprUnppTUNLR2NEcV9Vekk3VFdNSGlSV1NQMmVndWJuem9FZXFTVFNjTmMyZGVTUWx2Y2hOVEdPSmtqV2hxZVNSaHJJNGpvd0V3UHM2T25zOXZFSno1VGhOckpTYk5SdndXekc0cUNsT3BrMVpublh2Y3p0SE9YRE1UVTJR?oc=5"
-      },
-      "event_query": "Amazon falls further behind Starlink satellite",
+      "caption": "Kenya hosted 16 African nations to shape space laws while Japan launches space surveillance satellites. Would you work in space tech if Kenya built hardware locally? Save this to share with a tech friend.\n\n#SpaceTech #TheWorldIsBuilding #KenyaOnRecord",
+      "who": "Kenya Space Agency",
+      "where": "Japan",
+      "when": "23 Dec 2026",
       "side": "none",
       "tone": "explainer",
-      "who": "Kenya Space Agency",
-      "where": "",
-      "when": "26 Dec 2026",
       "impact": "",
+      "bg": "usiku",
+      "publish_at": "2026-12-26T18:16:00+03:00",
+      "angle": "future",
+      "version": 2,
       "fix": "failed a guard rule",
+      "material": {
+        "kind": "future",
+        "key": "news:https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNHNxYl9NZlZ5djM2UnBlR0lJeEZ0X2JETkl5Q2lOeEdXMUF4UGlMOEhWM0lWZEhDUGhwOXZJNGZQUWpDc0NvWDU4bEp0WnZOZlBGVUhWallCTEk2MEpkdDhlTEQwRDV4bFloRjJFYzFGRzBnMGV3djZGMTZpTjhLTjFJc2I1c3ZsbjJZQmJ0Z1VHa28zcWcwNkpMQ0k0ZE9MNGUtNWtMN2o2NE4wcGhKZ2N3SnlWeFFrTlNPV2p6U0V1em1mVGdYaDAyTjZYd1pVOGk0M29PQk9Vd1RjNy1mSUdnNHE5LVFUcFpB?oc=5",
+        "title": "Japan to launch first space surveillance satellite for monitoring other countries’ satellites",
+        "outlet": "The Star",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNHNxYl9NZlZ5djM2UnBlR0lJeEZ0X2JETkl5Q2lOeEdXMUF4UGlMOEhWM0lWZEhDUGhwOXZJNGZQUWpDc0NvWDU4bEp0WnZOZlBGVUhWallCTEk2MEpkdDhlTEQwRDV4bFloRjJFYzFGRzBnMGV3djZGMTZpTjhLTjFJc2I1c3ZsbjJZQmJ0Z1VHa28zcWcwNkpMQ0k0ZE9MNGUtNWtMN2o2NE4wcGhKZ2N3SnlWeFFrTlNPV2p6U0V1em1mVGdYaDAyTjZYd1pVOGk0M29PQk9Vd1RjNy1mSUdnNHE5LVFUcFpB?oc=5",
+        "published": "2026-12-23",
+        "kenya": {
+          "title": "Kenya hosts 16 African nations in push to shape space laws",
+          "outlet": "People Daily",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSmJKa2VhMllvbkRhaGk4RkNyVENLam9FRHZLUlJNWGFTMVJtR1FJNXJEWFE3Vldrd2dGNHlkNnFyU2p1SWV4Sjk4WmoxUWdVaFpJVHBad3doVTFncTNfQjlCNDhIVGdZcTI1YmRuSlFPbkpfNEtRSzNpLXpxREo3ZUhpSlhLZTgxd1FZRlRBa0I4cFE1bnc?oc=5",
+          "published": "2026-11-10"
+        },
+        "kenya_key": "kenya:https://news.google.com/rss/articles/CBMilgFBVV95cUxOSmJKa2VhMllvbkRhaGk4RkNyVENLam9FRHZLUlJNWGFTMVJtR1FJNXJEWFE3Vldrd2dGNHlkNnFyU2p1SWV4Sjk4WmoxUWdVaFpJVHBad3doVTFncTNfQjlCNDhIVGdZcTI1YmRuSlFPbkpfNEtRSzNpLXpxREo3ZUhpSlhLZTgxd1FZRlRBa0I4cFE1bnc?oc=5"
+      },
+      "event_query": "Japan launch first space surveillance satellite",
+      "status": "awaiting",
       "source_links": [
         {
-          "outlet": "Financial Times",
-          "title": "Amazon falls further behind Starlink in satellite internet race",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRROThHaTJSRWhLTjQxcklIWWxjdzJFVEtITmpHUDh4YXF6RjdpWHpEb1F4QzBoODgwVGZPVy1YVmk1N1FsSXBfM0NGOG9YVkY3X0ZoSVU3cW9rWktVOWJ0Ukx1UVFHYnFYTXBYdFVIZFgtZ0dwSUlySUFkWGlfVGg3c1g?oc=5",
-          "published": "2026-12-26"
+          "outlet": "The Star",
+          "title": "Japan to launch first space surveillance satellite for monitoring other countries’ satellites",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNHNxYl9NZlZ5djM2UnBlR0lJeEZ0X2JETkl5Q2lOeEdXMUF4UGlMOEhWM0lWZEhDUGhwOXZJNGZQUWpDc0NvWDU4bEp0WnZOZlBGVUhWallCTEk2MEpkdDhlTEQwRDV4bFloRjJFYzFGRzBnMGV3djZGMTZpTjhLTjFJc2I1c3ZsbjJZQmJ0Z1VHa28zcWcwNkpMQ0k0ZE9MNGUtNWtMN2o2NE4wcGhKZ2N3SnlWeFFrTlNPV2p6U0V1em1mVGdYaDAyTjZYd1pVOGk0M29PQk9Vd1RjNy1mSUdnNHE5LVFUcFpB?oc=5",
+          "published": "2026-12-23"
         },
         {
-          "outlet": "Kenyans.co.ke",
-          "title": "Kenya Gets Boost in Plans to Build Spaceport in Lamu-Malindi Area",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTW5IYTlLT1lHY2V3OV82TG9STVZZMzZlUzdfOXRlN3AxQkprUnppTUNLR2NEcV9Vekk3VFdNSGlSV1NQMmVndWJuem9FZXFTVFNjTmMyZGVTUWx2Y2hOVEdPSmtqV2hxZVNSaHJJNGpvd0V3UHM2T25zOXZFSno1VGhOckpTYk5SdndXekc0cUNsT3BrMVpublh2Y3p0SE9YRE1UVTJR?oc=5",
-          "published": "2026-10-01"
+          "outlet": "People Daily",
+          "title": "Kenya hosts 16 African nations in push to shape space laws",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSmJKa2VhMllvbkRhaGk4RkNyVENLam9FRHZLUlJNWGFTMVJtR1FJNXJEWFE3Vldrd2dGNHlkNnFyU2p1SWV4Sjk4WmoxUWdVaFpJVHBad3doVTFncTNfQjlCNDhIVGdZcTI1YmRuSlFPbkpfNEtRSzNpLXpxREo3ZUhpSlhLZTgxd1FZRlRBa0I4cFE1bnc?oc=5",
+          "published": "2026-11-10"
         }
       ],
-      "status": "awaiting",
       "guard": {
         "errors": [
-          "no `where`: say where (county, town or national)",
-          "weak: editor scored 4.5/10. Use a story Kenyans are actively talking about today, such as the Bukhungu III resolutions or the IEBC security disputes, instead of a global tech roundup."
+          "weak: editor scored 6.7/10. Add a concrete impact on Kenyan jobs or internet security to make space policy matter locally."
         ],
         "warnings": [
-          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
-          "caption has no send/share/save call: sends and saves drive reach"
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
         ]
       },
       "critic": {
-        "hook": 5,
-        "send": 4,
-        "clarity": 5,
-        "fresh": 6,
-        "voice": 5,
-        "craft": 4,
-        "picture": 4,
-        "hold": 5,
-        "demand": 3,
-        "action": 3,
+        "hook": 7,
+        "send": 8,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 7,
+        "demand": 4,
+        "action": 7,
         "fair": 7,
         "impact": 4,
-        "human": 4,
-        "avg": 4.5,
-        "note": "Use a story Kenyans are actively talking about today, such as the Bukhungu III resolutions or the IEBC security disputes, instead of a global tech roundup."
+        "human": 6,
+        "avg": 6.7,
+        "note": "Add a concrete impact on Kenyan jobs or internet security to make space policy matter locally."
       },
-      "drafted_at": "2026-12-26T14:11:47.086422+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d6-sauti-r2-photo.jpg",
-      "photo_credit": "Photo: Sir. Kevin Macharia / Wikimedia Commons, CC BY-SA 2.0",
-      "photo_kind": "symbolic",
-      "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:Kenya_National_Assembly_seating.jpg",
+      "drafted_at": "2026-12-26T17:36:39.501838+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d6-sauti-r3-photo.jpg",
+      "photo_credit": "Photo: The Defense Post",
+      "photo_kind": "posted",
+      "photo_outlet": "The Defense Post",
+      "photo_source": "https://thedefensepost.com/2026/12/22/japan-military-space-surveillance-satellite/",
       "shot_info": [
         {
-          "credit": "Photo: Sir. Kevin Macharia / Wikimedia Commons, CC BY-SA 2.0",
-          "title": ""
+          "credit": "Photo: The Defense Post",
+          "title": "Japan Sets February Launch for First Military Space Surveillance Satellite"
         }
       ],
-      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3983
+      "tg_msg": 3996
     },
     {
       "id": "2026-w52-hot-1221m",
@@ -7866,7 +7865,7 @@
         }
       ],
       "quotes": [],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 6.2/10. Hook with a specific number or date rather than a general reminder about KRA deadlines."
@@ -7920,7 +7919,8 @@
       ],
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3984
+      "tg_msg": 3984,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w52-hot-1226-r2",
@@ -7971,7 +7971,7 @@
           "link": "https://citizen.digital/article/vivian-cheruiyot-headlines-houston-marathon-star-cast-n396147"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 6.8/10. Hook the reader with the stakes of her return rather than just stating an entry announcement."
@@ -8021,7 +8021,8 @@
       ],
       "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3985
+      "tg_msg": 3985,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w52-hot-1226-r3",
@@ -8066,7 +8067,7 @@
           "published": "2026-12-25"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 2.9/10. This tournament is not on what Kenya is on this week, and the caption reads like a generic sports press release with forced hashtags."
@@ -8108,7 +8109,8 @@
       ],
       "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3986
+      "tg_msg": 3986,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w52-hot-1226-r4",
@@ -8155,7 +8157,7 @@
           "published": "2026-12-26"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 6.5/10. Swap the generic police‑station image for a concrete shot of the suspects being processed to make the visual deliver the story instantly."
@@ -8209,7 +8211,8 @@
       },
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3987
+      "tg_msg": 3987,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w52-hot-1226-r5",
@@ -8248,7 +8251,7 @@
       ],
       "version": 4,
       "fix": "failed a guard rule",
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [],
         "warnings": [
@@ -8293,7 +8296,8 @@
       ],
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3988
+      "tg_msg": 3988,
+      "closed_why": "every version failed a check (a news post with no collected report behind it)"
     },
     {
       "id": "2026-w52-hot-1226b1336",
@@ -8373,7 +8377,7 @@
           "published": "2026-12-26"
         }
       ],
-      "status": "approved",
+      "status": "publish_failed",
       "guard": {
         "errors": [],
         "warnings": [
@@ -8416,7 +8420,9 @@
       "reel": true,
       "tg_msg": 3989,
       "auto": true,
-      "decided_at": "2026-12-26T17:24:29.988332+03:00"
+      "decided_at": "2026-12-26T17:24:29.988332+03:00",
+      "attempts": 1,
+      "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W52/2026-w52-hot-1226b1336.mp4. Has GitHub Pages finished deploying?"
     },
     {
       "id": "2026-w52-whosaid-1226",
@@ -8485,13 +8491,99 @@
       "tg_msg": 3990,
       "auto": true,
       "decided_at": "2026-12-26T17:24:29.988352+03:00"
+    },
+    {
+      "id": "2026-w52-hot-1226a",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Football fans",
+      "line": "Former Harambee Stars coach Benni McCarthy is in talks with *Durban City* weeks after leaving Kenya.",
+      "fact": "McCarthy departed the Kenyan national team following the end of his short stint in 2026.",
+      "source": "The Eastleigh Voice, 2026-12-26",
+      "photo_query": "football pitch Kenya",
+      "message": "Former Harambee Stars coach Benni McCarthy is linked with a move to South African side Durban City.",
+      "action": "Name your top candidate for the Harambee Stars coaching job",
+      "who": "FKF and Benni McCarthy",
+      "where": "Nairobi",
+      "when": "26 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Kenyan football fans wait for FKF to appoint the next coach for the national team.",
+      "beats": [
+        "Benni McCarthy is linked to *Durban City* after leaving Kenya.",
+        "The coach left the national team after his contract ended in *2026*.",
+        "Durban City are now pursuing him for a *coaching* role.",
+        "Who should lead *Harambee Stars* next?"
+      ],
+      "caption": "Former Harambee Stars head coach Benni McCarthy is linked with South African club Durban City just weeks after his exit from Kenya. Who should FKF hire next to take charge of the national team?\n\n#HarambeeStars #FKF #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-26T18:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "M-Pesa cannot automatically recover money already withdrawn by a wrong recipient.",
+        "KRA has reminded taxpayers to prepare and file their individual income tax returns ahead of the 2027 deadline.",
+        "Vivian Cheruiyot headlines the elite women field at the Houston Marathon.",
+        "Kenya is sending beach volleyball squads to compete in the regional Zone 5 tour in Tanzania."
+      ],
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Benni McCarthy linked with Durban City job weeks after Harambee Stars exit",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZUtiRDZicWlXTHV6TW42NTdPUm9QakRIb0hVXzAwWTNyYjZLZzlnb3F0ZG5oS1FJaGpEWGJLVnFVb3RzcnExX3YtOUptSW1vMDBCbUJsY21uMGpaSFp5dG9PcGFrQ2VCRjJ5WU9ONzd2YnpFWUJ6YnU5VjF6YzRBR191YWJJZ2dlQTJORXVFMHFpWGdQS2NHZlRsMVY5eW1iV1RPZDcxbE55Z1dIeElVRkduMERBSEp0?oc=5",
+          "published": "2026-12-26"
+        }
+      ],
+      "quotes": [],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 8,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 8,
+        "action": 8,
+        "fair": 9,
+        "impact": 7,
+        "human": 9,
+        "avg": 8.1,
+        "note": "Make the photo query more specific to South African club football or McCarthy rather than a generic pitch."
+      },
+      "drafted_at": "2026-12-26T17:31:38.066893+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1226a-photo.jpg",
+      "photo_credit": "Photo: Norman Mithika / Wordpress, CC0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://wordpress.org/photos/photo/167679e510/",
+      "shot_info": [
+        {
+          "credit": "Photo: Norman Mithika / Wordpress, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 3997,
+      "auto": true,
+      "decided_at": "2026-12-26T17:59:40.403807+03:00"
     }
   ],
   "scripts": {
-    "radio": "Hamjambo msikilizaji, this is Kenya on Record.\n\nThe government has unveiled plans to set up an equatorial spaceport along the Lamu-Malindi coastline, aiming to cash in on the surging global race for satellite internet. Scientifically, it makes complete sense. Launching rockets near the equator gives payloads a natural boost from Earth's rotation, saving massive fuel costs. \n\nOn paper, it sounds like visionary progress. But coastal communities have seen this script play out before. We remember the grand promises of LAPSSET, resort cities, and special economic zones. Too often, what follows an ambitious masterplan is aggressive land speculation, displacement of artisanal fishers, and opaque deals cut in Nairobi boardrooms while local residents are left holding empty promises.\n\nA commercial spaceport is a massive public interest project. Which specific parcels of land have been marked out for the launch corridor and safety buffer zones? Are ancestral land rights being secured, or are speculators already registering titles? Above all, what sovereign guarantees are tied up in these public-private partnerships?\n\nIf Kenya is stepping onto the global aerospace stage, it must do so with clean hands. Public participation, environmental assessments, and contract terms must be laid bare before ground is broken.\n\nKwa ufupi: Serikali inapanga kujenga kituo cha kurushia vyombo vya anga katika ukanda wa Lamu na Malindi. Mradi huu mkubwa unaleta maswali mazito kuhusu unyakuzi wa ardhi na ushirikishwaji wa jamii za pwani. Ni lazima mikataba na fidia za ardhi ziwe wazi kwa wananchi.",
-    "voice_note": "Habari zenu. Kenya on Record here with something you need to track.\n\nThe government is floating plans for a commercial spaceport between Lamu and Malindi to tap into the global satellite launch boom. The physics makes sense—launches from the equator are cheaper and faster. But governance is where the rubber meets the road.\n\nEvery time a mega-project is announced at the coast, speculative land cartels move in first. Before anyone starts talking about rocket science, let's demand answers on basic accountability: Exactly which land has been demarcated? What happens to the families and fishers living along that corridor? And what private entities are negotiating these concessions?\n\nWe cannot allow national pride to mask another coastal land grab. Keep your eyes on the land registries in Lamu and Kilifi. Forward this to anyone tracking land rights.",
-    "sms": "Usiibiwe: Beware of land brokers selling plots near the planned Lamu-Malindi spaceport. Verify all titles at the land registry before paying. Stay alert.",
-    "reels": "Kenya is planning a commercial spaceport along the Lamu-Malindi coastline. \n\nWhy? Because launching rockets from the equator saves fuel, and the global satellite internet race is heating up.\n\nIt sounds like high-tech ambition, but the ground reality is all about land.\n\nCoastal mega-projects too often mean displaced fishers, speculative land grabs, and sealed procurement deals.\n\nBefore any rocket takes off, who owns the launch site? Demand the records."
+    "radio": "Good evening listeners, welcome to Kenya on Record. This week, we look beyond our borders—all the way into outer space. While industrial giants like Japan are building advanced space surveillance satellites, Kenya is quietly taking a crucial leadership role on our continent. Right now, Kenya is guiding 16 African nations in formulating space laws and regulatory frameworks.\n\nNow, it is easy to hear the word 'space' and think it has nothing to do with everyday life in Nairobi, Kisumu, or Kilifi. But think about it: satellite data powers your daily weather forecasts, agricultural planning, GPS mapping, and internet infrastructure. Space technology involves massive public investments and international security partnerships. If African nations do not participate in setting global space policy, we risk becoming passive consumers of foreign technology under rules we had no say in creating.\n\nLeading 16 countries shows what Kenya is capable of when we focus on strategic policy. But as our leaders write laws for orbit, we must also ensure public tech expenditure back home remains transparent and accountable to citizens.\n\nKwa ufupi: Kenya inaongoza nchi 16 za Afrika kutengeneza sheria za anga za juu wakati mataifa kama Japan yakizindua satelaiti za usalama. Anga si ya roketi tu; inahusu data yetu, kilimo, na fedha za umma. Ni muhimu tuhakikishe rasilimali na haki zetu zinalindwa vyema.",
+    "voice_note": "Habari yenu. Here’s something you might have missed this week. While Japan is busy launching high-tech space surveillance satellites, Kenya is actually stepping up on the continental stage. We are currently leading 16 African nations to draft and shape international space laws.\n\nNow, you might ask: why does space law matter when we have everyday challenges on the ground? It matters because satellite technology controls everything from climate monitoring and farming data to telecommunications and national security. Billions of shillings go into tech partnerships globally. If Africa doesn't have a seat at the table to govern outer space, we end up consuming foreign technologies on terms set entirely by others.\n\nKenya leading this conversation is a big deal, but governance requires accountability back home too. Share this with a friend and let’s keep our leadership accountable, on earth and in orbit.",
+    "sms": "Usiibiwe tip: Space policy affects your privacy & public tech budgets. Demand transparency on how Kenya funds & uses satellite data. #KenyaOnRecord",
+    "reels": "While global powers like Japan race to build space surveillance satellites, Kenya is quietly taking the lead for 16 African nations to shape global space laws. But why should this matter to you? Because space isn't just about rockets—it’s about data privacy, satellite tracking, and public spending. If we don't write the rules now, others will write them for us. Stay informed with Kenya on Record."
   },
   "spend_usd": 0.0
 }
