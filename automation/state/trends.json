@@ -1,52 +1,86 @@
 {
-  "fetched": "2026-12-26T14:28:36.773570+00:00",
+  "fetched": "2026-12-26T15:03:32.250156+00:00",
   "safe": [
     {
       "geo": "KE",
-      "title": "club brugge",
-      "traffic": "200+",
+      "title": "el niño–southern oscillation",
+      "traffic": "100+",
       "news": [
         {
-          "title": "LIVE. Match beslist op Jan Breydel? Seys zet Club Brugge meteen na de rust op een dubbele voorsprong",
-          "url": "https://www.hln.be/jupiler-pro-league/live-tweede-helft-begonnen-op-jan-breydel-diept-club-brugge-voorsprong-uit-tegen-charleroi~aec226ce/",
-          "source": "HLN"
+          "title": "Global Seasonal Climate Update for January - March 2027",
+          "url": "https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-jfm2027",
+          "source": "World Meteorological Organization WMO"
         },
         {
-          "title": "LIVE: Ivan Leko rekent op Jan Virgili om het jaar met een overwinning af te sluiten",
-          "url": "https://www.voetbalkrant.com/belgie/jupiler-pro-league/2026-2027/kalender/speeldag-16/club-brugge/charleroi/live-ivan-leko-rekent-op-jan-virgili-om-het-jaar-met-een-overwinning-af-te-sluiten",
-          "source": "Voetbalkrant.com"
+          "title": "El Niño watch: The impacts around the world this week",
+          "url": "https://phys.org/news/2026-12-el-nio-impacts-world-week.html",
+          "source": "Phys.org"
         },
         {
-          "title": "Club - Charleroi: de selectie",
-          "url": "https://www.clubbrugge.be/en/news/club-charleroi-de-selectie-6",
-          "source": "Club Brugge"
+          "title": "Year in a word: Super El Niño",
+          "url": "https://www.ft.com/content/65a3f8f4-7419-40f4-bf35-0cf1483f64c3?syn-25a6b1a6=1",
+          "source": "Financial Times"
         }
       ]
     },
     {
       "geo": "KE",
-      "title": "oppo a7",
-      "traffic": "200+",
+      "title": "bus",
+      "traffic": "100+",
       "news": [
         {
-          "title": "Oppo's latest mid-ranger is precisely two leaps ahead of the Galaxy S27 Ultra",
-          "url": "https://www.phonearena.com/news/oppo-latest-mid-ranger-is-precisely-two-leaps-ahead-of-the-galaxy-s27-ultra_id185784",
-          "source": "PhoneArena"
+          "title": "After DTC rampage, private bus runs over several people in Delhi's Kalkaji; 3 injured | India News",
+          "url": "https://www.hindustantimes.com/india-news/after-dtc-rampage-private-bus-runs-over-several-people-in-delhis-kalkaji-3-injured-101798273506317.html",
+          "source": "Hindustan Times"
         },
         {
-          "title": "Oppo A7 Ultra goes official with a 12,000mAh battery - GSMArena.com news",
-          "url": "https://www.gsmarena.com/oppo_a7_ultra_goes_official_with_a_12000mah_battery-news-76051.php",
-          "source": "GSMArena.com"
+          "title": "Speeding bus crashes into police outpost and pedestrians near South Delhi temples injuring four - India Today",
+          "url": "https://www.indiatoday.in/india/video/speeding-bus-hits-police-outpost-and-pedestrians-near-delhi-temples-ytvd-3069084-2026-12-26",
+          "source": "India Today"
         },
         {
-          "title": "Oppo 5G phone with 12,000 mAh battery, up to 12 GB RAM and 512 GB storage revealed",
-          "url": "https://www.notebookcheck.net/Oppo-5G-phone-with-12-000-mAh-battery-up-to-12-GB-RAM-and-512-GB-storage-revealed.1484977.0.html",
-          "source": "Notebookcheck"
+          "title": "Three injured as bus rams into several motorcycles in southeast Delhi's Kalkaji",
+          "url": "https://www.theweek.in/wire-updates/national/2026/12/26/three-injured-as-bus-rams-into-several-motorcycles-in-southeast-delhi-s-kalkaji.html",
+          "source": "The Week"
+        }
+      ],
+      "civic": true
+    },
+    {
+      "geo": "KE",
+      "title": "kai wayne rooney",
+      "traffic": "100+",
+      "news": [
+        {
+          "title": "Kai Rooney to make Man Utd debut and Wayne has ban permanently overturned in dream 2027",
+          "url": "https://www.mirror.co.uk/sport/football/news/manchester-united-kai-rooney-wayne-38002181",
+          "source": "The Mirror"
+        },
+        {
+          "title": "Kai Rooney Targets Manchester United Progress in 2027",
+          "url": "https://beritajejaring.co.id/en/kai-rooney-united-progress",
+          "source": "BeritaJejaring.co.id"
         }
       ]
     }
   ],
   "dropped": [
+    {
+      "title": "clarence munyai",
+      "why": "unsafe: 'dies'"
+    },
+    {
+      "title": "celtic vs motherwell",
+      "why": "unsafe: 'Betting'"
+    },
+    {
+      "title": "west ham vs norwich city",
+      "why": "unsafe: 'Betting'"
+    },
+    {
+      "title": "charlton vs southampton",
+      "why": "unsafe: 'Betting'"
+    },
     {
       "title": "ipswich town vs brentford",
       "why": "unsafe: 'Betting'"
@@ -57,26 +91,6 @@
     },
     {
       "title": "spurs vs bournemouth",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "bus",
-      "why": "unsafe: 'crash'"
-    },
-    {
-      "title": "club brugge vs charleroi",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "exeter vs newport prediction",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "dundee vs st mirren prediction",
-      "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "sheffield united vs middlesbrough",
       "why": "unsafe: 'Betting'"
     }
   ],
