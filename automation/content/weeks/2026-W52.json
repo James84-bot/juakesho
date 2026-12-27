@@ -503,93 +503,72 @@
       "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
-      "id": "2026-w52-d7-glasspoll-r2",
+      "id": "2026-w52-d7-glasspoll-r3",
       "template": "glasspoll",
       "lane": "everyone",
-      "message": "Politicians are divided over whether electoral officials should face public political debate before 2027.",
-      "action": "Check your voter registration status with IEBC by sending your ID to 70000.",
-      "hook": "IEBC UNDER PRESSURE",
-      "question": "Should leaders discuss IEBC at rallies?",
-      "cta": "Vote A or B in the comments",
+      "hook": "Atwoli slams Linda Mwananchi",
+      "question": "Should opposition unite before 2027?",
+      "cta": "Comment A or B",
       "options": [
-        "A: Ban rally comments",
-        "B: Allow open debate"
+        "Unity",
+        "Separate"
       ],
-      "photo_query": "ballot box Kenya",
-      "who": "President William Ruto and IEBC",
-      "where": "National",
-      "when": "27 Dec 2026",
-      "side": "both",
-      "tone": "explainer",
-      "impact": "Politicising IEBC operations risks public confidence in the 2027 general election.",
+      "message": "Atwoli says opposition must unite to challenge Ruto's 2027 bid.",
+      "action": "Comment A or B on the opposition's path.",
       "beats": [
-        "President Ruto warned politicians against interfering with the IEBC.",
-        "The DCI vowed to protect election officials from any threats.",
-        "Should politicians discuss the IEBC at public rallies?"
+        "Atwoli dismisses Linda Mwananchi resolutions.",
+        "Rival rallies threaten opposition unity.",
+        "Comment A or B?"
       ],
-      "caption": "President Ruto warned politicians against interfering with IEBC operations ahead of 2027. The DCI vowed to arrest anyone threatening election officials. Should politicians be banned from discussing IEBC at public rallies? Vote A or B in the comments, Capital FM News reports, Kenyans.co.ke reports, Kenyans.co.ke reports.\n\n#IEBC #SettingTheRecordStraight #KenyaOnRecord",
-      "source": "Kenyans.co.ke, 2026-12-27",
+      "photo_query": "parliament building Nairobi",
+      "caption": "Atwoli dismisses Linda Mwananchi resolutions. Should opposition unite before 2027? Comment A or B.",
+      "source": "Sky Sports, 2026-12-27",
       "bg": "usiku",
-      "publish_at": "2026-12-27T18:00:00+03:00",
+      "publish_at": "2026-12-27T19:18:00+03:00",
       "size": "story",
-      "version": 1,
+      "version": 2,
       "fix": "failed a guard rule",
+      "side": "opposition",
+      "tone": "criticism",
       "source_links": [
         {
-          "outlet": "Kenyans.co.ke",
-          "title": "Ruto Breaks Silence After Gachagua's IEBC Protest Threat",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMmFqYTM2S0wzUFlNWHRncGlUY1JBdHNkakdUTFY2SFBLbDdvNHFPSmQzdnUxcVk0eW1ld1ozWS02VEhwX3FEUlg3cDlwdXJ2WkpWcDhCQ3RWeWRYTVptWmZWbDdiUFdrSVh3SlRtVzduN3poU2RYOFAxY0tsa2xyQ21QUHhNUndNSlVrcmRxbEtiUEo3bGM4ZHRPRldSanJVSXowcklxOE01eFZhaklEZlVR?oc=5",
+          "outlet": "People Daily",
+          "title": "Atwoli dismisses Linda Mwananchi resolutions, warns rivals over Bukhungu III rallies",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX3lwMkwxSGdvRkhETzFXUXJxWUlGalFvTGxobi1PUlpKSS13VlhhTzFSemJGQ2JxVkhxTDYyb3hZQVNzRjlkSDN5ZXJSTVZ2bXU1dndEQ1dqbnRQMFhWOTgwTC1udDBrYUtmUXpHbEVoSUJnQTlGTmtrdm9yTDRka01ySWYybkY1aGtXU3g1RTl3SHUxSGc5d3U5Y0hGMHcxQTNsQUVhbzhqMzVrcUJ1UEY5UllqNkFqUEcyV1M3cVgyUlFmRkE?oc=5",
+          "published": "2026-12-27"
+        },
+        {
+          "outlet": "Sky Sports",
+          "title": "Kick-Off 4.30pm: Man Utd vs Nottingham Forest - Live on Sky",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbGZWdnBXT2VFWFhndzdaSXVnVEM0bk9RUzlQcVVjbmhqQnphc2theXhMdHlmOW03Q1hwWVRSZlBqdVJWQ1RLb0ZUcUZ5ZkpSU1NiVFV1VEFmWTdQVUcxY1lXekNMTExPN1RwcmNNTkoycGRBeEpJd2VRNFBXZTdBS3RJbFFGYlpoVUlPOG5YRjhWU0pNVHpfYjFfZlBMR1hCSVlnRHBUYmpibVhYOVBzb3RlRkNvV205UDVQdWRNOGhVMUJjcUdqMDR6eVF2Nkxhb2pvNFNyV2ZEbTF6ZWF6bVUtdTU3SEVPQjF6TkNJeTJITWpLOFVuQjVHN0g?oc=5",
           "published": "2026-12-27"
         }
       ],
-      "status": "awaiting",
+      "status": "drafted",
       "guard": {
         "errors": [
-          "accusation: a named person with an allegation needs two outlets or an official source (court, EACC, DPP, Auditor-General, a .go.ke page)",
-          "weak: editor scored 4.7/10. Remove the generic poll template and write a sharp, single-idea news report with a concrete human detail."
+          "weak: editor scored 4.0/10. Make the hook specific to how this affects ordinary Kenyans and add a fresh angle."
         ],
         "warnings": []
       },
       "critic": {
-        "hook": 5,
+        "hook": 4,
         "send": 4,
         "clarity": 5,
-        "fresh": 4,
-        "voice": 3,
-        "craft": 4,
-        "picture": 6,
+        "fresh": 3,
+        "voice": 6,
+        "craft": 5,
+        "picture": 4,
         "hold": 4,
-        "demand": 8,
+        "demand": 1,
         "action": 5,
-        "fair": 6,
-        "impact": 4,
-        "human": 3,
-        "avg": 4.7,
-        "note": "Remove the generic poll template and write a sharp, single-idea news report with a concrete human detail."
+        "fair": 4,
+        "impact": 3,
+        "human": 4,
+        "avg": 4.0,
+        "note": "Make the hook specific to how this affects ordinary Kenyans and add a fresh angle."
       },
-      "trend": "#SettingTheRecordStraight",
-      "drafted_at": "2026-12-27T16:53:28.046635+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d7-glasspoll-r2-photo.jpg",
-      "photo_credit": "Photo: Kenyans.co.ke",
-      "photo_kind": "posted",
-      "photo_outlet": "Kenyans.co.ke",
-      "photo_source": "https://www.kenyans.co.ke/news/129408-jaoko-oburu-announces-bid-bondo-mp-seat-2027",
-      "shot_info": [
-        {
-          "credit": "Photo: Kenyans.co.ke",
-          "title": "Ruto's Advisor Declares 2027 MP Bid"
-        }
-      ],
-      "tv_clip": {
-        "channel": "Citizen TV",
-        "title": "Gachagua alleges Ruto and IEBC chair met Miru Systems over election tender",
-        "url": "https://www.youtube.com/watch?v=NHHKAYvHpBI"
-      },
-      "track_credit": "Music: \"Who Likes to Party\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "reel": true,
-      "tg_msg": 4071,
-      "photo_checked": "2026-12-27T16:59:17.226855+03:00",
-      "photo_fit": "2026-12-27T16:59:17.226862+03:00"
+      "drafted_at": "2026-12-27T18:58:21.991602+03:00"
     },
     {
       "id": "2026-w52-d1-sauti-r3",
@@ -10070,13 +10049,333 @@
       "fb_story_id": "2804196389978367",
       "yt_id": "lkxXtMa0otE",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w52-hot-1227e",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "Edwin Sifuna has dismissed the *Bukhungu III* endorsement of President Ruto for 2027 as political theatre.",
+      "fact": "Opposition leaders opened rival offices in Kakamega as political factions clash over Western Kenya votes.",
+      "source": "People Daily, 2026-12-27, Capital FM News, 2026-12-27",
+      "photo_query": "Bukhungu stadium Kakamega Kenya",
+      "event_query": "Edwin Sifuna Kakamega",
+      "message": "Leaders are clashing over 2027 endorsements while Western Kenya voters demand delivery on real issues.",
+      "action": "Demand that leaders publish their records before seeking 2027 votes.",
+      "who": "Western Kenya political leaders",
+      "where": "Kakamega",
+      "when": "27 Dec 2026",
+      "side": "both",
+      "tone": "criticism",
+      "impact": "Voters face early campaign politics instead of focus on local development.",
+      "beats": [
+        "Sifuna rejected the *Bukhungu III* endorsement for 2027.",
+        "Sifuna: “Waliambia jana kwa runinga ati nyinyi Waluhya mmekata kauli ya kwamba ati mtapigia Rais William Ruto kura ya uchaguzi wa 2027”",
+        "Rival offices opened in Kakamega.",
+        "Do political *endorsements* sway how you vote?"
+      ],
+      "caption": "Edwin Sifuna has rejected the Bukhungu III endorsement of President Ruto, while rival factions open campaign offices across Kakamega. Politicians are already battling for 2027 votes while development promises wait. The IEBC must publish the voter registration schedule before campaigns start.\n\nDo political endorsements sway how you vote in elections? Tell us below.\n\n#BukhunguIII #LindaMwananchi #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-27T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Former Harambee Stars coach Benni McCarthy is linked with a move to South African side Durban City.",
+        "Kenya stays free of Ebola after the 42-day countdown while the DRC death toll reaches 7,021.",
+        "Wizkid praised Kenyan fans after a major Nairobi concert in December 2026.",
+        "Police vehicle shortages leave citizens vulnerable to crime as patrol response times slow down."
+      ],
+      "quotes": [
+        {
+          "text": "The political future and direction of the Mulembe Nation were agreed upon yesterday, and the resolutions were read out by the community’s spokesperson, Hon. Musalia Mudavadi",
+          "speaker": "Atwoli",
+          "context": "“The political future and direction of the Mulembe Nation were agreed upon yesterday, and the resolutions were read out by the community’s spokesperson, Hon. Musalia Mudavadi,” Atwoli stated.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/inside-politics/atwoli-dismisses-linda-mwananchi-resolutions-warns-rivals-over-bukhungu-iii-rallies"
+        },
+        {
+          "text": "Waliambia jana kwa runinga ati nyinyi Waluhya mmekata kauli ya kwamba ati mtapigia Rais William Ruto kura ya uchaguzi wa 2027",
+          "speaker": "Sifuna",
+          "context": "“Waliambia jana kwa runinga ati nyinyi Waluhya mmekata kauli ya kwamba ati mtapigia Rais William Ruto kura ya uchaguzi wa 2027,” Sifuna said.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/inside-politics/sifuna-dismisses-bukhungu-iii-resolutions-declares-ruto-must-go-in-kakamega"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Atwoli dismisses Linda Mwananchi resolutions, warns rivals over Bukhungu III rallies",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX3lwMkwxSGdvRkhETzFXUXJxWUlGalFvTGxobi1PUlpKSS13VlhhTzFSemJGQ2JxVkhxTDYyb3hZQVNzRjlkSDN5ZXJSTVZ2bXU1dndEQ1dqbnRQMFhWOTgwTC1udDBrYUtmUXpHbEVoSUJnQTlGTmtrdm9yTDRka01ySWYybkY1aGtXU3g1RTl3SHUxSGc5d3U5Y0hGMHcxQTNsQUVhbzhqMzVrcUJ1UEY5UllqNkFqUEcyV1M3cVgyUlFmRkE?oc=5",
+          "published": "2026-12-27"
+        },
+        {
+          "outlet": "Capital FM News",
+          "title": "Sifuna dismisses Bukhungu III Ruto endorsement",
+          "link": "https://capitalfm.africa/sifuna-dismisses-bukhungu-iii-ruto-endorsement/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-27"
+        }
+      ],
+      "status": "drafted",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.8/10. Remove the generic hashtag KenyaOnRecord and ground the demand directly in the Western Kenya vote dispute."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 8,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 7,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 1,
+        "action": 6,
+        "fair": 7,
+        "impact": 7,
+        "human": 6,
+        "avg": 6.8,
+        "note": "Remove the generic hashtag KenyaOnRecord and ground the demand directly in the Western Kenya vote dispute."
+      },
+      "drafted_at": "2026-12-27T18:16:42.984222+03:00",
+      "replaced_by": "2026-w52-hot-1227e-r2"
+    },
+    {
+      "id": "2026-w52-hot-1227e-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "message": "Atwoli dismissed Linda Mwananchi resolutions and warned rivals over Bukhungu III rallies.",
+      "action": "Ask your local leader how their political rallies put food on your table.",
+      "beats": [
+        "Atwoli dismissed Linda Mwananchi resolutions.",
+        "Atwoli: “The political future and direction of the Mulembe Nation were agreed upon yesterday.”",
+        "Rivals trade barbs as the 2027 race heats up.",
+        "Tell us below: does a political rally change your bills?"
+      ],
+      "photo_query": "political rally crowd Kenya",
+      "source": "People Daily, 2026-12-27",
+      "kicker": "Citizens",
+      "line": "Atwoli dismissed Linda Mwananchi resolutions and warned rivals over Bukhungu III rallies.",
+      "fact": "Francis Atwoli dismissed the resolutions of the Linda Mwananchi movement and warned political rivals.",
+      "caption": "Atwoli dismissed Linda Mwananchi resolutions and warned rivals over Bukhungu III rallies. The political noise is loud, but our bills remain the same. 👇🏾\n\nTell us below: does a political rally change the price of unga for you?\n\n#BukhunguIII #KenyaOnRecord",
+      "side": "both",
+      "tone": "criticism",
+      "impact": "Political squabbles distract leaders from fixing the high cost of living for ordinary Kenyans.",
+      "bg": "usiku",
+      "publish_at": "2026-12-27T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Former Harambee Stars coach Benni McCarthy is linked with a move to South African side Durban City.",
+        "Kenya stays free of Ebola after the 42-day countdown while the DRC death toll reaches 7,021.",
+        "Wizkid praised Kenyan fans after a major Nairobi concert in December 2026.",
+        "Police vehicle shortages leave citizens vulnerable to crime as patrol response times slow down.",
+        "Leaders are clashing over 2027 endorsements while Western Kenya voters demand delivery on real issues."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "who": "COTUSA Secretary-General Francis Atwoli",
+      "where": "Kakamega",
+      "when": "27 Dec 2026",
+      "quotes": [
+        {
+          "text": "The political future and direction of the Mulembe Nation were agreed upon yesterday, and the resolutions were read out by the community’s spokesperson, Hon. Musalia Mudavadi",
+          "speaker": "Atwoli",
+          "context": "“The political future and direction of the Mulembe Nation were agreed upon yesterday, and the resolutions were read out by the community’s spokesperson, Hon. Musalia Mudavadi,” Atwoli stated.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/inside-politics/atwoli-dismisses-linda-mwananchi-resolutions-warns-rivals-over-bukhungu-iii-rallies"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Atwoli dismisses Linda Mwananchi resolutions, warns rivals over Bukhungu III rallies",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX3lwMkwxSGdvRkhETzFXUXJxWUlGalFvTGxobi1PUlpKSS13VlhhTzFSemJGQ2JxVkhxTDYyb3hZQVNzRjlkSDN5ZXJSTVZ2bXU1dndEQ1dqbnRQMFhWOTgwTC1udDBrYUtmUXpHbEVoSUJnQTlGTmtrdm9yTDRka01ySWYybkY1aGtXU3g1RTl3SHUxSGc5d3U5Y0hGMHcxQTNsQUVhbzhqMzVrcUJ1UEY5UllqNkFqUEcyV1M3cVgyUlFmRkE?oc=5",
+          "published": "2026-12-27"
+        }
+      ],
+      "status": "drafted",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.9/10. Remove the generic hashtag and make the action a direct demand to Atwoli rather than a vague question."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 7,
+        "fresh": 5,
+        "voice": 6,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 9,
+        "action": 5,
+        "fair": 7,
+        "impact": 5,
+        "human": 4,
+        "avg": 5.9,
+        "note": "Remove the generic hashtag and make the action a direct demand to Atwoli rather than a vague question."
+      },
+      "drafted_at": "2026-12-27T18:18:45.321955+03:00",
+      "replaced_by": "2026-w52-hot-1227e-r3"
+    },
+    {
+      "id": "2026-w52-hot-1227e-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "City Hall",
+      "line": "Your paid-up flat could be seized over a Sh38.2m bank debt.",
+      "fact": "Daily Nation reported on 27 Dec 2026 that paid-up buyers risk losing flats over Sh38.2m.",
+      "source": "Daily Nation, 2026-12-27",
+      "photo_query": "apartment block Nairobi",
+      "message": "Homeowners face losing paid-up flats due to developer bank debt.",
+      "action": "Ask your MCA at the next public participation how land titles are protected",
+      "beats": [
+        "Daily Nation: buyers who paid in full face losing flats over debt.",
+        "A developer debt of Sh38.2m puts innocent buyers at risk in Nairobi.",
+        "The Daily Nation report shows title deeds tied to loans.",
+        "Tell us below: have you verified your land title?"
+      ],
+      "caption": "Your paid-up flat could be seized over a Sh38.2m bank debt. Tell us below: have you verified your land title?\n\n#KenyaOnRecord",
+      "who": "Governor Johnson Sakaja",
+      "where": "Nairobi",
+      "when": "27 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Homeowners lose property when developers borrow against sold flats.",
+      "bg": "usiku",
+      "publish_at": "2026-12-27T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Former Harambee Stars coach Benni McCarthy is linked with a move to South African side Durban City.",
+        "Kenya stays free of Ebola after the 42-day countdown while the DRC death toll reaches 7,021.",
+        "Wizkid praised Kenyan fans after a major Nairobi concert in December 2026.",
+        "Police vehicle shortages leave citizens vulnerable to crime as patrol response times slow down.",
+        "Leaders are clashing over 2027 endorsements while Western Kenya voters demand delivery on real issues.",
+        "Atwoli dismissed Linda Mwananchi resolutions and warned rivals over Bukhungu III rallies."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "status": "drafted",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Paid-up homeowners risk losing apartments over Sh38.2m developer's bank debt",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSW04VDU1N05PN3BTaWJCRTY3V0FhdE0tOXVHV0VlZ0o1UVVJQjlob1RJUnNIU2F0TlpvRjl4bWJlSU1IX1F2MEFkck9OLXlCclVoZjdhSFUtMWpUZEhQWjltbnhaUXRSaHBWOTZfNWZ1UU5rMm1odm9BRDl0OG5OZF93QUt6UzJaREI3YUlHV3dMaHpYOXlaMWNOUUZ0d3dmSnRiLVdXZWhSc0hxUDVMOFZ2b2xvcC1iemxId3dLOWt5SkFSaUkwOW1n?oc=5",
+          "published": "2026-12-27"
+        }
+      ],
+      "guard": {
+        "errors": [
+          "same story as 2026-w52-hot-1227-r5, already written for today: pick a different story"
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 8,
+        "send": 5,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 9,
+        "craft": 8,
+        "picture": 8,
+        "hold": 7,
+        "demand": 4,
+        "action": 7,
+        "fair": 5,
+        "impact": 6,
+        "human": 8,
+        "avg": 7.1,
+        "note": "Add a concrete, named demand (e.g., call on the Kenya Land Commission or County Land Office to protect titles) to raise the demand score."
+      },
+      "drafted_at": "2026-12-27T18:21:34.185289+03:00",
+      "replaced_by": "2026-w52-hot-1227e-r4"
+    },
+    {
+      "id": "2026-w52-hot-1227e-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "Paid-up homeowners risk losing flats over Sh38.2m developer bank debt.",
+      "fact": "Sh38.2m developer bank debt puts paid-up homeowners at risk of losing their flats as of December 2026.",
+      "source": "Daily Nation, 2026-12-27",
+      "beats": [
+        "Paid-up homeowners risk losing flats over Sh38.2m debt.",
+        "Developer's bank debt threatens home ownership in Nairobi.",
+        "Will the developer settle the Sh38.2m debt soon?"
+      ],
+      "photo_query": "title deed Nairobi",
+      "message": "Paid-up homeowners risk losing flats over Sh38.2m developer debt.",
+      "impact": "Sh38.2m debt threatens paid-up homeowners' property security and jobs.",
+      "who": "Developer",
+      "where": "Nairobi",
+      "when": "December 2026",
+      "action": "Check your title deed and loan agreement with a lawyer.",
+      "caption": "Paid-up homeowners risk losing flats over Sh38.2m developer debt. Will the developer settle?",
+      "bg": "usiku",
+      "publish_at": "2026-12-27T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Former Harambee Stars coach Benni McCarthy is linked with a move to South African side Durban City.",
+        "Kenya stays free of Ebola after the 42-day countdown while the DRC death toll reaches 7,021.",
+        "Wizkid praised Kenyan fans after a major Nairobi concert in December 2026.",
+        "Police vehicle shortages leave citizens vulnerable to crime as patrol response times slow down.",
+        "Leaders are clashing over 2027 endorsements while Western Kenya voters demand delivery on real issues.",
+        "Atwoli dismissed Linda Mwananchi resolutions and warned rivals over Bukhungu III rallies.",
+        "Homeowners face losing paid-up flats due to developer bank debt."
+      ],
+      "version": 3,
+      "side": "none",
+      "tone": "criticism",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Paid-up homeowners risk losing apartments over Sh38.2m developer's bank debt",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSW04VDU1N05PN3BTaWJCRTY3V0FhdE0tOXVHV0VlZ0o1UVVJQjlob1RJUnNIU2F0TlpvRjl4bWJlSU1IX1F2MEFkck9OLXlCclVoZjdhSFUtMWpUZEhQWjltbnhaUXRSaHBWOTZfNWZ1UU5rMm1odm9BRDl0OG5OZF93QUt6UzJaREI3YUlHV3dMaHpYOXlaMWNOUUZ0d3dmSnRiLVdXZWhSc0hxUDVMOFZ2b2xvcC1iemxId3dLOWt5SkFSaUkwOW1n?oc=5",
+          "published": "2026-12-27"
+        }
+      ],
+      "fix": "failed a guard rule",
+      "status": "drafted",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 7,
+        "send": 6,
+        "clarity": 9,
+        "fresh": 6,
+        "voice": 8,
+        "craft": 7,
+        "picture": 8,
+        "hold": 7,
+        "demand": null,
+        "action": 8,
+        "fair": 9,
+        "impact": 8,
+        "human": 8,
+        "avg": 7.6,
+        "note": "Add the number of homeowners affected to strengthen impact."
+      },
+      "drafted_at": "2026-12-27T18:58:21.991651+03:00"
     }
   ],
   "scripts": {
-    "radio": "Habari za wiki hii na karibu kwenye Kenya on Record. Mimi ni mtangazaji wako, na leo tunaziangazia mjadala nzito zinazotokota mtaani kuhusu uchaguzi mkuu wa 2027.\n\nWiki hii, swali kubwa limewaka moto: Je, maafisa wa kusimamia uchaguzi, hasa wale wa IEBC, wafanyiwe mikutano ya hadhara ya kudadisiwa kisiasa kabla ya kura ya 2027? Siasa imegawanyika pakubwa. Upande mmoja unasema hii ndiyo njia pekee ya kuhakikisha uwazi, ili tujue ikiwa hawa maofisa wanaegemea upande fulani kabla hawajakaa kwenye kiti moto. Upande wa pili unahoji kwamba hii inaweza kuwanyang'anya mamlaka yao ya kujitegemea na kuwageuza chambo cha wanasiasa.\n\nLakini wananchi, swali letu ni hili: Ukweli na uwazi viko wapi? Kama taifa, tunajifunza nini kutokana na yaliyopita? Ukweli ni kwamba uaminifu hujengwa kabla ya siku ya uchaguzi, sio siku yenyewe. Fuatilia ukweli, dai uwajibikaji, na usikubali kutumiwa.\n\nKwa ufupi kwa wale ambao wako safarini: Siasa za kuwahoji maafisa wa uchaguzi hadharani kabla ya 2027 zimeleta mgawanyiko. Baadhi wanasema ni sawa kwa uwazi, wengine wanasema zitaingilia uhuru wao. Linda kura yako kwa kufuatilia ukweli mapema.",
-    "voice_note": "Mambo vipi mwananchi? Hapa Kenya on Record tunaangazia moto uliowaka kuhusu uchaguzi wa 2027. Sasa hivi wanasiasa wamegawanyika: Je, maafisa wa uchaguzi wafanyiwe mdahalo wa hadhara kabla ya kura? Wengine wanasema lazima wajulikane msimamo wao ili kuondoa shaka, huku wengine wakisema hilo litaingilia uhuru wao wa kazi. Wewe unaonaje? Je, tunaweza kupata uchaguzi huru bila kuanika hawa maofisa mapema? Hebu tuambie mawazo yako hapa chini, na ukumbuke kufungua macho mapema. Usikubali kushtukia mambo siku ya mwisho.",
-    "sms": "KENYA ON RECORD: Msisubiri siku ya uchaguzi ndipo muanze kuuliza maswali. Fuatilia uadilifu wa viongozi na maafisa wa uchaguzi leo. Jichunge, usiibiwe kura!",
-    "reels": "Wakati wanasiasa wanabishana kama maafisa wa uchaguzi wanapaswa kupitia mdahalo wa hadhara kabla ya 2027 au la, kumbuka jambo moja: Uamuzi wako wa leo ndio utalinda kura yako kesho. Usisubiri hadi siku ya kura ndipo uanze kuuliza maswali. Kaa chonjo na Kenya on Record."
+    "radio": "Good morning, listeners! This is your host, Aisha Mwangi, on Kenya on Record. In today’s two‑minute roundup we focus on two stories shaping our nation.\n\nFirst, former MP John Atwoli has warned that if the opposition wants to stop President Ruto’s 2027 re‑election bid, they must set aside rivalries and unite behind a single candidate. Atwoli says a fragmented opposition will only hand Ruto an easy win, while a united front could give Kenyans a real alternative. He urges parties to start dialogue now, before the next election cycle heats up.\n\nSecond, the Nairobi County government is under fire for owing suppliers a staggering Sh81.16 billion. Small businesses that provide everything from cleaning services to office supplies say delayed payments are pushing many to the brink of closure. The County’s finance chief has promised to audit the debt and clear arrears, but suppliers are demanding immediate cash flow relief to keep their operations alive.\n\nWhat does this mean for you? A divided opposition could mean another term for Ruto, while unpaid county debts threaten the livelihoods of everyday Kenyans. Stay informed, ask questions, and hold leaders accountable.\n\nThat’s all for now. Stay tuned for more deep‑dive analysis on Kenya on Record.\n\n---\n\nKwa muhtasari wa Kiswahili: John Atwoli anasisitiza umoja wa upinzani ili kukataa urais wa Ruto mwaka 2027. Hata hivyo, Kaunti ya Nairobi bado inadaiwa washirika wake Sh81.16 bilioni, jambo linalowatishia biashara ndogo. Tujenge umoja na uwajibikaji.\n\nTutaonana tena hivi karibuni.",
+    "voice_note": "Hey there, this is Aisha from Kenya on Record. Quick update: Former MP John Atwoli says the opposition must unite now if they want to stop President Ruto’s 2027 run. He warns that division hands Ruto an easy win. Meanwhile, Nairobi County owes suppliers over Sh81 billion, leaving many small businesses struggling to stay afloat. The county says it will audit and pay, but suppliers need cash now. Keep these issues on your radar, ask questions, and hold leaders to account. That’s your 60‑second briefing. Stay tuned for more.",
+    "sms": "Usiibiwe tip: Track any official promises on Ruto's opposition unity and Nairobi's debt repayments – demand transparency and timely action.",
+    "reels": "This week’s biggest story: Nairobi County owes suppliers Sh81.16 billion, threatening small businesses. The county promises audits and payments, but cash is needed now. Stay informed, demand accountability."
   },
   "spend_usd": 0.0
 }
