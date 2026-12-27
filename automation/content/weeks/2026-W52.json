@@ -503,86 +503,91 @@
       "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
-      "id": "2026-w52-d7-glasspoll",
+      "id": "2026-w52-d7-glasspoll-r2",
       "template": "glasspoll",
       "lane": "everyone",
-      "who": "President William Ruto",
-      "where": "National",
-      "when": "20 Dec 2026",
-      "side": "opposition",
-      "tone": "explainer",
-      "impact": "Voters track whether opposition parties present a single presidential candidate for 2027.",
-      "hook": "Ruto rejects *unity* talks.",
-      "question": "Will opposition field 1 candidate?",
-      "cta": "Vote A or B in the comments.",
+      "message": "Politicians are divided over whether electoral officials should face public political debate before 2027.",
+      "action": "Check your voter registration status with IEBC by sending your ID to 70000.",
+      "hook": "IEBC UNDER PRESSURE",
+      "question": "Should leaders discuss IEBC at rallies?",
+      "cta": "Vote A or B in the comments",
       "options": [
-        "Yes, they will unite",
-        "No, they will divide"
+        "A: Ban rally comments",
+        "B: Allow open debate"
       ],
-      "message": "Kenyans debate whether opposition leaders will field one presidential candidate in 2027.",
-      "action": "Cast your vote in the comments and check the results on our page",
       "photo_query": "ballot box Kenya",
-      "caption": "Opposition leaders are discussing joint plans for the 2027 General Election. President William Ruto dismissed their unity talks this weekend.\n\nWill opposition field 1 candidate? Vote A or B in the comments.\n\n#ElectionsKE #KenyaOnRecord",
+      "who": "President William Ruto and IEBC",
+      "where": "National",
+      "when": "27 Dec 2026",
+      "side": "both",
+      "tone": "explainer",
+      "impact": "Politicising IEBC operations risks public confidence in the 2027 general election.",
       "beats": [
-        "President William Ruto dismissed *opposition* unity talks for 2027.",
-        "Rival groups disagree on how to pick one flagbearer.",
-        "Martha Karua proposed a public poll to select the candidate.",
-        "Will opposition field *1 candidate*?"
+        "President Ruto warned politicians against interfering with the IEBC.",
+        "The DCI vowed to protect election officials from any threats.",
+        "Should politicians discuss the IEBC at public rallies?"
       ],
+      "caption": "President Ruto warned politicians against interfering with IEBC operations ahead of 2027. The DCI vowed to arrest anyone threatening election officials. Should politicians be banned from discussing IEBC at public rallies? Vote A or B in the comments, Capital FM News reports, Kenyans.co.ke reports, Kenyans.co.ke reports.\n\n#IEBC #SettingTheRecordStraight #KenyaOnRecord",
+      "source": "Kenyans.co.ke, 2026-12-27",
       "bg": "usiku",
       "publish_at": "2026-12-27T18:00:00+03:00",
       "size": "story",
-      "source": "Daily Nation, 2026-12-20",
+      "version": 1,
+      "fix": "failed a guard rule",
       "source_links": [
         {
-          "outlet": "Daily Nation",
-          "title": "Ruto mocks opposition over 2027 unity talks, tells off IEBC critics",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcE9mMFpNQ0pDdm1mb2I4Z21rZlhlUnRNdjFQTzFTdkJBV0ZoNkJVcVZTbDNyZGJ1SFlMOE40ZEEwczR4U1pnakRzclh5eXJ5cjdWMFVndmdFWWN0MmVSQlFySkR6R3FEWVNNRWUtNi1SX1pBSk8yZTF3ZXc1UDlodHNVMHg0WnZEWFlEMUJMLXdBMjFueGpyUWlLTjd4ajRBNnJuemJjQWZNSEVXaFZLTHNJREdJd0hTVllZ?oc=5",
-          "published": "2026-12-20"
+          "outlet": "Kenyans.co.ke",
+          "title": "Ruto Breaks Silence After Gachagua's IEBC Protest Threat",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMmFqYTM2S0wzUFlNWHRncGlUY1JBdHNkakdUTFY2SFBLbDdvNHFPSmQzdnUxcVk0eW1ld1ozWS02VEhwX3FEUlg3cDlwdXJ2WkpWcDhCQ3RWeWRYTVptWmZWbDdiUFdrSVh3SlRtVzduN3poU2RYOFAxY0tsa2xyQ21QUHhNUndNSlVrcmRxbEtiUEo3bGM4ZHRPRldSanJVSXowcklxOE01eFZhaklEZlVR?oc=5",
+          "published": "2026-12-27"
         }
       ],
       "status": "awaiting",
       "guard": {
         "errors": [
-          "weak: editor scored 6.2/10. Ground the hook in actual public sentiment rather than a generic summary line."
+          "accusation: a named person with an allegation needs two outlets or an official source (court, EACC, DPP, Auditor-General, a .go.ke page)",
+          "weak: editor scored 4.7/10. Remove the generic poll template and write a sharp, single-idea news report with a concrete human detail."
         ],
         "warnings": []
       },
       "critic": {
-        "hook": 6,
-        "send": 6,
-        "clarity": 7,
-        "fresh": 6,
-        "voice": 6,
-        "craft": 6,
+        "hook": 5,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 4,
+        "voice": 3,
+        "craft": 4,
         "picture": 6,
-        "hold": 6,
-        "demand": 9,
-        "action": 6,
+        "hold": 4,
+        "demand": 8,
+        "action": 5,
         "fair": 6,
-        "impact": 6,
-        "human": 5,
-        "avg": 6.2,
-        "note": "Ground the hook in actual public sentiment rather than a generic summary line."
+        "impact": 4,
+        "human": 3,
+        "avg": 4.7,
+        "note": "Remove the generic poll template and write a sharp, single-idea news report with a concrete human detail."
       },
-      "drafted_at": "2026-12-21T08:39:22.298858+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d7-glasspoll-photo.jpg",
+      "trend": "#SettingTheRecordStraight",
+      "drafted_at": "2026-12-27T16:53:28.046635+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d7-glasspoll-r2-photo.jpg",
       "photo_credit": "Photo: Kenyans.co.ke",
       "photo_kind": "posted",
       "photo_outlet": "Kenyans.co.ke",
-      "photo_source": "https://www.kenyans.co.ke/news/127825-ppdt-issues-orders-blocking-azimios-ukombozi-alliance-name-change",
+      "photo_source": "https://www.kenyans.co.ke/news/129408-jaoko-oburu-announces-bid-bondo-mp-seat-2027",
       "shot_info": [
         {
           "credit": "Photo: Kenyans.co.ke",
-          "title": "Blow to Kalonzo as Tribunal Blocks Azimio’s Change to Ukombozi Alliance"
+          "title": "Ruto's Advisor Declares 2027 MP Bid"
         }
       ],
-      "track_credit": "Music: \"Aerosol of my Love\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "tv_clip": {
+        "channel": "Citizen TV",
+        "title": "Gachagua alleges Ruto and IEBC chair met Miru Systems over election tender",
+        "url": "https://www.youtube.com/watch?v=NHHKAYvHpBI"
+      },
+      "track_credit": "Music: \"Who Likes to Party\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 3646,
-      "photo_checked": "2026-12-21T08:53:52.407973+03:00",
-      "photo_fit": "2026-12-21T08:53:52.407989+03:00",
-      "fresh_checked": "2026-12-26T13:29:15.902121+03:00"
+      "tg_msg": 4071
     },
     {
       "id": "2026-w52-d1-sauti-r3",
@@ -10055,10 +10060,10 @@
     }
   ],
   "scripts": {
-    "radio": "Good evening and welcome to Kenya on Record. I am your host, reminding you that integrity begins wherever public authority meets the ordinary citizen.\n\nThis week, our attention turns to Voi along the busy highway corridor. Detectives from the Ethics and Anti-Corruption Commission arrested a traffic police officer caught taking road bribes. The amount recovered on the spot was six thousand, seven hundred shillings.\n\nTo some, that amount may seem small compared to the mega-scandals that dominate the headlines. But ask any matatu crew, truck driver, or bodaboda operator. These small notes, squeezed out fifty or one hundred shillings at a time, represent an illegal daily tax on working people. More critically, when roadworthiness and traffic laws are traded away for petty cash, public safety is sold out. An uninspected vehicle waved through a roadblock today becomes tomorrow's highway tragedy.\n\nPublic service is not an extortion racket, and a police uniform is not a business licence. We commend the motorists who refuse to normalise this culture and urge everyone to document and report roadside extortion.\n\nKwa ufupi: Maafisa wa EACC wamemtia mbaroni afisa mmoja wa trafiki mjini Voi akiwa na shilingi elfu sita na mia saba za hongo kutoka kwa madereva. Ufisadi barabarani unaharibu usalama wetu. Usikubali kulipa hongo; ripoti visa hivi bila woga kupitia nambari ya bure 1365.\n\nStay firm, stay lawful, and keep Kenya on record. Until next time.",
-    "voice_note": "Habari zenu, this is Kenya on Record. Down in Voi, the EACC arrested a traffic police officer caught taking bribes from motorists along the highway, recovering six thousand, seven hundred shillings in loose cash. It is an everyday scene across our roads: drivers treated like walking cash dispensers just to keep moving. But let’s be clear—petty corruption is not petty. When an officer takes a few coins to look the other way, unroadworthy vehicles and reckless drivers are left on our highways to endanger everyone. We cannot complain about bad roads and road carnage while paying fifty bob at every stop. Don’t pay to break the law, and don’t pay to obey it. If an officer tries to extort you, take the badge details and call EACC toll-free on 1365. Share this note with a driver today.",
-    "sms": "Usiibiwe: Kutoa hongo barabarani ni kosa kisheria. Afisa akidai kitu kidogo, kataa na uripoti mara moja kwa EACC kupitia nambari 1365 au kituo cha karibu.",
-    "reels": "Six thousand, seven hundred shillings. That is what EACC detectives recovered from a traffic police officer in Voi, gathered driver by driver along the highway. Petty bribery is not harmless—it turns public safety into a toll station and puts every commuter at risk. Accountability has no minimum threshold. If you see extortion on our roads, stand firm, refuse to pay, and report it on 1365. Kenya on Record."
+    "radio": "Habari za wiki hii na karibu kwenye Kenya on Record. Mimi ni mtangazaji wako, na leo tunaziangazia mjadala nzito zinazotokota mtaani kuhusu uchaguzi mkuu wa 2027.\n\nWiki hii, swali kubwa limewaka moto: Je, maafisa wa kusimamia uchaguzi, hasa wale wa IEBC, wafanyiwe mikutano ya hadhara ya kudadisiwa kisiasa kabla ya kura ya 2027? Siasa imegawanyika pakubwa. Upande mmoja unasema hii ndiyo njia pekee ya kuhakikisha uwazi, ili tujue ikiwa hawa maofisa wanaegemea upande fulani kabla hawajakaa kwenye kiti moto. Upande wa pili unahoji kwamba hii inaweza kuwanyang'anya mamlaka yao ya kujitegemea na kuwageuza chambo cha wanasiasa.\n\nLakini wananchi, swali letu ni hili: Ukweli na uwazi viko wapi? Kama taifa, tunajifunza nini kutokana na yaliyopita? Ukweli ni kwamba uaminifu hujengwa kabla ya siku ya uchaguzi, sio siku yenyewe. Fuatilia ukweli, dai uwajibikaji, na usikubali kutumiwa.\n\nKwa ufupi kwa wale ambao wako safarini: Siasa za kuwahoji maafisa wa uchaguzi hadharani kabla ya 2027 zimeleta mgawanyiko. Baadhi wanasema ni sawa kwa uwazi, wengine wanasema zitaingilia uhuru wao. Linda kura yako kwa kufuatilia ukweli mapema.",
+    "voice_note": "Mambo vipi mwananchi? Hapa Kenya on Record tunaangazia moto uliowaka kuhusu uchaguzi wa 2027. Sasa hivi wanasiasa wamegawanyika: Je, maafisa wa uchaguzi wafanyiwe mdahalo wa hadhara kabla ya kura? Wengine wanasema lazima wajulikane msimamo wao ili kuondoa shaka, huku wengine wakisema hilo litaingilia uhuru wao wa kazi. Wewe unaonaje? Je, tunaweza kupata uchaguzi huru bila kuanika hawa maofisa mapema? Hebu tuambie mawazo yako hapa chini, na ukumbuke kufungua macho mapema. Usikubali kushtukia mambo siku ya mwisho.",
+    "sms": "KENYA ON RECORD: Msisubiri siku ya uchaguzi ndipo muanze kuuliza maswali. Fuatilia uadilifu wa viongozi na maafisa wa uchaguzi leo. Jichunge, usiibiwe kura!",
+    "reels": "Wakati wanasiasa wanabishana kama maafisa wa uchaguzi wanapaswa kupitia mdahalo wa hadhara kabla ya 2027 au la, kumbuka jambo moja: Uamuzi wako wa leo ndio utalinda kura yako kesho. Usisubiri hadi siku ya kura ndipo uanze kuuliza maswali. Kaa chonjo na Kenya on Record."
   },
   "spend_usd": 0.0
 }
