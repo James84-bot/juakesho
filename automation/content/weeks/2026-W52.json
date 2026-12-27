@@ -587,7 +587,9 @@
       },
       "track_credit": "Music: \"Who Likes to Party\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4071
+      "tg_msg": 4071,
+      "photo_checked": "2026-12-27T16:59:17.226855+03:00",
+      "photo_fit": "2026-12-27T16:59:17.226862+03:00"
     },
     {
       "id": "2026-w52-d1-sauti-r3",
@@ -9290,7 +9292,7 @@
           "published": "2026-12-26"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 6.1/10. Use an exact demand rank from the prompt list and remove generic hashtags."
@@ -9332,7 +9334,8 @@
       ],
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4048
+      "tg_msg": 4048,
+      "closed_why": "2026-w52-hot-1227-r5 went out for this slot"
     },
     {
       "id": "2026-w52-hot-1227m-r5",
@@ -9470,7 +9473,7 @@
           "published": "2026-12-27"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 6.5/10. Good sports achievement, but the action beat needs a concrete question about local leagues or players rather than a vague prompt."
@@ -9511,7 +9514,8 @@
       ],
       "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4050
+      "tg_msg": 4050,
+      "closed_why": "2026-w52-hot-1227-r5 went out for this slot"
     },
     {
       "id": "2026-w52-hot-1227-r3",
@@ -9560,7 +9564,7 @@
           "link": "https://peopledaily.digital/news/kilifi-affordable-housing-project-hits-just-23-completion-despite-june-2027-deadline"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 6.5/10. Make the hook punchier – start with the personal pain of a stalled road while politicians are on tour."
@@ -9615,7 +9619,8 @@
       ],
       "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4051
+      "tg_msg": 4051,
+      "closed_why": "2026-w52-hot-1227-r5 went out for this slot"
     },
     {
       "id": "2026-w52-hot-1227-r4",
@@ -9665,7 +9670,7 @@
           "published": "2026-12-27"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 6.4/10. Start with a punchier hook that shows commuters how the 10% jump hits their daily budget right away."
@@ -9707,7 +9712,8 @@
       ],
       "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4052
+      "tg_msg": 4052,
+      "closed_why": "2026-w52-hot-1227-r5 went out for this slot"
     },
     {
       "id": "2026-w52-hot-1227-r5",
@@ -9871,7 +9877,7 @@
           "link": "https://www.skysports.com/football/news/13626791/hull-city-x-x-liverpool"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "source_links": [
         {
           "outlet": "Sky Sports",
@@ -9920,7 +9926,14 @@
       "tg_msg": 4054,
       "auto": true,
       "decided_at": "2026-12-27T15:15:40.504859+03:00",
-      "slot_at": "2026-12-27T15:30:00+03:00"
+      "slot_at": "2026-12-27T15:30:00+03:00",
+      "published_at": "2026-12-27T17:00:02.621207+03:00",
+      "ig_id": "18173565667488653",
+      "fb_id": "1936047511161899",
+      "story_id": "17872842306680321",
+      "fb_story_id": "1150480671327106",
+      "yt_id": "DM6Bi0CfwY8",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w52-hot-1227b1520",
