@@ -544,7 +544,7 @@
           "published": "2026-12-27"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 4.0/10. Make the hook specific to how this affects ordinary Kenyans and add a fresh angle."
@@ -582,7 +582,8 @@
       ],
       "track_credit": "Music: \"Adventures in Adventureland\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4086
+      "tg_msg": 4086,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w52-d1-sauti-r3",
