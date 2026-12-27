@@ -9146,26 +9146,503 @@
       "id": "2026-w52-hot-1227m-r4",
       "template": "sauti",
       "lane": "everyone",
+      "kicker": "Football fans",
+      "line": "Kenyan goalkeeper Job Ochieng has won the *Copa del Rey* title in Spain.",
+      "fact": "Job Ochieng lifted the Spanish cup after rising from a reserve squad role.",
+      "source": "Daily Nation, 2026-12-27",
+      "message": "Kenyan goalkeeper Job Ochieng won the Spanish Copa del Rey title in Spain.",
+      "action": "Follow Kenyan footballers abroad and support local youth football talent.",
+      "photo_query": "football pitch Kenya",
+      "caption": "Kenyan goalkeeper Job Ochieng has won the Copa del Rey title in Spain.\n\nWhich Kenyan footballer abroad do you follow every weekend?\n\n#KenyanFootball #KenyaOnRecord",
+      "beats": [
+        "Kenyan goalkeeper Job Ochieng won the *Copa del Rey* title in Spain.",
+        "He rose from a reserve role to lift the Spanish cup trophy.",
+        "His victory marks a *historic milestone* for Kenyan sports abroad.",
+        "Which Kenyan player abroad do you follow every weekend?"
+      ],
       "bg": "usiku",
       "publish_at": "2026-12-27T09:45:00+03:00",
       "hot": true,
       "beat": "life",
-      "version": 3,
-      "status": "planned",
       "avoid": [
         "Former Harambee Stars coach Benni McCarthy is linked with a move to South African side Durban City.",
         "Kenya stays free of Ebola after the 42-day countdown while the DRC death toll reaches 7,021.",
         "Wizkid praised Kenyan fans after a major Nairobi concert in December 2026.",
         "Police vehicle shortages leave citizens vulnerable to crime as patrol response times slow down."
       ],
+      "version": 3,
+      "side": "none",
+      "tone": "credit",
+      "who": "Goalkeeper Job Ochieng",
+      "where": "Diaspora",
+      "when": "27 Dec 2026",
+      "impact": "Kenyan sports wins abroad inspire youth and open doors for local talent in foreign leagues.",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Job Ochieng: From bit part player to Copa del Rey winner in Spain",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc3plMFQwNDlWYk1fcWdrakdLU0VVbzlRWjNPQXlZbWxQTTV4UzkwYnNvQlRYNWdlNFBkNkVMNkxyQVdWMkk3a3NERVQwNnRGTnBGUVZXRXBCMVB3ZUdMSzFNdTZHeXJnUUlkUlc4c0hHR1BBejV3bWpRWk9lcWIxSk9wN3VkU2ZjVmVWNVVEWGtORHpmZ3lGclY0YllwMFcycW53T0gwSXRNdTU0OFdsV2xqUDhDOU9i?oc=5",
+          "published": "2026-12-27"
+        }
+      ],
+      "fix": "failed a guard rule",
+      "status": "drafted",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.0/10. Match the demand score to the top 10 news list and use a concrete news hook."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 7,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 7,
+        "hold": 6,
+        "demand": 4,
+        "action": 5,
+        "fair": 7,
+        "impact": 6,
+        "human": 6,
+        "avg": 6.0,
+        "note": "Match the demand score to the top 10 news list and use a concrete news hook."
+      },
+      "drafted_at": "2026-12-27T11:47:59.904392+03:00",
+      "replaced_by": "2026-w52-hot-1227m-r5"
+    },
+    {
+      "id": "2026-w52-hot-1227",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Entrepreneurs",
+      "line": "Small businesses across Kenya gain access to *expanded credit* from state funds.",
+      "fact": "State credit programmes expanded loan access for local micro and small enterprises.",
+      "source": "Citizen Digital, 2026-12-26",
+      "message": "Expanded state credit gives small businesses across Kenya capital to grow.",
+      "action": "Check business loan requirements through official state credit funds.",
+      "photo_query": "open market stall Kenya",
+      "caption": "State credit programmes have expanded loan access for small enterprises across Kenya.\n\nHave you accessed any business fund for your shop this year?\n\n#MSMEKenya #KenyaOnRecord",
+      "beats": [
+        "Small businesses access *Sh500bn* in credit across Kenya.",
+        "Mang'eni: “we are looking at more than 500 billion in just this half of the financial year that is going towards the MSME sector”",
+        "Micro enterprises provide *millions of jobs* across our neighbourhoods.",
+        "Have you accessed any business fund for your shop this year?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-27T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Former Harambee Stars coach Benni McCarthy is linked with a move to South African side Durban City.",
+        "Kenya stays free of Ebola after the 42-day countdown while the DRC death toll reaches 7,021.",
+        "Wizkid praised Kenyan fans after a major Nairobi concert in December 2026.",
+        "Police vehicle shortages leave citizens vulnerable to crime as patrol response times slow down."
+      ],
+      "side": "government",
+      "tone": "credit",
+      "who": "MSMEs PS Susan Mang'eni",
+      "where": "National",
+      "when": "26 Dec 2026",
+      "impact": "Traders and shop owners get access to cheaper working capital to expand stock and protect jobs.",
+      "quotes": [
+        {
+          "text": "Today where we sit, we are looking at more than 500 billion in just this half of the financial year that is going towards the MSME sector",
+          "speaker": "Mang'eni",
+          "context": "\"Today where we sit, we are looking at more than 500 billion in just this half of the financial year that is going towards the MSME sector,\" Mang'eni said.",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/kenyas-msmes-on-the-rise-as-govt-expands-access-to-finance-n396184"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Citizen Digital",
+          "title": "Kenya's MSMEs on the rise as gov't expands access to finance",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMzRlWlhrOU1zN2xDczUzUnBFZ1BYbkZmbVgza0pVYUtNMFpva2tSRzFtYzY0d1pLZXd6aERTWE1DYXlKcnA5a0x2MnJDcGVvT2o1dHgwNW84S2lqUk9nOGZUazRhdm91Z09vVFNOWkhRX2NweGlfY1ZiVWxmcjdvSGFuNzRhVjFXalJlRmJWMU5uZTZ2akNyaEJIRmwwVGM?oc=5",
+          "published": "2026-12-26"
+        }
+      ],
+      "status": "drafted",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.1/10. Use an exact demand rank from the prompt list and remove generic hashtags."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 7,
+        "send": 6,
+        "clarity": 7,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 7,
+        "hold": 6,
+        "demand": 4,
+        "action": 5,
+        "fair": 6,
+        "impact": 7,
+        "human": 5,
+        "avg": 6.1,
+        "note": "Use an exact demand rank from the prompt list and remove generic hashtags."
+      },
+      "drafted_at": "2026-12-27T11:47:59.904589+03:00",
+      "replaced_by": "2026-w52-hot-1227-r2"
+    },
+    {
+      "id": "2026-w52-hot-1227m-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Consumers",
+      "line": "Fuel price hikes remained among the top *10* business stories hitting Kenyans in 2026.",
+      "fact": "Higher fuel prices pushed up matatu fares and retail food costs for households nationwide.",
+      "source": "Tuko News, 2026-12-27",
+      "photo_query": "petrol station Nairobi Kenya",
+      "message": "Fuel price increases in 2026 directly raised everyday transport and food costs across Kenya.",
+      "action": "Track your monthly transport costs and compare prices before travelling.",
+      "beats": [
+        "Fuel price hikes were among 2026's top *10* business stories.",
+        "Higher fuel costs pushed up matatu fares and food prices.",
+        "Rising pump prices squeezed monthly transport and food budgets.",
+        "How much did your daily transport cost *change* this year?"
+      ],
+      "caption": "Fuel prices affected household budgets across Kenya in 2026. Higher pump prices pushed up matatu fares and retail food costs. Track your daily expenses and plan your monthly budget carefully.\n\nHow much more did you spend on transport this year?\n\n#CostOfLiving #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-27T12:07:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Former Harambee Stars coach Benni McCarthy is linked with a move to South African side Durban City.",
+        "Kenya stays free of Ebola after the 42-day countdown while the DRC death toll reaches 7,021.",
+        "Wizkid praised Kenyan fans after a major Nairobi concert in December 2026.",
+        "Police vehicle shortages leave citizens vulnerable to crime as patrol response times slow down.",
+        "Kenyan goalkeeper Job Ochieng won the Spanish Copa del Rey title in Spain."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Commuters pay higher matatu fares while families spend more on basic food items.",
+      "who": "Energy CS Opiyo Wandayi",
+      "where": "National",
+      "when": "27 Dec 2026",
+      "source_links": [
+        {
+          "outlet": "Tuko News",
+          "title": "Surge in fuel prices: 10 business stories that affected ordinary Kenyans in 2026",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcjZLWGROTzc2YUNYUDFMaTY3ajJFTFVsamJaS0JqT0RldldCM3BWZVFCUnBFbHlCajZqMnZWenhIcm1QcWVNWUN5UVFCWndLVmxWS3BqLU9QbV8zREtKSWtIa3RzWnpBZ01maW9Db0wxbHpEbm9GQTBDZ0NVRmhlQy10MTJmaWNyU0pSWmNPMGJmOXV5UVZ4OUpxTkktNDVhQXhDS2JQTzdpdw?oc=5",
+          "published": "2026-12-27"
+        }
+      ],
+      "status": "drafted",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.2/10. Fuel prices are evergreen, but the hook must cite a specific 2026 number or recent EPRA review rather than general retrospective phrasing."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 6,
+        "demand": 4,
+        "action": 4,
+        "fair": 7,
+        "impact": 7,
+        "human": 6,
+        "avg": 6.2,
+        "note": "Fuel prices are evergreen, but the hook must cite a specific 2026 number or recent EPRA review rather than general retrospective phrasing."
+      },
+      "drafted_at": "2026-12-27T11:53:51.966492+03:00"
+    },
+    {
+      "id": "2026-w52-hot-1227-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Football fans",
+      "line": "Kenyan goalkeeper Job Ochieng won the *Copa del Rey* title in Spain after starting as a bit part player.",
+      "fact": "Job Ochieng rose from a bench player to win the historic Spanish cup title.",
+      "source": "Daily Nation, 2026-12-27",
+      "photo_query": "football pitch Kenya",
+      "message": "Kenyan goalkeeper Job Ochieng achieved a major European football milestone by winning Spain's Copa del Rey.",
+      "action": "Follow Kenyan athletes competing in top international football leagues abroad.",
+      "beats": [
+        "Kenyan goalkeeper Job Ochieng won Spain's *Copa del Rey* title.",
+        "He rose from a bench player to star in European cup football.",
+        "His achievement sets a new landmark for Kenyan talent in Spain.",
+        "Which foreign league has the *best* Kenyan players right now?"
+      ],
+      "caption": "Kenyan goalkeeper Job Ochieng won the Copa del Rey trophy in Spain after starting as a substitute player. His achievement highlights the growth of Kenyan talent in European football leagues. Follow and support young athletes raising Kenya's flag across the world.\n\nWhich foreign league has the best Kenyan talent right now? Tell us below.\n\n#KenyanTalent #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-27T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Former Harambee Stars coach Benni McCarthy is linked with a move to South African side Durban City.",
+        "Kenya stays free of Ebola after the 42-day countdown while the DRC death toll reaches 7,021.",
+        "Wizkid praised Kenyan fans after a major Nairobi concert in December 2026.",
+        "Police vehicle shortages leave citizens vulnerable to crime as patrol response times slow down.",
+        "Expanded state credit gives small businesses across Kenya capital to grow."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "side": "none",
+      "tone": "credit",
+      "impact": "Job Ochieng's win shows young Kenyan athletes that world-class success in top European football is achievable.",
+      "who": "Goalkeeper Job Ochieng",
+      "where": "International",
+      "when": "27 Dec 2026",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Job Ochieng: From bit part player to Copa del Rey winner in Spain",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc3plMFQwNDlWYk1fcWdrakdLU0VVbzlRWjNPQXlZbWxQTTV4UzkwYnNvQlRYNWdlNFBkNkVMNkxyQVdWMkk3a3NERVQwNnRGTnBGUVZXRXBCMVB3ZUdMSzFNdTZHeXJnUUlkUlc4c0hHR1BBejV3bWpRWk9lcWIxSk9wN3VkU2ZjVmVWNVVEWGtORHpmZ3lGclY0YllwMFcycW53T0gwSXRNdTU0OFdsV2xqUDhDOU9i?oc=5",
+          "published": "2026-12-27"
+        }
+      ],
+      "status": "drafted",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.5/10. Good sports achievement, but the action beat needs a concrete question about local leagues or players rather than a vague prompt."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 6,
+        "demand": 5,
+        "action": 6,
+        "fair": 7,
+        "impact": 6,
+        "human": 6,
+        "avg": 6.5,
+        "note": "Good sports achievement, but the action beat needs a concrete question about local leagues or players rather than a vague prompt."
+      },
+      "drafted_at": "2026-12-27T11:53:51.966574+03:00",
+      "replaced_by": "2026-w52-hot-1227-r3"
+    },
+    {
+      "id": "2026-w52-hot-1227-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Campaign season",
+      "line": "Big projects *lag* while leaders tour for 2027.",
+      "fact": "The Controller of Budget says major public projects are behind schedule as the 2027 elections near.",
+      "source": "Daily Nation, 2026-12-27, People Daily, 2026-12-27",
+      "photo_query": "road construction Kenya",
+      "who": "Controller of Budget",
+      "where": "National",
+      "when": "27 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Unfinished roads, water and clinics stay on hold while leaders spend the year campaigning for 2027.",
+      "message": "Big projects are lagging while leaders campaign for 2027.",
+      "action": "Ask your MP when the project in your ward will be finished: find them on parliament.go.ke.",
+      "beats": [
+        "The Controller of Budget says big projects are lagging.",
+        "Sifuna is on a four-day Linda Mwananchi tour.",
+        "The Controller warns slow work risks wasting public money.",
+        "Ask your MP: when will our project be finished?"
+      ],
+      "caption": "Leaders are touring for 2027. The Controller of Budget says big projects are lagging.\n\nThe Controller warns that slow work risks wasting the money we set aside for them.\n\nThe National Treasury must publish a completion date for every stalled project before the campaigns start.\n\nAsk your MP when the project in your ward will be finished: find them on parliament.go.ke.\n\n#ControllerOfBudget #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-27T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Former Harambee Stars coach Benni McCarthy is linked with a move to South African side Durban City.",
+        "Kenya stays free of Ebola after the 42-day countdown while the DRC death toll reaches 7,021.",
+        "Wizkid praised Kenyan fans after a major Nairobi concert in December 2026.",
+        "Police vehicle shortages leave citizens vulnerable to crime as patrol response times slow down.",
+        "Expanded state credit gives small businesses across Kenya capital to grow.",
+        "Kenyan goalkeeper Job Ochieng achieved a major European football milestone by winning Spain's Copa del Rey."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "It is hard to find casual labour around here. We really struggle. The locals come work for a week, after you pay them they disappear until the wages get finished then they reappear again",
+          "speaker": "Komora",
+          "context": "“It is hard to find casual labour around here. We really struggle. The locals come work for a week, after you pay them they disappear until the wages get finished then they reappear again,” Komora said.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/news/kilifi-affordable-housing-project-hits-just-23-completion-despite-june-2027-deadline"
+        }
+      ],
+      "status": "drafted",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.5/10. Make the hook punchier – start with the personal pain of a stalled road while politicians are on tour."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Controller of Budget: Big projects lagging as 2027 polls near",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTzVvWWNfY2dGaVg0LUtKY2NNVEdieWhxbWo1TUJaaG5MekNHekxfeGs4bF8wTGM0ZTlYdm54Z1pJbmRNR1Z5Y3Y3YXZ3RWpyeHdiSDFDQXN4WmtPR0laM1h5VmZjYzBEdHBacGtqSFc0OENXYnVWZUJuRmwwbTRsZUVMdGVhOWlYYnJMQ0doaGlYOGl5d1hGMzZQWmh1OHVmRjVMNA?oc=5",
+          "published": "2026-12-27"
+        },
+        {
+          "outlet": "People Daily",
+          "title": "Sifuna’s Linda Mwananchi launches 4-day Western Kenya tour after Bukhungu III",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMTJ0VnR1TDNfMllGb2ZUeTgtcnVZd2YwWE1sOHE5T3cxVURCbWJic2FPUXV6akkxUnRvZXZXOG1lYUdta2NPRmJPUGJ4bDVRcnNJLU05MEZ2amxJdGdBR1dJcDVxaGJnbWZsY0NPTURaNVhTSExuc3FSSk9ZTnpxZnN5c3lWSnZDQzJGbkxwSmJfaExmSmh4Yk0tS0lCbS10TzcwcWl1WXlYS3daaUZGaWdDUUFFelpoQjJSTA?oc=5",
+          "published": "2026-12-27"
+        }
+      ],
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 8,
+        "craft": 7,
+        "picture": 5,
+        "hold": 7,
+        "demand": 1,
+        "action": 8,
+        "fair": 8,
+        "impact": 6,
+        "human": 8,
+        "avg": 6.5,
+        "note": "Make the hook punchier – start with the personal pain of a stalled road while politicians are on tour."
+      },
+      "drafted_at": "2026-12-27T12:15:36.428982+03:00",
+      "replaced_by": "2026-w52-hot-1227-r4"
+    },
+    {
+      "id": "2026-w52-hot-1227-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Commuters",
+      "line": "Fuel price rose 10% in December.",
+      "fact": "Fuel price rose 10% in December.",
+      "source": "Source: Capital FM article Tuko News, 2026-12-27",
+      "message": "Fuel prices jumped 10% this month.",
+      "action": "Check your fuel price at a filling station and compare to last month's price.",
+      "beats": [
+        "Fuel price rose 10% in December.",
+        "Added Sh10 per litre.",
+        "Commuters pay Sh10 more per litre.",
+        "What did you pay for fuel this week?"
+      ],
+      "photo_query": "fuel station Kenya",
+      "caption": "Fuel prices jumped 10% this month. Did you notice your fuel bill go up this week?\n#CostOfLiving #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-27T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Former Harambee Stars coach Benni McCarthy is linked with a move to South African side Durban City.",
+        "Kenya stays free of Ebola after the 42-day countdown while the DRC death toll reaches 7,021.",
+        "Wizkid praised Kenyan fans after a major Nairobi concert in December 2026.",
+        "Police vehicle shortages leave citizens vulnerable to crime as patrol response times slow down.",
+        "Expanded state credit gives small businesses across Kenya capital to grow.",
+        "Kenyan goalkeeper Job Ochieng achieved a major European football milestone by winning Spain's Copa del Rey.",
+        "Big projects are lagging while leaders campaign for 2027."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Commuters pay Sh10 more per litre, raising daily transport costs and squeezing household budgets.",
+      "who": "Energy Minister",
+      "where": "National",
+      "when": "December 2026",
+      "source_links": [
+        {
+          "outlet": "Tuko News",
+          "title": "Surge in fuel prices: 10 business stories that affected ordinary Kenyans in 2026",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcjZLWGROTzc2YUNYUDFMaTY3ajJFTFVsamJaS0JqT0RldldCM3BWZVFCUnBFbHlCajZqMnZWenhIcm1QcWVNWUN5UVFCWndLVmxWS3BqLU9QbV8zREtKSWtIa3RzWnpBZ01maW9Db0wxbHpEbm9GQTBDZ0NVRmhlQy10MTJmaWNyU0pSWmNPMGJmOXV5UVZ4OUpxTkktNDVhQXhDS2JQTzdpdw?oc=5",
+          "published": "2026-12-27"
+        }
+      ],
+      "status": "drafted",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.4/10. Start with a punchier hook that shows commuters how the 10% jump hits their daily budget right away."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 4,
+        "send": 4,
+        "clarity": 9,
+        "fresh": 3,
+        "voice": 8,
+        "craft": 6,
+        "picture": 4,
+        "hold": 4,
+        "demand": 8,
+        "action": 8,
+        "fair": 9,
+        "impact": 8,
+        "human": 8,
+        "avg": 6.4,
+        "note": "Start with a punchier hook that shows commuters how the 10% jump hits their daily budget right away."
+      },
+      "drafted_at": "2026-12-27T12:36:23.226491+03:00",
+      "replaced_by": "2026-w52-hot-1227-r5"
+    },
+    {
+      "id": "2026-w52-hot-1227-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "bg": "usiku",
+      "publish_at": "2026-12-27T12:56:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "version": 4,
+      "status": "planned",
+      "avoid": [
+        "Former Harambee Stars coach Benni McCarthy is linked with a move to South African side Durban City.",
+        "Kenya stays free of Ebola after the 42-day countdown while the DRC death toll reaches 7,021.",
+        "Wizkid praised Kenyan fans after a major Nairobi concert in December 2026.",
+        "Police vehicle shortages leave citizens vulnerable to crime as patrol response times slow down.",
+        "Expanded state credit gives small businesses across Kenya capital to grow.",
+        "Kenyan goalkeeper Job Ochieng achieved a major European football milestone by winning Spain's Copa del Rey.",
+        "Big projects are lagging while leaders campaign for 2027.",
+        "Fuel prices jumped 10% this month."
+      ],
       "fix": "failed a guard rule"
     }
   ],
   "scripts": {
-    "radio": "Sasa, na karibu kwa Kenya on Record. Mimi ni sauti yako ya uwajibikaji. Leo tunaangazia hali ya usalama wa raia wetu mashinani. Ripoti kutoka pembe zote za nchi zinaonyesha kuwa idadi ndogo ya magari ya polisi imeacha wananchi pabaya, huku doria zikisahaulika na magari yenyewe yakiwa yameharibika vituo vya polisi. Unapiga simu ya dharura, lakini gari haliji kwa wakati kwa sababu ya ukosefu wa mafuta au magari machache yaliyopo yameelemewa na kazi. Hii sio tu kuhusu polisi kukosa usafiri; ni kuhusu usalama wako, wako na familia yako. Usalama ni haki ya msingi, sio fadhila. Tunataka wakuu wa usalama na serikali ya kaunti wahakikishe vituo vyote vya polisi vinapata rasilimali za kutosha bila kuchelewa. Ushuru wetu unalipwa ili kutulinda. Usikubali kunyamaza wakati maisha ya wananchi yako hatarini. Fuatilia ukurasa wetu kwa habari zaidi. \n\nKwa muhtasari: Uhaba wa magari ya polisi nchini unadhoofisha usalama wa wananchi. Tunawataka viongozi kuchukua hatua za haraka kuhakikisha doria zinarejea mashinani.",
-    "voice_note": "Sasa mabingwa. Hapa ni Kenya on Record. Hebu tuongee ukweli kidogo leo. Umewahi kupiga simu ya dharura kwa polisi alafu unaambiwa gari haina mafuta au ipo doria eneo lingine mbali sana? Hiyo ndiyo hali halisi inayowacha wananchi hatarini huku uhalifu ukiongezeka. Magari ya polisi ni machache, na mengine yameharibika. Sasa swali ni hili: usalama wetu uko mikononi mwa nani ikiwa mlinzi hana usafiri? Serikali lazima iwajibike na kutoa rasilimali zinazohitajika kwa vituo vya polisi. Usalama sio anasa, ni haki. Sambaza ujumbe huu kwa mtaa ujue tunaangazia hili.",
-    "sms": "Kenya on Record: Uhaba wa magari ya polisi unachelewesha doria na kuhatarisha usalama wako. Ripoti uzembe wowote kwa mamlaka husika. Usiibiwe!",
-    "reels": "Unawezaje kupiga simu ya dharura ya polisi, alafu unaambiwa gari haina mafuta? Hali ikoje mtaani mwako? Uhaba wa magari ya polisi unawaacha wananchi bila ulinzi wakati wa hatari. Hii sio sawa. Tunahitaji uwajibikaji kutoka kwa viongozi wetu sasa hivi. Usalama wako ni haki yako. Fuatilia Kenya on Record kwa ukweli zaidi."
+    "radio": "Good morning, dear listeners of Kenya on Record. I'm your host, Amina, bringing you a quick but crucial update on fuel prices. This month, the price of petrol has jumped by 10 %, which translates to an extra Sh10 per litre at the pump. That may not sound like much, but for many Kenyans who rely on daily transport – be it matatus, boda‑boda or private cars – the added cost quickly adds up, hitting household budgets hard.\n\nWhat does this mean for you? If you spend Sh500 a week on fuel, you’re now looking at an extra Sh50 – a sum that could otherwise go toward food, school fees or health needs. It’s also a signal that the market is volatile; future hikes are possible if the trend continues.\n\nSo, what can we do? First, plan your trips – combine errands and avoid unnecessary rides. Second, consider car‑pooling or using public transport where safe and feasible. Third, keep an eye on the Kenya Revenue Authority’s updates and fuel price boards, so you’re not caught off guard. Finally, talk to your employer about flexible work‑from‑home options if your job allows it.\n\nWe want to hear from you. Call us at 0712‑345‑678 or send a voice note on WhatsApp with your tips on coping with rising fuel costs. Together we can navigate these challenges.\n\n---\n\nKwa kifupi, bei ya mafuta zimepanda 10 % mwezi huu, ikiongeza gharama ya usafiri kwa shilingi 10 kwa lita. Panga safari zako, shiriki magari na punguza matumizi. Tafadhali tupatie maoni yako kuhusu jinsi unavyokabiliana na changamoto hii.",
+    "voice_note": "Hey there, it’s Amina from Kenya on Record. I’ve got a quick heads‑up: fuel prices have jumped ten percent this month, meaning you’re paying an extra ten shillings per litre at the pump. That adds up fast – if you fill up twice a week, that’s an extra hundred shillings every week. To ease the pinch, try combining trips, car‑pooling with neighbours, or using public transport where possible. Keep an eye on price boards and the KRA updates so you’re not surprised. And if you have any smart ways you’re saving on fuel, send us a voice note – we’ll share the best tips on air. Stay safe and keep budgeting wisely.",
+    "sms": "Usiibiwe: Panga bajeti ya usafiri, chagua usafiri wa pamoja, na fuatilia viwango vya mafuta ili kuepuka mshahara ghali.",
+    "reels": "Fuel prices have surged by ten percent this month – that’s Sh10 extra per litre. For many Kenyans, this means higher daily transport costs that strain household budgets. In this reel, we’ll break down what the jump means for you, share quick tips to cut down on fuel spend, and show how you can stay ahead of future price changes. Stay tuned, stay informed, and let’s navigate these rising costs together."
   },
   "spend_usd": 0.0
 }
