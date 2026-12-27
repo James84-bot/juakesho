@@ -8872,13 +8872,300 @@
       "fb_story_id": "1739115024274730",
       "yt_id": "QvGxn5ARl3k",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w52-hot-1227m",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Public health",
+      "line": "Kenya remains *free* of the Ebola virus after the 42-day global health countdown ended.",
+      "fact": "The DRC death toll reached 7,021 while Kenya maintained zero local Ebola cases.",
+      "source": "People Daily, 2026-12-27",
+      "photo_query": "Jomo Kenyatta International Airport health screening Kenya",
+      "message": "Kenya stays free of Ebola after the 42-day countdown while the DRC death toll reaches 7,021.",
+      "action": "Keep port health checks active: report any unusual fever to 719",
+      "beats": [
+        "Kenya remains *free* of Ebola after the 42-day health countdown.",
+        "The DRC death toll has reached 7,021 confirmed cases.",
+        "Port health officers continue rigorous screening at border entry points.",
+        "Tell us below: have you seen border health checks?"
+      ],
+      "caption": "Kenya remains free of Ebola after the 42-day countdown ended. Port health checks kept our borders safe while neighbours fought the outbreak.\n\nTell us below: have you seen border health checks?\n\n#PublicHealth #KenyaOnRecord",
+      "who": "Ministry of Health",
+      "where": "National",
+      "when": "27 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Protects public safety and ensures smooth cross-border trade without health disruptions.",
+      "bg": "usiku",
+      "publish_at": "2026-12-27T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Former Harambee Stars coach Benni McCarthy is linked with a move to South African side Durban City."
+      ],
+      "quotes": [
+        {
+          "text": "The DRC continues to report active transmission, with 13,946 cases. Uganda, Kenya, France and Nigeria have contained their reported cases",
+          "speaker": "Africa CDC",
+          "context": "“The DRC continues to report active transmission, with 13,946 cases. Uganda, Kenya, France and Nigeria have contained their reported cases,” Africa CDC wrote.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/news/ebola-outbreak-drc-death-hits-7021-as-kenya-remains-free-of-virus"
+        },
+        {
+          "text": "The 2026 Bundibugyo virus disease outbreak continues to require close attention, with the Democratic Republic of the Congo (DRC) remaining the main affected country",
+          "speaker": "Africa CDC",
+          "context": "“The 2026 Bundibugyo virus disease outbreak continues to require close attention, with the Democratic Republic of the Congo (DRC) remaining the main affected country,” Africa CDC stated.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/news/ebola-outbreak-drc-death-hits-7021-as-kenya-remains-free-of-virus"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Ebola outbreak: DRC death hits 7,021 as Kenya remains free of virus",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORmwtejJQZWg3LWhrVU94VDhtbjVsSllsSjRfWWVHZlMxWDFHZDdiRFczd2V5MG1fYmt5eGNEZzVlZUdxOHRteFNMa1F0X0RCbGFyMmZydUVxdmM0VnJDM2VxMzJNSnNGQTVTOW1naXhXZGcxZ3UyN3Q5MkxyX2F6bGRtUTRRRDRiSGE4WDE1QnBranhCSkFyM3pZdFQtaDg?oc=5",
+          "published": "2026-12-27"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.1/10. Match this post to a story on the current news list (1-10) that Kenyans are discussing today."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 7,
+        "hold": 6,
+        "demand": 3,
+        "action": 7,
+        "fair": 7,
+        "impact": 7,
+        "human": 6,
+        "avg": 6.1,
+        "note": "Match this post to a story on the current news list (1-10) that Kenyans are discussing today."
+      },
+      "drafted_at": "2026-12-27T08:38:24.412450+03:00",
+      "replaced_by": "2026-w52-hot-1227m-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1227m-photo.jpg",
+      "photo_credit": "Flags: Wikimedia Commons (public domain)",
+      "photo_kind": "mark",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg",
+      "shot_info": [
+        {
+          "credit": "Flags: Wikimedia Commons (public domain)",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4041
+    },
+    {
+      "id": "2026-w52-hot-1227m-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Kenyans",
+      "line": "Wizkid gets emotional and praises Kenyans after his packed Nairobi *concert*.",
+      "fact": "Nigerian artist Wizkid performed live in Nairobi in December 2026.",
+      "source": "TV47 Digital, 2026-12-26",
+      "photo_query": "Nairobi skyline at night",
+      "message": "Wizkid praised Kenyan fans after a major Nairobi concert in December 2026.",
+      "action": "Share your best concert moment from this year in the comments.",
+      "beats": [
+        "Wizkid praised Kenyan fans after his Nairobi *concert*.",
+        "The Nigerian artist stated that he felt pure magic on stage.",
+        "Thousands of fans packed the venue for the festive show.",
+        "Tell us below: which artist gave you the best *performance* this year?"
+      ],
+      "caption": "Wizkid praised Kenyan fans after a packed Nairobi show. Good music brings us together.\n\nTell us below: which artist gave you the best performance this year?\n\n#KenyaOnRecord",
+      "who": "Wizkid and event organizers",
+      "where": "Nairobi",
+      "when": "26 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Music fans enjoyed a major international concert during the festive season.",
+      "bg": "usiku",
+      "publish_at": "2026-12-27T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Former Harambee Stars coach Benni McCarthy is linked with a move to South African side Durban City.",
+        "Kenya stays free of Ebola after the 42-day countdown while the DRC death toll reaches 7,021."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "TV47 Digital",
+          "title": "‘I felt magic’: Wizkid gets emotional as he praises Kenyans after Nairobi concert",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR2xheTdsSmZ5eHdad0JKUWRRQmJoQi1sLUtpYXdOOE9GUHQtZDVTSFo4STczRlI5bHhPcnR1bUNBU1NfWHpHX1ZoRVJ4SGd3UlNXcGNNNHYzc1BOQ1FtdVJMdFQ0Tk9tVkFnNjkyOXpITWJtX05lYVNlN1RiS0I5Wm5nM0VZYVRibmdHeGJSY3IySWRWX0RfalVGR0JZS0VRdlJxZFdQdmJocjBDZmcydA?oc=5",
+          "published": "2026-12-26"
+        }
+      ],
+      "quotes": [],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.6/10. Use a specific quote or fan reaction instead of generic praise to make it sound human."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 6,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 7,
+        "demand": 5,
+        "action": 6,
+        "fair": 8,
+        "impact": 6,
+        "human": 6,
+        "avg": 6.6,
+        "note": "Use a specific quote or fan reaction instead of generic praise to make it sound human."
+      },
+      "drafted_at": "2026-12-27T08:40:04.234207+03:00",
+      "replaced_by": "2026-w52-hot-1227m-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1227m-r2-photo.jpg",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "topic",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129312-nairobi-halts-night-raids-opens-14-day-bar-tax-talks",
+      "shot_info": [
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Nairobi County Orders End to Night Raids Under Major Reforms"
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4042
+    },
+    {
+      "id": "2026-w52-hot-1227m-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Commuters",
+      "line": "A severe police vehicle shortage leaves ordinary *Kenyans* at the mercy of thugs across towns.",
+      "fact": "The Standard reports a shortage of patrol vehicles hampers police response times nationwide.",
+      "source": "The Standard, 2026-12-26",
+      "photo_query": "police vehicle Kenya",
+      "message": "Police vehicle shortages leave citizens vulnerable to crime as patrol response times slow down.",
+      "action": "Report local emergency response delays to the nearest police station commander.",
+      "beats": [
+        "Police stations lack working vehicles.",
+        "Response times to emergencies slow down.",
+        "The Ministry of Interior must repair cars.",
+        "Have you waited hours for police help?"
+      ],
+      "caption": "Police vehicles are parked or broken down while towns face rising crime. We pay taxes for security. Where are the patrol cars?\n\nHave you waited hours for police help?\n\n#KenyaOnRecord #Security",
+      "who": "National Police Service",
+      "where": "National",
+      "when": "26 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Ordinary citizens face delayed emergency responses during security crises.",
+      "bg": "usiku",
+      "publish_at": "2026-12-27T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Former Harambee Stars coach Benni McCarthy is linked with a move to South African side Durban City.",
+        "Kenya stays free of Ebola after the 42-day countdown while the DRC death toll reaches 7,021.",
+        "Wizkid praised Kenyan fans after a major Nairobi concert in December 2026."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "The Standard",
+          "title": "Police vehicle shortage leaves Kenyans at the mercy of thugs",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNkxuZTNiUnFGOHNTc3JYbUZwMVBma0hsRmhEeTBVMUg3Mm5FVC1IY0k1ZUhjOWFidU4zMzduV2hUYm5PNHk1amp6a0Vna284QlVpMlh3ZmNCZ3A3THZWd2d1UFY2eVBiOVJpWm90RXh4cUM4UGFvRkxlbTlGNjdGUXRyNzR0ZVJtTHJicWlGSF9LcnJiZlpjbWxmUXpaN3Ftb2RlTXc3T2Z6b2JPUy1QcV82WlZ6MnRNdmRoVQ?oc=5",
+          "published": "2026-12-26"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "hook: the first line has no figure and no named person, place or body: it is a topic, not a hook",
+          "weak: editor scored 3.8/10. This post is about a general issue rather than one of the specific trending news items from this week's required list."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 4,
+        "voice": 4,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 1,
+        "action": 2,
+        "fair": 4,
+        "impact": 4,
+        "human": 3,
+        "avg": 3.8,
+        "note": "This post is about a general issue rather than one of the specific trending news items from this week's required list."
+      },
+      "drafted_at": "2026-12-27T08:41:54.158010+03:00",
+      "replaced_by": "2026-w52-hot-1227m-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1227m-r3-photo.jpg",
+      "photo_credit": "Photo: Tmaokisa / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Police_officer_inspecting_Matatu.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Tmaokisa / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4043
+    },
+    {
+      "id": "2026-w52-hot-1227m-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "bg": "usiku",
+      "publish_at": "2026-12-27T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "version": 3,
+      "status": "planned",
+      "avoid": [
+        "Former Harambee Stars coach Benni McCarthy is linked with a move to South African side Durban City.",
+        "Kenya stays free of Ebola after the 42-day countdown while the DRC death toll reaches 7,021.",
+        "Wizkid praised Kenyan fans after a major Nairobi concert in December 2026.",
+        "Police vehicle shortages leave citizens vulnerable to crime as patrol response times slow down."
+      ],
+      "fix": "failed a guard rule"
     }
   ],
   "scripts": {
-    "radio": "Habari za wiki hii kutoka Kenya on Record. Mimi ni mtangazaji wako, na leo tunaangazia siasa za ardhini. Siasa za 2027 zimeanza kupasha moto mapema, na wiki hii joto lilikuwa juu huko Kakamega wakati wa mkutano wa Bukhungu III.\n\nWakati viongozi wa Magharibi mwa Kenya walipokuwa wakitumia jukwaa hilo kutoa baraka zao kwa azma ya Rais William Ruto ya kuwania muhula wa pili mwaka 2027, upande wa pili mambo yalikuwa tofauti. Wanasiasa pinzani walikuwa wanapanga mikakati ya mikutano pinzani ili kupima nguvu na kuonyesha kwamba eneo hilo halijafungwa kwenye kapu moja la kisiasa.\n\nKama kawaida yetu hapa Kenya on Record, tunakukumbusha mwananchi: wakati wanasiasa wanapanga mikakati yao ya uchaguzi na kutafuta miungano, wewe unapaswa kuangalia masilahi yako ya kimsingi. Usikubali kutumiwa kama ngazi ya kisiasa bila kuuliza maswali kuhusu maendeleo, gharama ya maisha, na huduma za msingi.\n\nHii ndiyo Kenya on Record, tunalinda uwajibikaji.\n\n***\n\n*Ufupi kwa Kiswahili:* Huko Bukhungu III, viongozi wa Magharibi walimuidhinisha Ruto kwa 2027 huku wapinzani wakipanga mikutano pinzani ya kisiasa.",
-    "voice_note": "Wadau, mambo vipi? Hapa ni Kenya on Record na dondoo ya wiki. Wiki hii Bukhungu III ndiyo ilikuwa habari ya mjini. Wakati viongozi wa Magharibi walipokuwa wakipiga mhuri na kuidhinisha azma ya Rais Ruto ya 2027, upande wa pili wapinzani walikuwa wanapanga mikutano pinzani kuonyesha nguvu zao. Siasa za 2027 zimeanza mapema sana. Sasa swali ni hili: katikati ya hii mivutano yote ya kisiasa, je, masilahi yako kama mwananchi yanasikika? Tukumbuke kujiandikisha na kufuatilia rekodi za viongozi wetu badala ya kufuata tu mikurupuko ya kisiasa. Tuwe macho!",
-    "sms": "Usiibiwe na siasa za 2027 mapema! Viongozi wanapopanga miungano huko Bukhungu na kwingineko, angalia maendeleo yako kwanza. Kenya on Record.",
-    "reels": "[Visual: Picha ya Bukhungu III ikifuatiwa na picha ya viongozi wakifanya mikutano pinzani]\n\nSiasa za 2027 zimewaka moto! Wiki hii huko Kakamega, Bukhungu III ilikuwa uwanja wa vita vya kisiasa. Wakati viongozi wa Magharibi walipomuidhinisha Rais Ruto kwa muhula wa pili, upande wa pili ulifanya mikutano pinzani kuonyesha nguvu. Je, huu ni mwanzo wa ushindani mkali au ni michezo ya kisiasa tu? Fuatilia ukweli hapa Kenya on Record."
+    "radio": "Sasa, na karibu kwa Kenya on Record. Mimi ni sauti yako ya uwajibikaji. Leo tunaangazia hali ya usalama wa raia wetu mashinani. Ripoti kutoka pembe zote za nchi zinaonyesha kuwa idadi ndogo ya magari ya polisi imeacha wananchi pabaya, huku doria zikisahaulika na magari yenyewe yakiwa yameharibika vituo vya polisi. Unapiga simu ya dharura, lakini gari haliji kwa wakati kwa sababu ya ukosefu wa mafuta au magari machache yaliyopo yameelemewa na kazi. Hii sio tu kuhusu polisi kukosa usafiri; ni kuhusu usalama wako, wako na familia yako. Usalama ni haki ya msingi, sio fadhila. Tunataka wakuu wa usalama na serikali ya kaunti wahakikishe vituo vyote vya polisi vinapata rasilimali za kutosha bila kuchelewa. Ushuru wetu unalipwa ili kutulinda. Usikubali kunyamaza wakati maisha ya wananchi yako hatarini. Fuatilia ukurasa wetu kwa habari zaidi. \n\nKwa muhtasari: Uhaba wa magari ya polisi nchini unadhoofisha usalama wa wananchi. Tunawataka viongozi kuchukua hatua za haraka kuhakikisha doria zinarejea mashinani.",
+    "voice_note": "Sasa mabingwa. Hapa ni Kenya on Record. Hebu tuongee ukweli kidogo leo. Umewahi kupiga simu ya dharura kwa polisi alafu unaambiwa gari haina mafuta au ipo doria eneo lingine mbali sana? Hiyo ndiyo hali halisi inayowacha wananchi hatarini huku uhalifu ukiongezeka. Magari ya polisi ni machache, na mengine yameharibika. Sasa swali ni hili: usalama wetu uko mikononi mwa nani ikiwa mlinzi hana usafiri? Serikali lazima iwajibike na kutoa rasilimali zinazohitajika kwa vituo vya polisi. Usalama sio anasa, ni haki. Sambaza ujumbe huu kwa mtaa ujue tunaangazia hili.",
+    "sms": "Kenya on Record: Uhaba wa magari ya polisi unachelewesha doria na kuhatarisha usalama wako. Ripoti uzembe wowote kwa mamlaka husika. Usiibiwe!",
+    "reels": "Unawezaje kupiga simu ya dharura ya polisi, alafu unaambiwa gari haina mafuta? Hali ikoje mtaani mwako? Uhaba wa magari ya polisi unawaacha wananchi bila ulinzi wakati wa hatari. Hii sio sawa. Tunahitaji uwajibikaji kutoka kwa viongozi wetu sasa hivi. Usalama wako ni haki yako. Fuatilia Kenya on Record kwa ukweli zaidi."
   },
   "spend_usd": 0.0
 }
