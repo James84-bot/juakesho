@@ -8928,7 +8928,7 @@
           "published": "2026-12-27"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 6.1/10. Match this post to a story on the current news list (1-10) that Kenyans are discussing today."
@@ -8967,7 +8967,8 @@
       ],
       "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4041
+      "tg_msg": 4041,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w52-hot-1227m-r2",
@@ -9012,7 +9013,7 @@
         }
       ],
       "quotes": [],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 6.6/10. Use a specific quote or fan reaction instead of generic praise to make it sound human."
@@ -9051,7 +9052,8 @@
       ],
       "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4042
+      "tg_msg": 4042,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w52-hot-1227m-r3",
@@ -9097,7 +9099,7 @@
           "published": "2026-12-26"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "hook: the first line has no figure and no named person, place or body: it is a topic, not a hook",
@@ -9140,7 +9142,8 @@
       ],
       "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4043
+      "tg_msg": 4043,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w52-hot-1227m-r4",
@@ -9187,7 +9190,7 @@
         }
       ],
       "fix": "failed a guard rule",
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 6.0/10. Match the demand score to the top 10 news list and use a concrete news hook."
@@ -9228,7 +9231,8 @@
       ],
       "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4047
+      "tg_msg": 4047,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w52-hot-1227",
@@ -9371,7 +9375,7 @@
           "published": "2026-12-27"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 6.2/10. Fuel prices are evergreen, but the hook must cite a specific 2026 number or recent EPRA review rather than general retrospective phrasing."
@@ -9412,7 +9416,8 @@
       ],
       "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4049
+      "tg_msg": 4049,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w52-hot-1227-r2",
