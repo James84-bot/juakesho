@@ -9903,13 +9903,142 @@
       "tg_msg": 4054,
       "auto": true,
       "decided_at": "2026-12-27T15:15:40.504859+03:00"
+    },
+    {
+      "id": "2026-w52-hot-1227b1520",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Motorists",
+      "line": "EACC arrested a traffic police officer in Voi after recovering *Sh6,700* from drivers.",
+      "fact": "EACC detectives arrested the officer in Voi after seizing Sh6,700 collected in road bribes.",
+      "source": "The Eastleigh Voice, 2026-12-27",
+      "photo_query": "Kenya police vehicle road",
+      "message": "EACC arrested a traffic police officer in Voi after seizing Sh6,700 taken in road bribes.",
+      "action": "Report police bribery demands directly to the nearest EACC office.",
+      "beats": [
+        "EACC arrested a traffic officer in Voi with *Sh6,700* bribe cash.",
+        "Detectives caught the officer taking cash on Voi-Mwatate *road*.",
+        "The National Police Service must stop road extortion *immediately*.",
+        "Have you ever been forced to pay a bribe on the road?"
+      ],
+      "caption": "EACC detectives arrested a traffic police officer in Voi after recovering Sh6,700 collected from drivers. Road shakedowns hurt motorists, boda boda riders, and public transport operators every day.\n\nThe National Police Service must dismiss officers running bribery spots immediately.\n\nHave you ever been forced to pay a bribe on the road?\n\n#TrafficPolice #EACC #KenyaOnRecord",
+      "who": "EACC and National Police Service",
+      "where": "Voi",
+      "when": "27 Dec 2026",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Drivers lose daily income to illegal cash extortion by rogue police on the road.",
+      "bg": "usiku",
+      "publish_at": "2026-12-27T15:42:00+03:00",
+      "hot": true,
+      "avoid": [
+        "Former Harambee Stars coach Benni McCarthy is linked with a move to South African side Durban City.",
+        "Kenya stays free of Ebola after the 42-day countdown while the DRC death toll reaches 7,021.",
+        "Wizkid praised Kenyan fans after a major Nairobi concert in December 2026.",
+        "Police vehicle shortages leave citizens vulnerable to crime as patrol response times slow down."
+      ],
+      "breaking": {
+        "title": "Traffic police officer arrested as EACC recovers Sh6,700 in Voi bribery sting",
+        "outlets": [
+          "Capital FM News",
+          "Kenyans.co.ke",
+          "The Eastleigh Voice"
+        ]
+      },
+      "quotes": [
+        {
+          "text": "The Ethics and Anti-Corruption Commission (EACC) today, 27th December 2026, arrested a traffic police officer during a sting operation along the Voi–Mwatate Road over suspected bribery",
+          "speaker": "EACC",
+          "context": "\"The Ethics and Anti-Corruption Commission (EACC) today, 27th December 2026, arrested a traffic police officer during a sting operation along the Voi–Mwatate Road over suspected bribery,\" EACC said in a statement.",
+          "outlet": "Kenyans.co.ke",
+          "link": "https://www.kenyans.co.ke/news/130550-eacc-arrests-traffic-police-officer-voi-mwatate-road-bribery-sting"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "EACC arrests traffic officer in Voi–Mwatate Road bribery sting, recovers Sh6,700",
+          "link": "https://capitalfm.africa/eacc-arrests-traffic-officer-in-voi-mwatate-road-bribery-sting-recovers-sh6700/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-27"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Traffic Cop Arrested After EACC Recovers Ksh6,700 in Sting Operation",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX0xJVlJnTURUaUVlaUdsUWhESE1TNEo5Sk9sSS1aSld0R3NkQm9oa0hQZGRnWi1Lc0libWdYRnM2bDRRRENFZC1zZlJnX193Qy05SzBnSUFVekh1QURmcDFrN081ZGh2bElBZmtJSEFfb1FhdUdHSkF2MlpDUy1YOEFtUmdFUG1YMGtmcGp6enlvLXA2WkJFRWloWnhzVDAwaHFiQ0FNSQ?oc=5",
+          "published": "2026-12-27"
+        },
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Traffic police officer arrested as EACC recovers Sh6,700 in Voi bribery sting",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOWFMMnZCODE3bm5CeklIYldzQzlGYU5hdVdnakNQNDVvSjI4Q1Z2Rk42YklGRWNLVTZvZEtiSTJYUWN4SG5WN0xzQzVaYktMTG42T1BMTGNFVTlERWNsY01wSUtkbkxZU0MxNGFXdF84UU04LXA4X01RMXlNSXJGNWQ3ckRTTWM3RUJzN1g3cmcweEdBdWh2dGNPXzRNM09BOWs0YWVBeVRYNVd0WkduYks3VG5kaXV3T20wMERB?oc=5",
+          "published": "2026-12-27"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.4/10. This is an evergreen story, but it was not among the top news items Kenyans are on this week."
+        ],
+        "warnings": [
+          "serious allegation words: attribute them to the record ('the Auditor-General found', 'charged with', 'the court ruled') and keep the source in `source`",
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 4,
+        "voice": 5,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 1,
+        "action": 3,
+        "fair": 7,
+        "impact": 5,
+        "human": 2,
+        "avg": 4.4,
+        "note": "This is an evergreen story, but it was not among the top news items Kenyans are on this week."
+      },
+      "drafted_at": "2026-12-27T15:34:14.877903+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1227b1520-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127896-eacc-arrests-traffic-police-officers-over-alleged-bribery-maua-makutano-road",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1227b1520-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1227b1520-photo-3.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "EACC Arrests Traffic Police Officers on Major Highway Over Bribery"
+        },
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Traffic Cop Arrested After EACC Recovers Ksh6,700 in Sting Operation"
+        },
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "EACC Arrests NTSA Officer Over Driving Licence Bribery Allegations"
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4058,
+      "auto": true,
+      "decided_at": "2026-12-27T15:37:08.340938+03:00",
+      "auto_why": "best of 1 version(s): editor 4.4/10, every other check passed"
     }
   ],
   "scripts": {
-    "radio": "Habari za leo na karibu kwenye Kenya on Record. Today, we address a painful reality affecting hardworking families across the country.\n\nImagine saving for years, paying for your home in full, and moving in—only to find an auctioneer’s notice on your door. This week, we highlighted the plight of homeowners facing public auction despite having cleared their purchase price. How does this happen? The developer took a major project loan from a bank using the property’s mother title as security. Buyers paid the developer directly, but the developer defaulted on the bank loan and disappeared with the money. Now, the bank is legally moving to sell the entire estate to recover its funds, leaving innocent buyers at risk of losing everything.\n\nThis gap in our real estate laws leaves citizens vulnerable. Moving forward, never complete payments on off-plan or newly developed housing without your advocate verifying that the title is free of bank encumbrances and a deed of discharge is secured.\n\nKwa ufupi: Watu wengi wanapoteza nyumba zao hata baada ya kulipa pesa zote kwa sababu wajenzi walichukua mikopo ya benki wakitumia hati miliki ya shamba kisha wakakosa kulipa. Kabla ya kumaliza malipo ya nyumba, hakikisha wakili wako amethibitisha kuwa hati miliki haina deni la benki. Haki ya mnunuzi lazima ilindwe.\n\nStay alert and guard your hard-earned money.",
-    "voice_note": "Hujambo. Quick update from Kenya on Record this week, and it is a crucial warning for anyone buying property. Imagine paying millions for your dream home, clearing every shilling, only to receive an auction notice months later. That is the nightmare facing dozens of Kenyan homeowners today. The developer used the main land title to secure a bank loan, collected full payments from buyers, but defaulted on the bank. Now, the bank wants to sell the houses to get their money back. If you are buying a home, especially off-plan, never make the final payment until your advocate verifies that the title is clear of all bank charges. Share this voice note with anyone currently buying property.",
-    "sms": "USIIBIWE: Buying a home? Always have a lawyer verify at the land registry that the title has no active bank charges before making payments. Stay safe!",
-    "reels": "Imagine paying for your dream home in full, only for an auctioneer to put it on the block next month. That is the reality for Kenyan buyers trapped by rogue developers who default on bank loans secured against the property’s main title. You paid the developer, but the developer didn't pay the bank. Always insist on a title discharge before making your final payment."
+    "radio": "Good evening and welcome to Kenya on Record. I am your host, reminding you that integrity begins wherever public authority meets the ordinary citizen.\n\nThis week, our attention turns to Voi along the busy highway corridor. Detectives from the Ethics and Anti-Corruption Commission arrested a traffic police officer caught taking road bribes. The amount recovered on the spot was six thousand, seven hundred shillings.\n\nTo some, that amount may seem small compared to the mega-scandals that dominate the headlines. But ask any matatu crew, truck driver, or bodaboda operator. These small notes, squeezed out fifty or one hundred shillings at a time, represent an illegal daily tax on working people. More critically, when roadworthiness and traffic laws are traded away for petty cash, public safety is sold out. An uninspected vehicle waved through a roadblock today becomes tomorrow's highway tragedy.\n\nPublic service is not an extortion racket, and a police uniform is not a business licence. We commend the motorists who refuse to normalise this culture and urge everyone to document and report roadside extortion.\n\nKwa ufupi: Maafisa wa EACC wamemtia mbaroni afisa mmoja wa trafiki mjini Voi akiwa na shilingi elfu sita na mia saba za hongo kutoka kwa madereva. Ufisadi barabarani unaharibu usalama wetu. Usikubali kulipa hongo; ripoti visa hivi bila woga kupitia nambari ya bure 1365.\n\nStay firm, stay lawful, and keep Kenya on record. Until next time.",
+    "voice_note": "Habari zenu, this is Kenya on Record. Down in Voi, the EACC arrested a traffic police officer caught taking bribes from motorists along the highway, recovering six thousand, seven hundred shillings in loose cash. It is an everyday scene across our roads: drivers treated like walking cash dispensers just to keep moving. But let’s be clear—petty corruption is not petty. When an officer takes a few coins to look the other way, unroadworthy vehicles and reckless drivers are left on our highways to endanger everyone. We cannot complain about bad roads and road carnage while paying fifty bob at every stop. Don’t pay to break the law, and don’t pay to obey it. If an officer tries to extort you, take the badge details and call EACC toll-free on 1365. Share this note with a driver today.",
+    "sms": "Usiibiwe: Kutoa hongo barabarani ni kosa kisheria. Afisa akidai kitu kidogo, kataa na uripoti mara moja kwa EACC kupitia nambari 1365 au kituo cha karibu.",
+    "reels": "Six thousand, seven hundred shillings. That is what EACC detectives recovered from a traffic police officer in Voi, gathered driver by driver along the highway. Petty bribery is not harmless—it turns public safety into a toll station and puts every commuter at risk. Accountability has no minimum threshold. If you see extortion on our roads, stand firm, refuse to pay, and report it on 1365. Kenya on Record."
   },
   "spend_usd": 0.0
 }
