@@ -1,28 +1,6 @@
 {
-  "fetched": "2026-12-27T13:43:53.298096+00:00",
+  "fetched": "2026-12-27T14:08:37.513581+00:00",
   "safe": [
-    {
-      "geo": "KE",
-      "title": "hearts vs hibernian",
-      "traffic": "500+",
-      "news": [
-        {
-          "title": "Heart of Midlothian vs Hibernian LIVE: Scottish Premiership radio commentary, text updates & report",
-          "url": "https://www.bbc.com/sport/football/live/cm4ggl2d58z0t",
-          "source": "BBC"
-        },
-        {
-          "title": "Hearts vs Hibernian LIVE! Scottish Premiership score updates, news, prediction, line-ups and how to watch or stream",
-          "url": "https://www.skysports.com/football/live-blog/13627111/hearts-vs-hibernian-live-scottish-premiership-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Preview: Hearts vs Hibernian - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/hearts/edinburgh-derby/preview/hearts-vs-hibernian-prediction-team-news-lineups_611816.html",
-          "source": "Sports Mole"
-        }
-      ]
-    },
     {
       "geo": "KE",
       "title": "uganda",
@@ -34,8 +12,8 @@
           "source": "The EastAfrican"
         },
         {
-          "title": "Bahati urges Ugandans to prepare for peaceful 2031 leadership transition",
-          "url": "https://www.monitor.co.ug/uganda/news/national/bahati-urges-ugandans-to-prepare-for-peaceful-2031-leadership-transition-11261880",
+          "title": "Kamara dares Gen Muhoozi to quit army before 2031 race",
+          "url": "https://www.monitor.co.ug/uganda/news/national/kamara-dares-gen-muhoozi-to-quit-army-before-2031-race-11262066",
           "source": "Daily Monitor"
         },
         {
@@ -48,7 +26,7 @@
     },
     {
       "geo": "KE",
-      "title": "arsenal crystal palace predicted lineup",
+      "title": "arsenal vs crystal palace",
       "traffic": "200+",
       "news": [
         {
@@ -134,35 +112,20 @@
         }
       ],
       "civic": true
-    },
-    {
-      "geo": "KE",
-      "title": "kenya",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "EACC CEO Abdi Ahmed Mohamud urged Masalani residents and youth to register as voters by January 2027. Community members requested intervention regarding delayed National Identity Cards, which hinder registration. Ijara Constituency currently has 32,000 registered voters.",
-          "url": "https://www.facebook.com/kenyanewsagency/posts/eacc-ceo-abdi-ahmed-mohamud-urged-masalani-residents-and-youth-to-register-as-vo/1494714242844217/",
-          "source": "Facebook"
-        },
-        {
-          "title": "Ruto Breaks Silence After Gachagua's IEBC Protest Threat",
-          "url": "https://www.kenyans.co.ke/news/130548-ruto-warns-politicians-against-interfering-iebcs-management-2027-elections",
-          "source": "Kenyans.co.ke"
-        },
-        {
-          "title": "We shall not allow intimidation, blackmail of IEBC; DCI Amin tells politicians",
-          "url": "https://citizen.digital/article/we-shall-not-allow-intimidation-blackmail-of-iebc-dci-amin-tells-politicians-n396150",
-          "source": "Citizen Digital"
-        }
-      ],
-      "civic": true
     }
   ],
   "dropped": [
     {
-      "title": "ind vs sl",
+      "title": "india vs sri lanka",
       "why": "unsafe: 'shot'"
+    },
+    {
+      "title": "kenya",
+      "why": "unsafe: 'dies'"
+    },
+    {
+      "title": "hearts vs hibernian",
+      "why": "unsafe: 'Betting'"
     },
     {
       "title": "president of the democratic republic of the congo",
