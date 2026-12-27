@@ -1,6 +1,28 @@
 {
-  "fetched": "2026-12-27T17:14:48.882129+00:00",
+  "fetched": "2026-12-27T17:19:43.445193+00:00",
   "safe": [
+    {
+      "geo": "KE",
+      "title": "man utd vs nottm forest",
+      "traffic": "100000+",
+      "news": [
+        {
+          "title": "Premier League: Bottom side Man Utd have goal disallowed against Nottm Forest",
+          "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
+          "source": "BBC"
+        },
+        {
+          "title": "Pochettino names team to face Forest",
+          "url": "https://www.manutd.com/en/news/mauricio-pochettino-names-team-to-face-forest",
+          "source": "Manchester United"
+        },
+        {
+          "title": "Manchester United vs Nottingham Forest live updates: United struggling to break down stubborn Forest",
+          "url": "https://www.nbcsports.com/soccer/live/manchester-united-vs-nottingham-forest-live-updates-score-goals-highlights-stats-2026-december-27",
+          "source": "NBC Sports"
+        }
+      ]
+    },
     {
       "geo": "KE",
       "title": "al-nassr vs al wasl",
@@ -117,19 +139,19 @@
       "traffic": "200+",
       "news": [
         {
-          "title": "Chelsea face golden fixture run, Xabi Alonso must seize the moment",
-          "url": "https://m.dongqiudi.com/en/article/100107506",
-          "source": "懂球帝"
-        },
-        {
-          "title": "Chelsea's next five fixtures compared to Bournemouth, Leeds and Liverpool",
-          "url": "https://www.football.london/chelsea-fc/fixtures-results/chelseas-next-five-fixtures-compared-35095533",
-          "source": "Football London"
+          "title": "Roy Keane tears Chelsea apart and picks out 'real bad reflection on the group'",
+          "url": "https://www.thesun.co.uk/sport/41526142/roy-keane-chelsea-coventry-man-utd-xabi-alonso/",
+          "source": "The Sun"
         },
         {
           "title": "Chelsea's schedule demands excellence across the next month",
           "url": "https://theprideoflondon.com/chelsea-s-schedule-demands-excellence-across-the-next-month",
           "source": "The Pride of London"
+        },
+        {
+          "title": "Premier League predictions: Man United vs Forest, Palace vs Arsenal and rest of GW17 - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7873923/2026/12/25/premier-league-predictions-gw17/",
+          "source": "The New York Times"
         }
       ]
     },
@@ -164,10 +186,6 @@
     {
       "title": "genk fc",
       "why": "unsafe: 'Odds'"
-    },
-    {
-      "title": "man utd vs nottm forest",
-      "why": "unsafe: 'Betting'"
     }
   ],
   "errors": {}

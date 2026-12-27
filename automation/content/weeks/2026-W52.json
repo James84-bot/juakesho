@@ -544,7 +544,7 @@
           "published": "2026-12-27"
         }
       ],
-      "status": "drafted",
+      "status": "awaiting",
       "guard": {
         "errors": [
           "weak: editor scored 4.0/10. Make the hook specific to how this affects ordinary Kenyans and add a fresh angle."
@@ -568,7 +568,21 @@
         "avg": 4.0,
         "note": "Make the hook specific to how this affects ordinary Kenyans and add a fresh angle."
       },
-      "drafted_at": "2026-12-27T18:58:21.991602+03:00"
+      "drafted_at": "2026-12-27T18:58:21.991602+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-d7-glasspoll-r3-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129140-gachagua-withdraws-high-court-petition-challenging-dp-impeachment-lawyers-say",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Gachagua Withdraws High Court Case Challenging His DP Impeachment"
+        }
+      ],
+      "track_credit": "Music: \"Adventures in Adventureland\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4086
     },
     {
       "id": "2026-w52-d1-sauti-r3",
@@ -10115,7 +10129,7 @@
           "published": "2026-12-27"
         }
       ],
-      "status": "drafted",
+      "status": "awaiting",
       "guard": {
         "errors": [
           "weak: editor scored 6.8/10. Remove the generic hashtag KenyaOnRecord and ground the demand directly in the Western Kenya vote dispute."
@@ -10140,7 +10154,26 @@
         "note": "Remove the generic hashtag KenyaOnRecord and ground the demand directly in the Western Kenya vote dispute."
       },
       "drafted_at": "2026-12-27T18:16:42.984222+03:00",
-      "replaced_by": "2026-w52-hot-1227e-r2"
+      "replaced_by": "2026-w52-hot-1227e-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1227e-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/luhya-leaders-back-rutos-re-election-bid-at-bukhungu-iii-meeting/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "Luhya leaders back Ruto’s re-election bid at Bukhungu III meeting"
+        }
+      ],
+      "tv_clip": {
+        "channel": "KTN News",
+        "title": "Sifuna Aonyesha Nguvu Kakamega Siku Moja Baada ya Bukhungu 3",
+        "url": "https://www.youtube.com/watch?v=M5C7ZFaRFzM"
+      },
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4087
     },
     {
       "id": "2026-w52-hot-1227e-r2",
@@ -10196,7 +10229,7 @@
           "published": "2026-12-27"
         }
       ],
-      "status": "drafted",
+      "status": "awaiting",
       "guard": {
         "errors": [
           "weak: editor scored 5.9/10. Remove the generic hashtag and make the action a direct demand to Atwoli rather than a vague question."
@@ -10221,7 +10254,21 @@
         "note": "Remove the generic hashtag and make the action a direct demand to Atwoli rather than a vague question."
       },
       "drafted_at": "2026-12-27T18:18:45.321955+03:00",
-      "replaced_by": "2026-w52-hot-1227e-r3"
+      "replaced_by": "2026-w52-hot-1227e-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1227e-r2-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/sifuna-dismisses-bukhungu-3-resolutions-rallies-western-kenya-behind-linda-mwananchi/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "Sifuna dismisses Bukhungu 3 resolutions, rallies Western Kenya behind Linda Mwananchi"
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4088
     },
     {
       "id": "2026-w52-hot-1227e-r3",
@@ -10262,7 +10309,7 @@
       "version": 2,
       "fix": "failed a guard rule",
       "quotes": [],
-      "status": "drafted",
+      "status": "awaiting",
       "source_links": [
         {
           "outlet": "Daily Nation",
@@ -10295,7 +10342,21 @@
         "note": "Add a concrete, named demand (e.g., call on the Kenya Land Commission or County Land Office to protect titles) to raise the demand score."
       },
       "drafted_at": "2026-12-27T18:21:34.185289+03:00",
-      "replaced_by": "2026-w52-hot-1227e-r4"
+      "replaced_by": "2026-w52-hot-1227e-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1227e-r3-photo.jpg",
+      "photo_credit": "File photo: LuffyDe / Wikimedia Commons, CC0",
+      "photo_kind": "file",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Sakaja_in_2024.jpg",
+      "shot_info": [
+        {
+          "credit": "File photo: LuffyDe / Wikimedia Commons, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4089
     },
     {
       "id": "2026-w52-hot-1227e-r4",
@@ -10343,7 +10404,7 @@
         }
       ],
       "fix": "failed a guard rule",
-      "status": "drafted",
+      "status": "approved",
       "guard": {
         "errors": [],
         "warnings": [
@@ -10368,14 +10429,146 @@
         "avg": 7.6,
         "note": "Add the number of homeowners affected to strengthen impact."
       },
-      "drafted_at": "2026-12-27T18:58:21.991651+03:00"
+      "drafted_at": "2026-12-27T18:58:21.991651+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1227e-r4-photo.jpg",
+      "photo_credit": "Photo: European Space Agency / Wikimedia Commons, CC BY-SA 3.0 igo",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Photo_exhibition_%22Space_Girls,_Space_Women-_l%27espace_%C3%A0_travers_le_regard_des_femmes%22_ESA15493679.jpeg",
+      "shot_info": [
+        {
+          "credit": "Photo: European Space Agency / Wikimedia Commons, CC BY-SA 3.0 igo",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4090,
+      "auto": true,
+      "decided_at": "2026-12-27T21:41:22.576489+03:00"
+    },
+    {
+      "id": "2026-w52-hot-1227b2019",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Political Observers",
+      "line": "Rigathi Gachagua *backs* Cleophas Malala moving to Linda Mwananchi while keeping his DCP post.",
+      "fact": "Gachagua affirmed party unity after Malala joined Linda Mwananchi ahead of 2027 political realignments.",
+      "message": "Leaders are forming new political alliances ahead of the 2027 General Election.",
+      "action": "Verify official party registrations with the Registrar of Political Parties",
+      "who": "Rigathi Gachagua and Cleophas Malala",
+      "where": "National",
+      "when": "27 Dec 2026",
+      "side": "opposition",
+      "tone": "explainer",
+      "impact": "Early political realignments shape party choices and candidate options for voters ahead of 2027.",
+      "photo_query": "Kenya National Assembly Nairobi",
+      "source": "Daily Nation, 2026-12-27",
+      "caption": "Former DP Rigathi Gachagua supported Cleophas Malala moving to Linda Mwananchi while clarifying that Malala remains DCP deputy leader. Political movements are accelerating as leaders position themselves early.\n\nWill these new alliances hold until 2027? Drop your take below.\n\n#LindaMwananchi #SettingTheRecordStraight #KenyaOnRecord",
+      "beats": [
+        "Gachagua backed Malala joining Linda Mwananchi.",
+        "Rigathi Gachagua affirmed party unity.",
+        "Leaders form new alliances.",
+        "Will these *new alliances* hold until 2027?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-27T20:39:00+03:00",
+      "hot": true,
+      "avoid": [
+        "Former Harambee Stars coach Benni McCarthy is linked with a move to South African side Durban City.",
+        "Kenya stays free of Ebola after the 42-day countdown while the DRC death toll reaches 7,021.",
+        "Wizkid praised Kenyan fans after a major Nairobi concert in December 2026.",
+        "Police vehicle shortages leave citizens vulnerable to crime as patrol response times slow down."
+      ],
+      "breaking": {
+        "title": "Gachagua backs Malala’s move to Linda Mwananchi, says he remains DCP deputy leader",
+        "outlets": [
+          "Citizen Digital",
+          "Daily Nation",
+          "People Daily"
+        ]
+      },
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Gachagua breaks silence after Malala dumps DCP for Linda Mwananchi",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS08wV1JFWkplZGg4OERtM2Y1aVVmdG5iQnVBZWF2SXVPZ0JWeVBNajN1T09zTVFGVXg0RDMxSW5KTEVkcUMwNFlXZjItYXF1S3FSbnI4TGVYazl6Z1pUS1dSVndFWHZqellpV01hV0w0S3h5ZW1HcGlRWTByU1ZrNFQ5WVZfSC1UbUVJT2M3U2Q0b1hRckROLVQ4Wi1ZQkQyd0RLNXFQNlJKWTM3cW84?oc=5",
+          "published": "2026-12-27"
+        },
+        {
+          "outlet": "Citizen Digital",
+          "title": "We are one team; Gachagua says after Malala ditches DCP for Linda Mwananchi",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVmZVVmthdlh2OEttcHRvWmMwZVVGWEZfaFFna0ROVEtyUmlWQkYyR1drVGd6b2pSclk0d1hoNE83dVQ0dGlaaVAwUUVDYkIwUW1SU1FFVVhTYnpDQUg0dUxSUEVNLVItWndHbG9fTWN0RlJqVHo5d1ZqNHVocHNISnJXaG1JblNvY1VONzhFT3lJR0dsV0RoLVM1QVJvR0VGQ0lpUG9NcThuSzZodllyN2VkUjg?oc=5",
+          "published": "2026-12-27"
+        },
+        {
+          "outlet": "Daily Nation",
+          "title": "Gachagua backs Malala’s move to Linda Mwananchi, says he remains DCP deputy leader",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSk1VR1E2aTdBTDhjY0p4b0VnQnlXemNma0ZGSmZmZ1Y3NEF0aFpCRURJMEp0eEh0N2syV0dJYWRYWHM5MlJqYk5IdGY1RjZCczNOREZmNi0tdnkwanRhelV1MmQ3QVhxQTlJc0JfbTVYRDlVWVhxU0czeDg2U3liRDl4Y1RMbVJINjdoYlpGTW54YW9qYy1mQW9pYmh6Z1lMd1B5VWw3aGFNTXRTMHAwc0R1MmRHX2pHSVo4ZGR3VEQyQXZYYzVITFh2UlI?oc=5",
+          "published": "2026-12-27"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 7,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 3,
+        "action": 6,
+        "fair": 8,
+        "impact": 7,
+        "human": 8,
+        "avg": 7.3,
+        "note": "Make the action beat a direct, lawful demand to a named office instead of a generic verification step."
+      },
+      "trend": "#SettingTheRecordStraight",
+      "drafted_at": "2026-12-27T20:27:20.070857+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1227b2019-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke · Photo: The Standard",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/130553-cleophas-malala-officially-ditches-dcp-linda-mwananchi-movement",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W52/photos/2026-w52-hot-1227b2019-photo-2.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Cleophas Malala Ditches Gachagua's DCP"
+        },
+        {
+          "credit": "Photo: The Standard",
+          "title": "Gachagua says he okayed Malala's defection from DCP to Linda Mwananchi"
+        }
+      ],
+      "tv_clip": {
+        "channel": "KTN News",
+        "title": "Malala Ajiunga na Sifuna, Linda Mwananchi Yapanua Ushawishi Magharibi",
+        "url": "https://www.youtube.com/watch?v=tuOn2s3fwEU"
+      },
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4091,
+      "auto": true,
+      "decided_at": "2026-12-27T21:41:22.579959+03:00"
     }
   ],
   "scripts": {
-    "radio": "Good morning, listeners! This is your host, Aisha Mwangi, on Kenya on Record. In today’s two‑minute roundup we focus on two stories shaping our nation.\n\nFirst, former MP John Atwoli has warned that if the opposition wants to stop President Ruto’s 2027 re‑election bid, they must set aside rivalries and unite behind a single candidate. Atwoli says a fragmented opposition will only hand Ruto an easy win, while a united front could give Kenyans a real alternative. He urges parties to start dialogue now, before the next election cycle heats up.\n\nSecond, the Nairobi County government is under fire for owing suppliers a staggering Sh81.16 billion. Small businesses that provide everything from cleaning services to office supplies say delayed payments are pushing many to the brink of closure. The County’s finance chief has promised to audit the debt and clear arrears, but suppliers are demanding immediate cash flow relief to keep their operations alive.\n\nWhat does this mean for you? A divided opposition could mean another term for Ruto, while unpaid county debts threaten the livelihoods of everyday Kenyans. Stay informed, ask questions, and hold leaders accountable.\n\nThat’s all for now. Stay tuned for more deep‑dive analysis on Kenya on Record.\n\n---\n\nKwa muhtasari wa Kiswahili: John Atwoli anasisitiza umoja wa upinzani ili kukataa urais wa Ruto mwaka 2027. Hata hivyo, Kaunti ya Nairobi bado inadaiwa washirika wake Sh81.16 bilioni, jambo linalowatishia biashara ndogo. Tujenge umoja na uwajibikaji.\n\nTutaonana tena hivi karibuni.",
-    "voice_note": "Hey there, this is Aisha from Kenya on Record. Quick update: Former MP John Atwoli says the opposition must unite now if they want to stop President Ruto’s 2027 run. He warns that division hands Ruto an easy win. Meanwhile, Nairobi County owes suppliers over Sh81 billion, leaving many small businesses struggling to stay afloat. The county says it will audit and pay, but suppliers need cash now. Keep these issues on your radar, ask questions, and hold leaders to account. That’s your 60‑second briefing. Stay tuned for more.",
-    "sms": "Usiibiwe tip: Track any official promises on Ruto's opposition unity and Nairobi's debt repayments – demand transparency and timely action.",
-    "reels": "This week’s biggest story: Nairobi County owes suppliers Sh81.16 billion, threatening small businesses. The county promises audits and payments, but cash is needed now. Stay informed, demand accountability."
+    "radio": "Habari za jioni, mwananchi, na karibu kwa Kenya on Record. Mimi ni mtangazaji wako, na leo tunaziangazia siasa za nchi yetu tunapoelekea 2027.\n\nWasikilizaji, uchaguzi mkuu bado uko mbele kidogo, lakini uwanja wa kisiasa tayari umeanza kuchangamka. Viongozi wetu wameanza tena michezo ya zamani ya kuunda miafaka na miungano mipya. Kila kona, tunasikia minong'ono ya vyama vipya, matembezi ya kisiasa, na ahadi tamu kutoka kwa wale wanaotaka kura zako.\n\nLakini hebu tusimame kidogo na tujiulize swali la msingi: Je, miafaka hii inajengwa kwa ajili ya kutatua shida zako, au ni kwa ajili ya maslahi ya matumbo ya wanasiasa wachache? Mara nyingi, tunapozama kwenye haya makubaliano ya nyuma ya pazia, masuala ya ugumu wa maisha, ukosefu wa ajira kwa vijana, na mfumuko wa bei yanasahaulika.\n\nKumbuka, kura yako ndiyo nguvu yako. Usikubali kutumiwa kama daraja la kuvukia kuelekea mamlakani alafu usahaulike. Sikiliza sera, angalia rekodi ya kazi ya huyo kiongozi, wala si kelele za mikutano mikubwa. Weka maslahi ya Kenya mbele.\n\n*Muhtasari kwa Kiswahili:* Viongozi wameanza kuunda miungano mipya kuelekea uchaguzi wa 2027. Wananchi wanakumbushwa kutodanganywa na siasa za miafaka ya kibinafsi, bali wazingatie maendeleo na ustawi wa nchi.",
+    "voice_note": "Mambo vipi, rafiki yangu? Hapa ni Kenya on Record. Sasa hebu tuangalie kinachoendelea uwanjani. Uchaguzi wa 2027 bado uko mbali, lakini viongozi wetu tayari wameanza kukimbizana na kuunda miungano mipya. Kila kukicha kuna chama kipya au mkutano wa gizani. Lakini swali ni moja tu: Je, hii miafaka inaleta unga mezani kwako, ama ni kujipanga kwa ajili ya vyeo vyao? Usikubali kupofushwa na kelele za siasa mapema hivi. Angalia kwanza rekodi yao ya kazi kabla hujawapa sikio. Kuwa mjanja, linda kura na sauti yako!",
+    "sms": "Siasa za 2027 zmeanza na miungano mipya. Usikubali kudanganywa na ahadi za juu juu. Angalia rekodi ya kazi, sio kelele. Kenya on Record.",
+    "reels": "[Visual: A calm, serious montage of politicians shaking hands in backrooms interspersed with footage of everyday Kenyans hustling in the streets.]\n\nVoice-over (Warm, reflective, grown-up Kenyan English): \n\n\"The year 2027 is still months away... but the political weddings and divorces have already begun.\n\nEvery day, it’s new alliances, secret meetings, and grand promises.\n\nBut let’s ask ourselves: Do these new coalitions solve the high cost of living, or do they just create new positions for the few?\n\nDon’t be fooled by the noise. Watch the record, protect your vote, and demand better.\n\nThis is Kenya on Record. Know the facts.\""
   },
   "spend_usd": 0.0
 }
