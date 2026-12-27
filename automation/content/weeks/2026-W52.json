@@ -10404,7 +10404,7 @@
         }
       ],
       "fix": "failed a guard rule",
-      "status": "approved",
+      "status": "publish_failed",
       "guard": {
         "errors": [],
         "warnings": [
@@ -10445,7 +10445,9 @@
       "reel": true,
       "tg_msg": 4090,
       "auto": true,
-      "decided_at": "2026-12-27T21:41:22.576489+03:00"
+      "decided_at": "2026-12-27T21:41:22.576489+03:00",
+      "attempts": 1,
+      "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W52/2026-w52-hot-1227e-r4.mp4. Has GitHub Pages finished deploying?"
     },
     {
       "id": "2026-w52-hot-1227b2019",
@@ -10508,7 +10510,7 @@
           "published": "2026-12-27"
         }
       ],
-      "status": "approved",
+      "status": "publish_failed",
       "guard": {
         "errors": [],
         "warnings": [
@@ -10561,7 +10563,9 @@
       "reel": true,
       "tg_msg": 4091,
       "auto": true,
-      "decided_at": "2026-12-27T21:41:22.579959+03:00"
+      "decided_at": "2026-12-27T21:41:22.579959+03:00",
+      "attempts": 1,
+      "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W52/2026-w52-hot-1227b2019.mp4. Has GitHub Pages finished deploying?"
     }
   ],
   "scripts": {
