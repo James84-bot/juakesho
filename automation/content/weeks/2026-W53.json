@@ -47,7 +47,7 @@
           "published": "2026-12-26"
         }
       ],
-      "status": "approved",
+      "status": "publish_failed",
       "guard": {
         "errors": [],
         "warnings": [
@@ -88,7 +88,9 @@
       "reel": true,
       "tg_msg": 4113,
       "auto": true,
-      "decided_at": "2026-12-28T09:47:43.127571+03:00"
+      "decided_at": "2026-12-28T09:47:43.127571+03:00",
+      "attempts": 1,
+      "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W53/2026-w53-d1-usiibiwe-r2.mp4. Has GitHub Pages finished deploying?"
     },
     {
       "id": "2026-w53-d2-kenya",
@@ -548,7 +550,9 @@
       "reel": true,
       "tg_msg": 4116,
       "auto": true,
-      "decided_at": "2026-12-28T09:47:45.890430+03:00"
+      "decided_at": "2026-12-28T09:47:45.890430+03:00",
+      "photo_checked": "2026-12-28T09:51:38.326673+03:00",
+      "photo_fit": "2026-12-28T09:51:38.326688+03:00"
     },
     {
       "id": "2026-w53-d1-sauti",
@@ -801,7 +805,7 @@
           "link": "https://peopledaily.digital/inside-politics/sifuna-recounts-childhood-healthcare-struggles-says-linda-mwananchi-will-prioritise-treatment-over-sha-registration"
         }
       ],
-      "status": "approved",
+      "status": "publish_failed",
       "source_links": [
         {
           "outlet": "Daily Nation",
@@ -855,7 +859,9 @@
       "reel": true,
       "tg_msg": 4118,
       "auto": true,
-      "decided_at": "2026-12-28T09:47:45.894211+03:00"
+      "decided_at": "2026-12-28T09:47:45.894211+03:00",
+      "attempts": 1,
+      "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W53/2026-w53-hot-1228m.mp4. Has GitHub Pages finished deploying?"
     }
   ],
   "scripts": {
