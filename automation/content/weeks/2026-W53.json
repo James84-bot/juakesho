@@ -1083,7 +1083,7 @@
           "link": "https://citizen.digital/article/arteta-fumes-at-sloppy-arsenal-after-palace-draw-n396235"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "source_links": [
         {
           "outlet": "Sky Sports",
@@ -1140,7 +1140,14 @@
       "reel": true,
       "tg_msg": 4139,
       "auto": true,
-      "decided_at": "2026-12-28T14:42:17.578006+03:00"
+      "decided_at": "2026-12-28T14:42:17.578006+03:00",
+      "published_at": "2026-12-28T15:34:59.859368+03:00",
+      "ig_id": "18197594905410306",
+      "fb_id": "3146595485685135",
+      "story_id": "17941128042422060",
+      "fb_story_id": "2208915119698423",
+      "yt_id": "vjR09T-JYuA",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
