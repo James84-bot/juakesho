@@ -1,28 +1,6 @@
 {
-  "fetched": "2026-12-28T13:43:57.332477+00:00",
+  "fetched": "2026-12-28T14:46:02.293196+00:00",
   "safe": [
-    {
-      "geo": "KE",
-      "title": "cuba",
-      "traffic": "2000+",
-      "news": [
-        {
-          "title": "US attacks Cuba, Trump says, 'destroying' military facility in Havana - live updates",
-          "url": "https://www.bbc.com/news/live/c3y0xv8jlpgwt",
-          "source": "BBC"
-        },
-        {
-          "title": "Cuba latest: US attacks Cuba with airstrikes on Havana shipyard",
-          "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
-          "source": "CNN"
-        },
-        {
-          "title": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
-          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-          "source": "The New York Times"
-        }
-      ]
-    },
     {
       "geo": "KE",
       "title": "2026 kjsea school placement review",
@@ -34,14 +12,14 @@
           "source": "Techish Kenya"
         },
         {
-          "title": "Over 300,000 seek changes in senior school placement",
-          "url": "https://www.standardmedia.co.ke/education/article/2001564937/over-300000-seek-changes-in-senior-school-placement",
-          "source": "The Standard"
-        },
-        {
           "title": "Ogamba rules out deadline extension as 317,000 learners seek Grade 10 placement review",
           "url": "https://eastleighvoice.co.ke/news/438626/ogamba-rules-out-deadline-extension-as-317000-learners-seek-grade-10-placement-review",
           "source": "The Eastleigh Voice"
+        },
+        {
+          "title": "Can Grade 10 learners report to original schools while placement reviews are pending?",
+          "url": "https://peopledaily.digital/news/can-grade-10-learners-report-to-original-schools-while-placement-reviews-are-pending",
+          "source": "People Daily"
         }
       ]
     },
@@ -118,19 +96,19 @@
       "traffic": "200+",
       "news": [
         {
-          "title": "Yaxel Lendeborg borrows Steph Curry's cape in clutch time to fuel Warriors' win",
-          "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/yaxel-lendeborg-steph-curry-cape/1991456/",
-          "source": "NBC Sports Bay Area & California"
+          "title": "NBA Power Rankings: Curry hurt, Warriors fall seven places",
+          "url": "https://www.squawka.com/ca/news/nba/nba-power-rankings-28-december-2026/",
+          "source": "Squawka"
         },
         {
-          "title": "Steph Curry to Undergo MRI After Hyperextending Right Knee",
-          "url": "https://slamonline.com/nba/steph-curry-to-undergo-mri-after-hyperextending-right-knee/",
-          "source": "SLAM Online"
+          "title": "\"I had those moments in JUCO, 2K\" – Yaxel Lendeborg on why he wasn't fazed by game-winning free throws",
+          "url": "https://www.basketballnetwork.net/latest-news/yaxel-lendeborg-reveals-why-wasnt-fazed-by-game-winning-free-throws",
+          "source": "Basketball Network"
         },
         {
-          "title": "Game Recap: Warriors 105, Timberwolves 104 (Dec. 27)",
-          "url": "https://www.nba.com/watch/video/game-recap-warriors-105-timberwolves-104-dec-27?plsrc=nba&collection=more-to-watch",
-          "source": "NBA.com"
+          "title": "Stephen Curry To Undergo MRI On Right Knee",
+          "url": "https://www.yardbarker.com/nba/articles/stephen_curry_to_undergo_mri_on_right_knee/s1_14822_44768677",
+          "source": "Yardbarker"
         }
       ]
     },
@@ -155,28 +133,6 @@
           "source": "BBC"
         }
       ]
-    },
-    {
-      "geo": "KE",
-      "title": "pl",
-      "traffic": "200+",
-      "news": [
-        {
-          "title": "Centrum ESA w Warszawie już w 2027 roku. Wciąż nie wiadomo jednak, gdzie dokładnie",
-          "url": "https://biznes.interia.pl/gospodarka/news-kosmiczne-inwestycje-w-stolicy-wciaz-brakuje-kluczowych-konk,nId,23590064",
-          "source": "Interia Biznes"
-        },
-        {
-          "title": "Polska chce mieć własną drogę na orbitę. Kosmos otwiera nowe możliwości dla biznesu",
-          "url": "https://www.money.pl/gospodarka/polska-chce-miec-wlasna-droge-na-orbite-kosmos-otwiera-nowe-mozliwosci-dla-biznesu-7364708889315744a.html",
-          "source": "Money.pl"
-        },
-        {
-          "title": "Czy Polska potrzebuje własnego SpaceX? Sto kilometrów w górę to dopiero początek",
-          "url": "https://wyborcza.pl/7,75400,33192813,w-kosmosie-nie-ma-serwisu-jak-powstaja-polskie-technologie.html",
-          "source": "Wyborcza.pl"
-        }
-      ]
     }
   ],
   "dropped": [
@@ -185,8 +141,16 @@
       "why": "unsafe: 'Betting'"
     },
     {
+      "title": "cuba",
+      "why": "unsafe: 'attack'"
+    },
+    {
       "title": "premier league standings",
       "why": "unsafe: 'odds'"
+    },
+    {
+      "title": "premier league games",
+      "why": "unsafe: 'Attack'"
     }
   ],
   "errors": {}
