@@ -1364,6 +1364,93 @@
         "Police recovered 4,200 stolen livestock in Turkana East after a raid."
       ],
       "fix": "failed a guard rule"
+    },
+    {
+      "id": "2026-w53-searching-1228",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Monday 28 December",
+      "rows": [
+        {
+          "query": "2026 kjsea school placement review",
+          "label": "2K+",
+          "title": "Grade 10 placement not right? You have until 28th December",
+          "source": "Techish Kenya",
+          "url": "https://tech-ish.com/2026/12/21/grade-10-placement-change-window-december/"
+        },
+        {
+          "query": "safaricom stake sale refund dispute",
+          "label": "1K+",
+          "title": "Refunds dilemma clouds Safaricom sale reversal",
+          "source": "Business Daily",
+          "url": "https://www.businessdailyafrica.com/bd/corporate/companies/refunds-dilemma-clouds-safaricom-sale-reversal-11262472"
+        },
+        {
+          "query": "samsung galaxy december update kenya",
+          "label": "1K+",
+          "title": "Samsung firmware updates, December 28, 2026: Galaxy S26 FE, Tab S12 Ultra, and more",
+          "source": "SamMobile",
+          "url": "https://www.sammobile.com/news/samsung-firmware-updates-december-28-2026/"
+        },
+        {
+          "query": "kenya hosting afcon 2027 advantages",
+          "label": "500+",
+          "title": "CAF Sends Message to Ruto Over Talanta Stadium, AFCON 2027 Infrastructure",
+          "source": "Kenyans.co.ke",
+          "url": "https://www.kenyans.co.ke/news/130569-caf-president-reveals-long-term-benefits-kenya-stands-gain-afcon-2027"
+        },
+        {
+          "query": "myles lewis-skelly",
+          "label": "100+",
+          "title": "Arteta issues Lewis-Skelly injury latest as Arsenal decision explained",
+          "source": "London Evening Standard",
+          "url": "https://www.standard.co.uk/sport/football/arteta-lewis-skelly-injury-arsenal-fc-latest-b1310367.html"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "Techish Kenya",
+          "link": "https://tech-ish.com/2026/12/21/grade-10-placement-change-window-december/",
+          "title": "Grade 10 placement not right? You have until 28th December"
+        },
+        {
+          "outlet": "Business Daily",
+          "link": "https://www.businessdailyafrica.com/bd/corporate/companies/refunds-dilemma-clouds-safaricom-sale-reversal-11262472",
+          "title": "Refunds dilemma clouds Safaricom sale reversal"
+        },
+        {
+          "outlet": "SamMobile",
+          "link": "https://www.sammobile.com/news/samsung-firmware-updates-december-28-2026/",
+          "title": "Samsung firmware updates, December 28, 2026: Galaxy S26 FE, Tab S12 Ultra, and more"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "link": "https://www.kenyans.co.ke/news/130569-caf-president-reveals-long-term-benefits-kenya-stands-gain-afcon-2027",
+          "title": "CAF Sends Message to Ruto Over Talanta Stadium, AFCON 2027 Infrastructure"
+        },
+        {
+          "outlet": "London Evening Standard",
+          "link": "https://www.standard.co.uk/sport/football/arteta-lewis-skelly-injury-arsenal-fc-latest-b1310367.html",
+          "title": "Arteta issues Lewis-Skelly injury latest as Arsenal decision explained"
+        }
+      ],
+      "publish_at": "2026-12-28T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-28T20:04:40+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 4154,
+      "auto": true,
+      "decided_at": "2026-12-28T20:04:44.956674+03:00"
     }
   ],
   "scripts": {
