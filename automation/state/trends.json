@@ -1,6 +1,50 @@
 {
-  "fetched": "2026-12-28T09:43:49.123933+00:00",
+  "fetched": "2026-12-28T11:13:28.069627+00:00",
   "safe": [
+    {
+      "geo": "KE",
+      "title": "epl table",
+      "traffic": "2000+",
+      "news": [
+        {
+          "title": "Arsenal handed silver lining despite Man City boost in Premier League title race",
+          "url": "https://www.football.london/arsenal-fc/news/arsenal-crystal-palace-man-city-35110123",
+          "source": "Football London"
+        },
+        {
+          "title": "Do the top team at Christmas usually win the Premier League?",
+          "url": "https://www.premierleague.com/en/news/4200102/do-teams-top-of-premier-league-table-at-christmas-win-title-race",
+          "source": "Premier League"
+        },
+        {
+          "title": "Capital gains beckon for Arsenal in Premier League's festive fixture pile-up",
+          "url": "https://www.reuters.com/sports/soccer/capital-gains-beckon-arsenal-premier-leagues-festive-fixture-pile-up-2026-12-24/",
+          "source": "Reuters"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "cuba",
+      "traffic": "1000+",
+      "news": [
+        {
+          "title": "US attacks Cuba, Trump says, 'destroying' military facility in Havana - live updates",
+          "url": "https://www.bbc.com/news/live/c3y0xv8jlpgwt",
+          "source": "BBC"
+        },
+        {
+          "title": "US strikes Cuba live: Trump announces Havana port attacks",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba",
+          "source": "Al Jazeera"
+        },
+        {
+          "title": "Trump says US launched ‘precision strike’ against Cuba and claims ‘all offensive weapons’ destroyed – live updates",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
+          "source": "The Guardian"
+        }
+      ]
+    },
     {
       "geo": "KE",
       "title": "2026 kjsea school placement review",
@@ -25,35 +69,18 @@
     },
     {
       "geo": "KE",
-      "title": "cuba",
-      "traffic": "500+",
-      "news": [
-        {
-          "title": "Why has the US struck Cuba and what do we know so far?",
-          "url": "https://www.bbc.com/news/articles/ckz66p2x3lzeo",
-          "source": "BBC"
-        },
-        {
-          "title": "Live updates: US attacks Cuba with ‘precision strikes’",
-          "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
-          "source": "CNN"
-        },
-        {
-          "title": "Trump says US hit military targets in Cuba",
-          "url": "https://nation.africa/kenya/news/world/trump-says-us-hit-military-targets-in-cuba-11262602",
-          "source": "Daily Nation"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
       "title": "safaricom stake sale refund dispute",
-      "traffic": "200+",
+      "traffic": "500+",
       "news": [
         {
           "title": "Refunds dilemma clouds Safaricom sale reversal",
           "url": "https://www.businessdailyafrica.com/bd/corporate/companies/refunds-dilemma-clouds-safaricom-sale-reversal-11262472",
           "source": "Business Daily"
+        },
+        {
+          "title": "No Safaricom share return without Ksh.244B refund; Vodafone tells Court",
+          "url": "https://citizen.digital/article/no-safaricom-share-return-without-ksh244-billion-refund-vodafone-tells-court-n396246",
+          "source": "Citizen Digital"
         },
         {
           "title": "Safaricom sale: Why Kenya could struggle to refund Ksh244B to Vodacom if court overturns deal",
@@ -66,7 +93,7 @@
     {
       "geo": "KE",
       "title": "samsung galaxy december update kenya",
-      "traffic": "200+",
+      "traffic": "500+",
       "news": [
         {
           "title": "Samsung firmware updates, December 25, 2026: Galaxy S26, Fold 8, and more",
@@ -101,9 +128,31 @@
           "source": "Basketball Network"
         },
         {
-          "title": "Game Recap: Warriors 105, Timberwolves 104 (Dec. 27)",
-          "url": "https://www.nba.com/watch/video/game-recap-warriors-105-timberwolves-104-dec-27",
+          "title": "Golden State Warriors vs. Minnesota Timberwolves - 3rd Quarter Highlights",
+          "url": "https://www.nba.com/watch/video/golden-state-warriors-vs-minnesota-timberwolves-3rd-quarter-highlights-3",
           "source": "NBA.com"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "premier league fixtures",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "Newcastle 1-2 Man City: City win despite another Gianluigi Donnarumma error",
+          "url": "https://www.bbc.com/sport/football/live/cm200679g4e5t",
+          "source": "BBC"
+        },
+        {
+          "title": "Elliot Anderson hails Manchester City momentum as Enzo Maresca's side close gap on Arsenal with Newcastle win",
+          "url": "https://www.goal.com/en-ke/news/elliot-anderson-manchester-city-enzo-maresca-arsenal-newcastle/blt4e0c9f634e1f09f0",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Newcastle 1-2 City: 2-minute highlights",
+          "url": "https://www.mancity.com/citytv/mens/newcastle-1-2-city-2-minute-highlights-63933908",
+          "source": "Manchester City FC"
         }
       ]
     },
@@ -113,8 +162,8 @@
       "traffic": "200+",
       "news": [
         {
-          "title": "Arteta offers Saka injury update before Christmas fixtures",
-          "url": "https://www.arsenal.com/news/arteta-offers-saka-injury-update-before-christmas-fixtures-ayfxA5V48pYD",
+          "title": "Every word of Arteta's pre-Crystal Palace press conference",
+          "url": "https://www.arsenal.com/news/every-word-of-mikels-pre-crystal-palace-press-conference-aOCb90I2MhHw",
           "source": "Arsenal.com"
         },
         {
@@ -123,70 +172,18 @@
           "source": "London Evening Standard"
         },
         {
-          "title": "Arsenal guaranteed to be without four players vs Crystal Palace as squad decided",
-          "url": "https://www.football.london/arsenal-fc/news/arsenal-four-players-crystal-palace-35098608",
-          "source": "Football London"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "pl",
-      "traffic": "200+",
-      "news": [
-        {
-          "title": "Greenvolt sprzedaje kolejne aktywa na polskim rynku OZE",
-          "url": "https://www.gramwzielone.pl/energia-wiatrowa/20392260/greenvolt-sprzedaje-kolejne-aktywa-na-polskim-rynku-oze",
-          "source": "Gramwzielone.pl"
-        },
-        {
-          "title": "Cała Polska chce przebudować perłę socrealizmu. To największy taki projekt w historii miasta",
-          "url": "https://www.propertydesign.pl/architektura/104/cala_polska_chce_przebudowac_perle_socrealizmu_to_najwiekszy_taki_projekt_w_historii_miasta,56867.html",
-          "source": "PropertyDesign"
-        },
-        {
-          "title": "Tygodniowy przegląd najczęściej czytanych artykułów. Sprawdź podsumowanie",
-          "url": "https://skarzyskokamienna.naszemiasto.pl/prasowka-tygodniowa-z-27-12-2026-w-skarzysku-kamiennej-sprawdz-czy-jestes-na-biezaco/ar/c1p1-29640769",
-          "source": "Skarżysko-Kamienna Nasze Miasto"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "max dowman",
-      "traffic": "200+",
-      "news": [
-        {
-          "title": "Ref Watch: Max Dowman wrongly booked among three Paul Tierney shockers in Crystal Palace vs Arsenal",
-          "url": "https://www.footballinsider247.com/arsenal/ref-watch-max-dowman-wrongly-booked-among-three-paul-tierney-shockers-in-crystal-palace-vs-arsenal",
-          "source": "Football Insider"
-        },
-        {
-          "title": "Max Dowman booked in dramatic 8 minutes for Arsenal",
-          "url": "https://dave.sport/news/max-dowman-booked-simulation-crystal-palace/",
-          "source": "Dave.Sport"
-        },
-        {
-          "title": "Max Dowman becomes only third player to start multiple Premier League games before turning 17",
-          "url": "https://tribuna.com/en/news/2026-12-27-dowman-becomes-only-third-player-to-start-multiple-premier-league-games-before-turning-17/",
-          "source": "Tribuna.com"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "ousmane diomande",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "Ousmane Diomande dubbed the best of a very bad bunch vs Man United by Forest fans",
-          "url": "https://onefootball.com/en/news/ousmane-diomande-dubbed-the-best-of-a-very-bad-bunch-vs-man-united-by-forest-fans-44032729",
-          "source": "OneFootball"
+          "title": "Arsenal injury news: Gunners must 'minimise risk' to Bukayo Saka - Mikel Arteta",
+          "url": "https://www.bbc.com/sport/football/articles/cmvgglgjeln3o",
+          "source": "BBC"
         }
       ]
     }
   ],
   "dropped": [
+    {
+      "title": "sydney fc",
+      "why": "unsafe: 'Betting'"
+    },
     {
       "title": "premier league standings",
       "why": "unsafe: 'odds'"
