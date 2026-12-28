@@ -1065,13 +1065,312 @@
       "fb_story_id": "2208915119698423",
       "yt_id": "vjR09T-JYuA",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w53-hot-1228e",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "ODM demands the *IEBC explain* its selection of Miru Systems for the 2027 election tech.",
+      "fact": "IEBC selected Miru Systems to manage voter registration and election technology for 2027.",
+      "source": "The Eastleigh Voice, 2026-12-28",
+      "who": "IEBC",
+      "where": "National",
+      "when": "28 Dec 2026",
+      "side": "opposition",
+      "tone": "criticism",
+      "impact": "Voters need transparent election technology before the 2027 polls.",
+      "message": "The IEBC must explain how Miru Systems was chosen to handle the 2027 election tech.",
+      "action": "Submit your views to the IEBC public consultation on election technology.",
+      "photo_query": "ballot box Kenya",
+      "demand": 7,
+      "caption": "ODM Secretary-General Edwin Sifuna has asked the IEBC to explain why it picked Miru Systems for 2027 election tech. Election systems must be transparent and verified. The IEBC must publish the procurement evaluation report by January. Do you trust the technology for 2027?\n\n#IEBC #KenyaOnRecord",
+      "beats": [
+        "ODM asked the IEBC to explain selecting Miru Systems for 2027.",
+        "Ethekon: “Those with complaints can always appeal, and when everything is finished, we will publish how the process was”",
+        "Voters want full transparency on technology before election day.",
+        "Do you trust the technology chosen for the 2027 elections?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-28T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "SHA registration cannot deliver universal healthcare without funding and equipping public health facilities.",
+        "Kenya Railways warns job seekers against a fake recruitment scheme promising Sh120,000 salaries.",
+        "Crystal Palace held Premier League leaders Arsenal to a 1-1 draw after Disasi equalised."
+      ],
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Sifuna demands IEBC explain choice of Miru Systems ahead of 2027 elections",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWRtQ19CTDNzT0F0aGFTY3dRUnpDYkljTk9tcngzX3FCaDdNSE54d3N5QzJzUXVwOWhBNGNaOWdGS2VidGcwZVI5Mlc2UUpGV3NuNEpUZTFHcy04MTR6YzhxMXZOOUtXZkdOWHh3bDlVanhlZHdOSzlEYTJ0SkUzbVd0WmVsWFpzMnpTR05fcGNxVUdYLUpLUThmS3AxY1B5THRjdDZDUlY2cFVhT3V5ckI1Sk96MG1ETDZz?oc=5",
+          "published": "2026-12-28"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "KIEMS kits and voting papers are considered strategic. We started the process of procuring them in July. We have gone through several processes. We have had eight cases on the procurement, but we are at the stage of giving an award letter",
+          "speaker": "Ethekon",
+          "context": "“KIEMS kits and voting papers are considered strategic. We started the process of procuring them in July. We have gone through several processes. We have had eight cases on the procurement, but we are at the stage of giving an award letter,\" Ethekon stated.",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/iebc-confirms-award-of-election-technology-tender-to-miru-systems-after-8-court-cases-n395034"
+        },
+        {
+          "text": "I wouldn't want to talk about that, but we also undertake that commissioners are not involved in those issues. We must allow the law to be followed. Those with complaints can always appeal, and when everything is finished, we will publish how the process was",
+          "speaker": "Ethekon",
+          "context": "“I wouldn't want to talk about that, but we also undertake that commissioners are not involved in those issues. We must allow the law to be followed. Those with complaints can always appeal, and when everything is finished, we will publish how the process was,” Ethekon said.",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/iebc-confirms-award-of-election-technology-tender-to-miru-systems-after-8-court-cases-n395034"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.9/10. Remove the generic placeholder quote and replace with a genuine source attribution or specific detail."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 6,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 7,
+        "hold": 6,
+        "demand": 7,
+        "action": 5,
+        "fair": 6,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.9,
+        "note": "Remove the generic placeholder quote and replace with a genuine source attribution or specific detail."
+      },
+      "drafted_at": "2026-12-28T18:19:45.343899+03:00",
+      "replaced_by": "2026-w53-hot-1228e-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1228e-photo.jpg",
+      "photo_credit": "Photo: KBC · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/ruto-to-opposition-leave-election-management-to-iebc/",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1228e-photo-2.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "Ruto to Opposition: Leave election management to IEBC"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "IEBC Suspends By-Election"
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4149
+    },
+    {
+      "id": "2026-w53-hot-1228e-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Motorists",
+      "line": "KeNHA and the Ministry of Roads plan *new toll fees* on major national roads.",
+      "fact": "KeNHA has identified key transport corridors for private tolling to finance national road maintenance.",
+      "source": "Kenyans.co.ke, 2026-12-28",
+      "beats": [
+        "KeNHA targets major highways across Kenya for *new user toll fees*.",
+        "The Ministry of Roads aims to fund long-term *road maintenance*.",
+        "Motorists face extra daily charges on top of the *fuel levy*.",
+        "Would you pay *road tolls* if highways actually improved?"
+      ],
+      "message": "The government plans new toll fees on major roads to fund maintenance, increasing travel costs for motorists.",
+      "action": "Submit your views to KeNHA during public participation on road tolling.",
+      "photo_query": "road construction Kenya",
+      "who": "KeNHA and Ministry of Roads",
+      "where": "National",
+      "when": "28 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Motorists will pay extra daily fees to use major national roads.",
+      "caption": "The Ministry of Roads and KeNHA have listed major roads targeted for user tolls to finance road maintenance. Motorists already pay the fuel levy for road repairs. KeNHA must publish the total expected collections and exact rates per corridor before any tolling begins. Would you pay tolls if road conditions actually improved?\n\n#KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-28T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "SHA registration cannot deliver universal healthcare without funding and equipping public health facilities.",
+        "Kenya Railways warns job seekers against a fake recruitment scheme promising Sh120,000 salaries.",
+        "Crystal Palace held Premier League leaders Arsenal to a 1-1 draw after Disasi equalised.",
+        "The IEBC must explain how Miru Systems was chosen to handle the 2027 election tech."
+      ],
+      "version": 1,
+      "quotes": [],
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Full List of Roads Kenyans Could Pay to Use Under New Tolling Plan",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaVVFQTc0ekpQSUNyN1ZwQk9CcWhHQWxoREozWDdtMWJLU29MbG05b2d2bFh5V2Q5MU9JVW9NS1VNd3pMV0Y5U1hsNF9kdmFXZE5FTGR3N2tmakE2NGZZbWhRX0NOXzBKT1JKcWVfckQwekxZSlVHcnFFdXFTTWg4Q3dzZklQS2g2NThKN1JWMG1ZQ2FqS05pNlhTZHpxZFE?oc=5",
+          "published": "2026-12-28"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.0/10. Pick a story from the current news list (1-10) to match the demand score required."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 7,
+        "hold": 6,
+        "demand": 1,
+        "action": 6,
+        "fair": 7,
+        "impact": 7,
+        "human": 6,
+        "avg": 6.0,
+        "note": "Pick a story from the current news list (1-10) to match the demand score required."
+      },
+      "drafted_at": "2026-12-28T18:33:25.383245+03:00",
+      "replaced_by": "2026-w53-hot-1228e-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1228e-r2-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/130504-full-list-roads-kenyans-could-pay-use-under-new-tolling-plan",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Full List of Roads Kenyans Could Pay to Use Under New Tolling Plan"
+        }
+      ],
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/videos/2026-w53-hot-1228e-r2-broll.mp4",
+      "broll_credit": "Footage: fokus_media / Pixabay",
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4150
+    },
+    {
+      "id": "2026-w53-hot-1228e-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Turkana",
+      "line": "Police recover *4,200* goats and sheep stolen during a raid in Turkana East.",
+      "fact": "Police tracked the stolen livestock after a raid in Turkana East and returned the animals to owners.",
+      "source": "https://capitalfm.africa/police-recover-4200-goats-and-sheep-stolen-in-turkana-east-raid/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+      "photo_query": "police vehicle Kenya",
+      "message": "Police recovered 4,200 stolen livestock in Turkana East after a raid.",
+      "action": "Report stock theft immediately to the nearest police station",
+      "beats": [
+        "Police recovered *4,200* stolen goats and sheep in Turkana East.",
+        "The animals were tracked and returned after the raid.",
+        "Stock theft remains a major security challenge here.",
+        "Tell us below: how can security agencies stop rustling?"
+      ],
+      "caption": "Police recover 4,200 goats and sheep stolen in a Turkana East raid. Security operations must protect pastoralist livelihoods.\n\nTell us below: how can security agencies stop rustling?\n\n#Turkana #KenyaOnRecord",
+      "who": "National Police Service",
+      "where": "Turkana",
+      "when": "28 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Pastoralist families lose their entire wealth in livestock raids.",
+      "bg": "usiku",
+      "publish_at": "2026-12-28T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "SHA registration cannot deliver universal healthcare without funding and equipping public health facilities.",
+        "Kenya Railways warns job seekers against a fake recruitment scheme promising Sh120,000 salaries.",
+        "Crystal Palace held Premier League leaders Arsenal to a 1-1 draw after Disasi equalised.",
+        "The IEBC must explain how Miru Systems was chosen to handle the 2027 election tech.",
+        "The government plans new toll fees on major roads to fund maintenance, increasing travel costs for motorists."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.8/10. Pick a story from the top 5 trending items in WHAT KENYA IS ON instead of item 8."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 7,
+        "fresh": 5,
+        "voice": 6,
+        "craft": 5,
+        "picture": 4,
+        "hold": 5,
+        "demand": 1,
+        "action": 4,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 4.8,
+        "note": "Pick a story from the top 5 trending items in WHAT KENYA IS ON instead of item 8."
+      },
+      "drafted_at": "2026-12-28T18:35:47.697077+03:00",
+      "replaced_by": "2026-w53-hot-1228e-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1228e-r3-photo.jpg",
+      "photo_credit": "Photo: TresForBe / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_map_of_Kenya_counties.png",
+      "shot_info": [
+        {
+          "credit": "Photo: TresForBe / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4151
+    },
+    {
+      "id": "2026-w53-hot-1228e-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "bg": "usiku",
+      "publish_at": "2026-12-28T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "version": 3,
+      "status": "planned",
+      "avoid": [
+        "SHA registration cannot deliver universal healthcare without funding and equipping public health facilities.",
+        "Kenya Railways warns job seekers against a fake recruitment scheme promising Sh120,000 salaries.",
+        "Crystal Palace held Premier League leaders Arsenal to a 1-1 draw after Disasi equalised.",
+        "The IEBC must explain how Miru Systems was chosen to handle the 2027 election tech.",
+        "The government plans new toll fees on major roads to fund maintenance, increasing travel costs for motorists.",
+        "Police recovered 4,200 stolen livestock in Turkana East after a raid."
+      ],
+      "fix": "failed a guard rule"
     }
   ],
   "scripts": {
-    "radio": "Jambo and welcome to Kenya on Record. As we close out 2026, we are examining how county governments utilized public funds over the past twelve months. Controller of Budget reports reveal a concerning trend across multiple counties: while recurrent expenditure for domestic travel and administrative costs saw near-hundred percent execution, essential development projects—specifically ward dispensaries and local access roads—remained severely underfunded, with some counties achieving less than forty percent of their development targets.\n\nThis is not a revenue problem; it is a priority problem. Money allocated for public service delivery cannot be diverted to cushion operational inefficiencies while basic services lag. Under Article 201 of the Constitution, public finance governance demands transparency, accountability, and clear public participation. As planning for the upcoming fiscal cycle begins, citizens must actively track public procurement boards and demand county project status reports.\n\nKwa ufupi: Tunapomaliza mwaka wa 2026, ripoti za mkaguzi wa bajeti zinaonyesha kuwa fedha nyingi za kaunti zilitumika kwa usafiri na shughuli za usimamizi badala ya miradi ya maendeleo kama vile zahanati na barabara. Ni haki yako ya katiba chini ya kifungu cha 201 kufuatilia jinsi ushuru wako unavyotumika. Fuatilia miradi iliyokwama katika wadi yako na uhakikishe unahudhuria mikutano ya ushirikisho wa umma. Usikubali kuibiwa.",
-    "voice_note": "Habari zenu. Quick update from Kenya on Record as we wrap up 2026. If you look at the latest county implementation reports, a clear pattern emerges: administrative spending and travel allowances hit near 100% capacity, but development expenditure for local health centers and water projects stalled below 40% in several counties. That unfinished dispensary in your ward wasn't delayed by a lack of national allocations—it was delayed by poor local oversight and misplaced priorities. As we head into the new year, let us change the approach. Request your ward's County Annual Progress Report from your MCA or local administration office. Know what was budgeted versus what was actually delivered. Share this audio with your local community groups, and let us keep our leaders on record.",
-    "sms": "USIIBIWE TIP: End-of-year audit! Check if your ward's 2026 development projects were completed before new county budgets are approved. Demand public records.",
-    "reels": "As 2026 ends, the financial numbers are clear. Counties spent nearly 100% of their operational budgets, but under 40% on essential development projects. Administrative trips were fully funded while local health centers remained incomplete. Public funds are not political favors—they are your taxes at work. Before the new fiscal year begins, demand project status reports from your ward administrator. Hold your county government accountable. Keep them on record."
+    "radio": "Habari za leo, mwananchi. Karibu kwenye Kenya on Record. Mimi ni sauti yako ya kuwajibisha serikali na kulinda mali yetu.\n\nWiki hii, tunaangazia mafanikio makubwa kule Turkana East, ambapo maafisa wa polisi walifanikiwa kurejesha mifugo elfu nne na mia mbili (4,200) iliyokuwa imeibiwa wakati wa uvamizi.\n\nHili ni jambo la kupongezwa. Inamaanisha kwamba usalama ukiimarishwa na ushirikiano ukiwepo kati ya wananchi na vyombo vya usalama, wezi wa mifugo hawana pa kujificha. Lakini swali linabaki: Je, hizi doria zitakuwa endelevu, au ni za msimu tu?\n\nTunawataka viongozi wetu wa usalama kuhakikisha mifugo hii inarudishwa kwa wenyewe kwa haraka na kwa njia ya haki, bila ufisadi wowote wa nyuma ya pazia.\n\nWakenya wenzangu, mali ya jasho lako haiwezi kupotea hivi hivi tu. Tuendelee kufuatilia, tuulize maswali, na tusinyamaze.\n\n*Kwa ufupi: Polisi Turkana East wameokoa mifugo 4,200 iliyoibiwa kwenye uvamizi. Huu ni mfano mzuri wa jinsi usalama unavyopaswa kuwa, lakini tunataka ufuatiliaji wa kudumu kulinda wafugaji wetu.*",
+    "voice_note": "Sema mkuu! Hapa ni Kenya on Record na habari njema kutoka Turkana East wiki hii. Polisi wamefaulu kurejesha mifugo elfu nne na mia mbili (4,200) iliyokuwa imeibiwa kwenye uvamizi mmoja. Kazi safi kabisa kutoka kwa kikosi cha usalama. Lakini sasa swali letu ni hili: Je, hii ni operesheni ya mara moja tu, au ndio mwanzo wa usalama wa kudumu kwa wafugaji wetu? Endelea kufuatilia Kenya on Record tujue ukweli.",
+    "sms": "Usiibiwe: Ripoti matukio ya wizi wa mifugo kwa polisi mara moja. Ushirikiano na vyombo vya usalama hulinda mali yako. Kenya on Record.",
+    "reels": "[Visual: Polisi na wazee wa mtaa wakiwa na kundi kubwa la mifugo iliyoopolewa Turkana]\n\nVoice-over (Amani, thabiti, ya kiume):\n\nElfu nne na mia mbili! Hiyo ndiyo idadi ya mifugo iliyoibiwa Turkana East na ikarejeshwa na polisi wiki hii baada ya operesheni kali.\n\nLakini usalama wa kweli sio kupata mali baada ya kuibiwa pekee—ni kuzuia isibiwe kabisa.\n\nWeka serikali yako kwenye mizani. Fuatilia hapa Kenya on Record."
   },
   "spend_usd": 0.0
 }
