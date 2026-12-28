@@ -656,21 +656,95 @@
       "tg_msg": 4081
     },
     {
-      "id": "2026-w53-d3-sauti",
+      "id": "2026-w53-d3-sauti-r2",
       "template": "sauti",
-      "bg": "usiku",
       "lane": "everyone",
-      "publish_at": "2026-12-30T16:45:00+03:00",
-      "status": "needs_human",
-      "angle": "future",
       "series": "The World Is Building",
+      "kicker": "The World Is Building",
+      "line": "Singapore becomes the *first country* to prosecute illegal Nvidia AI chip trade.",
+      "fact": "Singapore filed criminal charges against Megaspeed in a global Nvidia AI chip investigation.",
+      "source": "Capital FM News, 2026-12-28",
+      "message": "Global tech regulations are tightening as Singapore enforces laws on advanced AI chip trade.",
+      "action": "Track global tech developments to understand how hardware rules impact African innovation.",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "",
+      "photo_query": "microchip manufacturing facility",
+      "beats": [
+        "Singapore charged Megaspeed over *illegal Nvidia chip* trading.",
+        "Advanced AI chips power modern technology and national infrastructure.",
+        "Global tech laws are strictly regulating critical computing hardware.",
+        "Should Kenya invest in semiconductor tech or import everything?"
+      ],
+      "caption": "Singapore has become the first country to prosecute illegal trading of restricted Nvidia AI chips, according to Capital FM News. As computing power becomes critical global infrastructure, tech regulation is tightening worldwide. What should Kenya do to secure its own digital future?\n\n#TheWorldIsBuilding #Tech #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-30T16:45:00+03:00",
+      "angle": "future",
+      "version": 1,
+      "fix": "no report this week of another country or company building the future (AI, data centres, chips, robots, space), so The World Is Building has nothing real to show",
+      "material": {
+        "kind": "future",
+        "key": "news:https://capitalfm.africa/singapore-becomes-first-country-to-charge-megaspeed-in-nvidia-chip-scandal/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "outlet": "Capital FM News",
+        "link": "https://capitalfm.africa/singapore-becomes-first-country-to-charge-megaspeed-in-nvidia-chip-scandal/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+        "published": "2026-12-28",
+        "kenya": null
+      },
+      "event_query": "Singapore becomes first country charge Megaspeed",
+      "who": "Singapore Attorney-General's Chambers",
+      "where": "Singapore",
+      "when": "28 Dec 2026",
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "link": "https://capitalfm.africa/singapore-becomes-first-country-to-charge-megaspeed-in-nvidia-chip-scandal/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-28"
+        }
+      ],
+      "status": "awaiting",
       "guard": {
         "errors": [
-          "no report this week of another country or company building the future (AI, data centres, chips, robots, space), so The World Is Building has nothing real to show"
+          "weak: editor scored 2.6/10. Use a story Kenyans are actually discussing this week instead of random international news."
         ],
-        "warnings": []
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
       },
-      "drafted_at": "2026-12-27T17:16:30.172097+03:00"
+      "critic": {
+        "hook": 2,
+        "send": 1,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 3,
+        "craft": 3,
+        "picture": 2,
+        "hold": 3,
+        "demand": 1,
+        "action": 2,
+        "fair": 6,
+        "impact": 1,
+        "human": 2,
+        "avg": 2.6,
+        "note": "Use a story Kenyans are actually discussing this week instead of random international news."
+      },
+      "drafted_at": "2026-12-28T10:53:38.060568+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-d3-sauti-r2-photo.jpg",
+      "photo_credit": "Flags: Wikimedia Commons (public domain)",
+      "photo_kind": "mark",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg",
+      "shot_info": [
+        {
+          "credit": "Flags: Wikimedia Commons (public domain)",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4128
     },
     {
       "id": "2026-w53-d6-sauti",
@@ -865,10 +939,10 @@
     }
   ],
   "scripts": {
-    "radio": "Sasa, wazazi. Welcome to Kenya on Record. Today tunaongea ukweli mzito kuhusu jinsi scammers wanapiga magoti familia za Nyamira. Imagine working hard all your life, saving every coin to give your child a brighter future, and then some smooth-talker comes knocking with promises of a job abroad or a lucrative government slot. That is the exact nightmare parents in Nyamira faced after con artists wiped out their life savings and even grabbed their ancestral land using fake job promises. Hii si mchezo. Ndugu yangu, dada yangu, job ya kweli haitaki uuze shamba. Government jobs na zile za nje hazipatikani kwa kulipa mtu kwenye mobile money au kuweka title deed kama collateral. Usiwahi kubali kushinikizwa na haraka. If it sounds too good to be true, *usiibiwe*. Verify before you pay. Linda jasho yako, linda shamba yako, na ulinde familia yako.\n\n*Kwa kifupi:* Nyamira, walaghai wametapeli wazazi mamilioni na kuchukua mashamba yao kwa ahadi za uongo za ajira. Usiuze shamba wala kutoa hongo kwa ajili ya kazi ya mkato. Kazi halali haidai ardhi yako.",
-    "voice_note": "Wazazi wenzangu, sikieni hii kwa makini sana. Huko Nyamira, conmen wamefagia mamilioni ya wazazi na hata kuchukua mashamba yao kwa ahadi za kazi za uwongo. Eti mtu anakuambia uweke title deed kama dhamana ya job. Hapana! Hiyo ni mitego ya umaskini. Usiwahi kutoa shamba la familia au pesa zako zote kwa ajili ya kazi ya mkato. Kazi ya halali haulipiwi kwa njia ya utapeli. Linda ardhi yako, linda jasho lako. Usiibiwe!",
-    "sms": "Nyamira parents lost land and millions to fake job scams. Job ya halali haidai title deed wala pesa za mkato. Linda jasho yako. Usiibiwe!",
-    "reels": "Imagine working your whole life, only for a con artist to take your money AND your ancestral land in one second! That’s the heartbreaking reality for parents in Nyamira who fell for fake job scams. Scammers are now targeting family land for 'processing fees.' Hear this loud and clear: A legitimate job will never demand your title deed or your life savings. Don't let empty promises rob your children's future. Verify everything. Usiibiwe!"
+    "radio": "Habari za leo, mwananchi. Welcome to this week’s Kenya on Record. Today, we’re looking past our borders, all the way to Singapore, where new, heavy laws on advanced AI chip trade are being enforced. Dunia inazidi kubana sheria za teknolojia kubwa, na kama taifa, lazima tujiulize: tunasimama wapi?\n\nAs global tech giants face tighter controls over artificial intelligence hardware, the ripple effects will be felt everywhere, including right here in Kenya. When powerful nations and trade hubs regulate high-end tech, the global market shifts. For us, this isn't just about silicon chips in faraway lands; it’s about digital sovereignty, data security, and how we position our growing tech sector without being left behind or used as a dumping ground for unregulated innovations.\n\nKenyans are known for our sharp tech-savviness. We lead in mobile money, fintech, and digital innovation across the continent. But as the rules of the global digital economy change, our leaders and policymakers must be awake. Are we protecting our citizens from the dangers of unchecked AI? Are our local regulations keeping pace with a world that is rapidly locking down its digital borders?\n\nIt’s time to demand accountability in our digital spaces. Tech isn't just the future anymore—it is right now. Kaa chonjo. Let’s protect our space, demand smart policies, and ensure our digital economy works for *us*.\n\n*Kwa ufupi: Sheria za kimataifa za teknolojia zinazidi kukazwa, hasa nchini Singapore kuhusu biashara ya AI. Hali hii inatukumbusha Kenya umuhimu wa kulinda sekta yetu ya dijiti na kuwa makini na usalama wa teknolojia mpya.*",
+    "voice_note": "Wadau, niaje? Hapa ni Kenya on Record. Siku hizi, dunia inazidi kubana sheria za teknolojia. Huko Singapore, sheria kali zimewekwa kwenye biashara ya advanced AI chips. Sasa, hii inatuhusu aje hapa Kenya? Wakati mataifa makubwa yanapunguza na kudhibiti biashara ya teknolojia hii kubwa, inatuonyesha jinsi ulimwengu wa dijiti unavyozidi kuwa mkali. Lazima serikali na wataalamu wetu waamke! Tusikubali Kenya iwe sehemu ya kupitisha teknolojia isiyodhibitiwa inayoweza kuhatarisha usalama wetu wa data na haki za wananchi. Tekinolojia ni nzuri, lakini sheria lazima kuwepo. Kaa chonjo, fuatilia na upime mambo. Hii ni Kenya on Record.",
+    "sms": "Kenya on Record: Dunia inaimarisha sheria za AI na teknolojia. Je, sekta yetu ya dijiti inalindwa? Dai uwajibikaji kwenye sera za teknolojia leo.",
+    "reels": "Dunia inazidi kubana! Huko Singapore, sheria kali zimewekwa kwenye biashara ya advanced AI chips. Lakini swali ni moja: Je, Kenya iko wapi kwenye usalama wa kidijitali? Tekinolojia inakua kwa kasi, lakini bila sheria thabiti, tuko hatarini. Usikubali tuachwe nyuma wala kutumiwa. Kaa chonjo, dai uwajibikaji!"
   },
   "spend_usd": 0.0
 }
