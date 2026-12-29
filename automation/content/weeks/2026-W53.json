@@ -3013,13 +3013,398 @@
       "fb_story_id": "4762508317358483",
       "yt_id": "rOvKMEhfa_M",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w53-hot-1229e",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Wananchi",
+      "line": "The High Court ordered DCI Director Mohamed Amin to face *cross-examination* over a lawyer's abduction.",
+      "fact": "The High Court summoned top security officers following missing person petitions filed by legal bodies.",
+      "source": "Daily Nation, 2026-12-29",
+      "photo_query": "Supreme Court of Kenya",
+      "message": "The High Court ordered the DCI Director to answer questions under oath regarding a lawyer's abduction.",
+      "action": "Follow court proceedings on public records published by the Judiciary.",
+      "who": "DCI Director Mohamed Amin",
+      "where": "Nairobi",
+      "when": "29 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Enforcing court orders protects citizens from unlawful detentions and police abuse.",
+      "caption": "The High Court ordered DCI Director Mohamed Amin to undergo cross-examination regarding a lawyer's abduction. The DCI must obey all court orders and produce missing citizens.\n\nHave you seen court orders obeyed in your sub-county?\n\n#KenyaOnRecord",
+      "beats": [
+        "DCI boss Mohamed Amin faces High Court *cross-examination*.",
+        "Judges issued the summons over a lawyer's forced abduction.",
+        "The DCI must obey court orders and produce missing citizens.",
+        "Have you seen court orders obeyed in your sub-county?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-29T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Taxpayers can apply for 100% penalty relief from KRA by clearing principal tax.",
+        "Politicians clash over governance and accountability ahead of the 2027 elections.",
+        "Safaricom clarified why M-Pesa shows two names to protect user privacy.",
+        "Kenyan artist Alfred Mwatika painted for over 200 hours to reclaim the Guinness world record."
+      ],
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Court allows cross-examination of DCI Amin over lawyer’s abduction",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYTRvSXRDdFlWTFprMzEzNWZCNHY4VmNueGRLQkFjOXZ1QS1YWnB3RHNyTXM4bms3T21YVXFpLWdfa3NKa0NweVNyaWhOVjlBZmx6X2NPbVViLVVLODlTZ0pZN2xRbFQ2SnFZck05cVd6X0t4VG1sX1ppTXhIWEVhMHJUYTQtRHJGZlV2YU8tVnRCdTl1R3dLa3lBWWZnR19HQmZ5OEIyZl9YVnZJd0E?oc=5",
+          "published": "2026-12-29"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.7/10. Fix the action beat to demand a specific lawful action from the DCI instead of telling readers to follow proceedings."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 7,
+        "clarity": 7,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 7,
+        "hold": 6,
+        "demand": 1,
+        "action": 3,
+        "fair": 7,
+        "impact": 7,
+        "human": 4,
+        "avg": 5.7,
+        "note": "Fix the action beat to demand a specific lawful action from the DCI instead of telling readers to follow proceedings."
+      },
+      "drafted_at": "2026-12-29T18:25:09.163394+03:00",
+      "replaced_by": "2026-w53-hot-1229e-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1229e-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129005-court-orders-ig-dci-produce-missing-tanzanian-activist-monday",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Court Gives IG Kanja, DCI Amin Three-Day Deadline to Produce Missing Activist"
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4213
+    },
+    {
+      "id": "2026-w53-hot-1229e-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "President Ruto says *IEBC* will choose election tech vendors without political approval.",
+      "fact": "IEBC commissioners hold sole legal authority to select election technology providers.",
+      "source": "Citizen Digital, 2026-12-29",
+      "photo_query": "ballot box Kenya",
+      "event_query": "Ruto IEBC Nairobi",
+      "message": "The president insists IEBC alone decides election technology vendors without political vetting.",
+      "action": "Check IEBC tender notices on iebc.or.ke to monitor how vendors are chosen.",
+      "who": "President William Ruto",
+      "where": "National",
+      "when": "29 Dec 2026",
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Election technology vendors control how your 2027 vote is counted and transmitted.",
+      "demand": "6",
+      "beats": [
+        "President Ruto says *IEBC* will award its election technology contracts.",
+        "Opposition leaders demanded political *vetting* of all technology vendors.",
+        "Commissioners hold sole legal *power* to select election system suppliers.",
+        "Do you trust IEBC to pick the *2027* tech provider?"
+      ],
+      "caption": "President Ruto rejected opposition demands to politically vet election suppliers, saying IEBC makes its own procurement decisions.\n\nShare this with a voter and tell us below: do you trust IEBC to pick the 2027 tech provider?\n\n#IEBC #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-29T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Taxpayers can apply for 100% penalty relief from KRA by clearing principal tax.",
+        "Politicians clash over governance and accountability ahead of the 2027 elections.",
+        "Safaricom clarified why M-Pesa shows two names to protect user privacy.",
+        "Kenyan artist Alfred Mwatika painted for over 200 hours to reclaim the Guinness world record.",
+        "The High Court ordered the DCI Director to answer questions under oath regarding a lawyer's abduction."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "status": "awaiting",
+      "source_links": [
+        {
+          "outlet": "Citizen Digital",
+          "title": "Ruto says IEBC free to award contracts, condemns 'unrealistic demands' from opposition",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUUNLaVZrLWZIc1AwMTdLTV9IVGpHeTZXRHI1TnJxWlpyY1NNLTdvRDFzbW9uQ3luV3ZKVXczdzNUR05hSGZRd3dQaXRaZm1zV3AtRmtkV3NsNXo5Sy16VF9sR1F1WEVzZS02b2ZPRi1oRHBHaG81c0txa1RYdF9QZGRtbmVqRWNiVXFBbklEZTRXR2puYTJoUmRTbzlhWlpydzBmNWNTUXJNWkI3UzJ0aW9TODlkWlhmZGgwVkpfdmQ?oc=5",
+          "published": "2026-12-29"
+        }
+      ],
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.4/10. Use specific names, dates, or figures instead of generic labels and textbook phrasing.",
+          "same story as 2026-w53-hot-1229b1351, already written for today: pick a different story"
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 7,
+        "clarity": 7,
+        "fresh": 6,
+        "voice": 6,
+        "craft": 6,
+        "picture": 7,
+        "hold": 6,
+        "demand": 6,
+        "action": 6,
+        "fair": 7,
+        "impact": 7,
+        "human": 6,
+        "avg": 6.4,
+        "note": "Use specific names, dates, or figures instead of generic labels and textbook phrasing."
+      },
+      "drafted_at": "2026-12-29T18:29:27.124434+03:00",
+      "replaced_by": "2026-w53-hot-1229e-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1229e-r2-photo.jpg",
+      "photo_credit": "File photo: Government of Kenya / Wikimedia Commons, Public domain",
+      "photo_kind": "file",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:President_Ruto_Potrait_2022.jpg",
+      "shot_info": [
+        {
+          "credit": "File photo: Government of Kenya / Wikimedia Commons, Public domain",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4214
+    },
+    {
+      "id": "2026-w53-hot-1229e-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "TNA enters *IEBC talks* as opposition leaders call for nationwide January protests.",
+      "fact": "The party chose dialogue with the commission while former leaders plan mass demonstrations.",
+      "message": "Voters deserve transparent election preparations without chaos or backroom political deals.",
+      "action": "Follow the IEBC selection panel updates and demand public accountability.",
+      "who": "IEBC Selection Panel",
+      "where": "Nairobi",
+      "when": "29 Dec 2026",
+      "side": "both",
+      "tone": "criticism",
+      "impact": "Millions of voters face delayed boundary reviews and uncertain election timelines if talks stall.",
+      "photo_query": "IEBC voter registration Nairobi",
+      "source": "Capital FM News, 2026-12-29",
+      "beats": [
+        "TNA enters *IEBC talks* as opposition leaders plan January protests.",
+        "The party chose dialogue while opposition leaders plan mass rallies.",
+        "Voters need clear electoral rules before the next general elections.",
+        "Do you support dialogue or protests for electoral reforms?"
+      ],
+      "caption": "TNA has chosen talks with the IEBC while former leaders plan street demonstrations. We deserve transparent elections without political games holding the country back.\n\nThe IEBC selection panel must publish all stakeholder proposals by January 15.\n\nWill you join public participation forums on electoral laws?\n\n#IEBC #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-29T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "Taxpayers can apply for 100% penalty relief from KRA by clearing principal tax.",
+        "Politicians clash over governance and accountability ahead of the 2027 elections.",
+        "Safaricom clarified why M-Pesa shows two names to protect user privacy.",
+        "Kenyan artist Alfred Mwatika painted for over 200 hours to reclaim the Guinness world record.",
+        "The High Court ordered the DCI Director to answer questions under oath regarding a lawyer's abduction.",
+        "The president insists IEBC alone decides election technology vendors without political vetting."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "TNA opts for IEBC talks as Uhuru, Gachagua push for January protests",
+          "link": "https://capitalfm.africa/tna-opts-for-iebc-talks-as-uhuru-gachagua-push-for-january-protests/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-29"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.5/10. Remove textbook phrases like 'Voters deserve transparent election preparations' and name specific parties instead of hiding behind generic labels."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 6,
+        "fresh": 5,
+        "voice": 6,
+        "craft": 6,
+        "picture": 5,
+        "hold": 6,
+        "demand": 5,
+        "action": 5,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.5,
+        "note": "Remove textbook phrases like 'Voters deserve transparent election preparations' and name specific parties instead of hiding behind generic labels."
+      },
+      "drafted_at": "2026-12-29T18:35:07.625642+03:00",
+      "replaced_by": "2026-w53-hot-1229e-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1229e-r3-photo.jpg",
+      "photo_credit": "File photo: TedColes / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "file",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Colossus_rebuild_Selection_Panel.jpg",
+      "shot_info": [
+        {
+          "credit": "File photo: TedColes / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4215
+    },
+    {
+      "id": "2026-w53-hot-1229e-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "hot": true,
+      "message": "Gachagua speaks out after Malala dumps DCP for Sifuna's party.",
+      "action": "Read the political reports on Capital FM before forming your view.",
+      "photo_query": "Kenyan politicians at a press conference",
+      "source": "Tuko News, 2026-12-27",
+      "kicker": "Politics",
+      "line": "Gachagua speaks out after Malala dumps DCP for Sifuna's party.",
+      "fact": "Former Deputy President Rigathi Gachagua commented on political realignments as leaders position themselves.",
+      "beats": [
+        "Former Deputy President Gachagua spoke after Cleophas Malala left DCP for Sifuna's party.",
+        "Political realignments are taking shape across the country ahead of the upcoming elections.",
+        "Leaders are shifting alliances as voter mobilization intensifies at the grassroots level.",
+        "Tell us below: how does this change the race in Western Kenya?"
+      ],
+      "caption": "Politics is local. Gachagua addresses the shift as Malala moves camps. Watch how parties align before voters go to the polls.\n\nTell us below: how does this change the race in Western Kenya?\n\n#LindaVihiga #SifunaLies #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-29T19:30:00+03:00",
+      "beat": "politics",
+      "avoid": [
+        "Taxpayers can apply for 100% penalty relief from KRA by clearing principal tax.",
+        "Politicians clash over governance and accountability ahead of the 2027 elections.",
+        "Safaricom clarified why M-Pesa shows two names to protect user privacy.",
+        "Kenyan artist Alfred Mwatika painted for over 200 hours to reclaim the Guinness world record.",
+        "The High Court ordered the DCI Director to answer questions under oath regarding a lawyer's abduction.",
+        "The president insists IEBC alone decides election technology vendors without political vetting.",
+        "Voters deserve transparent election preparations without chaos or backroom political deals."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Tuko News",
+          "title": "\"Politics is local\": Gachagua speaks after Malala dumped DCP for Sifuna's party",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3VEUmdlbnYtTktBMmc2WGFnUlNVTEdiVzQ4c1F4REJ0bTk5dm5xYjl6VDdLYUxrN1JjWXRvR3pBUGdHQkhOZ2hoZWV2Sk9wbkFESXBNbGVrZlZ0X2QxakRCQzVxdzl3d1g0eUNCSFNtTU8yU1JsS2FSZHRhcTJhVWhMV3BkWDNWR0RGSEtyX2VNX1hCZ0FvX2xhLWFrSFFqM0N3M2NSakZwcC1kVTRTczE5Rm4?oc=5",
+          "published": "2026-12-27"
+        }
+      ],
+      "quotes": [],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "no `side`: every post says side: government, opposition, both or none",
+          "no `tone`: every post says tone: credit, criticism or explainer",
+          "no `impact`: say in one sentence what this changes for an ordinary Kenyan (pocket, services, rights, safety or vote)",
+          "no `who`: say who did it (office and name)",
+          "no `where`: say where (county, town or national)",
+          "no `when`: say when (the date, or the deadline)",
+          "beats[0] is too long: max 12 words / 72 characters",
+          "beats[1] is too long: max 12 words / 72 characters",
+          "beats[2] is too long: max 12 words / 72 characters",
+          "weak: editor scored 6.2/10. Add a concrete, new detail (e.g., the number of MPs likely to switch or the specific anti‑theft promise Sifuna made) to make the story fresh and show its impact on ordinary Kenyans."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 7,
+        "craft": 6,
+        "picture": 5,
+        "hold": 5,
+        "demand": 8,
+        "action": 6,
+        "fair": 8,
+        "impact": 4,
+        "human": 8,
+        "avg": 6.2,
+        "note": "Add a concrete, new detail (e.g., the number of MPs likely to switch or the specific anti‑theft promise Sifuna made) to make the story fresh and show its impact on ordinary Kenyans."
+      },
+      "trend": "#SifunaLies",
+      "drafted_at": "2026-12-29T18:35:32.392168+03:00",
+      "replaced_by": "2026-w53-hot-1229e-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1229e-r4-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/malala-free-to-join-sifunas-linda-mwananchi-gachagua-says/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "Malala free to join Sifuna’s Linda Mwananchi, Gachagua says"
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4216
+    },
+    {
+      "id": "2026-w53-hot-1229e-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "hot": true,
+      "bg": "usiku",
+      "publish_at": "2026-12-29T19:30:00+03:00",
+      "beat": "politics",
+      "version": 4,
+      "status": "planned",
+      "avoid": [
+        "Taxpayers can apply for 100% penalty relief from KRA by clearing principal tax.",
+        "Politicians clash over governance and accountability ahead of the 2027 elections.",
+        "Safaricom clarified why M-Pesa shows two names to protect user privacy.",
+        "Kenyan artist Alfred Mwatika painted for over 200 hours to reclaim the Guinness world record.",
+        "The High Court ordered the DCI Director to answer questions under oath regarding a lawyer's abduction.",
+        "The president insists IEBC alone decides election technology vendors without political vetting.",
+        "Voters deserve transparent election preparations without chaos or backroom political deals.",
+        "Gachagua speaks out after Malala dumps DCP for Sifuna's party."
+      ],
+      "fix": "failed a guard rule"
     }
   ],
   "scripts": {
-    "radio": "Sasa, na karibu kwa Kenya on Record. Mimi ni wako wa ukweli, na leo tunasonga mbele na swali moja kuu: Je, tuko tayari kwa AFCON 2027, ama tunajidanganya?\n\nWiki hii, Rais wa CAF Patrice Motsepe anasafiri hadi hapa Kenya kukagua jinsi maandalizi ya viwanja vyetu yanavyoendelea. Hii si ziara ya chai na mandazi, ndugu zangu. Hii ni mtihani mzito ambao unatuweka kwenye rada ya kimataifa.\n\nKumbuka, tulipewa heshima hii kubwa ya kuandaa AFCON 2027 pamoja na majirani zetu, lakini tangu wakati huo, ni sarakasi gani tumeshuhudia? Makaratasi yamekuwa mengi, michoro imepambwa kwenye runinga, lakini ukitembelea uwanja wa Kasarani ama Nyayo, unaona mabadiliko ya kweli au ni porojo za wanasiasa?\n\nHii ndiyo sababu wananchi lazima tuamke. Mradi huu sio tu kuhusu mpira wa miguu; ni kuhusu pesa za umma, uchumi wa vijana wetu, na heshima ya taifa letu. Motsepe anakuja kuona ukweli chini ya ardhi, sio hadithi za ofisini. Tunahitaji uwazi. Wakandarasi wanafanya kazi usiku na mchana, ama wanapiga zogo tu ili watoe pesa?\n\nTunalinda rasilimali zetu kwa kuuliza maswali Magumu. Usikubali kudanganywa na ahadi za hewani. Kenya on Record tunasema: Kazi iwe wazi!\n\n**Muhtasari wa Kiswahili:**\nRais wa CAF Patrice yuko njiani kuja Kenya kukagua maandalizi ya viwanja vya AFCON 2027. Hii ni ziara muhimu ya kupima ukweli kama kweli tuko tayari ama ni porojo tu za wanasiasa zinazomeza pesa za umma. Wananchi wanapaswa kuwa macho na kudai uwazi.",
-    "voice_note": "Sasa, mwananchi mwenzangu! Sikia hii: Rais wa CAF Patrice Motsepe anakuja Kenya wiki hii kukagua viwanja vyetu vya AFCON 2027. Sasa swali ni moja tu: Je, anakwenda kuonyeshwa miradi halisi ya ukweli, ama ni ile ‘site’ ya maigizo ya kupaka rangi na kuweka mchanga kwa haraka kabla haja fika? Hii sio wakati wa kuchezea hela za umma kwa sababu ya sifa za uongo. Mradi huu ni wetu sote, na pesa zilizotengwa lazima zionekane uwanjani. Fuatilia pesa, dai uwazi, na usikubali kuuzwa kwa maneno matamu. Kazi safi huanza na mwananchi anayeuliza maswali magumu. Tuko macho!",
-    "sms": "AFCON 2027: Motsepe anakuja kukagua viwanja Kenya wiki hii. Je, ni kazi ya ukweli au maigizo ya kisiasa? Fuatilia pesa zetu, dai uwazi. Usiibiwe!",
-    "reels": "[Visual: Fast cuts of unfinished stadium construction, shifting to a sharp, serious portrait of CAF President Patrice Motsepe, then text overlay showing 'AFCON 2027'].\n\n[Audio - Host, confident and direct]:\nRais wa CAF Patrice Motsepe yuko njiani kuja Kenya kukagua viwanja vya AFCON 2027!\n\n[Visual: Split screen showing politicians talking vs. empty or dusty construction sites].\n\n[Audio]:\nSwali ni moja: Je, anakwenda kukagua kazi halisi, ama ni sinema ya kupaka rangi na porojo za wanasiasa?\n\n[Visual: Bold text 'KENYA ON RECORD' with a magnifying glass icon over a stadium blueprint].\n\n[Audio]:\nPesa za umma lazima zionekane uwanjani. Usiwe mtazamaji tu, dai uwazi!"
+    "radio": "Good morning, dear listeners! You’re tuned into Kenya on Record, your trusted source for accountability on the airwaves. Today we focus on a fresh political development that’s stirring conversations across the nation. Deputy President Katherine Gachagua has broken his silence following the surprising move by former MP Malala Munyali, who has publicly abandoned the Democratic Change Party (DCP) to join the newly formed Sifuna Alliance.\n\nGachagua’s response was swift and measured. In a statement released to the press, he urged all Kenyans to look beyond the drama of party‑hopping and focus on the core issues: job creation, healthcare, and education. He warned that constant defections erode public trust and weaken our democratic institutions. Gachagua also highlighted that the DCP remains committed to its manifesto and will continue working for the people, regardless of individual departures.\n\nWhy does this matter to you? Political realignments often signal shifts in policy direction and resource allocation. If Malala’s switch influences the balance of power in Parliament, it could affect legislation on land reforms, tax policies, and even the upcoming budget. Moreover, the episode raises a larger question about accountability: are elected officials prioritising personal ambition over the promises made to voters?\n\nHere at Kenya on Record, we’ll keep you updated on how this saga unfolds, and we’ll hold every player to account. Stay tuned, stay informed, and remember: your voice matters.\n\n---\n\nKwa kifupi, Gachagua amesema kwamba mabadiliko ya chama yanapaswa kulazimisha viongozi kutekeleza ahadi kwa wananchi, si kujiendesha kwa tamaa binafsi. DCP itazidi kupigania maendeleo, bila kupuuza malalamiko ya umma.",
+    "voice_note": "Hey there! This is your Kenya on Record update for the week. Deputy President Katherine Gachagua has finally spoken out after Malala Munyali left the DCP to join Sifuna's new party. Gachagua reminded us that party switching shouldn't distract from the real issues—jobs, health, and education. He warned that these defections can erode trust in our democracy. While Malala's move might shift parliamentary dynamics, the DCP says it remains focused on delivering on its promises. Remember, every political shift is an opportunity for us to demand accountability. Stay alert, ask questions, and keep the conversation alive. That's all for now—stay tuned for more on Kenya on Record!",
+    "sms": "Usiibiwe tip: When politicians switch parties, ask how it will affect services you rely on—jobs, health, education. Hold them accountable!",
+    "reels": "This week on Kenya on Record, Deputy President Gachagua reacted to Malala Munyali's jump from DCP to Sifuna's party. He warned that party‑hopping can undermine trust, urging leaders to focus on jobs, health and education. Stay informed, demand accountability, and watch how this shift could reshape policy. Kenya on Record—your voice, your power."
   },
   "spend_usd": 0.0
 }
