@@ -2826,7 +2826,7 @@
           "link": "https://eastleighvoice.co.ke/news/438233/no-january-12-talks-with-iebc-if-miru-systems-deal-is-approved-gachagua"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": [
@@ -2889,7 +2889,14 @@
       "auto": true,
       "decided_at": "2026-12-29T14:03:12.805960+03:00",
       "photo_checked": "2026-12-29T14:08:46.501462+03:00",
-      "photo_fit": "2026-12-29T14:08:46.501477+03:00"
+      "photo_fit": "2026-12-29T14:08:46.501477+03:00",
+      "published_at": "2026-12-29T14:28:08.305617+03:00",
+      "ig_id": "18116900546251938",
+      "fb_id": "2559716451220101",
+      "story_id": "18364142527169695",
+      "fb_story_id": "2356069201642855",
+      "yt_id": "b65DZg0LPz0",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
