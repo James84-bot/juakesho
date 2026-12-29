@@ -605,7 +605,7 @@
           "published": "2026-12-29"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 2.5/10. Tie the story to Kenya – e.g., why the launch matters for Kenyan security, industry or policy – to give it relevance and demand."
@@ -646,7 +646,8 @@
       ],
       "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4163
+      "tg_msg": 4163,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w53-d3-sauti-r2",
@@ -1199,7 +1200,7 @@
           "link": "https://citizen.digital/article/iebc-confirms-award-of-election-technology-tender-to-miru-systems-after-8-court-cases-n395034"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 5.9/10. Remove the generic placeholder quote and replace with a genuine source attribution or specific detail."
@@ -1248,7 +1249,8 @@
       ],
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4149
+      "tg_msg": 4149,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w53-hot-1228e-r2",
@@ -1295,7 +1297,7 @@
           "published": "2026-12-28"
         }
       ],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 6.0/10. Pick a story from the current news list (1-10) to match the demand score required."
@@ -1339,7 +1341,8 @@
       "broll_credit": "Footage: fokus_media / Pixabay",
       "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4150
+      "tg_msg": 4150,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w53-hot-1228e-r3",
@@ -1379,7 +1382,7 @@
       "version": 2,
       "fix": "failed a guard rule",
       "quotes": [],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 4.8/10. Pick a story from the top 5 trending items in WHAT KENYA IS ON instead of item 8."
@@ -1418,7 +1421,8 @@
       ],
       "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4151
+      "tg_msg": 4151,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w53-hot-1228e-r4",
@@ -1467,7 +1471,7 @@
         }
       ],
       "quotes": [],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 4.5/10. Machine-generated textbook phrasing without a named agency or specific date makes this post unverified and stale."
@@ -1516,7 +1520,8 @@
       ],
       "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4164
+      "tg_msg": 4164,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w53-searching-1228",
@@ -1646,7 +1651,7 @@
         }
       ],
       "quotes": [],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 4.5/10. Generic explainer with a closing question about iTax that feels disconnected from current daily news demand."
@@ -1694,7 +1699,8 @@
       ],
       "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4165
+      "tg_msg": 4165,
+      "closed_why": "2026-w53-hot-1229m-r5 went out for this slot"
     },
     {
       "id": "2026-w53-hot-1228e-r5",
@@ -1737,7 +1743,7 @@
       "version": 4,
       "fix": "failed a guard rule",
       "quotes": [],
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 5.2/10. Remove the generic hashtag and make the action a concrete question about local governance."
@@ -1782,7 +1788,8 @@
       },
       "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4166
+      "tg_msg": 4166,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w53-hot-1229m-r2",
@@ -1826,7 +1833,7 @@
           "published": "2026-12-29"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "hook: the first line has no figure and no named person, place or body: it is a topic, not a hook"
@@ -1870,7 +1877,8 @@
       },
       "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4167
+      "tg_msg": 4167,
+      "closed_why": "2026-w53-hot-1229m-r5 went out for this slot"
     },
     {
       "id": "2026-w53-hot-1229m-r3",
@@ -1930,7 +1938,7 @@
           "link": "https://eastleighvoice.co.ke/news/438882/kenyan-artist-alfred-mwatika-paints-for-more-than-200-hours-to-reclaim-guinness-world-record-from-nigeria"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 4.6/10. Fix the human score by removing generic phrasing and adding specific local details."
@@ -1969,7 +1977,8 @@
       ],
       "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4168
+      "tg_msg": 4168,
+      "closed_why": "2026-w53-hot-1229m-r5 went out for this slot"
     },
     {
       "id": "2026-w53-hot-1229m-r4",
@@ -2022,7 +2031,7 @@
           "published": "2026-12-29"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 4.9/10. Lead with a striking, news‑worthy hook (e.g., a surprising statistic about Kenyan artists getting family funding) to grab scroll‑stoppers."
@@ -2064,7 +2073,8 @@
       ],
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4169
+      "tg_msg": 4169,
+      "closed_why": "2026-w53-hot-1229m-r5 went out for this slot"
     },
     {
       "id": "2026-w53-hot-1229m-r5",
@@ -2495,7 +2505,7 @@
       "version": 2,
       "fix": "failed a guard rule",
       "quotes": [],
-      "status": "approved",
+      "status": "published",
       "source_links": [
         {
           "outlet": "The Eastleigh Voice",
@@ -2545,7 +2555,14 @@
       "tg_msg": 4186,
       "auto": true,
       "decided_at": "2026-12-29T13:46:17.463261+03:00",
-      "auto_why": "best of 5 version(s): editor 6.4/10, every other check passed"
+      "auto_why": "best of 5 version(s): editor 6.4/10, every other check passed",
+      "published_at": "2026-12-29T14:09:32.508370+03:00",
+      "ig_id": "17922855342520770",
+      "fb_id": "1907983137011024",
+      "story_id": "18022741607989070",
+      "fb_story_id": "2388382068651117",
+      "yt_id": "NCZy686lS_E",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w53-hot-1229-r4",
@@ -2870,7 +2887,9 @@
       "reel": true,
       "tg_msg": 4192,
       "auto": true,
-      "decided_at": "2026-12-29T14:03:12.805960+03:00"
+      "decided_at": "2026-12-29T14:03:12.805960+03:00",
+      "photo_checked": "2026-12-29T14:08:46.501462+03:00",
+      "photo_fit": "2026-12-29T14:08:46.501477+03:00"
     }
   ],
   "scripts": {
