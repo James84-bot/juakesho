@@ -137,7 +137,7 @@
         "outlet": "UNESCO World Heritage Centre",
         "photo_query": "Mount Kenya peak Batian"
       },
-      "status": "awaiting",
+      "status": "dropped",
       "guard": {
         "errors": [
           "weak: editor scored 5.9/10. Add a concrete benefit or number (e.g., tourism revenue) to make the impact clearer."
@@ -178,7 +178,8 @@
       ],
       "track_credit": "Music: \"Who Likes to Party\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4183
+      "tg_msg": 4183,
+      "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
       "id": "2026-w53-d3-promise",
@@ -3102,7 +3103,9 @@
       "tg_msg": 4213,
       "auto": true,
       "decided_at": "2026-12-29T18:58:36.178800+03:00",
-      "auto_why": "best of 5 version(s): editor 5.7/10, every other check passed"
+      "auto_why": "best of 5 version(s): editor 5.7/10, every other check passed",
+      "photo_checked": "2026-12-29T19:25:10.945646+03:00",
+      "photo_fit": "2026-12-29T19:25:10.945659+03:00"
     },
     {
       "id": "2026-w53-hot-1229e-r2",
