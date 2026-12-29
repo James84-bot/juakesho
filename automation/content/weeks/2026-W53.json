@@ -3057,7 +3057,7 @@
           "published": "2026-12-29"
         }
       ],
-      "status": "awaiting",
+      "status": "approved",
       "guard": {
         "errors": [
           "weak: editor scored 5.7/10. Fix the action beat to demand a specific lawful action from the DCI instead of telling readers to follow proceedings."
@@ -3099,7 +3099,10 @@
       ],
       "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4213
+      "tg_msg": 4213,
+      "auto": true,
+      "decided_at": "2026-12-29T18:58:36.178800+03:00",
+      "auto_why": "best of 5 version(s): editor 5.7/10, every other check passed"
     },
     {
       "id": "2026-w53-hot-1229e-r2",
@@ -3141,7 +3144,7 @@
       "version": 1,
       "fix": "failed a guard rule",
       "quotes": [],
-      "status": "awaiting",
+      "status": "replaced",
       "source_links": [
         {
           "outlet": "Citizen Digital",
@@ -3191,7 +3194,8 @@
       ],
       "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4214
+      "tg_msg": 4214,
+      "closed_why": "2026-w53-hot-1229e went out for this slot"
     },
     {
       "id": "2026-w53-hot-1229e-r3",
@@ -3240,7 +3244,7 @@
           "published": "2026-12-29"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 5.5/10. Remove textbook phrases like 'Voters deserve transparent election preparations' and name specific parties instead of hiding behind generic labels."
@@ -3282,7 +3286,8 @@
       ],
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4215
+      "tg_msg": 4215,
+      "closed_why": "2026-w53-hot-1229e went out for this slot"
     },
     {
       "id": "2026-w53-hot-1229e-r4",
@@ -3326,7 +3331,7 @@
         }
       ],
       "quotes": [],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "no `side`: every post says side: government, opposition, both or none",
@@ -3375,18 +3380,37 @@
       ],
       "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4216
+      "tg_msg": 4216,
+      "closed_why": "2026-w53-hot-1229e went out for this slot"
     },
     {
       "id": "2026-w53-hot-1229e-r5",
       "template": "sauti",
-      "lane": "everyone",
-      "hot": true,
       "bg": "usiku",
+      "lane": "everyone",
       "publish_at": "2026-12-29T19:30:00+03:00",
+      "hot": true,
       "beat": "politics",
       "version": 4,
-      "status": "planned",
+      "kicker": "POLITICS",
+      "line": "Gachagua speaks after Malala joins Sifuna's party.",
+      "fact": "Former Deputy President Rigathi Gachagua responded after former Senator Cleophas Malala decamped to the opposition.",
+      "source": "Tuko News, 2026-12-27",
+      "photo_query": "Kenya National Assembly",
+      "event_query": "Gachagua Nairobi",
+      "headline": "Gachagua addresses Malala shift",
+      "beats": [
+        "Politics shifts as Malala moves.",
+        "Gachagua spoke on the change.",
+        "Will coalitions hold for 2027?",
+        "What does this change for your vote?"
+      ],
+      "caption": "Politics is local as realignments take shape before 2027. #LindaVihiga #SifunaLies #KenyaOnRecord",
+      "side": "opposition",
+      "tone": "criticism",
+      "impact": "Voters watch as leaders switch camps ahead of the 2027 elections.",
+      "message": "Leaders shift camps as 2027 political realignments begin.",
+      "action": "Check your voter registration status: SMS your ID number to 70000.",
       "avoid": [
         "Taxpayers can apply for 100% penalty relief from KRA by clearing principal tax.",
         "Politicians clash over governance and accountability ahead of the 2027 elections.",
@@ -3397,14 +3421,79 @@
         "Voters deserve transparent election preparations without chaos or backroom political deals.",
         "Gachagua speaks out after Malala dumps DCP for Sifuna's party."
       ],
-      "fix": "failed a guard rule"
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Tuko News",
+          "title": "\"Politics is local\": Gachagua speaks after Malala dumped DCP for Sifuna's party",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3VEUmdlbnYtTktBMmc2WGFnUlNVTEdiVzQ4c1F4REJ0bTk5dm5xYjl6VDdLYUxrN1JjWXRvR3pBUGdHQkhOZ2hoZWV2Sk9wbkFESXBNbGVrZlZ0X2QxakRCQzVxdzl3d1g0eUNCSFNtTU8yU1JsS2FSZHRhcTJhVWhMV3BkWDNWR0RGSEtyX2VNX1hCZ0FvX2xhLWFrSFFqM0N3M2NSakZwcC1kVTRTczE5Rm4?oc=5",
+          "published": "2026-12-27"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "'fact' is 115 chars (max 110)",
+          "no `who`: say who did it (office and name)",
+          "no `where`: say where (county, town or national)",
+          "no `when`: say when (the date, or the deadline)",
+          "gives the number 70000, which is in none of this post's reports: name the office people should go to and leave the number out",
+          "weak: editor scored 5.2/10. Replace textbook phrasing and vague summary beats with specific quotes, names, and concrete numbers from the report."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 6,
+        "clarity": 5,
+        "fresh": 4,
+        "voice": 4,
+        "craft": 5,
+        "picture": 4,
+        "hold": 5,
+        "demand": 9,
+        "action": 6,
+        "fair": 7,
+        "impact": 4,
+        "human": 4,
+        "avg": 5.2,
+        "note": "Replace textbook phrasing and vague summary beats with specific quotes, names, and concrete numbers from the report."
+      },
+      "trend": "#SifunaLies",
+      "drafted_at": "2026-12-29T18:52:06.462358+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1229e-r5-photo.jpg",
+      "photo_credit": "Photo: KBC Digital · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC Digital",
+      "photo_source": "https://www.kbc.co.ke/malala-quits-dcp-for-linda-mwananchi-rallies-opposition-behind-sifuna/",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1229e-r5-photo-2.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: KBC Digital",
+          "title": "Malala quits DCP for Linda Mwananchi, rallies opposition behind Sifuna"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Govt Reveals What New World Bank-Funded County Assembly Tracker Will Monitor"
+        }
+      ],
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/videos/2026-w53-hot-1229e-r5-broll.mp4",
+      "broll_credit": "Footage: Coverr-Free-Footage / Pixabay",
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4219,
+      "closed_why": "2026-w53-hot-1229e went out for this slot"
     }
   ],
   "scripts": {
-    "radio": "Good morning, dear listeners! You’re tuned into Kenya on Record, your trusted source for accountability on the airwaves. Today we focus on a fresh political development that’s stirring conversations across the nation. Deputy President Katherine Gachagua has broken his silence following the surprising move by former MP Malala Munyali, who has publicly abandoned the Democratic Change Party (DCP) to join the newly formed Sifuna Alliance.\n\nGachagua’s response was swift and measured. In a statement released to the press, he urged all Kenyans to look beyond the drama of party‑hopping and focus on the core issues: job creation, healthcare, and education. He warned that constant defections erode public trust and weaken our democratic institutions. Gachagua also highlighted that the DCP remains committed to its manifesto and will continue working for the people, regardless of individual departures.\n\nWhy does this matter to you? Political realignments often signal shifts in policy direction and resource allocation. If Malala’s switch influences the balance of power in Parliament, it could affect legislation on land reforms, tax policies, and even the upcoming budget. Moreover, the episode raises a larger question about accountability: are elected officials prioritising personal ambition over the promises made to voters?\n\nHere at Kenya on Record, we’ll keep you updated on how this saga unfolds, and we’ll hold every player to account. Stay tuned, stay informed, and remember: your voice matters.\n\n---\n\nKwa kifupi, Gachagua amesema kwamba mabadiliko ya chama yanapaswa kulazimisha viongozi kutekeleza ahadi kwa wananchi, si kujiendesha kwa tamaa binafsi. DCP itazidi kupigania maendeleo, bila kupuuza malalamiko ya umma.",
-    "voice_note": "Hey there! This is your Kenya on Record update for the week. Deputy President Katherine Gachagua has finally spoken out after Malala Munyali left the DCP to join Sifuna's new party. Gachagua reminded us that party switching shouldn't distract from the real issues—jobs, health, and education. He warned that these defections can erode trust in our democracy. While Malala's move might shift parliamentary dynamics, the DCP says it remains focused on delivering on its promises. Remember, every political shift is an opportunity for us to demand accountability. Stay alert, ask questions, and keep the conversation alive. That's all for now—stay tuned for more on Kenya on Record!",
-    "sms": "Usiibiwe tip: When politicians switch parties, ask how it will affect services you rely on—jobs, health, education. Hold them accountable!",
-    "reels": "This week on Kenya on Record, Deputy President Gachagua reacted to Malala Munyali's jump from DCP to Sifuna's party. He warned that party‑hopping can undermine trust, urging leaders to focus on jobs, health and education. Stay informed, demand accountability, and watch how this shift could reshape policy. Kenya on Record—your voice, your power."
+    "radio": "Good morning, listeners. Welcome to Kenya on Record. Today, we need to address the growing theater of public corruption claims.\n\nOver the past few weeks, we have seen politicians take to public podiums, exchanging heavy allegations about governor extortion and kickbacks in county administration. But here is the problem: in our country, political noise too often replaces legal action. A leader makes a sensational claim at a weekend event, headlines are generated, people debate on social media, and by next week, the story fades away without anyone being held responsible.\n\nPublic resources are not a game. Extortion is a serious criminal offense. When funds meant for local dispensaries, feeder roads, and water projects are siphoned off through political blackmail, it is the common citizen who suffers. If these claims are real, they belong in an investigation file, not at a political rally. And if these allegations are being fabricated to settle political debts, that too must be exposed.\n\nWe must demand a standard process. Politicians exchanging claims cannot be the jury. Investigative agencies—specifically the EACC and the DCI—must be allowed to independently audit all governor extortion allegations. Let forensic auditors follow the money, lay out the facts, and let the law take its course.\n\nKwa ufupi: Kurushiana maneno kwa wanasiasa kuhusu utapeli na ufisadi hauhalali kuwa ushahidi. Lazima mashirika ya uchunguzi kama EACC na DCI yapewe nafasi ya kukagua madai haya kwa kina ili sheria ifuate mkondo wake.",
+    "voice_note": "Habari yenu. We need to talk about these endless corruption claims flying around between politicians and governors. One side claims governors are being extorted; the other side points fingers right back. But notice how it always ends at press conferences and political rallies?\n\nThat is not accountability—that is political theater. Extortion is a crime, not a bargaining chip. If any leader has evidence that county funds are being demanded under the table, they shouldn't just talk to cameras; they must submit that evidence to the EACC and DCI.\n\nWe cannot run a country where serious economic crimes are used merely as political leverage while public services stall. Demand that your leaders take these claims to investigative agencies for a full audit. Process over noise, always. Pass this along.",
+    "sms": "Usiibiwe: Political press conferences about corruption are not evidence. Demand that EACC and DCI audit all governor extortion claims. Hold them accountable.",
+    "reels": "Every week, politicians stand before cameras accusing each other of extorting governors and demanding kickbacks. But when the press conference ends, no files are forwarded and no audits are done. We cannot run a country on political mudslinging. If a governor is being extorted, hand the evidence to EACC and DCI. We don’t need political noise; we need independent audits and real prosecution."
   },
   "spend_usd": 0.0
 }
