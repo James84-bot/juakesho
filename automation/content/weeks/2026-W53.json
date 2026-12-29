@@ -3497,6 +3497,93 @@
       "reel": true,
       "tg_msg": 4219,
       "closed_why": "2026-w53-hot-1229e went out for this slot"
+    },
+    {
+      "id": "2026-w53-searching-1229",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Tuesday 29 December",
+      "rows": [
+        {
+          "query": "birth certificate",
+          "label": "1K+",
+          "title": "The Ohio woman's latest child was born on Dec. 3, according to a birth certificate filed with Vinton County He",
+          "source": "Facebook",
+          "url": "https://www.facebook.com/Boston25News/posts/the-ohio-womans-latest-child-was-born-on-dec-3-according-to-a-birth-certificate/1689346049893721/"
+        },
+        {
+          "query": "lewis skelly",
+          "label": "200+",
+          "title": "Inside the rise and fall of Lewis-Skelly, from Arsenal's transfer U-turn and flawless record to sudden axing",
+          "source": "The Sun",
+          "url": "https://www.thesun.co.uk/sport/41533255/myles-lewis-skelly-arsenal-dropped-mikel-arteta/"
+        },
+        {
+          "query": "fifa funding kenya football",
+          "label": "200+",
+          "title": "Details of Billions Kenya is Set to Receive from FIFA",
+          "source": "Kenyans.co.ke",
+          "url": "https://www.kenyans.co.ke/news/130582-kenya-among-211-nations-eligible-ksh832-billion-fifa-football-funding"
+        },
+        {
+          "query": "south africa",
+          "label": "200+",
+          "title": "South Africa and India Launch Low-Cost Near-Space Access for African Science",
+          "source": "Space in Africa",
+          "url": "https://spaceinafrica.com/2026/12/29/south-africa-and-india-launch-low-cost-near-space-access-for-african-science/"
+        },
+        {
+          "query": "mansour abbas",
+          "label": "200+",
+          "title": "Mansour Abbas said to set one-month deadline for Eisenkot to add Ra’am to coalition",
+          "source": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/mansour-abbas-said-to-set-one-month-deadline-for-eisenkot-to-include-raam-in-coalition/"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "Facebook",
+          "link": "https://www.facebook.com/Boston25News/posts/the-ohio-womans-latest-child-was-born-on-dec-3-according-to-a-birth-certificate/1689346049893721/",
+          "title": "The Ohio woman's latest child was born on Dec. 3, according to a birth certificate filed with Vinton County He"
+        },
+        {
+          "outlet": "The Sun",
+          "link": "https://www.thesun.co.uk/sport/41533255/myles-lewis-skelly-arsenal-dropped-mikel-arteta/",
+          "title": "Inside the rise and fall of Lewis-Skelly, from Arsenal's transfer U-turn and flawless record to sudden axing"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "link": "https://www.kenyans.co.ke/news/130582-kenya-among-211-nations-eligible-ksh832-billion-fifa-football-funding",
+          "title": "Details of Billions Kenya is Set to Receive from FIFA"
+        },
+        {
+          "outlet": "Space in Africa",
+          "link": "https://spaceinafrica.com/2026/12/29/south-africa-and-india-launch-low-cost-near-space-access-for-african-science/",
+          "title": "South Africa and India Launch Low-Cost Near-Space Access for African Science"
+        },
+        {
+          "outlet": "The Times of Israel",
+          "link": "https://www.timesofisrael.com/mansour-abbas-said-to-set-one-month-deadline-for-eisenkot-to-include-raam-in-coalition/",
+          "title": "Mansour Abbas said to set one-month deadline for Eisenkot to add Ra’am to coalition"
+        }
+      ],
+      "publish_at": "2026-12-29T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-29T20:06:29+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 4228,
+      "auto": true,
+      "decided_at": "2026-12-29T20:06:33.718896+03:00"
     }
   ],
   "scripts": {
