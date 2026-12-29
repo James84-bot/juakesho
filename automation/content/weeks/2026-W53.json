@@ -93,94 +93,92 @@
       "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W53/2026-w53-d1-usiibiwe-r2.mp4. Has GitHub Pages finished deploying?"
     },
     {
-      "id": "2026-w53-d2-kenya-r2",
+      "id": "2026-w53-d2-kenya-r3",
       "template": "kenya",
       "lane": "young_pro",
       "series": "Kenya at its best",
-      "place": "Lake Nakuru, Nakuru",
-      "line": "Lake Nakuru National Park covers *188* square kilometres as a rhino sanctuary.",
-      "fact": "The park covers about 188 square kilometres and is fenced as a sanctuary for black and white rhinos.",
-      "source": "https://ke.chm-cbd.net/protected-areas/lake-nakuru-national-park",
-      "photo_query": "Lake Nakuru National Park flamingos Kenya",
-      "message": "Lake Nakuru National Park covers 188 square kilometres to protect rhinos.",
-      "action": "Plan a weekend visit to see the rhinos at Lake Nakuru.",
+      "place": "Mount Kenya",
+      "line": "Mount Kenya stands at *5,199 metres*, Africa's second-highest peak.",
+      "fact": "At 5,199 metres, Mount Kenya is the second highest peak in Africa, says UNESCO.",
+      "source": "https://whc.unesco.org/en/list/800",
+      "photo_query": "Mount Kenya peak Batian",
+      "message": "Mount Kenya is Africa's second-highest peak at 5,199 metres and sits in Mount Kenya National Park.",
+      "action": "Visit Mount Kenya National Park and see the peak yourself.",
       "beats": [
-        "Lake Nakuru National Park protects rhinos across *188* square kilometres.",
-        "Fences secure this home for black and white rhinos.",
-        "Where would you go for a weekend trip in Nakuru?"
+        "Mount Kenya is Africa's second-highest peak at *5,199 metres*.",
+        "It stands in Mount Kenya National Park in central Kenya.",
+        "Have you been there or would you like to go?"
       ],
-      "caption": "Lake Nakuru National Park covers about 188 square kilometres as a protected home for black and white rhinos. Tag who you would take on a road trip to Nakuru.\n\n#KenyaAtItsBest #KenyaOnRecord",
-      "who": "Kenya Wildlife Service",
-      "where": "Nakuru",
-      "when": "December 2026",
+      "caption": "Mount Kenya rises to *5,199 metres*, Africa's second-highest peak. It stands in Mount Kenya National Park in central Kenya. Have you been there or would you like to go?\n\n#KenyaAtItsBest #KenyaOnRecord",
       "side": "none",
       "tone": "credit",
-      "impact": "Fenced wildlife protection keeps rhinos safe within the sanctuary.",
+      "impact": "It shows Kenya has a world-class natural landmark worth protecting and visiting.",
       "bg": "usiku",
-      "publish_at": "2026-12-29T11:16:00+03:00",
-      "version": 1,
-      "fix": "failed a guard rule",
-      "material": {
-        "kind": "bank",
-        "key": "bank:lake-nakuru",
-        "id": "lake-nakuru",
-        "series": "Kenya at its best",
-        "place": "Lake Nakuru, Nakuru",
-        "name": "Lake Nakuru National Park",
-        "fact": "The park covers about 188 square kilometres and is fenced as a sanctuary for black and white rhinos.",
-        "source": "https://ke.chm-cbd.net/protected-areas/lake-nakuru-national-park",
-        "outlet": "Kenya Clearing House Mechanism (CBD)",
-        "photo_query": "Lake Nakuru National Park flamingos Kenya"
-      },
+      "publish_at": "2026-12-29T13:39:00+03:00",
       "source_links": [
         {
-          "outlet": "Kenya Clearing House Mechanism (CBD)",
-          "title": "Lake Nakuru National Park: The park covers about 188 square kilometres and is fenced as a sanctuary for black and white rhinos.",
-          "link": "https://ke.chm-cbd.net/protected-areas/lake-nakuru-national-park",
+          "outlet": "UNESCO World Heritage Centre",
+          "title": "Mount Kenya National Park: At 5,199 metres, Mount Kenya is the second highest peak in Africa, says UNESCO.",
+          "link": "https://whc.unesco.org/en/list/800",
           "published": ""
         }
       ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "material": {
+        "kind": "bank",
+        "key": "bank:mount-kenya",
+        "id": "mount-kenya",
+        "series": "Kenya at its best",
+        "place": "Mount Kenya",
+        "name": "Mount Kenya National Park",
+        "fact": "At 5,199 metres, Mount Kenya is the second highest peak in Africa, says UNESCO.",
+        "source": "https://whc.unesco.org/en/list/800",
+        "outlet": "UNESCO World Heritage Centre",
+        "photo_query": "Mount Kenya peak Batian"
+      },
       "status": "awaiting",
       "guard": {
         "errors": [
-          "weak: editor scored 6.6/10. Add a concrete travel detail like entry fees or driving time to make the showcase post truly useful."
+          "weak: editor scored 5.9/10. Add a concrete benefit or number (e.g., tourism revenue) to make the impact clearer."
         ],
         "warnings": [
-          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
         ]
       },
       "critic": {
-        "hook": 6,
-        "send": 7,
+        "hook": 3,
+        "send": 3,
         "clarity": 8,
-        "fresh": 6,
-        "voice": 7,
+        "fresh": 3,
+        "voice": 8,
         "craft": 7,
         "picture": 7,
-        "hold": 6,
-        "demand": 6,
-        "action": 6,
-        "fair": 8,
-        "impact": 6,
-        "human": 6,
-        "avg": 6.6,
-        "note": "Add a concrete travel detail like entry fees or driving time to make the showcase post truly useful."
+        "hold": 7,
+        "demand": 2,
+        "action": 7,
+        "fair": 9,
+        "impact": 5,
+        "human": 8,
+        "avg": 5.9,
+        "note": "Add a concrete benefit or number (e.g., tourism revenue) to make the impact clearer."
       },
-      "drafted_at": "2026-12-29T10:32:45.354825+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-d2-kenya-r2-photo.jpg",
-      "photo_credit": "Photo: Diego Delso / Wikimedia Commons, CC BY-SA 4.0",
+      "drafted_at": "2026-12-29T13:24:30.987373+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-d2-kenya-r3-photo.jpg",
+      "photo_credit": "Photo: Galkey / Wikimedia Commons, CC BY-SA 4.0",
       "photo_kind": "place",
       "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:Le%C3%B3n_(Panthera_leo),_parque_nacional_del_lago_Nakuru,_Kenia,_2024-05-18,_DD_59.jpg",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Mount_Kenya_Peaks.jpg",
       "shot_info": [
         {
-          "credit": "Photo: Diego Delso / Wikimedia Commons, CC BY-SA 4.0",
+          "credit": "Photo: Galkey / Wikimedia Commons, CC BY-SA 4.0",
           "title": ""
         }
       ],
       "track_credit": "Music: \"Who Likes to Party\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4162
+      "tg_msg": 4183
     },
     {
       "id": "2026-w53-d3-promise",
@@ -739,7 +737,8 @@
       ],
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4128
+      "tg_msg": 4128,
+      "fresh_checked": "2026-12-29T11:58:05.262715+03:00"
     },
     {
       "id": "2026-w53-d6-sauti",
@@ -2112,7 +2111,7 @@
           "link": "https://citizen.digital/article/knight-otuoma-from-kabaddi-to-rugby-guiding-lionesses-to-olympic-gold-and-earning-the-ogw-n396267"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": [
@@ -2160,7 +2159,14 @@
       "reel": true,
       "tg_msg": 4170,
       "auto": true,
-      "decided_at": "2026-12-29T11:53:03.470854+03:00"
+      "decided_at": "2026-12-29T11:53:03.470854+03:00",
+      "published_at": "2026-12-29T11:59:20.387630+03:00",
+      "ig_id": "18425213005086774",
+      "fb_id": "1319406420392734",
+      "story_id": "18106304783423655",
+      "fb_story_id": "1364363819480388",
+      "yt_id": "FNNkCDNFzV4",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w53-hot-1229b1029",
@@ -2224,7 +2230,7 @@
         }
       ],
       "quotes": [],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": [
@@ -2265,14 +2271,472 @@
       "reel": true,
       "tg_msg": 4171,
       "auto": true,
-      "decided_at": "2026-12-29T11:53:03.474995+03:00"
+      "decided_at": "2026-12-29T11:53:03.474995+03:00",
+      "published_at": "2026-12-29T12:02:12.196230+03:00",
+      "ig_id": "17900093472618445",
+      "fb_id": "1835149394440973",
+      "fb_story_id": "1514021855130470",
+      "yt_id": "wbrJM_m1lxU",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w53-hot-1229",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Job seekers",
+      "line": "Kenya Prisons Service announces *nationwide recruitment* of prison constables.",
+      "fact": "Recruitment of prison constables is free and takes place at designated centres.",
+      "message": "Kenya Prisons Service announced a nationwide recruitment drive for constables across all counties.",
+      "impact": "Unemployed youths across all counties get a chance at free public service jobs.",
+      "who": "Kenya Prisons Service",
+      "where": "National",
+      "when": "29 Dec 2026",
+      "side": "government",
+      "tone": "explainer",
+      "action": "Check the official requirements and designated recruitment centres before the date",
+      "photo_query": "Kenya police recruitment Kenya",
+      "source": "Tuko News, 2026-12-29",
+      "caption": "Kenya Prisons Service has announced nationwide recruitment of constables. The exercise is free at all designated centres. Never pay anyone for a recruitment slot.\n\nWill you or someone you know show up to apply?\n\n#JobsKE #KenyaPrisons #KenyaOnRecord",
+      "beats": [
+        "Kenya Prisons Service announced *nationwide recruitment* of constables.",
+        "The exercise is *free* across designated centres nationwide.",
+        "Applicants must meet clear *academic* and physical standards.",
+        "Will you or someone you know show up to apply?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-29T13:03:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Taxpayers can apply for 100% penalty relief from KRA by clearing principal tax.",
+        "Politicians clash over governance and accountability ahead of the 2027 elections.",
+        "Safaricom clarified why M-Pesa shows two names to protect user privacy.",
+        "Kenyan artist Alfred Mwatika painted for over 200 hours to reclaim the Guinness world record."
+      ],
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Tuko News",
+          "title": "Kenya Prisons Service Announces Mass Recruitment of Constables Nationwide, Sets Date",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVUFHa2poS0F6UWRrX004eWY4cGpxWWlXSG01ckFBa19vNEZsdzh3TVhWTmNBYm1Pd1psQTJhcW5ISTlEZEZYUkJMMzZNSzJFTUhtUzk4OW4yZmxGc3hSYlk3c29Obno2MWJoOXVGdTlIdExuZm1UUEZoelliLTVKN3NvU2Z3U0E3WDUzanBQT055RG10eTM3cWlUSmtrdTFQV0hTR19jVWVpbTFLUzZfUURiVzBiY0ZMRnBrd3RFd3h4MFEtSFNOR0d5Y1lyR21CRUE?oc=5",
+          "published": "2026-12-29"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.1/10. This evergreen job announcement is not among the top news stories Kenyans are discussing this week and uses generic phrasing."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 7,
+        "fresh": 4,
+        "voice": 5,
+        "craft": 5,
+        "picture": 6,
+        "hold": 5,
+        "demand": 4,
+        "action": 4,
+        "fair": 6,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.1,
+        "note": "This evergreen job announcement is not among the top news stories Kenyans are discussing this week and uses generic phrasing."
+      },
+      "drafted_at": "2026-12-29T12:18:56.599324+03:00",
+      "replaced_by": "2026-w53-hot-1229-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1229-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/130574-kenya-prisons-announces-january-recruitment-d-minimum-grade",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Kenya Prisons Announces Nationwide Recruitment for Constables"
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4184,
+      "closed_why": "2026-w53-hot-1229-r3 went out for this slot"
+    },
+    {
+      "id": "2026-w53-hot-1229-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Bungoma jobs",
+      "line": "Bungoma County advertised *293* public jobs for clerks and support staff.",
+      "fact": "Bungoma County Public Service Board advertised 293 vacancies for clerical and support staff.",
+      "source": "Tuko News, 2026-12-29",
+      "photo_query": "Nairobi skyline",
+      "message": "Bungoma County Public Service Board opened 293 public service vacancies for clerks and support staff.",
+      "action": "Apply online at bungoma.go.ke or share with someone looking for work",
+      "who": "Bungoma County Public Service Board",
+      "where": "Bungoma",
+      "when": "Jan 2027",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Bungoma job seekers get 293 new public service employment openings.",
+      "caption": "Bungoma County Public Service Board has opened 293 new jobs for clerical officers and support staff.\n\nReview the requirements and submit your application through bungoma.go.ke by January 2027.\n\nSave this post and send it to someone looking for work.\n\n#JobsKE #KenyaOnRecord",
+      "beats": [
+        "Bungoma County advertised *293* new public jobs for clerks.",
+        "The county board opened vacancies for clerical and support staff.",
+        "Applications close in January 2027 on the county portal.",
+        "Will you apply for a county job this year?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-29T13:03:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Taxpayers can apply for 100% penalty relief from KRA by clearing principal tax.",
+        "Politicians clash over governance and accountability ahead of the 2027 elections.",
+        "Safaricom clarified why M-Pesa shows two names to protect user privacy.",
+        "Kenyan artist Alfred Mwatika painted for over 200 hours to reclaim the Guinness world record.",
+        "Kenya Prisons Service announced a nationwide recruitment drive for constables across all counties."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Tuko News",
+          "title": "Jan 2027 vacancies: Kenyan county advertises 293 jobs for clerks, other posts",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSERKZnF6c3ZGMVhEYm9DMENmblVzMEpRdGpvQm9YLThhMFMwZ3lWa2RXRXlFTXJqbmZ1ZGNkVFJ5cnFFZ2lFQVlFMDd2Qi1WSG02eC1VMDkzSXlEbWxGUmJHeUExcVdJZ2JiUmJEbDEzSTF1RnlfWkxrVEgtM05UenVlem1QVWdPY2VqX1BpVFBTQnQ1aEtuTGRwTkR0SEtPeW5mSnM5clV3YmRNbnByaGszMzdXTDlHN1Q4?oc=5",
+          "published": "2026-12-29"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.0/10. Replace the generic Nairobi skyline photo query with a concrete Bungoma county office or job noticeboard scene."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 7,
+        "picture": 4,
+        "hold": 6,
+        "demand": 5,
+        "action": 5,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 6.0,
+        "note": "Replace the generic Nairobi skyline photo query with a concrete Bungoma county office or job noticeboard scene."
+      },
+      "drafted_at": "2026-12-29T12:31:17.155091+03:00",
+      "replaced_by": "2026-w53-hot-1229-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1229-r2-photo.jpg",
+      "photo_credit": "Photo: Shadychiri / Wikimedia Commons, CC BY 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Male_maasai_Ostrich_facing_the_Nairobi_Skyline_from_the_Nairobi_National_park.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Shadychiri / Wikimedia Commons, CC BY 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4185,
+      "closed_why": "2026-w53-hot-1229-r3 went out for this slot"
+    },
+    {
+      "id": "2026-w53-hot-1229-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "demand": 1,
+      "kicker": "Continental honours",
+      "line": "Sabastian Sawe is among *eight Kenyans* named in the 100 Most Influential Africans list.",
+      "fact": "The 2026 continental ranking honours 100 leaders in sports, governance and enterprise.",
+      "source": "The Eastleigh Voice, 2026-12-28",
+      "photo_query": "Nyayo National Stadium running track",
+      "message": "World champion Sabastian Sawe joined eight Kenyans honoured among 2026's 100 Most Influential Africans.",
+      "action": "Share this post with a friend who follows Kenyan athletics.",
+      "beats": [
+        "Sabastian Sawe made Africa's *top 100* most influential list.",
+        "*Eight Kenyans* earned spots on the 2026 continental roll.",
+        "How many track races did you watch this year?"
+      ],
+      "caption": "World half-marathon champion Sabastian Sawe and seven other Kenyans earned places on the 100 Most Influential Africans list for 2026.\n\nSend this to an athletics fan. How many races did you watch this year?\n\n#KenyaOnRecord #MostInfluentialAfricans #AthleticsKenya",
+      "who": "Sabastian Sawe",
+      "where": "National",
+      "when": "28 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Kenyan sports excellence earns continental recognition across athletics and leadership.",
+      "bg": "usiku",
+      "publish_at": "2026-12-29T13:51:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Taxpayers can apply for 100% penalty relief from KRA by clearing principal tax.",
+        "Politicians clash over governance and accountability ahead of the 2027 elections.",
+        "Safaricom clarified why M-Pesa shows two names to protect user privacy.",
+        "Kenyan artist Alfred Mwatika painted for over 200 hours to reclaim the Guinness world record.",
+        "Kenya Prisons Service announced a nationwide recruitment drive for constables across all counties.",
+        "Bungoma County Public Service Board opened 293 public service vacancies for clerks and support staff."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "status": "approved",
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "President Ruto, Sabastian Sawe among eight Kenyans named Most Influential Africans in 2026",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb29WVWNfRTkwM0lzNms5dXlMZkxQQkpSN1VJM3VJMnFndnA4MG13aGZuWUV0TEZxNHp0OWJZNmpNczFwOUN4dGQ0aGZId0RXMFI1Nm9jTmtfNE5MRDc5cmZ2VUcwX0E4UXYyTnp2TzVGZjBsUkFQaVUzLW9CaExDODJvRGw2QzdYRS1HbjJLZXQ3bDRTRDJIc0dzWE5wS1lOdVhVQVpKTEZDQ2I4elhESVd1ZE1KUU9oSG1FUEk2aDh3NHVVOXpnTmUxMXJsaTA?oc=5",
+          "published": "2026-12-28"
+        }
+      ],
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.4/10. Remove the generic hashtags and use a specific closing question about one of the athletes instead of generic track races."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 6,
+        "send": 7,
+        "clarity": 7,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 6,
+        "demand": 7,
+        "action": 6,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 6.4,
+        "note": "Remove the generic hashtags and use a specific closing question about one of the athletes instead of generic track races."
+      },
+      "drafted_at": "2026-12-29T12:35:46.783086+03:00",
+      "replaced_by": "2026-w53-hot-1229-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1229-r3-photo.jpg",
+      "photo_credit": "Photo: The Kenyan Diaspora Media",
+      "photo_kind": "posted",
+      "photo_outlet": "The Kenyan Diaspora Media",
+      "photo_source": "https://thekenyandiaspora.com/stories/9981/Sabastian-Sawe-wins-inaugural-world-athletics-moment-of-the-year-award-after-historic-sub_two_hour-marathon",
+      "shot_info": [
+        {
+          "credit": "Photo: The Kenyan Diaspora Media",
+          "title": "Sabastian Sawe wins inaugural world athletics moment of the year award after historic sub-two-hour marathon"
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4186,
+      "auto": true,
+      "decided_at": "2026-12-29T13:46:17.463261+03:00",
+      "auto_why": "best of 5 version(s): editor 6.4/10, every other check passed"
+    },
+    {
+      "id": "2026-w53-hot-1229-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Law graduates",
+      "line": "Kenya School of Law clarified *Pre-Bar exam rules* for foreign-trained law graduates.",
+      "fact": "Foreign-trained law graduates must clear the Pre-Bar examination to enter the Advocates Training Programme.",
+      "source": "Capital FM News, 2026-12-29",
+      "message": "Foreign-trained law graduates must meet clear Pre-Bar rules to join the Kenya School of Law.",
+      "impact": "Foreign law graduates now have clear guidelines to qualify and practice in Kenya.",
+      "action": "Check your Pre-Bar requirements on the Kenya School of Law website: ksl.ac.ke",
+      "who": "Kenya School of Law",
+      "where": "National",
+      "when": "29 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "photo_query": "Kenya School of Law Nairobi",
+      "beats": [
+        "Kenya School of Law clarified *Pre-Bar rules* for foreign graduates.",
+        "Foreign-trained advocates must pass the exam to *enter ATP training*.",
+        "The legal training clears graduates for admission to the *Kenyan Bar*.",
+        "Did you study your degree inside Kenya or abroad?"
+      ],
+      "caption": "Kenya School of Law has clarified Pre-Bar exam rules for foreign-trained graduates.\n\nForeign degree holders must pass the exam to join the Advocates Training Programme.\n\nDid you study your degree inside Kenya or abroad?\n\n#Education #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-29T13:03:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Taxpayers can apply for 100% penalty relief from KRA by clearing principal tax.",
+        "Politicians clash over governance and accountability ahead of the 2027 elections.",
+        "Safaricom clarified why M-Pesa shows two names to protect user privacy.",
+        "Kenyan artist Alfred Mwatika painted for over 200 hours to reclaim the Guinness world record.",
+        "Kenya Prisons Service announced a nationwide recruitment drive for constables across all counties.",
+        "Bungoma County Public Service Board opened 293 public service vacancies for clerks and support staff.",
+        "World champion Sabastian Sawe joined eight Kenyans honoured among 2026's 100 Most Influential Africans."
+      ],
+      "version": 3,
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Kenya School of Law clarifies Pre-Bar exam rules for foreign-trained law graduates",
+          "link": "https://capitalfm.africa/kenya-school-of-law-clarifies-pre-bar-exam-rules-for-foreign-trained-law-graduates/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-29"
+        }
+      ],
+      "fix": "failed a guard rule",
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.5/10. Start with a punchier hook that shows why this matters to Kenyan law graduates now, e.g., how it affects their ability to practice or earn."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 4,
+        "send": 3,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 7,
+        "craft": 6,
+        "picture": 4,
+        "hold": 5,
+        "demand": 3,
+        "action": 6,
+        "fair": 8,
+        "impact": 5,
+        "human": 7,
+        "avg": 5.5,
+        "note": "Start with a punchier hook that shows why this matters to Kenyan law graduates now, e.g., how it affects their ability to practice or earn."
+      },
+      "drafted_at": "2026-12-29T12:42:03.758372+03:00",
+      "replaced_by": "2026-w53-hot-1229-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1229-r4-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/130581-foreign-trained-law-graduates-required-kcse-grades-exempted-pre-bar-exam",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1229-r4-photo-2.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Kenya School of Law Clarifies Pre-Bar Exam Rules for Foreign-Trained Graduates"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Delight as Woman Who Started School at 11 Earns PhD at 78"
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4187,
+      "closed_why": "2026-w53-hot-1229-r3 went out for this slot"
+    },
+    {
+      "id": "2026-w53-hot-1229-r5",
+      "template": "sauti",
+      "bg": "usiku",
+      "lane": "everyone",
+      "publish_at": "2026-12-29T13:03:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "kicker": "AFCON 2027 hosting",
+      "line": "Musonye warns that stripping Kenya of AFCON 2027 hosting will be a betrayal.",
+      "fact": "Kenya, Uganda and Tanzania were awarded the 2027 Africa Cup of Nations as a joint bid.",
+      "source": "K24 Digital, 2026-12-29",
+      "photo_query": "Kasarani Stadium Nairobi",
+      "caption": "Kenya is set to co-host AFCON 2027 with Uganda and Tanzania. Musonye says stripping Kenya of the hosting rights would be a betrayal. Which Kenyan stadium should host a match? #AFCON2027 #KenyaOnRecord",
+      "avoid": [
+        "Taxpayers can apply for 100% penalty relief from KRA by clearing principal tax.",
+        "Politicians clash over governance and accountability ahead of the 2027 elections.",
+        "Safaricom clarified why M-Pesa shows two names to protect user privacy.",
+        "Kenyan artist Alfred Mwatika painted for over 200 hours to reclaim the Guinness world record.",
+        "Kenya Prisons Service announced a nationwide recruitment drive for constables across all counties.",
+        "Bungoma County Public Service Board opened 293 public service vacancies for clerks and support staff.",
+        "World champion Sabastian Sawe joined eight Kenyans honoured among 2026's 100 Most Influential Africans.",
+        "Foreign-trained law graduates must meet clear Pre-Bar rules to join the Kenya School of Law."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "beats": [
+        "Musonye says stripping Kenya of AFCON 2027 is betrayal",
+        "Awarded to Kenya, Uganda, Tanzania in 2026",
+        "Loss would cost jobs and tourism revenue",
+        "Demand answer from Sports Ministry"
+      ],
+      "source_links": [
+        {
+          "outlet": "K24 Digital",
+          "title": "AFCON 2027: Musonye warns stripping Kenya of hosting rights will be a betrayal",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObWFqa29HMzB2LXRpeW1FaUNWcFdmYm1mV29qY3hBaFJkUlFiSEVVODV2WUh3UXVfamJNQVptRUhwcm9VaF8tOWFrTmc1Z1BLMU8zeVQ0cTh2VmRjYi1MVzhnV1poMnp0SzFjZnQ5WFF0cXY3dWtNUkRlNGxvaDhrdVowanVpTXQyQy1XYVhGM3d5ejN0VkVmUUxzbjlHRFBYZC1SX1ZWZThacmhqZ1E4?oc=5",
+          "published": "2026-12-29"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "closer: a news Reel's last line is a question the viewer answers in the comments, ending in '?' and nothing after it (e.g. 'Tell us below: what did you pay for unga this week?')",
+          "weak: editor scored 6.6/10. Provide estimated job/tourism loss figures to strengthen impact and make the story more urgent."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 8,
+        "craft": 7,
+        "picture": 7,
+        "hold": 7,
+        "demand": 4,
+        "action": 7,
+        "fair": 8,
+        "impact": 5,
+        "human": 8,
+        "avg": 6.6,
+        "note": "Provide estimated job/tourism loss figures to strengthen impact and make the story more urgent."
+      },
+      "drafted_at": "2026-12-29T13:24:30.987408+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1229-r5-photo.jpg",
+      "photo_credit": "Photo: Endesia94 / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Inside_the_Kasarani_Stadium.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Endesia94 / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4188,
+      "closed_why": "2026-w53-hot-1229-r3 went out for this slot"
     }
   ],
   "scripts": {
-    "radio": "Sasa, na karibu kwenye Kenya on Record. Mimi ni mtangazaji wako, na leo tunatazama hazina yetu ya kipekee ya wanyamapori—Lake Nakuru National Park. Hifadhi hii muhimu inachukua eneo la kilomita za mraba mia moja themanini na nane, na lengo lake kuu ni kulinda faru wetu, ambao ni rasilimali adimu sana duniani. Kujua ukubwa huu wa hifadhi sio tu kujifunza jiografia, ni kuelewa jinsi rasilimali zetu za asili zinavyolindwa dhidi ya ujangili na uharibifu wa mazingira. Tunapozungumza kuhusu uwazi na uwajibikaji, inajumuisha pia kusimamia mali ya umma kwa manufaa ya kizazi kijacho. Ni jukumu letu kama wananchi kufuatilia jinsi mbuga zetu zinavyotunzwa na kuhakikisha hakuna ufisadi unaoweka wanyama hawa hatarini. Endelea kufuatilia Kenya on Record ili ujue mengi zaidi kuhusu jinsi ya kulinda urithi wetu. \n\n[Swahili Summary]\nKenya on Record inakumbusha wananchi umuhimu wa Lake Nakuru National Park yenye ukubwa wa kilomita za mraba 188. Hifadhi hii ni muhimu katika kulinda faru, na ni jukumu letu kufuatilia usimamizi bora wa maliasili zetu bila ufisadi.",
-    "voice_note": "Mambo vipi mwananchi? Hii ni Kenya on Record. Je, unajua kwamba Lake Nakuru National Park ina ukubwa wa kilomita za mraba mia moja themanini na nane? Eneo hili limewekwa maalum kulinda faru wetu dhidi ya ujangili. Kama Wakenya, ni jukumu letu kuhakikisha mbuga na maliasili zetu zinasimamiwa kwa uwazi na uwajibikaji. Usinyamaze wakati mali ya umma inaharibiwa. Fuatilia Kenya on Record kila wiki upate ukweli mtupu. Tuko pamoja!",
-    "sms": "Kenya on Record: Lake Nakuru National Park ina ukubwa wa km za mraba 188 kulinda faru. Fuatilia jinsi maliasili zetu zinavyosimamiwa kwa uwazi.",
-    "reels": "Unajua ukweli kuhusu Lake Nakuru National Park? Hifadhi hii inachukua kilomita za mraba mia moja themanini na nane, na kazi yake kuu ni kulinda faru wetu adimu! Lakini swali ni je, rasilimali hizi zinasimamiwa vipi? Fuatilia Kenya on Record tukuletee ukweli mtupu kuhusu uwajibikaji wa maliasili zetu!"
+    "radio": "Good morning, listeners of Kenya on Record. I’m your host, James, bringing you two important stories that affect every Kenyan.\n\nFirst, a reminder of the natural wonder we’re proud of – Mount Kenya. Standing at 5,199 metres, it is Africa’s second‑highest peak and lies within the protected Mount Kenya National Park. Its snow‑capped summits and rich biodiversity draw trekkers from around the world, but they also belong to us. Protecting the park means keeping illegal logging, poaching and unregulated tourism in check. If you see any activity that threatens this heritage, report it to the Kenya Wildlife Service.\n\nNow, onto a pressing household issue – stolen electricity meters. Criminals are cutting and swapping meters to steal power, which not only leaves you without reliable electricity but also forces the utility to raise tariffs for everyone. If your meter looks tampered with, has missing parts, or your bill spikes without a clear reason, contact Kenya Power immediately. Keep a photo of the meter, note the serial number, and demand a replacement. Community vigilance can stop these thieves and keep our electricity costs fair.\n\nRemember, staying informed and acting quickly protects both our environment and our wallets. Stay safe, stay vigilant, and keep supporting a transparent Kenya.\n\n---\nKwa kifupi, milima ya Kenya ni urithi wetu wa asili ambao tunapaswa kulinda, na mita ya umeme iliyopigwa wizi inaweza kuongeza bili zako. Taarifa tatizo hilo kwa Kenya Power haraka iwezekanavyo. Asanteni kwa kusikiliza Kenya on Record.",
+    "voice_note": "Hey there! This is James from Kenya on Record. Quick tip – check your electricity meter regularly. If you notice any tampering or an unexpected jump in your bill, call Kenya Power straight away. Reporting stolen meters helps keep electricity affordable for everyone. Stay safe and stay informed!",
+    "sms": "Check your electricity meter reading regularly; if it seems off, report to Kenya Power immediately to avoid over‑billing.",
+    "reels": "Did you know stolen electricity meters are driving up your power bills? Criminals cut and replace meters, leaving you without reliable power and utilities forced to raise rates for all. If your meter looks tampered with or your bill spikes suddenly, snap a photo, note the serial number and call Kenya Power now. Community action stops theft and keeps electricity affordable. Report today, protect tomorrow."
   },
   "spend_usd": 0.0
 }
