@@ -2897,13 +2897,120 @@
       "fb_story_id": "2356069201642855",
       "yt_id": "b65DZg0LPz0",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w53-hot-1229a",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Football fans",
+      "line": "CAF President Patrice Motsepe visits Kenya next month to inspect *AFCON 2027* stadium readiness.",
+      "fact": "Delegations will review tournament facilities across Kenya, Uganda, and Tanzania.",
+      "source": "KBC Digital, 2026-12-29, Citizen Digital, 2026-12-29",
+      "message": "CAF President Patrice Motsepe heads to Kenya to evaluate AFCON 2027 stadium readiness.",
+      "action": "Track AFCON 2027 stadium upgrades through the Sports Kenya portal",
+      "who": "CAF President Patrice Motsepe",
+      "where": "Nairobi",
+      "when": "January 2027",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Tournament readiness determines if Kenya hosts AFCON matches or loses rights.",
+      "photo_query": "Kasarani Stadium Nairobi Kenya",
+      "caption": "CAF President Patrice Motsepe leads an inspection tour to Kenya next month to review AFCON 2027 readiness. Preparations continue on key sports facilities across Nairobi.\n\nDo you believe our stadiums will be ready on time?\n\n#AFCON2027 #KenyaOnRecord",
+      "beats": [
+        "CAF boss Patrice Motsepe inspects *AFCON 2027* stadiums next month.",
+        "Delegates will review facilities across Kenya, Uganda, and Tanzania.",
+        "Inspectors want to see *progress* on major venue renovations.",
+        "Do you believe Kenya's stadiums will be *ready* on time?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-29T16:04:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Taxpayers can apply for 100% penalty relief from KRA by clearing principal tax.",
+        "Politicians clash over governance and accountability ahead of the 2027 elections.",
+        "Safaricom clarified why M-Pesa shows two names to protect user privacy.",
+        "Kenyan artist Alfred Mwatika painted for over 200 hours to reclaim the Guinness world record."
+      ],
+      "source_links": [
+        {
+          "outlet": "KBC Digital",
+          "title": "CAF President Dr Motsepe to visit Kenya,Uganda and Tanzania next month to gauge AFCON Preparations",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZS1XRk5adF93b3d1MS1wV1Fqcll6OGtZM2h6MndKa09RLXN2RUFGLXdibDZUV2t5YnlfZ2lmNW1MWkF1TG04UDg2ejU4LVdOeHY0MkFtTVNmQzlIV1ByMnc1WXVsTi1XcWcwSmxWS2hzd1VNeXVNeEwzYjZFZ2xnZUtBWlREUUVlS3lNeWJRcHlGcEFXb25lMEo1WV9hazJ3MjdIRzMtejc2VHp6djNTU3ZVOHdNQXRSRzhiMA?oc=5",
+          "published": "2026-12-29"
+        },
+        {
+          "outlet": "Citizen Digital",
+          "title": "Motsepe to lead CAF delegation to AFCON 2027 co-hosts as readiness drive intensifies",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFhFQURXUjd5NS1mcmRRT0k4VlFJOWpqNnpiekJEOEFES21FQ2N2OUpnWXFHeTVOSENXcnhJR0RvRHRDLW93MmJxSHFPQXBLVmc3YzdfbnJINFFINmZHdnhyX3RGbEdwdkh6SHl3OUZwU0twWHNVODNxNlNINEtOR3JQQ1FhREhqUlFwMW5zSFNRZXFIQTFxNGo0S2Z2eWhSUkVFRndlOFk2WlRXdURPTlFEX0oyVEJEQTB1dXQ4Y1Zpdw?oc=5",
+          "published": "2026-12-29"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "The CAF Technical Assessment Team is working with the globally respected professional services and auditing firm PwC. It has visited the bidding countries and is evaluating the submissions received. The host country for AFCON 2028 will be announced before the end of February 2027",
+          "speaker": "Motsepe",
+          "context": "“The CAF Technical Assessment Team is working with the globally respected professional services and auditing firm PwC. It has visited the bidding countries and is evaluating the submissions received. The host country for AFCON 2028 will be announced before the end of February 2027,” Motsepe said.",
+          "outlet": "KBC Digital",
+          "link": "https://www.kbc.co.ke/caf-president-dr-motsepe-to-visit-kenyauganda-and-tanzania-next-month-to-gauge-afcon-preparations/"
+        },
+        {
+          "text": "The CAF Technical Assessment Team is working with the globally respected professional services and auditing firm PwC. It has visited the bidding countries and is evaluating the submissions received. The host country for AFCON 2028 will be announced before the end of February 2027",
+          "speaker": "Motsepe",
+          "context": "“The CAF Technical Assessment Team is working with the globally respected professional services and auditing firm PwC. It has visited the bidding countries and is evaluating the submissions received. The host country for AFCON 2028 will be announced before the end of February 2027,” Motsepe said.",
+          "outlet": "KBC Digital",
+          "link": "https://www.kbc.co.ke/caf-president-dr-motsepe-to-visit-kenyauganda-and-tanzania-next-month-to-gauge-afcon-preparations/"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 7,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 8,
+        "action": 5,
+        "fair": 7,
+        "impact": 7,
+        "human": 6,
+        "avg": 7.2,
+        "note": "Remove the forced hashtag and ground the action beat in a direct question about stadium deadlines instead of pointing to a portal."
+      },
+      "drafted_at": "2026-12-29T14:39:26.326280+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1229a-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/caf-president-dr-motsepe-to-visit-kenyauganda-and-tanzania-next-month-to-gauge-afcon-preparations/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "CAF President Dr Motsepe to visit Kenya,Uganda and Tanzania next month to gauge AFCON Preparations"
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4205,
+      "auto": true,
+      "decided_at": "2026-12-29T14:41:46.515386+03:00"
     }
   ],
   "scripts": {
-    "radio": "Good evening listeners, this is Kenya on Record. Reports this week indicate that former Deputy President Rigathi Gachagua has withdrawn from consultative talks regarding the Independent Electoral and Boundaries Commission. According to statements from his team, the decision comes after the state awarded the contract for election technology systems to South Korean firm Miru Systems.\n\nThe deployment of this technology has generated divergent views among stakeholders. Critics and opposition figures have questioned the procurement process and raised concerns regarding the firm's past record in other jurisdictions, arguing that crucial electoral infrastructure requires broad political consensus to build credibility. On the other hand, government officials maintain that the procurement adhered strictly to public procurement laws and was finalized to guarantee that the commission is technologically prepared well ahead of future electoral cycles.\n\nAs the debate continues, the focus for ordinary citizens remains the preservation of institutional integrity, fiscal prudence, and a transparent electoral framework.\n\nKwa ufupi: Aliyekuwa Naibu Rais Rigathi Gachagua amejiondoa kwenye mazungumzo kuhusu IEBC kufuatia uamuzi wa kutoa kandarasi ya teknolojia ya uchaguzi kwa kampuni ya Miru Systems. Wakati wakosoaji wakitaka uwazi na maridhiano ya kisiasa, serikali inasisitiza kwamba sheria za ununuzi zilizingatiwa ili kuhakikisha maandalizi yanaendelea bila kuchelewa.",
-    "voice_note": "Habari zenu. Here is your Kenya on Record briefing for the week. Reports confirm that Rigathi Gachagua has pulled out of negotiations concerning the IEBC. The withdrawal followed the state's award of the election technology systems tender to Miru Systems. Statements from Gachagua's camp indicate deep concerns over the transparency of the vendor selection and the lack of consensus among political players. Meanwhile, state representatives defend the move, stating that the procurement followed statutory guidelines to ensure the electoral body is adequately equipped without undue delays. For us as citizens, the central issue is clear: credibility in an election begins years before voting day, through transparent procurement and public confidence in the systems used. We will keep following the procurement audits and policy shifts closely. Stay informed.",
-    "sms": "Usiibiwe: Public procurement of election tech impacts your vote. Demand transparency and audit reports from IEBC early, not during elections.",
-    "reels": "According to political reports this week, Rigathi Gachagua has pulled out of the IEBC consultative talks after the state awarded the election technology tender to Miru Systems. While his camp raises questions over procurement transparency and international track records, state officials maintain the award followed statutory procedures to ensure election readiness. In democratic systems, electoral technology relies not just on code, but on public confidence. Follow Kenya on Record for the facts."
+    "radio": "Sasa, na karibu kwa Kenya on Record. Mimi ni wako wa ukweli, na leo tunasonga mbele na swali moja kuu: Je, tuko tayari kwa AFCON 2027, ama tunajidanganya?\n\nWiki hii, Rais wa CAF Patrice Motsepe anasafiri hadi hapa Kenya kukagua jinsi maandalizi ya viwanja vyetu yanavyoendelea. Hii si ziara ya chai na mandazi, ndugu zangu. Hii ni mtihani mzito ambao unatuweka kwenye rada ya kimataifa.\n\nKumbuka, tulipewa heshima hii kubwa ya kuandaa AFCON 2027 pamoja na majirani zetu, lakini tangu wakati huo, ni sarakasi gani tumeshuhudia? Makaratasi yamekuwa mengi, michoro imepambwa kwenye runinga, lakini ukitembelea uwanja wa Kasarani ama Nyayo, unaona mabadiliko ya kweli au ni porojo za wanasiasa?\n\nHii ndiyo sababu wananchi lazima tuamke. Mradi huu sio tu kuhusu mpira wa miguu; ni kuhusu pesa za umma, uchumi wa vijana wetu, na heshima ya taifa letu. Motsepe anakuja kuona ukweli chini ya ardhi, sio hadithi za ofisini. Tunahitaji uwazi. Wakandarasi wanafanya kazi usiku na mchana, ama wanapiga zogo tu ili watoe pesa?\n\nTunalinda rasilimali zetu kwa kuuliza maswali Magumu. Usikubali kudanganywa na ahadi za hewani. Kenya on Record tunasema: Kazi iwe wazi!\n\n**Muhtasari wa Kiswahili:**\nRais wa CAF Patrice yuko njiani kuja Kenya kukagua maandalizi ya viwanja vya AFCON 2027. Hii ni ziara muhimu ya kupima ukweli kama kweli tuko tayari ama ni porojo tu za wanasiasa zinazomeza pesa za umma. Wananchi wanapaswa kuwa macho na kudai uwazi.",
+    "voice_note": "Sasa, mwananchi mwenzangu! Sikia hii: Rais wa CAF Patrice Motsepe anakuja Kenya wiki hii kukagua viwanja vyetu vya AFCON 2027. Sasa swali ni moja tu: Je, anakwenda kuonyeshwa miradi halisi ya ukweli, ama ni ile ‘site’ ya maigizo ya kupaka rangi na kuweka mchanga kwa haraka kabla haja fika? Hii sio wakati wa kuchezea hela za umma kwa sababu ya sifa za uongo. Mradi huu ni wetu sote, na pesa zilizotengwa lazima zionekane uwanjani. Fuatilia pesa, dai uwazi, na usikubali kuuzwa kwa maneno matamu. Kazi safi huanza na mwananchi anayeuliza maswali magumu. Tuko macho!",
+    "sms": "AFCON 2027: Motsepe anakuja kukagua viwanja Kenya wiki hii. Je, ni kazi ya ukweli au maigizo ya kisiasa? Fuatilia pesa zetu, dai uwazi. Usiibiwe!",
+    "reels": "[Visual: Fast cuts of unfinished stadium construction, shifting to a sharp, serious portrait of CAF President Patrice Motsepe, then text overlay showing 'AFCON 2027'].\n\n[Audio - Host, confident and direct]:\nRais wa CAF Patrice Motsepe yuko njiani kuja Kenya kukagua viwanja vya AFCON 2027!\n\n[Visual: Split screen showing politicians talking vs. empty or dusty construction sites].\n\n[Audio]:\nSwali ni moja: Je, anakwenda kukagua kazi halisi, ama ni sinema ya kupaka rangi na porojo za wanasiasa?\n\n[Visual: Bold text 'KENYA ON RECORD' with a magnifying glass icon over a stadium blueprint].\n\n[Audio]:\nPesa za umma lazima zionekane uwanjani. Usiwe mtazamaji tu, dai uwazi!"
   },
   "spend_usd": 0.0
 }
