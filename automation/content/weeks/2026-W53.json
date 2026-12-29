@@ -93,90 +93,94 @@
       "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W53/2026-w53-d1-usiibiwe-r2.mp4. Has GitHub Pages finished deploying?"
     },
     {
-      "id": "2026-w53-d2-kenya",
+      "id": "2026-w53-d2-kenya-r2",
       "template": "kenya",
       "lane": "young_pro",
       "series": "Kenya at its best",
-      "message": "The Mau Mau Post Office tree in Aberdare was a secret message drop.",
-      "action": "Visit the Aberdare ranges and explore our rich history.",
+      "place": "Lake Nakuru, Nakuru",
+      "line": "Lake Nakuru National Park covers *188* square kilometres as a rhino sanctuary.",
+      "fact": "The park covers about 188 square kilometres and is fenced as a sanctuary for black and white rhinos.",
+      "source": "https://ke.chm-cbd.net/protected-areas/lake-nakuru-national-park",
+      "photo_query": "Lake Nakuru National Park flamingos Kenya",
+      "message": "Lake Nakuru National Park covers 188 square kilometres to protect rhinos.",
+      "action": "Plan a weekend visit to see the rhinos at Lake Nakuru.",
       "beats": [
-        "The Aberdare *Post Office* tree is a living piece of history.",
-        "Mau Mau fighters used a hollow mugumo tree as a secret drop.",
-        "Fighters exchanged vital messages inside the tree trunk.",
-        "Who would you take on a hike through the Aberdares?"
+        "Lake Nakuru National Park protects rhinos across *188* square kilometres.",
+        "Fences secure this home for black and white rhinos.",
+        "Where would you go for a weekend trip in Nakuru?"
       ],
-      "photo_query": "Aberdare National Park waterfall Kenya",
-      "source": "https://kws.go.ke/park/aberdare-national-park/",
-      "fact": "Its Mau Mau Post Office tree, a mugumo fig, was a secret message drop for Mau Mau fighters.",
-      "place": "Aberdare ranges, Nyeri",
-      "line": "Deep in the Aberdare forest stands a *mugumo* tree that served as a secret post office for freedom fighters.",
-      "caption": "History lives in our forests. The Mau Mau Post Office in Aberdare National Park served as a secret drop for fighters during the struggle. Tag who you would take on a trek through the Aberdares.\n\n#KenyaAtItsBest #KenyaOnRecord",
-      "bg": "usiku",
-      "publish_at": "2026-12-29T11:15:00+03:00",
+      "caption": "Lake Nakuru National Park covers about 188 square kilometres as a protected home for black and white rhinos. Tag who you would take on a road trip to Nakuru.\n\n#KenyaAtItsBest #KenyaOnRecord",
+      "who": "Kenya Wildlife Service",
+      "where": "Nakuru",
+      "when": "December 2026",
       "side": "none",
       "tone": "credit",
+      "impact": "Fenced wildlife protection keeps rhinos safe within the sanctuary.",
+      "bg": "usiku",
+      "publish_at": "2026-12-29T11:16:00+03:00",
+      "version": 1,
+      "fix": "failed a guard rule",
       "material": {
         "kind": "bank",
-        "key": "bank:aberdare",
-        "id": "aberdare",
+        "key": "bank:lake-nakuru",
+        "id": "lake-nakuru",
         "series": "Kenya at its best",
-        "place": "Aberdare ranges, Nyeri",
-        "name": "Aberdare National Park",
-        "fact": "Its Mau Mau Post Office tree, a mugumo fig, was a secret message drop for Mau Mau fighters.",
-        "source": "https://kws.go.ke/park/aberdare-national-park/",
-        "outlet": "Kenya Wildlife Service",
-        "photo_query": "Aberdare National Park waterfall Kenya"
+        "place": "Lake Nakuru, Nakuru",
+        "name": "Lake Nakuru National Park",
+        "fact": "The park covers about 188 square kilometres and is fenced as a sanctuary for black and white rhinos.",
+        "source": "https://ke.chm-cbd.net/protected-areas/lake-nakuru-national-park",
+        "outlet": "Kenya Clearing House Mechanism (CBD)",
+        "photo_query": "Lake Nakuru National Park flamingos Kenya"
       },
       "source_links": [
         {
-          "outlet": "Kenya Wildlife Service",
-          "title": "Aberdare National Park: Its Mau Mau Post Office tree, a mugumo fig, was a secret message drop for Mau Mau fighters.",
-          "link": "https://kws.go.ke/park/aberdare-national-park/",
+          "outlet": "Kenya Clearing House Mechanism (CBD)",
+          "title": "Lake Nakuru National Park: The park covers about 188 square kilometres and is fenced as a sanctuary for black and white rhinos.",
+          "link": "https://ke.chm-cbd.net/protected-areas/lake-nakuru-national-park",
           "published": ""
         }
       ],
       "status": "awaiting",
       "guard": {
         "errors": [
-          "source link does not open (https://kws.go.ke/park/aberdare-national-park/): use a real page or a headline id"
+          "weak: editor scored 6.6/10. Add a concrete travel detail like entry fees or driving time to make the showcase post truly useful."
         ],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
         ]
       },
       "critic": {
-        "hook": 8,
-        "send": 8,
+        "hook": 6,
+        "send": 7,
         "clarity": 8,
-        "fresh": 8,
-        "voice": 8,
-        "craft": 8,
-        "picture": 8,
-        "hold": 8,
-        "demand": 8,
-        "action": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 6,
+        "demand": 6,
+        "action": 6,
         "fair": 8,
-        "impact": 8,
-        "human": 8,
-        "avg": 8.0,
-        "note": "Well-balanced evergreen showcase, clear local history detail."
+        "impact": 6,
+        "human": 6,
+        "avg": 6.6,
+        "note": "Add a concrete travel detail like entry fees or driving time to make the showcase post truly useful."
       },
-      "drafted_at": "2026-12-27T17:16:30.172080+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-d2-kenya-photo.jpg",
-      "photo_credit": "Photo: Ronald Robert / Wikimedia Commons, CC BY-SA 4.0",
+      "drafted_at": "2026-12-29T10:32:45.354825+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-d2-kenya-r2-photo.jpg",
+      "photo_credit": "Photo: Diego Delso / Wikimedia Commons, CC BY-SA 4.0",
       "photo_kind": "place",
       "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:With_Media_Team_on_second_familiarisation_Tour_by_Aberdares_Waterfalls.jpg",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Le%C3%B3n_(Panthera_leo),_parque_nacional_del_lago_Nakuru,_Kenia,_2024-05-18,_DD_59.jpg",
       "shot_info": [
         {
-          "credit": "Photo: Ronald Robert / Wikimedia Commons, CC BY-SA 4.0",
+          "credit": "Photo: Diego Delso / Wikimedia Commons, CC BY-SA 4.0",
           "title": ""
         }
       ],
-      "track_credit": "Music: \"Space Jazz\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "track_credit": "Music: \"Who Likes to Party\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4079,
-      "fresh_checked": "2026-12-28T13:26:38.385648+03:00"
+      "tg_msg": 4162
     },
     {
       "id": "2026-w53-d3-promise",
@@ -603,7 +607,7 @@
           "published": "2026-12-29"
         }
       ],
-      "status": "drafted",
+      "status": "awaiting",
       "guard": {
         "errors": [
           "weak: editor scored 2.5/10. Tie the story to Kenya – e.g., why the launch matters for Kenyan security, industry or policy – to give it relevance and demand."
@@ -630,7 +634,21 @@
         "avg": 2.5,
         "note": "Tie the story to Kenya – e.g., why the launch matters for Kenyan security, industry or policy – to give it relevance and demand."
       },
-      "drafted_at": "2026-12-29T09:22:56.764130+03:00"
+      "drafted_at": "2026-12-29T09:22:56.764130+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-d1-sauti-r3-photo.jpg",
+      "photo_credit": "Photo: The Defense Post",
+      "photo_kind": "posted",
+      "photo_outlet": "The Defense Post",
+      "photo_source": "https://thedefensepost.com/2026/12/22/japan-military-space-surveillance-satellite/",
+      "shot_info": [
+        {
+          "credit": "Photo: The Defense Post",
+          "title": "Japan Sets February Launch for First Military Space Surveillance Satellite"
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4163
     },
     {
       "id": "2026-w53-d3-sauti-r2",
@@ -1450,7 +1468,7 @@
         }
       ],
       "quotes": [],
-      "status": "drafted",
+      "status": "awaiting",
       "guard": {
         "errors": [
           "weak: editor scored 4.5/10. Machine-generated textbook phrasing without a named agency or specific date makes this post unverified and stale."
@@ -1478,7 +1496,28 @@
         "note": "Machine-generated textbook phrasing without a named agency or specific date makes this post unverified and stale."
       },
       "drafted_at": "2026-12-29T08:35:02.021068+03:00",
-      "replaced_by": "2026-w53-hot-1228e-r5"
+      "replaced_by": "2026-w53-hot-1228e-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1228e-r4-photo.jpg",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "topic",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/128726-treasury-begins-bids-evaluation-460km-nairobi-mombasa-expressway",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1228e-r4-photo-2.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Treasury Gives Progress Update on Nairobi-Mombasa Expressway Project"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Treasury Faces Scrutiny Over 13 New Loans as Public Debt Reaches Ksh13.5 Trillion"
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4164
     },
     {
       "id": "2026-w53-searching-1228",
@@ -1608,7 +1647,7 @@
         }
       ],
       "quotes": [],
-      "status": "drafted",
+      "status": "awaiting",
       "guard": {
         "errors": [
           "weak: editor scored 4.5/10. Generic explainer with a closing question about iTax that feels disconnected from current daily news demand."
@@ -1635,7 +1674,28 @@
         "note": "Generic explainer with a closing question about iTax that feels disconnected from current daily news demand."
       },
       "drafted_at": "2026-12-29T08:35:02.021238+03:00",
-      "replaced_by": "2026-w53-hot-1229m-r2"
+      "replaced_by": "2026-w53-hot-1229m-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1229m-photo.jpg",
+      "photo_credit": "Photo: KBC Digital · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC Digital",
+      "photo_source": "https://www.kbc.co.ke/kra-to-expand-tax-collection-as-amnesty-gives-relief-to-kenyans/",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1229m-photo-2.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: KBC Digital",
+          "title": "KRA to expand tax collection as amnesty gives relief to Kenyans"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "KRA Staff to Get Additional Bonuses Under New Law"
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4165
     },
     {
       "id": "2026-w53-hot-1228e-r5",
@@ -1678,7 +1738,7 @@
       "version": 4,
       "fix": "failed a guard rule",
       "quotes": [],
-      "status": "drafted",
+      "status": "awaiting",
       "guard": {
         "errors": [
           "weak: editor scored 5.2/10. Remove the generic hashtag and make the action a concrete question about local governance."
@@ -1704,7 +1764,26 @@
         "avg": 5.2,
         "note": "Remove the generic hashtag and make the action a concrete question about local governance."
       },
-      "drafted_at": "2026-12-29T08:37:41.466514+03:00"
+      "drafted_at": "2026-12-29T08:37:41.466514+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1228e-r5-photo.jpg",
+      "photo_credit": "Photo: The Standard",
+      "photo_kind": "posted",
+      "photo_outlet": "The Standard",
+      "photo_source": "https://www.standardmedia.co.ke/article/2001565038/sifuna-mocks-ruto-s-turkana-fall",
+      "shot_info": [
+        {
+          "credit": "Photo: The Standard",
+          "title": "Sifuna mocks Ruto's Turkana fall"
+        }
+      ],
+      "tv_clip": {
+        "channel": "KTN News",
+        "title": "Ruto's Fall in Turkana: Sifuna Predicts End of Kenya Kwanza Administration",
+        "url": "https://www.youtube.com/watch?v=G18aNjY59tI"
+      },
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4166
     },
     {
       "id": "2026-w53-hot-1229m-r2",
@@ -1748,7 +1827,7 @@
           "published": "2026-12-29"
         }
       ],
-      "status": "drafted",
+      "status": "awaiting",
       "guard": {
         "errors": [
           "hook: the first line has no figure and no named person, place or body: it is a topic, not a hook"
@@ -1775,7 +1854,24 @@
         "note": "Solid everyday tech update post, meets all clarity and human writing criteria."
       },
       "drafted_at": "2026-12-29T08:37:41.466540+03:00",
-      "replaced_by": "2026-w53-hot-1229m-r3"
+      "replaced_by": "2026-w53-hot-1229m-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1229m-r2-photo.jpg",
+      "photo_credit": "Photo: People Daily",
+      "photo_kind": "posted",
+      "photo_outlet": "People Daily",
+      "photo_source": "https://peopledaily.digital/news/safaricom-responds-to-customer-over-forgotten-m-pesa-pin",
+      "shot_info": [
+        {
+          "credit": "Photo: People Daily",
+          "title": "Safaricom responds to customer over forgotten M-PESA PIN"
+        }
+      ],
+      "ink": {
+        "2": "#FFFFFF"
+      },
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4167
     },
     {
       "id": "2026-w53-hot-1229m-r3",
@@ -1835,7 +1931,7 @@
           "link": "https://eastleighvoice.co.ke/news/438882/kenyan-artist-alfred-mwatika-paints-for-more-than-200-hours-to-reclaim-guinness-world-record-from-nigeria"
         }
       ],
-      "status": "drafted",
+      "status": "awaiting",
       "guard": {
         "errors": [
           "weak: editor scored 4.6/10. Fix the human score by removing generic phrasing and adding specific local details."
@@ -1860,7 +1956,21 @@
         "note": "Fix the human score by removing generic phrasing and adding specific local details."
       },
       "drafted_at": "2026-12-29T08:39:03.305574+03:00",
-      "replaced_by": "2026-w53-hot-1229m-r4"
+      "replaced_by": "2026-w53-hot-1229m-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1229m-r3-photo.jpg",
+      "photo_credit": "Photo: Jlewistexas / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Kenya_50_Shilling_banknote,_reverse.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Jlewistexas / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4168
     },
     {
       "id": "2026-w53-hot-1229m-r4",
@@ -1913,7 +2023,7 @@
           "published": "2026-12-29"
         }
       ],
-      "status": "drafted",
+      "status": "awaiting",
       "guard": {
         "errors": [
           "weak: editor scored 4.9/10. Lead with a striking, news‑worthy hook (e.g., a surprising statistic about Kenyan artists getting family funding) to grab scroll‑stoppers."
@@ -1941,7 +2051,21 @@
         "note": "Lead with a striking, news‑worthy hook (e.g., a surprising statistic about Kenyan artists getting family funding) to grab scroll‑stoppers."
       },
       "drafted_at": "2026-12-29T08:50:30.141732+03:00",
-      "replaced_by": "2026-w53-hot-1229m-r5"
+      "replaced_by": "2026-w53-hot-1229m-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1229m-r4-photo.jpg",
+      "photo_credit": "Photo: Nairobi123 / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Eastern_Bypass,_Nairobi.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Nairobi123 / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4169
     },
     {
       "id": "2026-w53-hot-1229m-r5",
@@ -1988,7 +2112,7 @@
           "link": "https://citizen.digital/article/knight-otuoma-from-kabaddi-to-rugby-guiding-lionesses-to-olympic-gold-and-earning-the-ogw-n396267"
         }
       ],
-      "status": "drafted",
+      "status": "approved",
       "guard": {
         "errors": [],
         "warnings": [
@@ -2020,14 +2144,135 @@
         "avg": 7.4,
         "note": "Replace the generic rugby‑ball image with a photo of Otuoma holding the Olympic gold medal alongside the Lionesses."
       },
-      "drafted_at": "2026-12-29T08:58:29.308742+03:00"
+      "drafted_at": "2026-12-29T08:58:29.308742+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1229m-r5-photo.jpg",
+      "photo_credit": "Photo: Jorge Láscar from Bogotá, Colombia / Wikimedia Commons, CC BY-SA 2.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Parliament_Buildings,_Nairobi,_Kenya_-entrance-15April2010.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Jorge Láscar from Bogotá, Colombia / Wikimedia Commons, CC BY-SA 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4170,
+      "auto": true,
+      "decided_at": "2026-12-29T11:53:03.470854+03:00"
+    },
+    {
+      "id": "2026-w53-hot-1229b1029",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Kenyans",
+      "line": "Police recovered *22* stolen Kenya Power meters during a raid in Nairobi.",
+      "fact": "Four persons of interest were arrested in Nairobi as police recovered meters and 28 circuit interface units.",
+      "source": "Kenyans.co.ke, 2026-12-29, People Daily, 2026-12-29",
+      "photo_query": "Kenya Power electricity meter",
+      "message": "Police recovered 22 stolen Kenya Power meters and arrested four suspects in Nairobi.",
+      "action": "Report suspicious meter tampering to Kenya Power on 95551",
+      "beats": [
+        "Police recovered *22* stolen Kenya Power meters in Nairobi.",
+        "Four persons of interest are in custody over the illegal equipment.",
+        "Officers also seized 28 circuit interface units during the raid.",
+        "Have you seen meter tampering in your estate?"
+      ],
+      "caption": "Police recovered 22 stolen Kenya Power meters and 28 circuit interface units in Nairobi, arresting four suspects. Protect our community infrastructure. Report anything suspicious.\n\nHave you seen meter tampering in your estate?\n\n#KenyaPower #KenyaOnRecord",
+      "who": "National Police Service",
+      "where": "Nairobi",
+      "when": "29 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Stolen meters cause power outages and unsafe illegal connections in residential areas.",
+      "bg": "usiku",
+      "publish_at": "2026-12-29T10:49:00+03:00",
+      "hot": true,
+      "avoid": [
+        "Taxpayers can apply for 100% penalty relief from KRA by clearing principal tax.",
+        "Politicians clash over governance and accountability ahead of the 2027 elections.",
+        "Safaricom clarified why M-Pesa shows two names to protect user privacy.",
+        "Kenyan artist Alfred Mwatika painted for over 200 hours to reclaim the Guinness world record."
+      ],
+      "breaking": {
+        "title": "Kenyans Warned as Police Recover 22 Stolen Kenya Power Meters",
+        "outlets": [
+          "Capital FM News",
+          "Kenyans.co.ke",
+          "People Daily"
+        ]
+      },
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Four arrested after police intercept motorcycle carrying Kenya Power meters",
+          "link": "https://capitalfm.africa/four-arrested-after-police-intercept-motorcycle-carrying-kenya-power-meters/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-29"
+        },
+        {
+          "outlet": "People Daily",
+          "title": "4 persons of interest arrested in Nairobi as police recover 22 KPLC meters and 28 CIUs",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGdlNlBOSUIxS2xVQXotTl9BMGFlX2d0aHR6YWg0YlozNEJiTTF1UGpDQmpWdlFiektNbDhuYnV0NWVuNHNUVURDcnpwNEd2VVJRbkNhdmQ2SmYwNW9uQnVLeVRkWnJYbG1Gd0tDejR1cE9NNjNIdkFwV0tkOUx5SHNIMk1SUWxNeXl6OVh4bmRTcjFid2pWMjRYM0JQN2dIZkEzX3gzdS0xeV95Z3pBcGZ0SDlnc1J4VERV?oc=5",
+          "published": "2026-12-29"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Kenyans Warned as Police Recover 22 Stolen Kenya Power Meters",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd1V2VnFDNDBpX1kycUpmRHpEckozMUlfSFBSM2Z1djFBQ0E4MjhlVmthUVRBenVUcG52ektRY0d5WkVNcU51ZHY2akJCTm5ta3ZxMnVqUVI3VjcwQTFxT0FFOUFpUFNiWHg2YWRxSVI0WXU3THhmWkl6NmNPTlJpSHJBTWlPMmlQalpFLUE5bjhsb3ZvUHV1bXJBNA?oc=5",
+          "published": "2026-12-29"
+        }
+      ],
+      "quotes": [],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 9,
+        "send": 8,
+        "clarity": 10,
+        "fresh": 9,
+        "voice": 9,
+        "craft": 9,
+        "picture": 8,
+        "hold": 9,
+        "demand": 8,
+        "action": 9,
+        "fair": 9,
+        "impact": 9,
+        "human": 9,
+        "avg": 8.8,
+        "note": "Well-structured security report with clear actionable steps for the public."
+      },
+      "drafted_at": "2026-12-29T10:31:24.633450+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1229b1029-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/130573-police-arrest-4-suspects-22-kenya-power-meters-kawangware",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Kenyans Warned as Police Recover 22 Stolen Kenya Power Meters"
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4171,
+      "auto": true,
+      "decided_at": "2026-12-29T11:53:03.474995+03:00"
     }
   ],
   "scripts": {
-    "radio": "Good morning, listeners! This is your host, Amina, on Kenya on Record. Today we turn our eyes to the skies and a new development from Japan. The Japanese government has just launched its first military satellite, a move aimed at detecting potential threats in outer space – from hostile satellites to debris that could jeopardise critical communications.\n\nWhy does this matter to us here in Kenya? Space is becoming the new frontier of security. A satellite that can spot danger early helps protect not just military assets but also the civilian services that rely on satellite navigation, weather forecasting and communication – services that our farmers, traders and doctors depend on every day.\n\nThe launch also signals a shift in how nations view space: no longer just a scientific playground but a strategic arena. For Kenya, it’s a reminder to invest in our own space capabilities, to support our growing Kenya Space Agency, and to ensure that we have the expertise to both benefit from and protect our own satellite infrastructure.\n\nWe urge our listeners to stay informed, ask questions, and demand transparency from our leaders on how we engage with the global space race. Knowledge is power, and together we can shape a future where space works for all Kenyans.\n\n---\nMwishowe, tumalizia: Japani imezindua satelaiti ya kijeshi kwa ajili ya kugundua hatari angani. Hii ina maana hatari za angani zinaweza kuathiri huduma zetu za mawasiliano na kilimo. Kenya inahitaji kuwekeza katika sekta ya anga ili kulinda maslahi ya wananchi.",
-    "voice_note": "Hey team, quick update from Kenya on Record. Japan has just launched its first military satellite, designed to spot threats up in space – anything from hostile satellites to dangerous debris. This is a big step in the global space race and shows how space is now a security issue, not just a science one. For us in Kenya, it highlights the need to boost our own space capabilities, protect our satellite services, and keep an eye on how international moves affect our communications, weather forecasts, and even agriculture. Stay tuned for more on what this means for Kenya and how we can stay ahead.",
-    "sms": "Usiibiwe: Kila habari ya teknolojia angalia vyanzo vilivyothibitishwa, usiambie taarifa zisizo na uthibitisho.",
-    "reels": "Japan just launched its first military satellite, a new eye in space to detect threats from hostile satellites to dangerous debris. This shift shows space is now a security arena, not just science. For Kenya, it’s a wake‑up call to invest in our own space capabilities, protect our satellite services, and ensure we’re part of the conversation. Stay informed, stay prepared."
+    "radio": "Sasa, na karibu kwenye Kenya on Record. Mimi ni mtangazaji wako, na leo tunatazama hazina yetu ya kipekee ya wanyamapori—Lake Nakuru National Park. Hifadhi hii muhimu inachukua eneo la kilomita za mraba mia moja themanini na nane, na lengo lake kuu ni kulinda faru wetu, ambao ni rasilimali adimu sana duniani. Kujua ukubwa huu wa hifadhi sio tu kujifunza jiografia, ni kuelewa jinsi rasilimali zetu za asili zinavyolindwa dhidi ya ujangili na uharibifu wa mazingira. Tunapozungumza kuhusu uwazi na uwajibikaji, inajumuisha pia kusimamia mali ya umma kwa manufaa ya kizazi kijacho. Ni jukumu letu kama wananchi kufuatilia jinsi mbuga zetu zinavyotunzwa na kuhakikisha hakuna ufisadi unaoweka wanyama hawa hatarini. Endelea kufuatilia Kenya on Record ili ujue mengi zaidi kuhusu jinsi ya kulinda urithi wetu. \n\n[Swahili Summary]\nKenya on Record inakumbusha wananchi umuhimu wa Lake Nakuru National Park yenye ukubwa wa kilomita za mraba 188. Hifadhi hii ni muhimu katika kulinda faru, na ni jukumu letu kufuatilia usimamizi bora wa maliasili zetu bila ufisadi.",
+    "voice_note": "Mambo vipi mwananchi? Hii ni Kenya on Record. Je, unajua kwamba Lake Nakuru National Park ina ukubwa wa kilomita za mraba mia moja themanini na nane? Eneo hili limewekwa maalum kulinda faru wetu dhidi ya ujangili. Kama Wakenya, ni jukumu letu kuhakikisha mbuga na maliasili zetu zinasimamiwa kwa uwazi na uwajibikaji. Usinyamaze wakati mali ya umma inaharibiwa. Fuatilia Kenya on Record kila wiki upate ukweli mtupu. Tuko pamoja!",
+    "sms": "Kenya on Record: Lake Nakuru National Park ina ukubwa wa km za mraba 188 kulinda faru. Fuatilia jinsi maliasili zetu zinavyosimamiwa kwa uwazi.",
+    "reels": "Unajua ukweli kuhusu Lake Nakuru National Park? Hifadhi hii inachukua kilomita za mraba mia moja themanini na nane, na kazi yake kuu ni kulinda faru wetu adimu! Lakini swali ni je, rasilimali hizi zinasimamiwa vipi? Fuatilia Kenya on Record tukuletee ukweli mtupu kuhusu uwajibikaji wa maliasili zetu!"
   },
   "spend_usd": 0.0
 }
