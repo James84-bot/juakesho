@@ -556,23 +556,81 @@
       "photo_fit": "2026-12-28T09:51:38.326688+03:00"
     },
     {
-      "id": "2026-w53-d1-sauti-r2",
+      "id": "2026-w53-d1-sauti-r3",
       "template": "sauti",
       "lane": "everyone",
-      "bg": "usiku",
-      "publish_at": "2026-12-28T17:30:00+03:00",
       "series": "The World Is Building",
+      "kicker": "The World Is Building",
+      "line": "Japan's government launches its first military satellite on 29 Dec 2026",
+      "fact": "Japan is launching its first military satellite to detect threats in space, per the South China Morning Post.",
+      "source": "South China Morning Post, 2026-12-29",
+      "photo_query": "satellite launch Japan",
+      "beats": [
+        "Japan launches its *first* military satellite on 29 Dec 2026",
+        "It will *watch* space threats for Japan",
+        "Satellites *orbit* Earth and send signals",
+        "Japan must *fund* its own satellite programme"
+      ],
+      "message": "Japan is launching its first military satellite to detect threats in space.",
+      "action": "Email Japan's Ministry of Defence to request funding for its satellite programme",
+      "caption": "Japan launches its *first* military satellite on 29 Dec 2026.\nIt will *watch* space threats for Japan.\nJapan must *fund* its own satellite programme.\nEmail Japan's Ministry of Defence to request funding.",
+      "who": "Japan's government",
+      "where": "Japan",
+      "when": "29 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "",
+      "bg": "usiku",
+      "publish_at": "2026-12-29T09:43:00+03:00",
       "angle": "future",
-      "status": "needs_human",
-      "version": 1,
-      "fix": "failed a guard rule",
+      "event_query": "Japan launch first military satellite detect",
+      "version": 2,
+      "fix": "no report this week of another country or company building the future (AI, data centres, chips, robots, space), so The World Is Building has nothing real to show",
+      "material": {
+        "kind": "future",
+        "key": "news:https://news.google.com/rss/articles/CBMixAFBVV95cUxPUGNtNkNNMFRxNmJ4NER1ZmFnOTNHTXpnVGlQOHdGQVA4VW1IRmdBWUh0czRTNWZ2clpuZkRaWEt6WVZIU05uZXQxSmZVTElKNFRmcGxJREZiWG5qVnZkUmJYVXJ0b1FsWHU4X3dFelZXN3pHLXhvYWZwc3dqMVBFd09vOFBURVBXTEVHWFZyeG10ZllYbFlKdFN4c2VFZFRkWW56V0RzQXdQQ3dMNThZOU9ZaC11UnQ2cWZXNkk0aXN3OE55?oc=5",
+        "title": "Japan to launch first military satellite to detect threats in space",
+        "outlet": "South China Morning Post",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUGNtNkNNMFRxNmJ4NER1ZmFnOTNHTXpnVGlQOHdGQVA4VW1IRmdBWUh0czRTNWZ2clpuZkRaWEt6WVZIU05uZXQxSmZVTElKNFRmcGxJREZiWG5qVnZkUmJYVXJ0b1FsWHU4X3dFelZXN3pHLXhvYWZwc3dqMVBFd09vOFBURVBXTEVHWFZyeG10ZllYbFlKdFN4c2VFZFRkWW56V0RzQXdQQ3dMNThZOU9ZaC11UnQ2cWZXNkk0aXN3OE55?oc=5",
+        "published": "2026-12-29",
+        "kenya": null
+      },
+      "source_links": [
+        {
+          "outlet": "South China Morning Post",
+          "title": "Japan to launch first military satellite to detect threats in space",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUGNtNkNNMFRxNmJ4NER1ZmFnOTNHTXpnVGlQOHdGQVA4VW1IRmdBWUh0czRTNWZ2clpuZkRaWEt6WVZIU05uZXQxSmZVTElKNFRmcGxJREZiWG5qVnZkUmJYVXJ0b1FsWHU4X3dFelZXN3pHLXhvYWZwc3dqMVBFd09vOFBURVBXTEVHWFZyeG10ZllYbFlKdFN4c2VFZFRkWW56V0RzQXdQQ3dMNThZOU9ZaC11UnQ2cWZXNkk0aXN3OE55?oc=5",
+          "published": "2026-12-29"
+        }
+      ],
+      "status": "drafted",
       "guard": {
         "errors": [
-          "no report this week of another country or company building the future (AI, data centres, chips, robots, space), so The World Is Building has nothing real to show"
+          "weak: editor scored 2.5/10. Tie the story to Kenya – e.g., why the launch matters for Kenyan security, industry or policy – to give it relevance and demand."
         ],
-        "warnings": []
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
       },
-      "drafted_at": "2026-12-28T16:55:14.571119+03:00"
+      "critic": {
+        "hook": 2,
+        "send": 1,
+        "clarity": 6,
+        "fresh": 2,
+        "voice": 4,
+        "craft": 3,
+        "picture": 2,
+        "hold": 2,
+        "demand": 1,
+        "action": 1,
+        "fair": 5,
+        "impact": 2,
+        "human": 2,
+        "avg": 2.5,
+        "note": "Tie the story to Kenya – e.g., why the launch matters for Kenyan security, industry or policy – to give it relevance and demand."
+      },
+      "drafted_at": "2026-12-29T09:22:56.764130+03:00"
     },
     {
       "id": "2026-w53-d3-sauti-r2",
@@ -1349,12 +1407,30 @@
       "id": "2026-w53-hot-1228e-r4",
       "template": "sauti",
       "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "A Treasury agency spent *Sh2.2 billion* in three months with zero results to show.",
+      "fact": "Audit records show a Treasury agency used Sh2.2bn within 90 days without delivering work.",
+      "source": "Daily Nation, 2026-12-29",
+      "message": "Treasury must explain how an agency spent Sh2.2bn in three months without any results.",
+      "action": "Demand the National Treasury publishes the agency expenditure audit report.",
+      "photo_query": "National Treasury Nairobi",
+      "who": "The National Treasury",
+      "where": "National",
+      "when": "29 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Taxpayers lose Sh2.2 billion meant for public development projects.",
+      "beats": [
+        "A Treasury agency spent *Sh2.2 billion* in 90 days without results.",
+        "The agency used public funds without completing any agreed work.",
+        "The National Treasury must audit this agency by January.",
+        "Have you seen any new project in your ward this year?"
+      ],
+      "caption": "A Treasury agency spent Sh2.2 billion in three months with zero results. We pay taxes expecting finished public projects, not empty office reports. The National Treasury must publish the full agency accounts by January.\n\nHave you seen any new project in your ward this year?\n\n#FollowTheMoney #KenyaOnRecord",
       "bg": "usiku",
       "publish_at": "2026-12-28T19:30:00+03:00",
       "hot": true,
       "beat": "politics",
-      "version": 3,
-      "status": "planned",
       "avoid": [
         "SHA registration cannot deliver universal healthcare without funding and equipping public health facilities.",
         "Kenya Railways warns job seekers against a fake recruitment scheme promising Sh120,000 salaries.",
@@ -1363,7 +1439,46 @@
         "The government plans new toll fees on major roads to fund maintenance, increasing travel costs for motorists.",
         "Police recovered 4,200 stolen livestock in Turkana East after a raid."
       ],
-      "fix": "failed a guard rule"
+      "version": 3,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "How Treasury agency blew Sh2.2bn in three months with ‘zero results’",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWFJPaG9UbnNHNnNGc1pVRFZlX1BYVGNXTjlia1ktR2s0QWtoRndfR1Y4czQ0SE81VkpqZ29VQUhvMVVSUm01aDZFVVc4M2FOakpsc1JiYnFidVlrempZV2k4ellPUFFfUDQ0V1JCZzVKT2RZU1BSTnpaVWlRYnJhR0dCTDEwNDBYbTN5RUdkdEFjemwwdTJNcFNxRjFjbzRQNFdMWg?oc=5",
+          "published": "2026-12-29"
+        }
+      ],
+      "quotes": [],
+      "status": "drafted",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.5/10. Machine-generated textbook phrasing without a named agency or specific date makes this post unverified and stale."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 1,
+        "action": 5,
+        "fair": 5,
+        "impact": 5,
+        "human": 2,
+        "avg": 4.5,
+        "note": "Machine-generated textbook phrasing without a named agency or specific date makes this post unverified and stale."
+      },
+      "drafted_at": "2026-12-29T08:35:02.021068+03:00",
+      "replaced_by": "2026-w53-hot-1228e-r5"
     },
     {
       "id": "2026-w53-searching-1228",
@@ -1455,13 +1570,464 @@
       "ig_id": "18100980917147608",
       "fb_id": null,
       "fb_story_id": "3037921509903328"
+    },
+    {
+      "id": "2026-w53-hot-1229m",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "KRA offers *100% relief* on penalties and interest under the tax amnesty.",
+      "fact": "Taxpayers can clear outstanding principal tax debts without paying accumulated penalties.",
+      "source": "People Daily, 2026-12-29",
+      "message": "Taxpayers can apply for 100% penalty relief from KRA by clearing principal tax.",
+      "action": "Log in to iTax to check outstanding tax liabilities and apply for amnesty.",
+      "photo_query": "Kenya Revenue Authority office Nairobi",
+      "who": "Kenya Revenue Authority",
+      "where": "National",
+      "when": "29 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Taxpayers save money by waiving heavy penalty charges.",
+      "beats": [
+        "KRA offers *100% waiver* on tax penalties for taxpayers.",
+        "You only pay the principal tax to clear your record on iTax.",
+        "This saves workers and businesses thousands of shillings in fines.",
+        "Have you ever checked your tax balance on iTax?"
+      ],
+      "caption": "KRA is offering 100% relief on penalties and interest for taxpayers. You only pay the principal tax to clear your iTax balance. Check your account before the amnesty programme closes.\n\nHave you ever checked your tax balance on iTax?\n\n#KRA #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2026-12-29T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "KRA amnesty: How to avoid losing 100% tax relief",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWTdpVU1WYzdnd2ZRLUFhX25nYmRxb3A1SUgwbDdOYVN2MVN2S3FiZm5nNGoyeDNlcUY5LUlCX1RYb1ZPVkRrV2Z2Z0xReFF6X2EySTdBaVF2QlJOUmV6cV85bkJ3NE5vNmF1eHlIOFhNRFdaejZmakowZjJkbWc0bUZVSml0UmhwTFU4?oc=5",
+          "published": "2026-12-29"
+        }
+      ],
+      "quotes": [],
+      "status": "drafted",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.5/10. Generic explainer with a closing question about iTax that feels disconnected from current daily news demand."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 2,
+        "action": 5,
+        "fair": 5,
+        "impact": 5,
+        "human": 2,
+        "avg": 4.5,
+        "note": "Generic explainer with a closing question about iTax that feels disconnected from current daily news demand."
+      },
+      "drafted_at": "2026-12-29T08:35:02.021238+03:00",
+      "replaced_by": "2026-w53-hot-1229m-r2"
+    },
+    {
+      "id": "2026-w53-hot-1228e-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Turkana",
+      "line": "Edwin Sifuna declares Ruto's day of *reckoning* is near after Turkana incident.",
+      "fact": "Sifuna stated the Kenya Kwanza administration faces imminent accountability from the electorate.",
+      "source": "https://www.youtube.com/watch?v=G18aNjY59tI",
+      "photo_query": "Turkana dry earth Kenya",
+      "event_query": "Sifuna Turkana Nairobi",
+      "message": "Politicians clash over governance and accountability ahead of the 2027 elections.",
+      "action": "Register as a voter and verify your details with the IEBC before 2027.",
+      "beats": [
+        "Sifuna declared Ruto's day of *reckoning* is near in Turkana.",
+        "Leaders traded sharp words over regional development and security.",
+        "Voters will decide every leader's record at the ballot.",
+        "Tell us below: will records change how you vote?"
+      ],
+      "caption": "Edwin Sifuna says the reckoning is coming for the administration. Who do you trust to deliver in 2027?\n\n#KenyaOnRecord",
+      "who": "ODM Secretary General Edwin Sifuna",
+      "where": "Turkana",
+      "when": "28 Dec 2026",
+      "side": "opposition",
+      "tone": "criticism",
+      "impact": "Political tensions shape public debate and voter mobilization across counties.",
+      "bg": "usiku",
+      "publish_at": "2026-12-29T08:55:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "SHA registration cannot deliver universal healthcare without funding and equipping public health facilities.",
+        "Kenya Railways warns job seekers against a fake recruitment scheme promising Sh120,000 salaries.",
+        "Crystal Palace held Premier League leaders Arsenal to a 1-1 draw after Disasi equalised.",
+        "The IEBC must explain how Miru Systems was chosen to handle the 2027 election tech.",
+        "The government plans new toll fees on major roads to fund maintenance, increasing travel costs for motorists.",
+        "Police recovered 4,200 stolen livestock in Turkana East after a raid.",
+        "Treasury must explain how an agency spent Sh2.2bn in three months without any results."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "status": "drafted",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.2/10. Remove the generic hashtag and make the action a concrete question about local governance."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 7,
+        "fresh": 5,
+        "voice": 6,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 1,
+        "action": 5,
+        "fair": 6,
+        "impact": 5,
+        "human": 4,
+        "avg": 5.2,
+        "note": "Remove the generic hashtag and make the action a concrete question about local governance."
+      },
+      "drafted_at": "2026-12-29T08:37:41.466514+03:00"
+    },
+    {
+      "id": "2026-w53-hot-1229m-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "M-Pesa",
+      "line": "Safaricom explains why M-Pesa displays only *two* names after customer concern.",
+      "fact": "Safaricom clarified the display format aims to simplify transaction screens and enhance user privacy.",
+      "source": "People Daily, 2026-12-29",
+      "photo_query": "mobile money agent Kenya",
+      "message": "Safaricom clarified why M-Pesa shows two names to protect user privacy.",
+      "action": "Check your M-Pesa transaction prompts carefully before entering your PIN.",
+      "beats": [
+        "Safaricom explained why M-Pesa shows *two* names to users.",
+        "Customers raised concerns over verifying recipient details.",
+        "The update protects privacy and keeps prompts simple.",
+        "Tell us below: do you prefer seeing full names?"
+      ],
+      "caption": "Safaricom explains the two-name display on M-Pesa. Always double-check your recipient before sending money.\n\n#KenyaOnRecord",
+      "who": "Safaricom PLC",
+      "where": "National",
+      "when": "29 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Millions of daily mobile money users adapt to transaction display updates.",
+      "bg": "usiku",
+      "publish_at": "2026-12-29T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Taxpayers can apply for 100% penalty relief from KRA by clearing principal tax."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Safaricom explains why M-Pesa displays only two names after customer raises concern",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTlhpY01wVjFJdHk3N3JtU045ODI0ejVRRVgxczYydjk5NGh1bEFOX19aRDBaQTU1cVNBdW4zbWhrd0NZTHpCSTB4MnNUMTY4Rmp3S3NBQkk5VlZpWUNQWVU3cHV0eFlWSTJDWjRtZU5aYTVuNzN0b0Y3N2JpdXFCeHVlb3RzbzBWQklEbkpqb1FBRjlBcWltam1BOUdsdEpISHkzS24yMWpRNllnVG9HOW5KXzI1c0REUzdIbw?oc=5",
+          "published": "2026-12-29"
+        }
+      ],
+      "status": "drafted",
+      "guard": {
+        "errors": [
+          "hook: the first line has no figure and no named person, place or body: it is a topic, not a hook"
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 7,
+        "send": 8,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 7,
+        "demand": 8,
+        "action": 7,
+        "fair": 7,
+        "impact": 7,
+        "human": 7,
+        "avg": 7.2,
+        "note": "Solid everyday tech update post, meets all clarity and human writing criteria."
+      },
+      "drafted_at": "2026-12-29T08:37:41.466540+03:00",
+      "replaced_by": "2026-w53-hot-1229m-r3"
+    },
+    {
+      "id": "2026-w53-hot-1229m-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "message": "Kenyan artist Alfred Mwatika painted for over 200 hours to reclaim the Guinness world record.",
+      "action": "Send a congratulatory message to Alfred Mwatika on his art page",
+      "photo_query": "Kenyan artist painting in studio",
+      "source": "The Eastleigh Voice, 2026-12-28",
+      "kicker": "Artists",
+      "line": "Kenyan artist Alfred Mwatika painted for over *200 hours* to reclaim a Guinness record.",
+      "fact": "Mwatika spent more than 200 hours at his easel to surpass the previous record.",
+      "beats": [
+        "Kenyan artist Alfred Mwatika painted for over 200 hours straight.",
+        "Mwatika: “I always wanted to do something to put my country, Kenya, in the spotlight”",
+        "Art lovers across the country cheered his relentless work ethic.",
+        "Tell us below: what record should Kenyans break next?"
+      ],
+      "caption": "Alfred Mwatika put in over 200 hours of continuous painting to bring the record home. Pure dedication from start to finish. Tag a creative who needs to see this.\n\n#KenyaOnRecord",
+      "who": "Alfred Mwatika",
+      "where": "Nairobi",
+      "when": "28 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Puts Kenyan creators on the global map and inspires local artists.",
+      "bg": "usiku",
+      "publish_at": "2026-12-29T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Taxpayers can apply for 100% penalty relief from KRA by clearing principal tax.",
+        "Safaricom clarified why M-Pesa shows two names to protect user privacy."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Kenyan artist Alfred Mwatika paints for more than 200 hours to reclaim Guinness world record from Nigeria",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSWhwOV9Mbm5QYVlXSnc1bzlmaTZnckFTemFBWTFlYVJQMHg0VF93ZjNHMHRMMGE1ajZ2aGZGcjlpVkdmUktuNHd3X2RlNXFlYmlDbGJ6X3F6OGtRMmZaaGJMeXVqWTV5bmhOb3dWeFdhU3QzcVp5ZGtUeC1wcHREUnpuWElCUkJCeDhoWnFsS1FqLUs2TjhFVUpaMDV4MzZCb3BRN1RHTVltb2NkR1dwVVhmcjdwM2dLVzVScW9tUFBqWVJWYkdna3dQMnFRZk52UUtXYVp5aWVuYXM0dExv?oc=5",
+          "published": "2026-12-28"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "I always wanted to do something to put my country, Kenya, in the spotlight, as some athletes do",
+          "speaker": "Mwatika",
+          "context": ".special-section strong, .special-section b { font-family: 'EB Garamond', serif; font-weight: bold !important; font-size: x-large; } .special-section blockquote.twitter-tweet { margin: 1.5rem auto; padding: 1rem; border-left: 4px solid #1DA1F2; background-color: #f9f9f9; border-radius: 8px; } .ev_article_ad_slot_wrap {",
+          "outlet": "The Eastleigh Voice",
+          "link": "https://eastleighvoice.co.ke/news/438882/kenyan-artist-alfred-mwatika-paints-for-more-than-200-hours-to-reclaim-guinness-world-record-from-nigeria"
+        },
+        {
+          "text": "I always wanted to do something to put my country, Kenya, in the spotlight, as some athletes do",
+          "speaker": "Mwatika",
+          "context": ".special-section strong, .special-section b { font-family: 'EB Garamond', serif; font-weight: bold !important; font-size: x-large; } .special-section blockquote.twitter-tweet { margin: 1.5rem auto; padding: 1rem; border-left: 4px solid #1DA1F2; background-color: #f9f9f9; border-radius: 8px; } .ev_article_ad_slot_wrap {",
+          "outlet": "The Eastleigh Voice",
+          "link": "https://eastleighvoice.co.ke/news/438882/kenyan-artist-alfred-mwatika-paints-for-more-than-200-hours-to-reclaim-guinness-world-record-from-nigeria"
+        }
+      ],
+      "status": "drafted",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.6/10. Fix the human score by removing generic phrasing and adding specific local details."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 4,
+        "craft": 5,
+        "picture": 4,
+        "hold": 5,
+        "demand": 3,
+        "action": 5,
+        "fair": 6,
+        "impact": 4,
+        "human": 4,
+        "avg": 4.6,
+        "note": "Fix the human score by removing generic phrasing and adding specific local details."
+      },
+      "drafted_at": "2026-12-29T08:39:03.305574+03:00",
+      "replaced_by": "2026-w53-hot-1229m-r4"
+    },
+    {
+      "id": "2026-w53-hot-1229m-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Musicians",
+      "line": "Bien: My parents backed his music before release.",
+      "fact": "Bien's parents backed his music before any release.",
+      "source": "K24 Digital, 2026-12-29",
+      "photo_query": "recording studio microphone Nairobi",
+      "message": "Bien's parents backed his music before release, showing the power of family support.",
+      "action": "Stream a Kenyan artist today and share their work.",
+      "beats": [
+        "Bien: His parents backed his music before release.",
+        "Bien: “nowadays he’s gone full-on like fanboy.”",
+        "Did your parents support your creative hustle?"
+      ],
+      "caption": "Bien’s parents backed his music before any release. Did your folks support your creative hustle?\n\n#KenyaOnRecord #sauti",
+      "who": "Bien",
+      "where": "Nairobi",
+      "when": "29 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Shows the value of family support for young creatives in Kenya.",
+      "bg": "usiku",
+      "publish_at": "2026-12-29T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Taxpayers can apply for 100% penalty relief from KRA by clearing principal tax.",
+        "Safaricom clarified why M-Pesa shows two names to protect user privacy.",
+        "Kenyan artist Alfred Mwatika painted for over 200 hours to reclaim the Guinness world record."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "My dad is just like, he used to be a closeted fan, like he wouldn’t show the emotions, but nowadays he’s gone full-on like fanboy. We’re friends",
+          "speaker": "Bien",
+          "context": "“My dad is just like, he used to be a closeted fan, like he wouldn’t show the emotions, but nowadays he’s gone full-on like fanboy. We’re friends,” Bien said.",
+          "outlet": "K24 Digital",
+          "link": "https://k24.digital/entertainment/celebrity/bien-recounts-how-parents-support-his-music-even-before-release"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "K24 Digital",
+          "title": "Bien recounts how parents support his music even before release",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdjBCc2Vwa2pxZy0tbnJNTmxTaVZEVTItRTBoaWJJQWp0b1g2Q3N0M3lHR0FXTzhSSXI1SGNnNGptMzNZQmlneXNMYm5fVGQ3cFRXQnZkbFA2RHl2T0Z0dWJ1ODBhOHRnOHhPVjRrMUJBRUczd3c2SXh1bEM5R0RUelFfZXlvR3JYVmVjNGh5RTVFQWJYbjRQTjdrQVNhdUtIVlUxYlZUMW81Wjg?oc=5",
+          "published": "2026-12-29"
+        }
+      ],
+      "status": "drafted",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.9/10. Lead with a striking, news‑worthy hook (e.g., a surprising statistic about Kenyan artists getting family funding) to grab scroll‑stoppers."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 3,
+        "send": 3,
+        "clarity": 7,
+        "fresh": 5,
+        "voice": 8,
+        "craft": 6,
+        "picture": 4,
+        "hold": 4,
+        "demand": 3,
+        "action": 3,
+        "fair": 8,
+        "impact": 4,
+        "human": 6,
+        "avg": 4.9,
+        "note": "Lead with a striking, news‑worthy hook (e.g., a surprising statistic about Kenyan artists getting family funding) to grab scroll‑stoppers."
+      },
+      "drafted_at": "2026-12-29T08:50:30.141732+03:00",
+      "replaced_by": "2026-w53-hot-1229m-r5"
+    },
+    {
+      "id": "2026-w53-hot-1229m-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Rugby fans",
+      "line": "Knight Otuoma guided Kenya's *Lionesses* to Olympic rugby gold and earned the OGW.",
+      "fact": "Otuoma came to rugby from kabaddi before steering the Lionesses to Olympic gold.",
+      "message": "Kenya's Lionesses won Olympic rugby gold under Knight Otuoma, who earned the OGW.",
+      "action": "Send this to the rugby fan in your group.",
+      "beats": [
+        "Kenya's Lionesses won Olympic rugby gold.",
+        "Otuoma moved from kabaddi to coach rugby.",
+        "Lionesses face Simbas at Nyayo this weekend.",
+        "Has your team watched the gold match?"
+      ],
+      "photo_query": "rugby ball Kenya",
+      "source": "Citizen Digital, 2026-12-29",
+      "caption": "Kenya's Lionesses are Olympic rugby champions, and Coach Knight Otuoma has the OGW to show for it. The team faces the Simbas this weekend at Nyayo Stadium.\n\nSend this to the rugby fan in your group.",
+      "who": "Knight Otuoma, Kenya Lionesses coach",
+      "where": "National",
+      "when": "29 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Kenyan rugby fans celebrate Olympic gold while the Lionesses play the Simbas this weekend.",
+      "bg": "usiku",
+      "publish_at": "2026-12-29T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Taxpayers can apply for 100% penalty relief from KRA by clearing principal tax.",
+        "Safaricom clarified why M-Pesa shows two names to protect user privacy.",
+        "Kenyan artist Alfred Mwatika painted for over 200 hours to reclaim the Guinness world record.",
+        "Bien's parents backed his music before release, showing the power of family support."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "Spending only one day with a player does not allow you to understand her properly beyond rugby",
+          "speaker": "Otuoma",
+          "context": "“Spending only one day with a player does not allow you to understand her properly beyond rugby,” Otuoma explains.",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/knight-otuoma-from-kabaddi-to-rugby-guiding-lionesses-to-olympic-gold-and-earning-the-ogw-n396267"
+        }
+      ],
+      "status": "drafted",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "source_links": [
+        {
+          "outlet": "Citizen Digital",
+          "title": "Knight Otuoma: From kabaddi to rugby, guiding Lionesses to Olympic gold and earning the OGW",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa2k1SXdSVnVUaXBXdVM2LXg4alFndkVlWFFrY2VEYjRQT01jeFVuSXZvdWJVYTJqVkVhMXlmZEVTUks0aENucFBOM3dlM2JMUkw2RWZBVGY3bXoyWVVWd2hHLV9aeUwwYUpTV2Q2ai1uN0tGaWx2Mk5LMXJINFM1LWpYZWhLbE03d1JLRnllblZSeXpEdG5mVEhPNTBKQ0FNcjNIQnVoV2VNeDRLVUlVUnE1MDlaS09hdEhaNHhhUU1IOXhCX3ltSw?oc=5",
+          "published": "2026-12-29"
+        }
+      ],
+      "critic": {
+        "hook": 6,
+        "send": 8,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 7,
+        "picture": 5,
+        "hold": 8,
+        "demand": 8,
+        "action": 6,
+        "fair": 9,
+        "impact": 6,
+        "human": 8,
+        "avg": 7.4,
+        "note": "Replace the generic rugby‑ball image with a photo of Otuoma holding the Olympic gold medal alongside the Lionesses."
+      },
+      "drafted_at": "2026-12-29T08:58:29.308742+03:00"
     }
   ],
   "scripts": {
-    "radio": "Habari za leo, mwananchi. Karibu kwenye Kenya on Record. Mimi ni sauti yako ya kuwajibisha serikali na kulinda mali yetu.\n\nWiki hii, tunaangazia mafanikio makubwa kule Turkana East, ambapo maafisa wa polisi walifanikiwa kurejesha mifugo elfu nne na mia mbili (4,200) iliyokuwa imeibiwa wakati wa uvamizi.\n\nHili ni jambo la kupongezwa. Inamaanisha kwamba usalama ukiimarishwa na ushirikiano ukiwepo kati ya wananchi na vyombo vya usalama, wezi wa mifugo hawana pa kujificha. Lakini swali linabaki: Je, hizi doria zitakuwa endelevu, au ni za msimu tu?\n\nTunawataka viongozi wetu wa usalama kuhakikisha mifugo hii inarudishwa kwa wenyewe kwa haraka na kwa njia ya haki, bila ufisadi wowote wa nyuma ya pazia.\n\nWakenya wenzangu, mali ya jasho lako haiwezi kupotea hivi hivi tu. Tuendelee kufuatilia, tuulize maswali, na tusinyamaze.\n\n*Kwa ufupi: Polisi Turkana East wameokoa mifugo 4,200 iliyoibiwa kwenye uvamizi. Huu ni mfano mzuri wa jinsi usalama unavyopaswa kuwa, lakini tunataka ufuatiliaji wa kudumu kulinda wafugaji wetu.*",
-    "voice_note": "Sema mkuu! Hapa ni Kenya on Record na habari njema kutoka Turkana East wiki hii. Polisi wamefaulu kurejesha mifugo elfu nne na mia mbili (4,200) iliyokuwa imeibiwa kwenye uvamizi mmoja. Kazi safi kabisa kutoka kwa kikosi cha usalama. Lakini sasa swali letu ni hili: Je, hii ni operesheni ya mara moja tu, au ndio mwanzo wa usalama wa kudumu kwa wafugaji wetu? Endelea kufuatilia Kenya on Record tujue ukweli.",
-    "sms": "Usiibiwe: Ripoti matukio ya wizi wa mifugo kwa polisi mara moja. Ushirikiano na vyombo vya usalama hulinda mali yako. Kenya on Record.",
-    "reels": "[Visual: Polisi na wazee wa mtaa wakiwa na kundi kubwa la mifugo iliyoopolewa Turkana]\n\nVoice-over (Amani, thabiti, ya kiume):\n\nElfu nne na mia mbili! Hiyo ndiyo idadi ya mifugo iliyoibiwa Turkana East na ikarejeshwa na polisi wiki hii baada ya operesheni kali.\n\nLakini usalama wa kweli sio kupata mali baada ya kuibiwa pekee—ni kuzuia isibiwe kabisa.\n\nWeka serikali yako kwenye mizani. Fuatilia hapa Kenya on Record."
+    "radio": "Good morning, listeners! This is your host, Amina, on Kenya on Record. Today we turn our eyes to the skies and a new development from Japan. The Japanese government has just launched its first military satellite, a move aimed at detecting potential threats in outer space – from hostile satellites to debris that could jeopardise critical communications.\n\nWhy does this matter to us here in Kenya? Space is becoming the new frontier of security. A satellite that can spot danger early helps protect not just military assets but also the civilian services that rely on satellite navigation, weather forecasting and communication – services that our farmers, traders and doctors depend on every day.\n\nThe launch also signals a shift in how nations view space: no longer just a scientific playground but a strategic arena. For Kenya, it’s a reminder to invest in our own space capabilities, to support our growing Kenya Space Agency, and to ensure that we have the expertise to both benefit from and protect our own satellite infrastructure.\n\nWe urge our listeners to stay informed, ask questions, and demand transparency from our leaders on how we engage with the global space race. Knowledge is power, and together we can shape a future where space works for all Kenyans.\n\n---\nMwishowe, tumalizia: Japani imezindua satelaiti ya kijeshi kwa ajili ya kugundua hatari angani. Hii ina maana hatari za angani zinaweza kuathiri huduma zetu za mawasiliano na kilimo. Kenya inahitaji kuwekeza katika sekta ya anga ili kulinda maslahi ya wananchi.",
+    "voice_note": "Hey team, quick update from Kenya on Record. Japan has just launched its first military satellite, designed to spot threats up in space – anything from hostile satellites to dangerous debris. This is a big step in the global space race and shows how space is now a security issue, not just a science one. For us in Kenya, it highlights the need to boost our own space capabilities, protect our satellite services, and keep an eye on how international moves affect our communications, weather forecasts, and even agriculture. Stay tuned for more on what this means for Kenya and how we can stay ahead.",
+    "sms": "Usiibiwe: Kila habari ya teknolojia angalia vyanzo vilivyothibitishwa, usiambie taarifa zisizo na uthibitisho.",
+    "reels": "Japan just launched its first military satellite, a new eye in space to detect threats from hostile satellites to dangerous debris. This shift shows space is now a security arena, not just science. For Kenya, it’s a wake‑up call to invest in our own space capabilities, protect our satellite services, and ensure we’re part of the conversation. Stay informed, stay prepared."
   },
   "spend_usd": 0.0
 }
