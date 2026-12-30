@@ -1,10 +1,10 @@
 {
-  "fetched": "2026-12-30T07:40:52.648587+00:00",
+  "fetched": "2026-12-30T07:46:38.431597+00:00",
   "safe": [
     {
       "geo": "KE",
       "title": "everton vs man city standings",
-      "traffic": "20000+",
+      "traffic": "50000+",
       "news": [
         {
           "title": "Everton 0-0 Man City: Rulli justifies decision to drop Donnarumma",
@@ -42,28 +42,6 @@
           "title": "NTSA will get rid of every logbook not collected by 31st December",
           "url": "https://tech-ish.com/2026/12/25/ntsa-uncollected-logbooks-31st-december/",
           "source": "Techish Kenya"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "epl table",
-      "traffic": "1000+",
-      "news": [
-        {
-          "title": "Top at Christmas: What history says about our title chances",
-          "url": "https://www.arsenal.com/feature/top-at-christmas-what-history-says-about-our-title-chances-aY9Yt1r7xuWA",
-          "source": "Arsenal.com"
-        },
-        {
-          "title": "Arsenal 3-2 Man United: Mikel Arteta achieves 94-year first as Gunners top Premier League table at Christmas",
-          "url": "https://www.sportsmole.co.uk/football/arsenal/title-race/news/top-of-the-tree-arsenal-achieve-94-year-first-after-defeating-united_611578.html",
-          "source": "Sports Mole"
-        },
-        {
-          "title": "Do the top team at Christmas usually win the Premier League?",
-          "url": "https://www.premierleague.com/en/news/4200102/do-teams-top-of-premier-league-table-at-christmas-win-title-race",
-          "source": "Premier League"
         }
       ]
     },
@@ -162,19 +140,19 @@
       "traffic": "200+",
       "news": [
         {
-          "title": "LeBron James has more triple-doubles since turning 40 (7) than Dwyane Wade (5), Tim Duncan (4) or Karl Malone (4) had in their entire career",
-          "url": "https://uk.sports.yahoo.com/news/lebron-james-more-triple-doubles-064240003.html",
-          "source": "Yahoo"
+          "title": "LeBron James celebrates his final night as a 41-year-old with a triple-double",
+          "url": "https://www.washingtonpost.com/sports/nba/2026/12/30/lebron-james-triple-double/4e9b3bb4-041a-11f2-8f0a-79edf4db0f21_story.html",
+          "source": "The Washington Post"
         },
         {
-          "title": "Sixers get a needed blowout win in Sacramento. Here are Bob’s obs from the victory",
-          "url": "https://ocnjdaily.com/sports/sixers-get-a-needed-blowout-win-in-sacramento-here-are-bob/",
-          "source": "OCNJ Daily"
+          "title": "The Sacramento Kings Endured Another Difficult Night at Golden 1 Center",
+          "url": "https://roundtable.io/sports/nba/kings/news/the-sacramento-kings-endured-another-difficult-night-at-golden-1-center",
+          "source": "roundtable.io"
         },
         {
-          "title": "Sacramento Kings vs. Philadelphia 76ers - 2nd Half Highlights",
-          "url": "https://www.nba.com/watch/video/sacramento-kings-vs-philadelphia-76ers-2nd-half-highlights-2?plsrc=nba&collection=lebron-james",
-          "source": "NBA.com"
+          "title": "Sixers Bell Ringer: LeBron’s triple-double, Barlow’s season-high in blowout vs. Kings",
+          "url": "https://www.libertyballers.com/76ers-scores-results/104657/sixers-bell-ringer-kings-lebron-james-joel-embiid-tyrese-maxey-vj-edgecombe-dominick-barlow",
+          "source": "Liberty Ballers"
         }
       ]
     },
@@ -194,8 +172,8 @@
           "source": "The Standard"
         },
         {
-          "title": "Grade 10 Admission Letters: Parents to Download Placement Documents from December 30",
-          "url": "https://www.pulse.co.ke/story/grade-10-admission-letters-download-guide-2026122909495976161",
+          "title": "Grade 10 Admission Checklist: What Parents Must Prepare Before January Reporting",
+          "url": "https://www.pulse.co.ke/story/grade-10-admission-requirements-checklist-january-2027-2026122907323743734",
           "source": "Pulse Kenya"
         }
       ]
@@ -224,6 +202,11 @@
       "civic": true
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "title": "soccer",
+      "why": "unsafe: 'Betting'"
+    }
+  ],
   "errors": {}
 }
