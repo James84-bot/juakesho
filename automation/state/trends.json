@@ -1,47 +1,25 @@
 {
-  "fetched": "2026-12-30T13:13:46.662740+00:00",
+  "fetched": "2026-12-30T13:45:24.987555+00:00",
   "safe": [
     {
       "geo": "KE",
-      "title": "grade 10 admission letter",
+      "title": "kemis grade 10 admission letters",
       "traffic": "2000+",
       "news": [
+        {
+          "title": "Petitioner seeks to stop release of Grade 10 admission letters",
+          "url": "https://nation.africa/kenya/news/education/petitioner-seeks-to-stop-release-of-grade-10-admission-letters-11264672",
+          "source": "Daily Nation"
+        },
         {
           "title": "Ministry Releases Grade 10 Revised Placement, Announces January Reporting Dates",
           "url": "https://www.kenyans.co.ke/news/130601-ministry-education-releases-grade-10-placement-results-issues-january-reporting-dates",
           "source": "Kenyans.co.ke"
         },
         {
-          "title": "Here is what happens to learners whose Grade 10 placement review is rejected",
-          "url": "https://peopledaily.digital/news/here-is-what-happens-to-learners-whose-grade-10-placement-review-is-rejected",
+          "title": "Govt reveals number of learners who successfully changed Grade 10 schools",
+          "url": "https://peopledaily.digital/news/govt-reveals-number-of-learners-who-successfully-changed-grade-10-schools",
           "source": "People Daily"
-        },
-        {
-          "title": "Grade 10 Admission Letters: Parents to Download Placement Documents from December 30",
-          "url": "https://www.pulse.co.ke/story/grade-10-admission-letters-download-guide-2026122909495976161",
-          "source": "Pulse Kenya"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "aston villa vs liverpool",
-      "traffic": "1000+",
-      "news": [
-        {
-          "title": "Aston Villa vs Liverpool: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cqx22nk38rdxt",
-          "source": "BBC"
-        },
-        {
-          "title": "Andoni Iraola press conference: Fitness update and requirements at Aston Villa",
-          "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-fitness-update-and-requirements-at-aston-villa",
-          "source": "Liverpool FC"
-        },
-        {
-          "title": "Preview: Aston Villa vs Liverpool - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/aston-villa/top-four-race/preview/aston-villa-vs-liverpool-prediction-team-news-lineups_611993.html",
-          "source": "Sports Mole"
         }
       ]
     },
@@ -70,30 +48,8 @@
     },
     {
       "geo": "KE",
-      "title": "general dynamics f-16 fighting falcon",
-      "traffic": "500+",
-      "news": [
-        {
-          "title": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
-          "url": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona",
-          "source": "Al Jazeera"
-        },
-        {
-          "title": "Two F-16 Fighter Jets Collide on Tarmac at Arizona Airport",
-          "url": "https://www.today.com/video/f-16-fighter-jets-collide-on-tarmac-at-tucson-international-airport-276081733667",
-          "source": "TODAY.com"
-        },
-        {
-          "title": "Aircraft assigned to Arizona National Guard's 162nd Wing involved in incident near Tucson",
-          "url": "https://www.abc15.com/news/state/aircraft-assigned-to-arizona-national-guards-162nd-wing-involved-in-incident-near-tucson",
-          "source": "ABC15 Arizona"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
       "title": "raila odinga",
-      "traffic": "200+",
+      "traffic": "500+",
       "news": [
         {
           "title": "Kang’o ka Jaramogi: A look at Raila Odinga resting place after the fanfare",
@@ -109,6 +65,28 @@
           "title": "Bayern and Ajax squads expected in Nairobi on Sunday",
           "url": "https://nation.africa/kenya/sports/football/bayern-and-ajax-squads-expected-in-nairobi-on-sunday--11263340",
           "source": "Daily Nation"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "general dynamics f-16 fighting falcon",
+      "traffic": "500+",
+      "news": [
+        {
+          "title": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
+          "url": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona",
+          "source": "Al Jazeera"
+        },
+        {
+          "title": "Two F-16 Fighter Jets Collide on Tarmac at Arizona Airport",
+          "url": "https://www.today.com/video/f-16-fighter-jets-collide-on-tarmac-at-tucson-international-airport-276081733667",
+          "source": "TODAY.com"
+        },
+        {
+          "title": "US: F-16 fighter jets collide on tarmac of Arizona airport",
+          "url": "https://www.dw.com/en/tucson-arizona-f-16-fighter-jet-crash/a-80317757",
+          "source": "DW.com"
         }
       ]
     },
@@ -182,12 +160,16 @@
   ],
   "dropped": [
     {
+      "title": "fulham vs arsenal",
+      "why": "unsafe: 'Betting'"
+    },
+    {
       "title": "marsden madoka",
       "why": "unsafe: 'dies'"
     },
     {
-      "title": "soccer",
-      "why": "unsafe: 'betting'"
+      "title": "aston villa vs liverpool",
+      "why": "unsafe: 'Betting'"
     }
   ],
   "errors": {}
