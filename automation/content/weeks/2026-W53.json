@@ -4039,13 +4039,120 @@
       "tg_msg": 4240,
       "auto": true,
       "decided_at": "2026-12-30T10:22:56.529689+03:00"
+    },
+    {
+      "id": "2026-w53-hot-1230b1027",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Workers",
+      "line": "Kuwait *lifts* travel restrictions on Kenya after Ebola outbreak containment.",
+      "fact": "Kuwait removed the travel ban on Kenya following successful public health containment of Ebola.",
+      "source": "Kenyans.co.ke, 2026-12-30, The Eastleigh Voice, 2026-12-30",
+      "photo_query": "Nairobi Jomo Kenyatta International Airport terminal",
+      "message": "Kuwait lifted travel restrictions on Kenya after containing the Ebola outbreak.",
+      "action": "Check your flight status and passport validity before booking tickets.",
+      "beats": [
+        "Kuwait lifted all travel restrictions on Kenya after containing Ebola.",
+        "Public health teams cleared the country after successful containment.",
+        "Workers bound for the Middle East can now travel without delay.",
+        "Have you booked your flight to the Gulf yet?"
+      ],
+      "caption": "Kuwait lifts travel restrictions on Kenya after successful Ebola containment. Good news for workers heading to the Middle East.\n\nHave you booked your flight to the Gulf yet?\n\n#KenyaOnRecord",
+      "who": "Ministry of Foreign Affairs",
+      "where": "National",
+      "when": "30 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Kenyans working in the Middle East can now travel without health-related delays.",
+      "bg": "usiku",
+      "publish_at": "2026-12-30T10:47:00+03:00",
+      "hot": true,
+      "avoid": [
+        "A 29-year-old Kenyan makes history as our first scientist astronaut.",
+        "KRA offers penalty relief to taxpayers who clear their principal tax.",
+        "Strict safe burial protocols stopped Ebola from spreading across the country.",
+        "Sh784.5 billion is budgeted for schools, but capitation has not arrived."
+      ],
+      "breaking": {
+        "title": "Relief for Kenyans Working in Middle East as Kuwait Lifts Travel Restrictions",
+        "outlets": [
+          "KBC Digital",
+          "Kenyans.co.ke",
+          "The Eastleigh Voice"
+        ]
+      },
+      "status": "approved",
+      "source_links": [
+        {
+          "outlet": "KBC Digital",
+          "title": "A win for Kenya as Kuwait lifts Ebola travel restrictions",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdFdRQ1JSU2Jma1NZQmY2ejA5QUxIMnJ3SjJuWl9rUzEtWDA4eE1TTUpubUlCTjBzYTE1a05zX1lUcjI4aWpSWkladU11Z05hNGhZaDJMaTdBTmNTNllVVFU2X0FDRm1KdU1lSjhocEdQRWZhVU1YcmY4SW9aNFlZN1hzRV9Na3M?oc=5",
+          "published": "2026-12-30"
+        },
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Kuwait lifts Ebola travel restrictions on Kenya after outbreak containment, easing movement for workers",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPX3BIaW9teFZXVHJBbGRWVDhDeEQ2VlpwZkx5VnJiOTR0OFdwdU1lZ1h4U1FZelMtNUdkX2hxSWd6SDRTOWJEWUlFZl9SNFlfU1poaWxXb2M4aUdGbU50OUhjUnNxSFhNMkdQQ09aRGpVblJ1TjBwM3JXMkx2VGkyeUNYR1NrSERoWmdzRV9ublpPSlRGTDhRQkd5QUFocEczS2NWY0k0Q2IyWEppVVE1ME56WkJZT2Q0SUpTckpycGVhS2plQUVRaDFHSWd4QWxVZXlVQXVNRThzNEk?oc=5",
+          "published": "2026-12-30"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Relief for Kenyans Working in Middle East as Kuwait Lifts Travel Restrictions",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdktDZGhkZEZuQ1VGSTZLMjQ3Z1UycTNJcnF6bm9mcWdiamZqS0RIa1lwZzBxQ1E1MGVUSGVId3ZGejZqbk1NbHVuRnh4dnM3ZHpzdTd3WE1UM0NTN21wTkNWZmZFMGV5cm5RR2lXSkJ1TzdPbzFGQWFGajlYd3N6YXRLaTBock44NUluV01KUjg1Rl8z?oc=5",
+          "published": "2026-12-30"
+        }
+      ],
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.9/10. Action beat gives a generic travel tip instead of asking a specific question for the comments."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 7,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 7,
+        "hold": 6,
+        "demand": 4,
+        "action": 5,
+        "fair": 7,
+        "impact": 6,
+        "human": 6,
+        "avg": 5.9,
+        "note": "Action beat gives a generic travel tip instead of asking a specific question for the comments."
+      },
+      "drafted_at": "2026-12-30T10:31:22.971623+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1230b1027-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/a-win-for-kenya-as-kuwait-lifts-ebola-travel-restrictions/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "A win for Kenya as Kuwait lifts Ebola travel restrictions"
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4244,
+      "auto": true,
+      "decided_at": "2026-12-30T10:33:54.741256+03:00",
+      "auto_why": "best of 1 version(s): editor 5.9/10, every other check passed"
     }
   ],
   "scripts": {
-    "radio": "Good morning, listeners. This is your community voice on Kenya on Record, bringing you the story that’s shaking the telecom sector. Vodafone Kenya has put forward a demand for Sh244 billion before any Safaricom shares can be returned to investors. That’s a massive sum, equivalent to more than half the government’s annual health budget, and it raises serious questions about the future of the company that powers most of our phones and internet.\n\nThe demand stems from Vodafone’s claim that it has a right to be compensated for its previous investments and the value it believes Safaricom adds to the market. Investors, however, are concerned that such a huge payout could stall any potential sale or restructuring, leaving shareholders in limbo. The regulator, the Communications Authority, has been asked to intervene and ensure that the process remains transparent and fair.\n\nWhat does this mean for you, the ordinary Kenyan? If the deal stalls, it could affect the rollout of new services, pricing, and even job security for thousands of employees. It also underscores the need for stronger oversight of large corporate negotiations.\n\nWe’ll keep tracking this story and bring you updates as they happen. Stay tuned, stay informed, and keep demanding accountability.\n\n---\n\nMuhtasari kwa Kiswahili: Vodafone inadai shilingi bilioni 244 kabla ya hisa za Safaricom kurudishwa kwa wawekezaji. Ombi hili linaweza kusitisha mauzo na kuathiri huduma, bei, na ajira. Mamlaka ya Mawasiliano inatarajiwa kuingilia kati ili kulinda maslahi ya wananchi.",
-    "voice_note": "Hey there, it’s Kenya on Record. Quick update: Vodafone is demanding Sh244 billion before Safaricom shares can go back to investors. That’s a huge figure, and it could hold up any sale or restructuring of the telecom giant. Investors are worried this could stall the deal, affecting service rollout, pricing, and jobs. The regulator has been asked to step in and ensure transparency. We’ll keep you posted as the story develops. Stay tuned and stay informed.",
-    "sms": "Usiibiwe tip: If a telecom deal demands Sh244 bn before share return, demand full financial breakdown and regulator oversight. Protect your investments.",
-    "reels": "This week’s biggest story: Vodafone wants Sh244 billion before Safaricom shares return to investors. A staggering demand that could stall the deal, affect prices, services, and jobs. The regulator is called to ensure transparency. Stay with Kenya on Record for the latest updates on this high‑stakes negotiation."
+    "radio": "Habari za leo, mwananchi. Karibu kwenye Kenya on Record. Mimi ni mtangazaji wako, na leo tunaangazia habari njema kutoka Wizara ya Afya na uhusiano wa kimataifa.\n\nSerikali ya Kuwait imetangaza rasmi kuondoa marufuku ya kusafiri iliyokuwa imewawekea raia wa Kenya. Uamuzi huu unakuja kufuatia juhudi za dhati na mafanikio makubwa yaliyopatikana katika kudhibiti mlipuko wa ugonjwa wa Ebola uliokuwa umeripotiwa hapa nchini.\n\nHii ni ishara tosha kwamba mifumo yetu ya afya na usalama wa umma iko Imara. Kuondolewa kwa marufuku hii kunafungua tena milango kwa wafanyabiashara wetu, wanafunzi, na wakenya wanaotafuta ajira au fursa nchini humo bila hofu ya vikwazo vya kiusalama vya kiafya. Ni ushahidi kwamba uwajibikaji wa kitaasisi na utendaji wa wataalamu wetu wa afya unazaa matunda mazuri.\n\nKama kawaida yetu hapa Kenya on Record, tunaendelea kufuatilia jinsi taasisi zetu zinavyohudumia wananchi kwa uwazi na weledi.\n\nNa sasa, muhtasari kwa ufupi:\nSerikali ya Kuwait imeondoa marufuku ya kusafiri kwa Wakenya baada ya Wizara ya Afya kufanikiwa kudhibiti kikamilifu mlipuko wa Ebola nchini. Hii inarejesha uhusiano mzuri wa kibiashara na usafiri kati ya nchi hizi mbili.",
+    "voice_note": "Sasa, wewe msikilizaji wa Kenya on Record, kuna habari njema kutoka ughaibuni. Serikali ya Kuwait imetangaza rasmi kuondoa marufuku ya kusafiri iliyokuwa imewawekea Wakenya. Hii ni baada ya Wizara yetu ya Afya kuonyesha weledi mkubwa na kudhibiti kikamilifu mlipuko wa ugonjwa wa Ebola uliokuwa umetishia usalama wetu. Ni thibitisho kwamba mifumo yetu ikisimamiwa vizuri, tunaweza kulinda maslahi ya wananchi wetu kimataifa. Sambaza ujumbe huu kwa ndugu na marafiki ili wajue hali ni shwari.",
+    "sms": "Kenya on Record: Serikali ya Kuwait imeondoa rasmi marufuku ya kusafiri kwa Wakenya baada ya nchi kufanikiwa kudhibiti mlipuko wa Ebola. Hali ni shwari.",
+    "reels": "Habari njema! Serikali ya Kuwait imeondoa rasmi marufuku ya kusafiri iliyokuwa imewawekea Wakenya. Hii ni baada ya nchi yetu kufanikiwa kudhibiti kikamilifu mlipuko wa ugonjwa wa Ebola kupitia juhudi za Wizara ya Afya. Milango iko wazi tena kwa wafanyabiashara na wasafiri. Kazi safi!"
   },
   "spend_usd": 0.0
 }
