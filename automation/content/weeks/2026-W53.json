@@ -5212,6 +5212,93 @@
       "reel": true,
       "tg_msg": 4296,
       "closed_why": "2026-w53-hot-1230e-r3 went out for this slot"
+    },
+    {
+      "id": "2026-w53-searching-1230",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Wednesday 30 December",
+      "rows": [
+        {
+          "query": "january reporting dates grade 10",
+          "label": "5K+",
+          "title": "Petitioner seeks to stop release of Grade 10 admission letters",
+          "source": "Daily Nation",
+          "url": "https://nation.africa/kenya/news/education/petitioner-seeks-to-stop-release-of-grade-10-admission-letters-11264672"
+        },
+        {
+          "query": "kra tax returns april",
+          "label": "1K+",
+          "title": "File tax returns by April: What new KRA deadline means for you",
+          "source": "Daily Nation",
+          "url": "https://nation.africa/kenya/business/file-tax-returns-april-what-new-kra-deadline-means-you-11263914"
+        },
+        {
+          "query": "somalia",
+          "label": "200+",
+          "title": "Türkiye dismisses reports of F-16 withdrawal from Somalia as 'unfounded'",
+          "source": "TRT World",
+          "url": "https://www.trtworld.com/article/4cbbf9967012"
+        },
+        {
+          "query": "india vs south africa",
+          "label": "100+",
+          "title": "3rd T20: Wolvaardt wins toss as South Africa opts to chase in series decider against India",
+          "source": "www.indiagazette.com",
+          "url": "https://www.indiagazette.com/news/279534040/3rd-t20-wolvaardt-wins-toss-as-south-africa-opts-to-chase-in-series-decider-against-india"
+        },
+        {
+          "query": "antonio nusa",
+          "label": "100+",
+          "title": "How Manchester United can help Arsenal complete Antonio Nusa signing",
+          "source": "London Evening Standard",
+          "url": "https://www.standard.co.uk/sport/football/arsenal-fc-nusa-signing-transfer-man-utd-amad-b1310509.html"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "link": "https://nation.africa/kenya/news/education/petitioner-seeks-to-stop-release-of-grade-10-admission-letters-11264672",
+          "title": "Petitioner seeks to stop release of Grade 10 admission letters"
+        },
+        {
+          "outlet": "Daily Nation",
+          "link": "https://nation.africa/kenya/business/file-tax-returns-april-what-new-kra-deadline-means-you-11263914",
+          "title": "File tax returns by April: What new KRA deadline means for you"
+        },
+        {
+          "outlet": "TRT World",
+          "link": "https://www.trtworld.com/article/4cbbf9967012",
+          "title": "Türkiye dismisses reports of F-16 withdrawal from Somalia as 'unfounded'"
+        },
+        {
+          "outlet": "www.indiagazette.com",
+          "link": "https://www.indiagazette.com/news/279534040/3rd-t20-wolvaardt-wins-toss-as-south-africa-opts-to-chase-in-series-decider-against-india",
+          "title": "3rd T20: Wolvaardt wins toss as South Africa opts to chase in series decider against India"
+        },
+        {
+          "outlet": "London Evening Standard",
+          "link": "https://www.standard.co.uk/sport/football/arsenal-fc-nusa-signing-transfer-man-utd-amad-b1310509.html",
+          "title": "How Manchester United can help Arsenal complete Antonio Nusa signing"
+        }
+      ],
+      "publish_at": "2026-12-30T21:06:37.468709+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-30T20:46:37+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 4305,
+      "auto": true,
+      "decided_at": "2026-12-30T20:46:41.356979+03:00"
     }
   ],
   "scripts": {
