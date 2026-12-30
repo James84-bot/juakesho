@@ -4160,13 +4160,100 @@
       "fb_story_id": "2380651716003090",
       "yt_id": "W0TuMgFx8Co",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w53-hot-1230",
+      "template": "sauti",
+      "lane": "everyone",
+      "demand": 4,
+      "kicker": "Motorists",
+      "line": "Kenya plans to begin producing *vehicle fuel* from sugarcane in 2027.",
+      "fact": "The government announced plans to start manufacturing vehicle fuel from sugarcane in 2027.",
+      "source": "Capital FM News, 2026-12-30",
+      "message": "Kenya plans to produce vehicle fuel from sugarcane by 2027 to cut costly fuel imports.",
+      "action": "Demand that the Ministry of Energy publishes projected fuel pump prices.",
+      "photo_query": "sugarcane farm Kenya",
+      "who": "Energy CS Opiyo Wandayi",
+      "where": "National",
+      "when": "By 2027",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Motorists and commuters could see fuel prices drop if local ethanol blending works.",
+      "caption": "Kenya plans to start producing vehicle fuel from sugarcane in 2027 to cut costly imports. The Ministry of Energy must ensure these projects lower pump prices for motorists. Will sugarcane fuel bring down your daily fare?\n\n#FuelPrices #KenyaOnRecord",
+      "beats": [
+        "Kenya plans to produce *vehicle fuel* from local sugarcane in 2027.",
+        "Local factories will process cane into *biofuel* for our vehicles.",
+        "Energy CS Opiyo Wandayi must ensure local fuel *cuts* pump prices.",
+        "Will sugarcane fuel actually *lower* your transport costs in 2027?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-30T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "A 29-year-old Kenyan makes history as our first scientist astronaut.",
+        "KRA offers penalty relief to taxpayers who clear their principal tax.",
+        "Strict safe burial protocols stopped Ebola from spreading across the country.",
+        "Sh784.5 billion is budgeted for schools, but capitation has not arrived."
+      ],
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Kenya to begin making vehicle fuel from sugarcane in 2027, Ruto says",
+          "link": "https://capitalfm.africa/kenya-to-begin-making-vehicle-fuel-from-sugarcane-in-2027-ruto-says/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-30"
+        }
+      ],
+      "quotes": [],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 7,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 4,
+        "action": 7,
+        "fair": 7,
+        "impact": 8,
+        "human": 6,
+        "avg": 7.3,
+        "note": "Remove the generic hashtag block at the end to pass the human writer check."
+      },
+      "drafted_at": "2026-12-30T11:39:19.832179+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1230-photo.jpg",
+      "photo_credit": "Photo: Khaleedasa / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Official_Kenyan_Presidential_Election_Result.png",
+      "shot_info": [
+        {
+          "credit": "Photo: Khaleedasa / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4256,
+      "auto": true,
+      "decided_at": "2026-12-30T11:42:31.977599+03:00"
     }
   ],
   "scripts": {
-    "radio": "Habari za leo, mwananchi. Karibu kwenye Kenya on Record. Mimi ni mtangazaji wako, na leo tunaangazia habari njema kutoka Wizara ya Afya na uhusiano wa kimataifa.\n\nSerikali ya Kuwait imetangaza rasmi kuondoa marufuku ya kusafiri iliyokuwa imewawekea raia wa Kenya. Uamuzi huu unakuja kufuatia juhudi za dhati na mafanikio makubwa yaliyopatikana katika kudhibiti mlipuko wa ugonjwa wa Ebola uliokuwa umeripotiwa hapa nchini.\n\nHii ni ishara tosha kwamba mifumo yetu ya afya na usalama wa umma iko Imara. Kuondolewa kwa marufuku hii kunafungua tena milango kwa wafanyabiashara wetu, wanafunzi, na wakenya wanaotafuta ajira au fursa nchini humo bila hofu ya vikwazo vya kiusalama vya kiafya. Ni ushahidi kwamba uwajibikaji wa kitaasisi na utendaji wa wataalamu wetu wa afya unazaa matunda mazuri.\n\nKama kawaida yetu hapa Kenya on Record, tunaendelea kufuatilia jinsi taasisi zetu zinavyohudumia wananchi kwa uwazi na weledi.\n\nNa sasa, muhtasari kwa ufupi:\nSerikali ya Kuwait imeondoa marufuku ya kusafiri kwa Wakenya baada ya Wizara ya Afya kufanikiwa kudhibiti kikamilifu mlipuko wa Ebola nchini. Hii inarejesha uhusiano mzuri wa kibiashara na usafiri kati ya nchi hizi mbili.",
-    "voice_note": "Sasa, wewe msikilizaji wa Kenya on Record, kuna habari njema kutoka ughaibuni. Serikali ya Kuwait imetangaza rasmi kuondoa marufuku ya kusafiri iliyokuwa imewawekea Wakenya. Hii ni baada ya Wizara yetu ya Afya kuonyesha weledi mkubwa na kudhibiti kikamilifu mlipuko wa ugonjwa wa Ebola uliokuwa umetishia usalama wetu. Ni thibitisho kwamba mifumo yetu ikisimamiwa vizuri, tunaweza kulinda maslahi ya wananchi wetu kimataifa. Sambaza ujumbe huu kwa ndugu na marafiki ili wajue hali ni shwari.",
-    "sms": "Kenya on Record: Serikali ya Kuwait imeondoa rasmi marufuku ya kusafiri kwa Wakenya baada ya nchi kufanikiwa kudhibiti mlipuko wa Ebola. Hali ni shwari.",
-    "reels": "Habari njema! Serikali ya Kuwait imeondoa rasmi marufuku ya kusafiri iliyokuwa imewawekea Wakenya. Hii ni baada ya nchi yetu kufanikiwa kudhibiti kikamilifu mlipuko wa ugonjwa wa Ebola kupitia juhudi za Wizara ya Afya. Milango iko wazi tena kwa wafanyabiashara na wasafiri. Kazi safi!"
+    "radio": "Jambo and welcome to Kenya on Record. I am your host, bringing you the facts that matter to your pocket and your community.\n\nThe government has set a target for 2027: producing vehicle fuel from local sugarcane to reduce our heavy reliance on foreign fuel imports. In theory, this is a smart move. Blending ethanol with petrol could help lower pump prices and inject much-needed revenue into our local economy, especially across the sugar belt.\n\nHowever, accountability demands that we look beyond the headline. Our national sugar sector has faced decades of mismanagement, factory closures, and chronic delays in paying farmers. If we struggle to maintain sugar production for domestic consumption today, how prepared are we to refine fuel for transport tomorrow?\n\nWe must demand transparency from the start. Which factories are being equipped for ethanol processing? How will smallholder farmers be guaranteed timely payments? And what safeguards are in place to ensure public funds meant for this transition are not mismanaged?\n\nAs citizens, our job is to track these plans and hold the Ministry of Agriculture and our MPs accountable. 2027 is right around the corner.\n\nKwa ufupi: Serikali inapanga kuanza kutengeneza mafuta ya magari kutokana na miwa ifikapo mwaka wa 2027 ili kupunguza kuagiza mafuta kutoka nje. Ili mpango huu ufaulu, ni lazima viwanda vyetu vilindwe na wakulima wa miwa walipwe kwa wakati. Endelea kufuatilia Kenya on Record.",
+    "voice_note": "Habari yenu, this is Kenya on Record. The government has announced a plan to produce vehicle fuel from sugarcane by 2027, aiming to cut our huge fuel import bill. On paper, this is good news for our economy and could boost sugarcane farmers in Western Kenya. But as citizens, we must ask the hard questions. We’ve seen big state agricultural promises stall before due to poor management and unpaid farmers. For this sugarcane fuel plan to work, existing factories must be fully rehabilitated and farmers must receive prompt, fair payments—not empty promises. 2027 is coming fast. Let’s keep our eyes open and demand real accountability on this project. Share this with your group and stay informed.",
+    "sms": "Usiibiwe: Gov't plans sugarcane fuel by 2027 to cut import costs. Ask your MP how local sugar factories will be protected and farmers paid on time.",
+    "reels": "Kenya plans to start producing vehicle fuel from sugarcane by 2027 to cut costly oil imports. Sounds like a great move, right? But let’s be realistic. Our sugar sector has struggled for years with debt and unpaid farmers. If this plan is going to work, transparency must start now. We need guaranteed payments for farmers and clear timelines. Follow Kenya on Record to keep our leaders accountable."
   },
   "spend_usd": 0.0
 }
