@@ -4299,7 +4299,7 @@
         "Sh784.5 billion is budgeted for schools, but capitation has not arrived."
       ],
       "quotes": [],
-      "status": "awaiting",
+      "status": "replaced",
       "source_links": [
         {
           "outlet": "Citizen Digital",
@@ -4350,7 +4350,8 @@
       "reel": true,
       "tg_msg": 4268,
       "photo_checked": "2026-12-30T15:04:15.157142+03:00",
-      "photo_fit": "2026-12-30T15:04:15.157157+03:00"
+      "photo_fit": "2026-12-30T15:04:15.157157+03:00",
+      "closed_why": "2026-w53-hot-1230a-r3 went out for this slot"
     },
     {
       "id": "2026-w53-hot-1230a-r2",
@@ -4413,7 +4414,7 @@
           "published": "2026-12-30"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "the linked report is not about this story (Year-in-Review: Kenya's doping battle – new law, but is the game really changing): use the headline id of the report this post is really based on",
@@ -4458,7 +4459,8 @@
       "broll_credit": "Footage: ThomaLutfpv / Pixabay",
       "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4269
+      "tg_msg": 4269,
+      "closed_why": "2026-w53-hot-1230a-r3 went out for this slot"
     },
     {
       "id": "2026-w53-hot-1230a-r3",
@@ -4931,7 +4933,7 @@
           "published": "2026-12-30"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [
           "weak: editor scored 5.6/10. Remove the generic closing question and replace it with a specific factual demand about the IEBC's preparedness timeline."
@@ -4988,7 +4990,14 @@
       "tg_msg": 4294,
       "auto": true,
       "decided_at": "2026-12-30T19:28:59.027597+03:00",
-      "auto_why": "best of 5 version(s): editor 5.6/10, every other check passed"
+      "auto_why": "best of 5 version(s): editor 5.6/10, every other check passed",
+      "published_at": "2026-12-30T20:42:12.638405+03:00",
+      "ig_id": "18040282241913374",
+      "fb_id": "1209372065002479",
+      "story_id": "18130676689928750",
+      "fb_story_id": "2277125282845172",
+      "yt_id": "h33dXfiwR4w",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w53-hot-1230e-r4",
