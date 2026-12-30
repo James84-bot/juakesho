@@ -4705,13 +4705,511 @@
       "fb_story_id": "1116357971523706",
       "yt_id": "52AwWKIM3SU",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w53-hot-1230e",
+      "template": "sauti",
+      "bg": "usiku",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "Competition Authority launches inquiry into *M-Pesa*, mobile money and retail payments market.",
+      "fact": "CAK launched an inquiry into mobile money costs on 30 December 2026.",
+      "message": "Competition Authority is investigating mobile money and retail payment costs.",
+      "action": "Check transaction fees on your phone and send complaints to CAK",
+      "photo_query": "mobile money agent shop Kenya",
+      "source": "The Eastleigh Voice, 2026-12-30",
+      "who": "Competition Authority of Kenya",
+      "where": "National",
+      "when": "30 December 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Ordinary Kenyans pay transaction fees every day on mobile money transfers.",
+      "caption": "Competition Authority launches an inquiry into M-Pesa and mobile money costs. Every send and withdraw fee matters to our pockets. What do you pay in total fees every week? 👇\n\n#M-Pesa #KenyaOnRecord",
+      "beats": [
+        "CAK launched a new inquiry into *M-Pesa* transaction fees today.",
+        "Mobile money fees touch millions of transactions daily across Kenya.",
+        "Families want lower charges on sending money every single day.",
+        "How much do you pay in *fees* every week?"
+      ],
+      "publish_at": "2026-12-30T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "A 29-year-old Kenyan makes history as our first scientist astronaut.",
+        "KRA offers penalty relief to taxpayers who clear their principal tax.",
+        "Strict safe burial protocols stopped Ebola from spreading across the country.",
+        "Sh784.5 billion is budgeted for schools, but capitation has not arrived."
+      ],
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Competition Authority launches inquiry into M-Pesa, mobile money and retail payments market",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNEtENkFiVlVOdjZEQl9pUlplZmcxall0Y0o0VV9Ba3FvSWFjcl81VVA0NEtJUjRZcFg2QzFoMGxlZ3BsenVERmpXMFNmZkxpemZRMDFqWGhZY1k5SmVLWS1mWHBLNjZCbVFQMkRSckV2V0pXRUtNRm9VRS1rZE9kRjRpREJjZm1GckF1QzZPLU5HWUpCZDF3R1VOVmgteS1ucjIwRzFfcll3bWxVQU94MHBvbHJrUVIwZGtQQ1hrbmhxOUwyRnlDWTU3Yw?oc=5",
+          "published": "2026-12-30"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "hook: the first line has no figure and no named person, place or body: it is a topic, not a hook",
+          "weak: editor scored 4.8/10. Fix the beat tag to match a real news topic and add actual details on the probe's scope."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 6,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 6,
+        "hold": 5,
+        "demand": 1,
+        "action": 5,
+        "fair": 6,
+        "impact": 5,
+        "human": 4,
+        "avg": 4.8,
+        "note": "Fix the beat tag to match a real news topic and add actual details on the probe's scope."
+      },
+      "drafted_at": "2026-12-30T18:25:35.429125+03:00",
+      "replaced_by": "2026-w53-hot-1230e-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1230e-photo.jpg",
+      "photo_credit": "Logo: M-Pesa / Wikimedia Commons, Public domain",
+      "photo_kind": "mark",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:M-PESA_LOGO-01.svg",
+      "shot_info": [
+        {
+          "credit": "Logo: M-Pesa / Wikimedia Commons, Public domain",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4292,
+      "closed_why": "2026-w53-hot-1230e-r3 went out for this slot"
+    },
+    {
+      "id": "2026-w53-hot-1230e-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "Ruto assures a *free* and fair 2027 vote and warns leaders against attacking IEBC.",
+      "fact": "President Ruto urged political rivals to focus on records instead of attacking the electoral commission.",
+      "message": "President Ruto warns politicians against attacking the IEBC ahead of 2027.",
+      "action": "Check your registration status at a local IEBC office before the polls",
+      "photo_query": "ballot box Kenya",
+      "source": "Kenya News Agency, 2026-12-30",
+      "caption": "Elections need rules we all trust. President Ruto warns leaders against attacks on IEBC.\n\nWho do you trust to run a clean poll?\n\n#KenyaOnRecord",
+      "beats": [
+        "President Ruto promised a *free* and fair election in 2027.",
+        "He warned politicians against attacking the IEBC.",
+        "The electoral commission prepares the tech and registers voters.",
+        "Tell us below: do you trust the IEBC to deliver?"
+      ],
+      "who": "President William Ruto",
+      "where": "National",
+      "when": "30 Dec 2026",
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Voters need a neutral umpire to trust the outcome.",
+      "bg": "usiku",
+      "publish_at": "2026-12-30T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "A 29-year-old Kenyan makes history as our first scientist astronaut.",
+        "KRA offers penalty relief to taxpayers who clear their principal tax.",
+        "Strict safe burial protocols stopped Ebola from spreading across the country.",
+        "Sh784.5 billion is budgeted for schools, but capitation has not arrived.",
+        "Competition Authority is investigating mobile money and retail payment costs."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Kenya News Agency",
+          "title": "Ruto assures free and fair 2027 elections, warns opposition against attacking IEBC",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzdIdW9KcHByRGtzZXVpU3M0MnN1Qm84b2pxcG9JUUozM2JXcTMwQ0c4N0FiMDBvNUVLQU4wWDFhZFozdHVScTdnZXdHSWhjc0NsT08yLTNic1FKSGlDM19TcFo3Tmk2NDBYbzlUYzJrTHlaVWk3SDdlVzE1ZjY2UG1Fb2t2eEtfSXBmT0ZKMGhiUFVweGE1NGgtaHpOV2RmN1BqUVJYZnI1T001OExn?oc=5",
+          "published": "2026-12-30"
+        }
+      ],
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.1/10. Remove textbook framing, generic stock photo prompts, and vague engagement questions to meet editorial standards."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 4,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 5,
+        "action": 2,
+        "fair": 6,
+        "impact": 4,
+        "human": 3,
+        "avg": 4.1,
+        "note": "Remove textbook framing, generic stock photo prompts, and vague engagement questions to meet editorial standards."
+      },
+      "drafted_at": "2026-12-30T18:27:34.963689+03:00",
+      "replaced_by": "2026-w53-hot-1230e-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1230e-r2-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/ruto-to-opposition-leave-election-management-to-iebc/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "Ruto to Opposition: Leave election management to IEBC"
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4293,
+      "closed_why": "2026-w53-hot-1230e-r3 went out for this slot"
+    },
+    {
+      "id": "2026-w53-hot-1230e-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "President Ruto assured free and fair *2027* elections and warned against attacking IEBC.",
+      "fact": "President Ruto stated the government will protect independent electoral preparations.",
+      "source": "Kenya News Agency, 2026-12-30",
+      "photo_query": "ballot box Kenya",
+      "message": "President Ruto warned against attacking IEBC and promised free and fair elections in 2027.",
+      "action": "Check your voter registration details on the IEBC portal before the deadline",
+      "beats": [
+        "President Ruto promised free and fair *2027* elections.",
+        "He warned politicians against attacking the electoral commission.",
+        "Voters deserve transparent preparations without backroom deals.",
+        "Do you trust the *IEBC*?"
+      ],
+      "caption": "President Ruto warned leaders against attacking the electoral commission ahead of 2027. We need transparent elections without chaos. Check your voter details today.\n\nDo you trust the IEBC?\n\n#KenyaOnRecord #2027Elections",
+      "who": "President William Ruto and IEBC",
+      "where": "National",
+      "when": "30 Dec 2026",
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Voters need transparent election preparations without political interference.",
+      "bg": "usiku",
+      "publish_at": "2026-12-30T19:33:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "A 29-year-old Kenyan makes history as our first scientist astronaut.",
+        "KRA offers penalty relief to taxpayers who clear their principal tax.",
+        "Strict safe burial protocols stopped Ebola from spreading across the country.",
+        "Sh784.5 billion is budgeted for schools, but capitation has not arrived.",
+        "Competition Authority is investigating mobile money and retail payment costs.",
+        "President Ruto warns politicians against attacking the IEBC ahead of 2027."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Kenya News Agency",
+          "title": "Ruto assures free and fair 2027 elections, warns opposition against attacking IEBC",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzdIdW9KcHByRGtzZXVpU3M0MnN1Qm84b2pxcG9JUUozM2JXcTMwQ0c4N0FiMDBvNUVLQU4wWDFhZFozdHVScTdnZXdHSWhjc0NsT08yLTNic1FKSGlDM19TcFo3Tmk2NDBYbzlUYzJrTHlaVWk3SDdlVzE1ZjY2UG1Fb2t2eEtfSXBmT0ZKMGhiUFVweGE1NGgtaHpOV2RmN1BqUVJYZnI1T001OExn?oc=5",
+          "published": "2026-12-30"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.6/10. Remove the generic closing question and replace it with a specific factual demand about the IEBC's preparedness timeline."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 6,
+        "clarity": 7,
+        "fresh": 4,
+        "voice": 6,
+        "craft": 6,
+        "picture": 7,
+        "hold": 6,
+        "demand": 5,
+        "action": 4,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.6,
+        "note": "Remove the generic closing question and replace it with a specific factual demand about the IEBC's preparedness timeline."
+      },
+      "drafted_at": "2026-12-30T18:29:47.324901+03:00",
+      "replaced_by": "2026-w53-hot-1230e-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1230e-r3-photo.jpg",
+      "photo_credit": "Photo: KBC · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/ruto-cautions-leaders-against-creating-anxiety-over-the-2027-elections/",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1230e-r3-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1230e-r3-photo-3.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "Ruto cautions leaders against creating anxiety over the 2027 elections"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "IEBC Suspends By-Election"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Former EACC Boss, NACADA Chief Among 9 Shortlisted for IEBC CEO Job"
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4294,
+      "auto": true,
+      "decided_at": "2026-12-30T19:28:59.027597+03:00",
+      "auto_why": "best of 5 version(s): editor 5.6/10, every other check passed"
+    },
+    {
+      "id": "2026-w53-hot-1230e-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "A 29-year-old Kenyan makes *history* as our first scientist astronaut.",
+      "fact": "The 29-year-old Kenyan breaks records as our first scientist astronaut to reach space.",
+      "message": "A 29-year-old Kenyan becomes our first scientist astronaut, opening doors for space research.",
+      "action": "Read the full space milestone report on Tuko News",
+      "photo_query": "Nairobi skyline",
+      "source": "Tuko News, 2026-12-30",
+      "beats": [
+        "A 29-year-old Kenyan makes *history* as our first scientist astronaut.",
+        "This monumental flight places Kenya firmly on the global space map.",
+        "Young innovators are proving that the sky is no longer the limit.",
+        "Tell us below: who is your favourite Kenyan trailblazer right now?"
+      ],
+      "caption": "A 29-year-old Kenyan makes history as our first scientist astronaut. The sky is no longer the limit. Send this to someone who loves science.\n\nTell us below: who is your favourite Kenyan trailblazer right now?\n\n#KenyaOnRecord",
+      "who": "National Space Agency",
+      "where": "National",
+      "when": "30 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Inspires the next generation of Kenyan scientists and innovators.",
+      "bg": "usiku",
+      "publish_at": "2026-12-30T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "A 29-year-old Kenyan makes history as our first scientist astronaut.",
+        "KRA offers penalty relief to taxpayers who clear their principal tax.",
+        "Strict safe burial protocols stopped Ebola from spreading across the country.",
+        "Sh784.5 billion is budgeted for schools, but capitation has not arrived.",
+        "Competition Authority is investigating mobile money and retail payment costs.",
+        "President Ruto warns politicians against attacking the IEBC ahead of 2027.",
+        "President Ruto warned against attacking IEBC and promised free and fair elections in 2027."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Tuko News",
+          "title": "Sky is the limit: History as 29-year-old becomes Kenya's 1st scientist astronaut",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMVlaSTdKemdMbS1VQlhBbWxVdmdqNEo1SjNmWWZBel9KdXpEVVY5dTBsLWNZWTBNVVRkemNQLWRfMmRuMHN2RlF2bkY1ZGJ5MlRyc05WbjFfRklJejdkNWdkMkhwcDg5eDE0ZW5jTmpfejNIX2oydmpNVnprc2NYMGZjd0JTelg3MlFlZ0FKeDNGc3d0bUd6V3lxVDY0Nnh3WnVj?oc=5",
+          "published": "2026-12-30"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "We got very worried, obviously, because of the safety issues we thought we would be facing, therefore we rejected it, initially",
+          "speaker": "Narmandakh",
+          "context": "\"We got very worried, obviously, because of the safety issues we thought we would be facing, therefore we rejected it, initially,\" Narmandakh said.",
+          "outlet": "BBC",
+          "link": "https://www.bbc.com/news/articles/cm0rrz0pxwe2o"
+        },
+        {
+          "text": "I think the procedure itself, once we got in the heart, was 15 minutes",
+          "speaker": "Ilana Kutinsky",
+          "context": "“I think the procedure itself, once we got in the heart, was 15 minutes,” says Ilana Kutinsky, a human cardiac specialist at Corewell Health who helped with the surgery, to the Times. “When you look at a heart from a human and a heart from a chimp, they look exactly the same.”",
+          "outlet": "Smithsonian Magazine",
+          "link": "https://www.smithsonianmag.com/smart-news/meet-roger-a-35-year-old-chimpanzee-who-just-made-history-after-becoming-the-first-of-his-species-to-receive-a-pacemaker-180990092/"
+        },
+        {
+          "text": "It was astonishing how quickly Roger bounced back and returned to his role as the alpha in his group",
+          "speaker": "Ana Paula Tavares",
+          "context": "Roger was pretty much back to himself the next day. “It was astonishing how quickly Roger bounced back and returned to his role as the alpha in his group,” says Ana Paula Tavares, CEO of Save the Chimps, in the second statement.",
+          "outlet": "Smithsonian Magazine",
+          "link": "https://www.smithsonianmag.com/smart-news/meet-roger-a-35-year-old-chimpanzee-who-just-made-history-after-becoming-the-first-of-his-species-to-receive-a-pacemaker-180990092/"
+        },
+        {
+          "text": "Being able to use that technology I use every day for my patients and bring that to the great ape population is, I think, a real, major gift",
+          "speaker": "Kutinsky",
+          "context": "“Being able to use that technology I use every day for my patients and bring that to the great ape population is, I think, a real, major gift,” Kutinsky says.",
+          "outlet": "Smithsonian Magazine",
+          "link": "https://www.smithsonianmag.com/smart-news/meet-roger-a-35-year-old-chimpanzee-who-just-made-history-after-becoming-the-first-of-his-species-to-receive-a-pacemaker-180990092/"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.3/10. Replace the generic hype with concrete numbers and a hook that ties the astronaut story to a current Kenyan conversation or promise."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 6,
+        "craft": 6,
+        "picture": 4,
+        "hold": 5,
+        "demand": 2,
+        "action": 5,
+        "fair": 8,
+        "impact": 5,
+        "human": 5,
+        "avg": 5.3,
+        "note": "Replace the generic hype with concrete numbers and a hook that ties the astronaut story to a current Kenyan conversation or promise."
+      },
+      "drafted_at": "2026-12-30T18:33:05.943925+03:00",
+      "replaced_by": "2026-w53-hot-1230e-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1230e-r4-photo.jpg",
+      "photo_credit": "Photo: This Photo was taken by Timothy A. Gonsalves.  Fee / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Buffalo_Nairobi_Skyline_Savannah_Kenya_May19_R1600769.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: This Photo was taken by Timothy A. Gonsalves.  Fee / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4295,
+      "closed_why": "2026-w53-hot-1230e-r3 went out for this slot"
+    },
+    {
+      "id": "2026-w53-hot-1230e-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "President William Ruto has dared *2027* election rivals to reveal their track records.",
+      "fact": "President Ruto issued the challenge ahead of the 2027 general election.",
+      "source": "Capital FM News, 2026-12-30",
+      "beats": [
+        "President William Ruto has dared *2027* rivals to reveal track records.",
+        "He wants voters to see what each rival has done.",
+        "No track record means nothing to campaign on.",
+        "Which rival record do you want to check first?"
+      ],
+      "message": "Voters should demand track records from 2027 election rivals before choosing.",
+      "action": "Ask your preferred 2027 candidate to publish their record.",
+      "photo_query": "ballot box Kenya",
+      "caption": "President William Ruto has dared 2027 election rivals to reveal their track records. Voters deserve to know what each side has actually done. Tell us below: which rival record should Kenyans check first?\n\n#SautiYaMwananchi #KenyaOnRecord",
+      "who": "President William Ruto",
+      "where": "National",
+      "when": "30 Dec 2026",
+      "side": "both",
+      "tone": "explainer",
+      "impact": "Voters can compare what 2027 candidates have actually delivered before election day.",
+      "bg": "usiku",
+      "publish_at": "2026-12-30T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "A 29-year-old Kenyan makes history as our first scientist astronaut.",
+        "KRA offers penalty relief to taxpayers who clear their principal tax.",
+        "Strict safe burial protocols stopped Ebola from spreading across the country.",
+        "Sh784.5 billion is budgeted for schools, but capitation has not arrived.",
+        "Competition Authority is investigating mobile money and retail payment costs.",
+        "President Ruto warns politicians against attacking the IEBC ahead of 2027.",
+        "President Ruto warned against attacking IEBC and promised free and fair elections in 2027.",
+        "A 29-year-old Kenyan becomes our first scientist astronaut, opening doors for space research."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Ruto dares 2027 election rivals to reveal track records",
+          "link": "https://capitalfm.africa/ruto-dares-2027-election-rivals-to-reveal-track-records/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-30"
+        }
+      ],
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.5/10. Make the hook more urgent and add a concrete example of a rival's missing record to grab attention."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 7,
+        "fresh": 5,
+        "voice": 7,
+        "craft": 6,
+        "picture": 4,
+        "hold": 4,
+        "demand": 8,
+        "action": 4,
+        "fair": 7,
+        "impact": 5,
+        "human": 5,
+        "avg": 5.5,
+        "note": "Make the hook more urgent and add a concrete example of a rival's missing record to grab attention."
+      },
+      "drafted_at": "2026-12-30T18:35:45.061805+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1230e-r5-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/ruto-to-opposition-leave-election-management-to-iebc/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "Ruto to Opposition: Leave election management to IEBC"
+        }
+      ],
+      "tv_clip": {
+        "channel": "NTV Kenya",
+        "title": "Ruto to Sifuna: I am ready to discuss my track. My record stands out",
+        "url": "https://www.youtube.com/watch?v=4Wl6Kxnrx6g"
+      },
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4296,
+      "closed_why": "2026-w53-hot-1230e-r3 went out for this slot"
     }
   ],
   "scripts": {
-    "radio": "Jambo, and welcome to Kenya on Record. This week, private space giant SpaceX revealed plans to deploy a dedicated satellite communication network around the Moon. On the surface, lunar satellites sound like distant science fiction. But make no mistake: global space infrastructure is moving from experimental exploration to massive commercial enterprise.\n\nWhy should this matter to us in Kenya? Because satellite technology is already the silent engine of our modern life. From predicting droughts in our arid counties to managing maritime security along the Coast, space infrastructure underpins our national security and economic planning. When foreign private corporations and superpowers monopolise orbital paths and lunar bandwidth, they also dictate the terms, costs, and access to critical communication networks.\n\nKenya cannot afford to remain a passive spectator, merely paying subscriptions to foreign conglomerates. We have our own Kenya Space Agency, but are we funding it properly? Are we holding our ministries accountable for training local engineers, protecting our data sovereignty, and setting long-term scientific policy? True independence in the twenty-first century requires looking beyond our borders, and indeed, beyond our atmosphere.\n\nKwa ufupi: Shirika la SpaceX linapanga kujenga mtandao wa mawasiliano mwezini huku miundombinu ya anga ya juu ikipanuka kote duniani. Ni ukumbusho tosha kwamba Kenya inafaa kuwekeza ipasavyo katika wataalamu na sera zake za anga za juu ili tusije tukabaki kuwa watumiaji tegemezi wanaolipa mashirika ya kigeni kwa huduma muhimu za kidijitali. Tufungue macho.",
-    "voice_note": "Habari zenu, this is Kenya on Record with a quick perspective for the week. You’ve probably seen the news: SpaceX is working on a satellite network for the Moon to service upcoming lunar missions. It sounds worlds away, but space infrastructure is quietly becoming the backbone of global communication, national defence, and resource management right here on Earth. Here is the accountability question: as private billionaires establish monopolies beyond the planet, where does that leave nations like Kenya? If we don't demand serious investment in our local science institutions and digital sovereignty today, we will simply end up renting our future from overseas corporations. We must push our leadership to think beyond five-year political cycles and invest in real technological capability. Pass this along to someone thinking about our future.",
-    "sms": "Usiibiwe: Beware of scammers selling unlicensed satellite kits or fake shares in global space tech. Verify all telecom vendors via the Communications Authority.",
-    "reels": "SpaceX is now planning a satellite network around the Moon. But while global giants build commercial infrastructure in deep space, where does Kenya stand? Satellites aren't just for astronauts—they power our farming, weather forecasting, and national communications. If we don’t fund our own space agency and train our own engineers today, we’ll be renting basic digital survival from foreign billionaires tomorrow. Space isn't science fiction anymore. It's real policy."
+    "radio": "Good morning, dear listeners. This is your host, Amina, on Community Voice FM. Today we talk about a simple but powerful habit for the upcoming 2027 elections – demanding the track record of every candidate before you cast your vote. \n\nWhy does it matter? A candidate’s past actions, promises kept or broken, and how they’ve served the community tell you more than any campaign slogan. Look at their voting record in Parliament, their involvement in development projects, and any public statements they’ve made. Ask yourself: have they delivered on what they promised? Have they been transparent with public funds? Have they stood up for ordinary Kenyans?\n\nHow can you find this information? Start with the Independent Electoral and Boundaries Commission website, check reputable news outlets, and follow local watchdog groups on social media. Attend town hall meetings, ask direct questions, and talk to neighbours who have seen the candidate in action. Remember, a well‑informed voter is the biggest obstacle to corruption.\n\nSo, before you head to the polling booth, make it a habit to ask: ‘What has this candidate actually done for us?’ Your vote is your voice – use it wisely.\n\n---\n\nKwa kifupi, tunakuhimiza utafute rekodi za utekelezaji wa ahadi za wagombea kabla ya kupiga kura. Angalia matokeo ya kazi zao, masikiti ya habari ya kuaminika, na ushirikiane na jamii. Kura yako ni silaha – iitumie busara!",
+    "voice_note": "Hey there, this is Amina from Kenya on Record. In the run‑up to the 2027 elections, I want you to make a habit of checking every candidate’s track record before you vote. Look up their past promises, see if they delivered, and verify their work on public projects. Use the IEBC portal, reputable news sites, and community meetings to gather facts. Ask neighbours about their experiences and don’t be swayed by empty slogans. An informed vote is our strongest tool against corruption. So, before you head to the ballot box, ask yourself: ‘What has this person actually done for us?’ Your voice matters – let’s make it count. Thanks for listening, and stay engaged!",
+    "sms": "Usiibiwe: Kila mgombea, chunguza rekodi yake ya awali kabla ya kupiga kura 2027. Jua alifanya nini, alitimiza ahadi gani – uamuzi wako ni nguvu!",
+    "reels": "This week’s top tip: demand a candidate’s track record before you vote. Look up their past promises, check delivery, and ask your community what they’ve seen. An informed voter stops corruption in its tracks. Make it a habit – your vote, your power."
   },
   "spend_usd": 0.0
 }
