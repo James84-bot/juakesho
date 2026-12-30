@@ -3631,7 +3631,7 @@
         }
       ],
       "quotes": [],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 3.0/10. Name the astronaut, name the space agency or program, and ground the claim in a real verifiable event instead of vague inspiration."
@@ -3674,7 +3674,8 @@
       ],
       "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4236
+      "tg_msg": 4236,
+      "closed_why": "2026-w53-hot-1230m-r5 went out for this slot"
     },
     {
       "id": "2026-w53-hot-1230m-r2",
@@ -3718,7 +3719,7 @@
           "published": "2026-12-30"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "hook: the first line has no figure and no named person, place or body: it is a topic, not a hook",
@@ -3767,7 +3768,8 @@
       ],
       "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4237
+      "tg_msg": 4237,
+      "closed_why": "2026-w53-hot-1230m-r5 went out for this slot"
     },
     {
       "id": "2026-w53-hot-1230m-r3",
@@ -3812,7 +3814,7 @@
         }
       ],
       "quotes": [],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 5.4/10. The action beat violates the prompt by asking a vague question rather than addressing a concrete health infrastructure demand."
@@ -3854,7 +3856,8 @@
       ],
       "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4238
+      "tg_msg": 4238,
+      "closed_why": "2026-w53-hot-1230m-r5 went out for this slot"
     },
     {
       "id": "2026-w53-hot-1230m-r4",
@@ -3907,7 +3910,7 @@
           "link": "https://citizen.digital/article/education-cs-ogamba-defends-new-management-structure-for-comprehensive-schools-n395812"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 6.5/10. Add concrete data on how many schools or students are affected to make the story more compelling."
@@ -3956,7 +3959,8 @@
       ],
       "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4239
+      "tg_msg": 4239,
+      "closed_why": "2026-w53-hot-1230m-r5 went out for this slot"
     },
     {
       "id": "2026-w53-hot-1230m-r5",
@@ -4344,7 +4348,9 @@
       ],
       "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4268
+      "tg_msg": 4268,
+      "photo_checked": "2026-12-30T15:04:15.157142+03:00",
+      "photo_fit": "2026-12-30T15:04:15.157157+03:00"
     },
     {
       "id": "2026-w53-hot-1230a-r2",
@@ -4680,7 +4686,9 @@
       "tg_msg": 4274,
       "auto": true,
       "decided_at": "2026-12-30T14:58:17.285271+03:00",
-      "auto_why": "best of 1 version(s): editor 5.6/10, every other check passed"
+      "auto_why": "best of 1 version(s): editor 5.6/10, every other check passed",
+      "photo_checked": "2026-12-30T15:04:36.113274+03:00",
+      "photo_fit": "2026-12-30T15:04:36.113285+03:00"
     }
   ],
   "scripts": {
