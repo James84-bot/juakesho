@@ -4544,13 +4544,150 @@
       "tg_msg": 4270,
       "auto": true,
       "decided_at": "2026-12-30T14:42:21.461297+03:00"
+    },
+    {
+      "id": "2026-w53-hot-1230b1446",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Public service",
+      "line": "Former Cabinet Minister and presidential aide Marsden Madoka has died *aged 83*.",
+      "fact": "Madoka served as aide-de-camp to Kenya's first president and later managed internal security.",
+      "message": "Former Cabinet Minister Marsden Madoka has passed away aged 83 after decades in military and public leadership.",
+      "photo_query": "Kenyan flag",
+      "source": "People Daily, 2026-12-30",
+      "caption": "Former Cabinet Minister and presidential aide Marsden Madoka has passed away aged 83. He served Kenya in uniform and in Cabinet across two presidencies.\n\nWhat legacy should veteran leaders leave for the next generation?\n\n#MarsdenMadoka #KenyaOnRecord",
+      "beats": [
+        "Former Cabinet Minister Marsden Madoka has passed away *aged 83*.",
+        "President Ruto: “He has always been ready to serve”",
+        "What legacy should veteran public servants leave behind?"
+      ],
+      "action": "Read the history of Kenya's transition from colonial rule to self-governance.",
+      "who": "Marsden Madoka",
+      "where": "National",
+      "when": "30 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Kenya loses one of its earliest post-independence military and Cabinet figures.",
+      "bg": "usiku",
+      "publish_at": "2026-12-30T15:06:00+03:00",
+      "hot": true,
+      "avoid": [
+        "A 29-year-old Kenyan makes history as our first scientist astronaut.",
+        "KRA offers penalty relief to taxpayers who clear their principal tax.",
+        "Strict safe burial protocols stopped Ebola from spreading across the country.",
+        "Sh784.5 billion is budgeted for schools, but capitation has not arrived."
+      ],
+      "breaking": {
+        "title": "Former Cabinet Minister and Kenyatta aide Marsden Madoka dies aged 83",
+        "outlets": [
+          "Capital FM News",
+          "People Daily",
+          "The Eastleigh Voice"
+        ]
+      },
+      "quotes": [
+        {
+          "text": "He has always been ready to serve, ready to lead, and ready to sacrifice for his country and his people",
+          "speaker": "Ruto",
+          "context": "Listen \"Former Cabinet minister and Mwatate MP Marsden Madoka dies aged 83. Summary. The former Mwatate MP and Moi-era minister served in the military, Cabinet and several public institutions during a career spanning decades.. Former Cabinet Minister Marsden Madoka has died aged 83 at his home in Karen, Nairobi, his fa",
+          "outlet": "The Eastleigh Voice",
+          "link": "https://eastleighvoice.co.ke/news/439544/former-cabinet-minister-and-mwatate-mp-marsden-madoka-dies-aged-83"
+        },
+        {
+          "text": "He has always been ready to serve, ready to lead, and ready to sacrifice for his country and his people",
+          "speaker": "Ruto",
+          "context": "\"He has always been ready to serve, ready to lead, and ready to sacrifice for his country and his people,” Ruto said.",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/former-cabinet-minister-and-kenyattas-aide-marsden-madoka-dies-n396330"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Former Cabinet minister and Mwatate MP Marsden Madoka dies aged 83",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQWpGdnRRUVBaTUdDNkx6bEhLbFpKYllUYl9lalNUOGpLTjlYQk9wUlJwUkdvekVPMlJrOFh4Tm55WWl6VVQtdFk1TTRya3BkeTMtel83SkNtQldaVzNWX3Uxa0NSQkxuRXRILXVOeUt5MGFSZ2QwLTdRSkNfUXdjOGR0S1RFbkJMVUVQUzZOZmtxV2RWN204M3IzVlBMazdWSmk1SDZYUWEyY3M?oc=5",
+          "published": "2026-12-30"
+        },
+        {
+          "outlet": "Capital FM News",
+          "title": "Marsden Madoka, Kenya’s first Kenyatta Aide-de-Camp, dies at 83",
+          "link": "https://capitalfm.africa/marsden-madoka-kenyas-first-kenyatta-aide-de-camp-dies-at-83/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-30"
+        },
+        {
+          "outlet": "Capital FM News",
+          "title": "Ruto leads tributes to former Kenyatta aide-de-camp Marsden Madoka",
+          "link": "https://capitalfm.africa/ruto-leads-tributes-to-former-kenyatta-aide-de-camp-marsden-madoka/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-30"
+        },
+        {
+          "outlet": "People Daily",
+          "title": "Former Cabinet Minister and Kenyatta aide Marsden Madoka dies aged 83",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaEotYVpUYmY3QXA3dFdnNkk4aWV4b1ozakpwSENhbmVkSTNCMVVNcGpsWmNPb0ZxVXduTXBwQS1EMW80ekE1T1cxbTItbzB0WHc1Snh5VndQUWhlRGlOQ1BOWHVxdGcxLWRiNjgxOUVPcUs1SkVmVE9xWnlFblRNWjI0em1OMnNTODVkUjNFQ25PQUotdFRLWEZoWFBhV1FYRmpmVQ?oc=5",
+          "published": "2026-12-30"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.6/10. Replace the generic Kenyan flag with a real archival photo of Marsden Madoka in uniform to give the post human weight."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 7,
+        "picture": 4,
+        "hold": 6,
+        "demand": 4,
+        "action": 3,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.6,
+        "note": "Replace the generic Kenyan flag with a real archival photo of Marsden Madoka in uniform to give the post human weight."
+      },
+      "drafted_at": "2026-12-30T14:52:20.297653+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1230b1446-photo.jpg",
+      "photo_credit": "Photo: KBC · Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/former-cabinet-minister-marsden-madoka-dead-at-83/",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1230b1446-photo-2.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "Former Cabinet Minister, Marsden Madoka, dead at 83"
+        },
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Former Cabinet Minister, MP Dies After Illness"
+        }
+      ],
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/videos/2026-w53-hot-1230b1446-broll.mp4",
+      "broll_credit": "Footage: smilingpixell / Pixabay",
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4274,
+      "auto": true,
+      "decided_at": "2026-12-30T14:58:17.285271+03:00",
+      "auto_why": "best of 1 version(s): editor 5.6/10, every other check passed"
     }
   ],
   "scripts": {
-    "radio": "Welcome back to Kenya on Record. Today, let’s talk about national pride and how we consistently shortchange it—specifically when it comes to the Harambee Starlets.\n\nOver the years, our women’s national football team has shown incredible resilience and raw talent. They have fought hard and earned their place on the continental stage. But behind those heroic headlines lies a frustrating reality: systemic neglect. We only hear official commitment when a major tournament is around the corner, or when the team wins despite the odds. That is not governance; that is fire-fighting.\n\nIf Kenya is serious about competing at the highest international levels, the Harambee Starlets need long-term structural stability. That means predictable annual funding, professional contracts, year-round camps, and properly managed grassroots pipelines. We cannot expect world-class results when officials treat sports management like an emergency service, rushing to clear allowances at the airport.\n\nSports budgeting is public resource management. When funds allocated for sports development are mismanaged or delayed, it robs these athletes of their potential and deprives the nation of excellence. The Ministry of Sports and FKF must move away from reactionary PR and build transparent, accountable structures.\n\nKwa ufupi: Harambee Starlets wanahitaji mipango ya muda mrefu na usimamizi wa haki, sio tu pongezi za picha baada ya ushindi. Ni wakati wa kuwekeza kwenye kandanda ya wanawake kikamilifu.\n\nThis is Kenya on Record. Stay vigilant, na usiibiwe.",
-    "voice_note": "Hujambo. Look, we need to talk about how we treat the Harambee Starlets. Time and again, these women fly our flag high under incredibly difficult conditions. But every single time, we see the same script: zero long-term planning, delayed allowances, and then a sudden rush by sports officials to take credit when the team performs well. We cannot build a serious sports industry on goodwill and last-minute hand-outs. If we want the Starlets to compete at the very top globally, FKF and the Sports Ministry must establish real structural stability—predictable budgets, fair contracts, and proper leagues. Let’s stop treating women's sports like a side project. Share this voice note if you agree it's time for real accountability in Kenyan sports.",
-    "sms": "Usiibiwe: Photo-ops after a win aren't accountability. Demand long-term budgets, fair contracts, and proper structures for Harambee Starlets.",
-    "reels": "Every time Harambee Starlets shine, officials rush for photo-ops and cash tokens. But talent without structural support is a ticking clock. Our women’s national team doesn't just need applause when they qualify—they need long-term contracts, structured leagues, and reliable funding. We must stop managing sports like an emergency. Real victory requires stability."
+    "radio": "Habari zenu na karibuni kwa Kenya on Record. Today we reflect on the passing of former Cabinet Minister and veteran public servant, Major Retired Marsden Madoka, who has died at the age of 83.\n\nMadoka’s service to this nation spanned several decades. From his early days in the Kenya Defence Forces—where he served as Aide-de-Camp to Kenya’s founding President Jomo Kenyatta—to his tenure as Member of Parliament for Mwatate and Minister for Internal Security and Foreign Affairs under President Daniel arap Moi, he was a key figure in our national history.\n\nHis passing offers us a moment to reflect on the standard of public leadership in Kenya. In a time when public office is too often viewed through the lens of political expediency, veterans like Madoka remind us of an era grounded in discipline, statecraft, and public duty. Holding the memory of our leaders accountable means assessing the legacies they left behind: the stability of the institutions they served and how they handled the trust placed in them by the people.\n\nKwa ufupi: Aliyekuwa Waziri na Mbunge wa Mwatate, Marsden Madoka, ameaga dunia akiwa na umri wa miaka 83. Alihudumu jeshini na serikalini kwa miaka mingi. Mchango wake unatukumbusha umuhimu wa nidhamu na uwajibikaji katika utumishi wa umma.\n\nMay he rest in peace, and may his life of service remind us to continuously demand integrity from those who govern.",
+    "voice_note": "Hujambo, this is Kenya on Record with your weekly brief. Former Cabinet Minister and retired military officer Marsden Madoka has passed away at the age of 83. Madoka spent decades in public life—serving as ADC to President Jomo Kenyatta, MP for Mwatate, and leading key dockets like Internal Security and Foreign Affairs under President Moi. His career touched pivotal moments in Kenya's post-independence history. As we send our condolences to his family, his passing is a quiet reminder for us as citizens to interrogate the quality of statecraft and integrity we demand from those in leadership today. What legacy are our current leaders building? Share this update, and let's keep talking about public service.",
+    "sms": "Usiibiwe: True leadership is defined by public service, not self-enrichment. Honor Kenya's history by demanding integrity from leaders today.",
+    "reels": "Former Cabinet Minister Marsden Madoka has passed away at age 83. From serving as Aide-de-Camp to Jomo Kenyatta to steering Internal Security during critical transition years, Madoka’s life was woven into Kenya's national story. As we bid farewell to a veteran of public service, we ask: what standard of integrity are today's leaders leaving behind? Rest in peace, Major Madoka. Kenya on Record."
   },
   "spend_usd": 0.0
 }
