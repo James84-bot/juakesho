@@ -188,102 +188,107 @@
       "lane": "everyone",
       "publish_at": "2026-12-30T18:00:00+03:00",
       "status": "needs_human",
+      "version": 1,
       "guard": {
         "errors": [
           "The Promise Tracker names a real promise and says it was not kept: the promise and its source must be researched by a person, never invented by the writer to fit a headline"
         ],
         "warnings": []
       },
-      "drafted_at": "2026-12-27T17:16:30.172094+03:00"
+      "drafted_at": "2026-12-30T13:11:11.287867+03:00"
     },
     {
-      "id": "2026-w53-d4-money",
+      "id": "2026-w53-d4-money-r2",
       "template": "money",
       "lane": "young_pro",
-      "message": "Kenya loses 21.38% of its electricity before it reaches consumers.",
-      "action": "Check your power token consumption and report meter faults to Kenya Power.",
+      "series": "The Real Price",
+      "hook": "Tea prices climb at Mombasa auction",
+      "number": "Higher Prices",
+      "unit": "Mombasa Tea Auction",
+      "what": "Mombasa auction tea prices rose as overall volumes fell, driven by demand for high-quality tea.",
+      "why": "Higher auction prices help improve earnings for tea farmers across the country.",
+      "check": "Check weekly tea trade data on the Agriculture and Food Authority website.",
+      "message": "Mombasa tea auction prices rose as falling supply and quality demand pushed up auction values.",
+      "action": "Follow weekly tea auction trends on the Agriculture and Food Authority portal",
+      "photo_query": "tea farm Kenya",
+      "who": "Agriculture and Food Authority",
+      "where": "Mombasa",
+      "when": "29 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Better auction prices improve earnings for Kenyan tea farmers.",
+      "source": "Daily Nation, 2026-12-29",
+      "caption": "Tea prices at the Mombasa auction are up as buyers pay more for quality leaves despite lower volumes. Follow the market numbers.\n\n#TeaPrices #MombasaAuction #KenyaOnRecord",
       "beats": [
-        "Kenya loses *21.38%* of its electricity in transit, Kenyans.co.ke reports.",
-        "Power vanishes before it ever reaches our homes and businesses.",
-        "That is lost energy we pay for through expensive bills.",
-        "Have you noticed your power tokens running out faster lately?"
+        "Tea prices *rose* at the Mombasa auction as traded volumes dropped.",
+        "Buyers paid *more* for top-quality Kenyan tea leaves.",
+        "Lower supply boosted the average *auction value* per kilo.",
+        "Have you noticed any *change* in your local tea prices?"
       ],
-      "photo_query": "power lines Kenya",
-      "source": "Kenyans.co.ke, 2026-12-27",
-      "caption": "Power theft and faulty lines cost us heavily. Kenya loses 21.38% of its electricity before it reaches your meter. We pay for the power that vanishes along the way. Check your meter readings and report suspicious connections, Kenyans.co.ke reports, Kenyans.co.ke reports.\n\n#TheRealPrice #KenyaOnRecord",
-      "hook": "Where does our power go?",
-      "number": "21.38%",
-      "unit": "of electricity lost",
-      "what": "Kenya loses nearly a quarter of its power before delivery.",
-      "why": "Consumers shoulder the cost of lost power in every token.",
-      "check": "Verify power distribution reports via Kenya Power and EPRA.",
       "bg": "shuka",
       "publish_at": "2026-12-31T18:00:00+03:00",
-      "series": "The Real Price",
       "angle": "real_price",
-      "side": "government",
-      "tone": "criticism",
-      "impact": "Consumers pay higher power token prices because nearly a quarter of electricity vanishes in transit.",
-      "who": "Kenya Power Managing Director",
-      "where": "National",
-      "when": "27 Dec 2026",
-      "material": {
-        "kind": "price",
-        "key": "news:https://news.google.com/rss/articles/CBMiogFBVV95cUxQWWtGRThiNERFY3hFVkxqYkt1Q2ludXd5RVRfRHB1dmttNHZWZ0xmdTZFWHpYSHVfR2FOUEFxaEZaTkpBTDl6QzZJSDZjbWQtWTNRWkVuM2U5NzktT0lEcnM2bkItamJPV1hlTjF4QzB0VFV3WGVnNThPMUpxclNYb2sxbGIwNEl0ZVVHOEY4eDVMdW54U000UDJxYzdOQ2xxV3c?oc=5",
-        "title": "How Kenya Loses 21.38% of Its Electricity Before It Reaches You",
-        "outlet": "Kenyans.co.ke",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWWtGRThiNERFY3hFVkxqYkt1Q2ludXd5RVRfRHB1dmttNHZWZ0xmdTZFWHpYSHVfR2FOUEFxaEZaTkpBTDl6QzZJSDZjbWQtWTNRWkVuM2U5NzktT0lEcnM2bkItamJPV1hlTjF4QzB0VFV3WGVnNThPMUpxclNYb2sxbGIwNEl0ZVVHOEY4eDVMdW54U000UDJxYzdOQ2xxV3c?oc=5",
-        "published": "2026-12-27"
-      },
       "source_links": [
         {
-          "outlet": "Kenyans.co.ke",
-          "title": "How Kenya Loses 21.38% of Its Electricity Before It Reaches You",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWWtGRThiNERFY3hFVkxqYkt1Q2ludXd5RVRfRHB1dmttNHZWZ0xmdTZFWHpYSHVfR2FOUEFxaEZaTkpBTDl6QzZJSDZjbWQtWTNRWkVuM2U5NzktT0lEcnM2bkItamJPV1hlTjF4QzB0VFV3WGVnNThPMUpxclNYb2sxbGIwNEl0ZVVHOEY4eDVMdW54U000UDJxYzdOQ2xxV3c?oc=5",
-          "published": "2026-12-27"
+          "outlet": "Daily Nation",
+          "title": "Quality over quantity: Tea prices rise as Mombasa auction volumes fall",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd3NCU2Jid3BRMXh0bHZ3Y0c4dFpkVjZBT3UxbkUyaG5ZUnNEMnRQTWVqaC1fZDBJTHRPOEhoOFV1VDlpQVRlTFFRbDBRcVBwYVBnaUs2cW9YRVIxUk9Gd19halo4RmFLN0s1ZGZIUFBKVXpaTXhGeTVGenlLMGxTMkk2NFVNSmFXdWZldnk1YmNLbmlOaUdrSw?oc=5",
+          "published": "2026-12-29"
         }
       ],
+      "version": 1,
+      "material": {
+        "kind": "price",
+        "key": "news:https://news.google.com/rss/articles/CBMimAFBVV95cUxOd3NCU2Jid3BRMXh0bHZ3Y0c4dFpkVjZBT3UxbkUyaG5ZUnNEMnRQTWVqaC1fZDBJTHRPOEhoOFV1VDlpQVRlTFFRbDBRcVBwYVBnaUs2cW9YRVIxUk9Gd19halo4RmFLN0s1ZGZIUFBKVXpaTXhGeTVGenlLMGxTMkk2NFVNSmFXdWZldnk1YmNLbmlOaUdrSw?oc=5",
+        "title": "Quality over quantity: Tea prices rise as Mombasa auction volumes fall",
+        "outlet": "Daily Nation",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd3NCU2Jid3BRMXh0bHZ3Y0c4dFpkVjZBT3UxbkUyaG5ZUnNEMnRQTWVqaC1fZDBJTHRPOEhoOFV1VDlpQVRlTFFRbDBRcVBwYVBnaUs2cW9YRVIxUk9Gd19halo4RmFLN0s1ZGZIUFBKVXpaTXhGeTVGenlLMGxTMkk2NFVNSmFXdWZldnk1YmNLbmlOaUdrSw?oc=5",
+        "published": "2026-12-29"
+      },
       "status": "awaiting",
       "guard": {
-        "errors": [],
+        "errors": [
+          "weak: editor scored 5.5/10. Pick a story from the live top 5 trends instead of tea auction data to match actual Kenyan news demand."
+        ],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
-          "caption has no send/share/save call: sends and saves drive reach",
-          "possible named person(s) beside an allegation: Director National, Kenya Power, Kenya Power Managing. Civic posts target systems, not people."
+          "caption has no send/share/save call: sends and saves drive reach"
         ]
       },
       "critic": {
-        "hook": 8,
-        "send": 8,
-        "clarity": 8,
-        "fresh": 8,
-        "voice": 8,
-        "craft": 8,
-        "picture": 8,
-        "hold": 8,
-        "demand": 8,
-        "action": 8,
-        "fair": 8,
-        "impact": 8,
-        "human": 7,
-        "avg": 7.9,
-        "note": "Remove the duplicate 'Kenyans.co.ke reports, Kenyans.co.ke reports' in the caption text."
+        "hook": 5,
+        "send": 4,
+        "clarity": 6,
+        "fresh": 5,
+        "voice": 6,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 3,
+        "action": 5,
+        "fair": 7,
+        "impact": 6,
+        "human": 6,
+        "avg": 5.5,
+        "note": "Pick a story from the live top 5 trends instead of tea auction data to match actual Kenyan news demand."
       },
-      "drafted_at": "2026-12-27T17:16:30.172086+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-d4-money-photo.jpg",
-      "photo_credit": "Photo: CT Cooper / Wikimedia, CC BY 3.0",
+      "drafted_at": "2026-12-30T13:11:11.287834+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-d4-money-r2-photo.jpg",
+      "photo_credit": "Photo: SeanTwice / Wikimedia Commons, CC0",
       "photo_kind": "symbolic",
       "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/w/index.php?curid=20744356",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Tea_farm_in_Limuru,_Kenya.jpg",
       "shot_info": [
         {
-          "credit": "Photo: CT Cooper / Wikimedia, CC BY 3.0",
+          "credit": "Photo: SeanTwice / Wikimedia Commons, CC0",
           "title": ""
         }
       ],
-      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/videos/2026-w53-d4-money-r2-broll.mp4",
+      "broll_credit": "Footage: Ponnguyenduy / Pixabay",
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4080
+      "tg_msg": 4265
     },
     {
       "id": "2026-w53-d5-straight",
@@ -4205,7 +4210,7 @@
         }
       ],
       "quotes": [],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": [
@@ -4246,14 +4251,21 @@
       "reel": true,
       "tg_msg": 4256,
       "auto": true,
-      "decided_at": "2026-12-30T11:42:31.977599+03:00"
+      "decided_at": "2026-12-30T11:42:31.977599+03:00",
+      "published_at": "2026-12-30T12:57:19.522527+03:00",
+      "ig_id": "17968060017217655",
+      "fb_id": "1905382493803503",
+      "story_id": "17996608583859781",
+      "fb_story_id": "1912478760067339",
+      "yt_id": "43WwY4gaTLQ",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
-    "radio": "Jambo and welcome to Kenya on Record. I am your host, bringing you the facts that matter to your pocket and your community.\n\nThe government has set a target for 2027: producing vehicle fuel from local sugarcane to reduce our heavy reliance on foreign fuel imports. In theory, this is a smart move. Blending ethanol with petrol could help lower pump prices and inject much-needed revenue into our local economy, especially across the sugar belt.\n\nHowever, accountability demands that we look beyond the headline. Our national sugar sector has faced decades of mismanagement, factory closures, and chronic delays in paying farmers. If we struggle to maintain sugar production for domestic consumption today, how prepared are we to refine fuel for transport tomorrow?\n\nWe must demand transparency from the start. Which factories are being equipped for ethanol processing? How will smallholder farmers be guaranteed timely payments? And what safeguards are in place to ensure public funds meant for this transition are not mismanaged?\n\nAs citizens, our job is to track these plans and hold the Ministry of Agriculture and our MPs accountable. 2027 is right around the corner.\n\nKwa ufupi: Serikali inapanga kuanza kutengeneza mafuta ya magari kutokana na miwa ifikapo mwaka wa 2027 ili kupunguza kuagiza mafuta kutoka nje. Ili mpango huu ufaulu, ni lazima viwanda vyetu vilindwe na wakulima wa miwa walipwe kwa wakati. Endelea kufuatilia Kenya on Record.",
-    "voice_note": "Habari yenu, this is Kenya on Record. The government has announced a plan to produce vehicle fuel from sugarcane by 2027, aiming to cut our huge fuel import bill. On paper, this is good news for our economy and could boost sugarcane farmers in Western Kenya. But as citizens, we must ask the hard questions. We’ve seen big state agricultural promises stall before due to poor management and unpaid farmers. For this sugarcane fuel plan to work, existing factories must be fully rehabilitated and farmers must receive prompt, fair payments—not empty promises. 2027 is coming fast. Let’s keep our eyes open and demand real accountability on this project. Share this with your group and stay informed.",
-    "sms": "Usiibiwe: Gov't plans sugarcane fuel by 2027 to cut import costs. Ask your MP how local sugar factories will be protected and farmers paid on time.",
-    "reels": "Kenya plans to start producing vehicle fuel from sugarcane by 2027 to cut costly oil imports. Sounds like a great move, right? But let’s be realistic. Our sugar sector has struggled for years with debt and unpaid farmers. If this plan is going to work, transparency must start now. We need guaranteed payments for farmers and clear timelines. Follow Kenya on Record to keep our leaders accountable."
+    "radio": "Jambo listeners, welcome to Kenya on Record, your channel for economic clarity and accountability. I am your host.\n\nThis week, we turn our attention to the coast, specifically the Mombasa Tea Auction. We have seen a welcome rise in tea prices. Decreased leaf supply, caused by shifting weather patterns across key growing zones, coupled with steady demand from international buyers seeking top-grade Kenyan tea, has driven auction values higher.\n\nOn paper, this is fantastic news for our agricultural economy. Kenya remains one of the world's leading tea exporters, and higher auction prices bring in much-needed revenue. But here on Kenya on Record, we ask the practical question: how does this top-line success translate down to the ground level?\n\nFor years, smallholder tea farmers have complained about the huge gap between international auction prices and what actually reflects in their monthly payouts. When auction prices go up, processing, transport, and management deductions often swallow the gains before they reach the farmer. We are calling on tea factory directors to ensure complete transparency. Farmers deserve clear price breakdowns for every kilogram sold.\n\nKwa ufupi: Bei ya chai katika mnada wa Mombasa imepanda wiki hii kutokana na ugavi kupungua na kuongezeka kwa mahitaji ya chai ya ubora wa juu. Hata hivyo, ni muhimu kwa wakulima wadogo kufuatilia kwa karibu usimamizi wa viwanda vyao ili kuhakikisha faida hii inawafikia kwenye malipo ya kila mwezi. Uwazi ni haki yako.",
+    "voice_note": "Habari zenu. This is Kenya on Record with your weekly economic update. This week, we are tracking the Mombasa tea auction, where prices recorded a solid rise. Lower green leaf supply combined with strong international demand for high-quality Kenyan tea has pushed auction values up. This is encouraging news for our agricultural sector. But as always, we must follow the money. Rising auction prices mean factory revenues are growing. The big question is whether our smallholder farmers will actually see this increase in their upcoming monthly payouts, or if operational overheads will swallow the gains. Keep an eye on your local factory board, ask questions about the reserves, and demand clear reconciliation statements. Share this audio with your local farmers' group.",
+    "sms": "Usiibiwe: Mombasa tea auction prices are up due to low supply. Demand full transparency from your factory directors on how much reaches your monthly payout.",
+    "reels": "Good news from the Mombasa tea auction: prices are up as lower supply and high demand for quality tea push auction values higher. But here is the real question for every farmer in Kericho, Murang’a, and Nandi: will that extra value reflect in your monthly payout, or will it vanish into factory management costs? High auction prices must mean better returns for smallholders. Demand clear numbers from your factory directors today."
   },
   "spend_usd": 0.0
 }
