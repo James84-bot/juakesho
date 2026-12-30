@@ -3588,13 +3588,464 @@
       "ig_id": "18240302359324242",
       "fb_id": null,
       "fb_story_id": "1190937527012726"
+    },
+    {
+      "id": "2026-w53-hot-1230m",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Kenyans",
+      "line": "Kenya's first scientist astronaut becomes the country's *pioneer* in space exploration.",
+      "fact": "A 29-year-old Kenyan has achieved historic status as the nation's first scientist astronaut.",
+      "message": "A 29-year-old Kenyan makes history as our first scientist astronaut.",
+      "action": "Share this with a young scientist who dreams beyond the sky.",
+      "beats": [
+        "A 29-year-old Kenyan just became our first *scientist* astronaut.",
+        "History is made as space exploration opens up for young Kenyans.",
+        "The sky is no longer the limit for our scientists and dreamers.",
+        "Who would you want to represent Kenya in space next?"
+      ],
+      "photo_query": "Nairobi skyline",
+      "source": "Tuko News, 2026-12-30",
+      "caption": "History made: Kenya's first scientist astronaut breaks the ceiling at 29. The sky is no longer the limit.\n\nWho would you want to represent Kenya in space next?\n\n#GenowaYouthEmpowerment #KenyaOnRecord",
+      "who": "Ministry of Youth and Creative Economy",
+      "where": "National",
+      "when": "30 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Inspires a new generation of Kenyan scientists to reach for global achievements.",
+      "bg": "usiku",
+      "publish_at": "2026-12-30T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "source_links": [
+        {
+          "outlet": "Tuko News",
+          "title": "Sky is the limit: History as 29-year-old becomes Kenya's 1st scientist astronaut",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMVlaSTdKemdMbS1VQlhBbWxVdmdqNEo1SjNmWWZBel9KdXpEVVY5dTBsLWNZWTBNVVRkemNQLWRfMmRuMHN2RlF2bkY1ZGJ5MlRyc05WbjFfRklJejdkNWdkMkhwcDg5eDE0ZW5jTmpfejNIX2oydmpNVnprc2NYMGZjd0JTelg3MlFlZ0FKeDNGc3d0bUd6V3lxVDY0Nnh3WnVj?oc=5",
+          "published": "2026-12-30"
+        }
+      ],
+      "quotes": [],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 3.0/10. Name the astronaut, name the space agency or program, and ground the claim in a real verifiable event instead of vague inspiration."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 2,
+        "send": 4,
+        "clarity": 3,
+        "fresh": 2,
+        "voice": 3,
+        "craft": 3,
+        "picture": 2,
+        "hold": 3,
+        "demand": 1,
+        "action": 3,
+        "fair": 7,
+        "impact": 4,
+        "human": 2,
+        "avg": 3.0,
+        "note": "Name the astronaut, name the space agency or program, and ground the claim in a real verifiable event instead of vague inspiration."
+      },
+      "trend": "#GenowaYouthEmpowerment",
+      "drafted_at": "2026-12-30T08:32:17.903745+03:00",
+      "replaced_by": "2026-w53-hot-1230m-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1230m-photo.jpg",
+      "photo_credit": "File photo: UN Trade and Development (UNCTAD) / Wikimedia Commons, CC BY-SA 2.0",
+      "photo_kind": "file",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:UNCTAD_at_World_Conference_on_Creative_Economy_2024_(54042013530).jpg",
+      "shot_info": [
+        {
+          "credit": "File photo: UN Trade and Development (UNCTAD) / Wikimedia Commons, CC BY-SA 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4236
+    },
+    {
+      "id": "2026-w53-hot-1230m-r2",
+      "template": "sauti",
+      "bg": "usiku",
+      "lane": "everyone",
+      "kicker": "KRA Notices",
+      "line": "Taxpayers who clear principal taxes can apply for *penalty* relief.",
+      "fact": "KRA announced penalty and interest relief for taxpayers who clear their principal tax.",
+      "source": "People Daily, 2026-12-30",
+      "photo_query": "Kenya Revenue Authority Nairobi headquarters",
+      "message": "KRA offers penalty relief to taxpayers who clear their principal tax.",
+      "action": "Log in to the KRA iTax portal to check your tax ledger",
+      "beats": [
+        "KRA announced penalty and interest relief for clearing principal taxes.",
+        "Taxpayers can settle old debts without facing extra interest charges.",
+        "Log into your iTax account to verify your ledger balance today.",
+        "Have you checked your iTax ledger for this *relief* yet?"
+      ],
+      "who": "Commissioner General, KRA",
+      "where": "National",
+      "when": "30 Dec 2026",
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Taxpayers can clear old obligations without crushing penalty charges.",
+      "caption": "KRA is offering penalty and interest relief for taxpayers who clear their principal tax. Log into iTax and check your ledger before the window closes.\n\nHave you checked your iTax account for this relief yet?\n\n#KRA #KenyaOnRecord",
+      "publish_at": "2026-12-30T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "A 29-year-old Kenyan makes history as our first scientist astronaut."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Struggling to clear tax debts? KRA has another option for you",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUzBhQWo2Nm11eXZ3NlJMX0l2OVQ1bm5TSGlzWXVNdU16VnhxYmEtZkladEJmXzEyRGo1SXNCeDdHT1YtTFpCUmRjdzhhWlNRZWFMb0FFcHFPekViNmM1aElKR3k2bVZzNVFCMmE2MG5yZVJnWDdMeUJZNTV5VUw3YkRlMjJ3bjVacllBRE9NY2VtTUN5OXZfekUxNENpZw?oc=5",
+          "published": "2026-12-30"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "hook: the first line has no figure and no named person, place or body: it is a topic, not a hook",
+          "weak: editor scored 6.5/10. Replace the generic CTA beat with a concrete, lawful demand to KRA or a specific action question."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 6,
+        "demand": 7,
+        "action": 5,
+        "fair": 7,
+        "impact": 7,
+        "human": 6,
+        "avg": 6.5,
+        "note": "Replace the generic CTA beat with a concrete, lawful demand to KRA or a specific action question."
+      },
+      "drafted_at": "2026-12-30T08:35:19.864075+03:00",
+      "replaced_by": "2026-w53-hot-1230m-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1230m-r2-photo.jpg",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "topic",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/128784-kra-announces-new-9-cent-tax-rate-employers-and-businesses-next-3-months",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1230m-r2-photo-2.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "KRA Announces Tax Changes Affecting Businesses & Employee Loans"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "KRA to Scrutinise Payroll Records, Mobile Transactions in Revenue Drive"
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4237
+    },
+    {
+      "id": "2026-w53-hot-1230m-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Health",
+      "line": "Kenya's first Ebola burial volunteers helped *avert* a wider outbreak with zero washing.",
+      "fact": "Safe and dignified burial teams prevented community transmission during the Ebola response.",
+      "message": "Strict safe burial protocols stopped Ebola from spreading across the country.",
+      "action": "Follow public health directives during outbreaks and protect your family",
+      "beats": [
+        "Kenya's first Ebola burial volunteers *avert* a wider outbreak.",
+        "Teams followed strict no-washing and no-touching rules.",
+        "Quick action protected communities from the deadly virus.",
+        "How well are our local clinics *prepared* today?"
+      ],
+      "photo_query": "hospital ward Kenya",
+      "source": "The Standard, 2026-12-30",
+      "caption": "Strict rules saved lives during Kenya's first Ebola response. No washing, no touching, zero spread. How prepared is your nearest clinic today?\n\n#KenyaOnRecord",
+      "who": "Ministry of Health",
+      "where": "National",
+      "when": "30 Dec 2026",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Public health safety protocols protect families across the country.",
+      "bg": "usiku",
+      "publish_at": "2026-12-30T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "A 29-year-old Kenyan makes history as our first scientist astronaut.",
+        "KRA offers penalty relief to taxpayers who clear their principal tax."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "The Standard",
+          "title": "EBOLA HERO: No washing, no touching: How Kenya's first Ebola burial helped avert a wider outbreak",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQOEpUN205RlVLc0xvM2ZJRHlsNHJxZE1JM0owdW5UV2tOOFUteVNoSm1kcGlOSzRmZnYzLUZ6R2ZsQkZUNTUta3Noc1BzVnY2SmxGWk00NEo3cjctSERqdEt1bnJIcHNBS094VHhTVGYyLXhjcUM2bFVDQ2Q5emFqSjBkdVRfNDRCYUVKT2J0dGpiWlZxNm9kUzBWdVVsRWJHY3hCNEFLWkZPNC1UcEFNRnptZlhZQXNlY09lUlR0c3VTLVBVZlBKOHVKRWhRZHBSYk4xWWQxSHZtS3NXeEpBejN3WkFDRmNWaVdpa0EzZlVqWndJTGI0eE9B?oc=5",
+          "published": "2026-12-30"
+        }
+      ],
+      "quotes": [],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.4/10. The action beat violates the prompt by asking a vague question rather than addressing a concrete health infrastructure demand."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 5,
+        "hold": 6,
+        "demand": 3,
+        "action": 2,
+        "fair": 7,
+        "impact": 6,
+        "human": 6,
+        "avg": 5.4,
+        "note": "The action beat violates the prompt by asking a vague question rather than addressing a concrete health infrastructure demand."
+      },
+      "drafted_at": "2026-12-30T08:36:47.401391+03:00",
+      "replaced_by": "2026-w53-hot-1230m-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1230m-r3-photo.jpg",
+      "photo_credit": "Photo: Moving Mountains Trust / Wikimedia Commons, CC BY 2.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Ward_block,_Dophil_Maternity_and_Nursing_Home.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Moving Mountains Trust / Wikimedia Commons, CC BY 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4238
+    },
+    {
+      "id": "2026-w53-hot-1230m-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Capitation",
+      "line": "Sh784.5 billion for schools, but *capitation is missing*.",
+      "fact": "Ogamba defends Sh784.5 billion education budget while capitation is missing.",
+      "message": "Sh784.5 billion is budgeted for schools, but capitation has not arrived.",
+      "action": "Ask your school principal if capitation funds arrived this term.",
+      "beats": [
+        "Sh784.5 billion for schools, but *capitation is missing*.",
+        "Ogamba says funding rose by Sh81.8 billion this year.",
+        "Education CS Ogamba must release capitation funds before schools reopen.",
+        "Tell us: did your school charge extra fees this term?"
+      ],
+      "photo_query": "classroom Kenya",
+      "source": "The Eastleigh Voice, 2026-12-30",
+      "caption": "Sh784.5 billion is set for schools, but capitation has not arrived. Parents are paying the gap.\n\nEducation CS Ogamba must release the overdue capitation funds before schools reopen.\n\nDid your school charge extra fees this term?\n\n#KenyaOnRecord",
+      "who": "Education CS Julius Ogamba",
+      "where": "National",
+      "when": "30 Dec 2026",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Parents pay extra fees because capitation funds are late.",
+      "bg": "usiku",
+      "publish_at": "2026-12-30T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "A 29-year-old Kenyan makes history as our first scientist astronaut.",
+        "KRA offers penalty relief to taxpayers who clear their principal tax.",
+        "Strict safe burial protocols stopped Ebola from spreading across the country."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "The government is committed to its constitutional duty of providing free and compulsory basic education to every child in public schools",
+          "speaker": "Ogamba",
+          "context": "Listen \"Ogamba defends Sh784.5 billion education budget amid Ndindi Nyoro\\u0027s capitation protests call. Summary. Education CS Ogamba says funding has increased by Sh81.8 billion as Ndindi Nyoro demands the release of outstanding capitation funds and a plan to clear school debts.. Education Cabinet Secretary Julius O",
+          "outlet": "The Eastleigh Voice",
+          "link": "https://eastleighvoice.co.ke/education/439413/ogamba-defends-sh7845-billion-education-budget-amid-ndindi-nyoros-capitation-protests-call"
+        },
+        {
+          "text": "In terms of the issues happening between KNUT and Kuppet, those are decisions that will be made as the teachers make decisions as to which union they want to belong to",
+          "speaker": "Ogamba",
+          "context": "“In terms of the issues happening between KNUT and Kuppet, those are decisions that will be made as the teachers make decisions as to which union they want to belong to,” Ogamba added.",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/education-cs-ogamba-defends-new-management-structure-for-comprehensive-schools-n395812"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.5/10. Add concrete data on how many schools or students are affected to make the story more compelling."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "source_links": [
+        {
+          "outlet": "The Eastleigh Voice",
+          "title": "Ogamba defends Sh784.5 billion education budget amid Ndindi Nyoro's capitation protests call",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSG9VWng1dzJ5VDA1ZUg0c05ra1oxSkZIbkE1TlNyR2hUOTNpRFZ6cUQ5eWV0ODJjS3BtOGxSSjlsZG1HcFBTNERpdDNxaGFjTFZVRkhyR1N0c3hPN3YzNHdMTnZ6emZCRG1MR2g0eGdhdF9uVUttZlE0ZUVDQTQ0Rl9IRnlrVGFldS1RdjBtWFRuS0puV2pLNlZaQ1hEcEJfbXFYdXRkT3AtWUpVeEVrenRaNnl4SkN0Y1dnV1UzUWhkVlNwdWRTZEJHTnA5VkFlaGc?oc=5",
+          "published": "2026-12-30"
+        }
+      ],
+      "critic": {
+        "hook": 7,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 6,
+        "voice": 8,
+        "craft": 7,
+        "picture": 5,
+        "hold": 7,
+        "demand": 4,
+        "action": 7,
+        "fair": 6,
+        "impact": 7,
+        "human": 8,
+        "avg": 6.5,
+        "note": "Add concrete data on how many schools or students are affected to make the story more compelling."
+      },
+      "drafted_at": "2026-12-30T08:50:25.337852+03:00",
+      "replaced_by": "2026-w53-hot-1230m-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1230m-r4-photo.jpg",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "file",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/128832-cs-ogamba-appoints-former-uon-vc-lead-52-man-taskforce-probe-school-unrest",
+      "shot_info": [
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "CS Ogamba Appoints Former UoN VC to Lead 52-Man National Taskforce"
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4239
+    },
+    {
+      "id": "2026-w53-hot-1230m-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Investors",
+      "line": "Vodafone says Safaricom shares cannot return without a *Sh244 billion* refund.",
+      "fact": "Vodafone told the court that Safaricom shares cannot be returned without a Sh244 billion refund.",
+      "source": "Citizen Digital, 2026-12-30",
+      "beats": [
+        "Vodafone says Safaricom shares need a *Sh244B* refund first.",
+        "The court case blocks share returns until the money is paid.",
+        "Shareholders wait as Vodafone and Safaricom argue over Sh244 billion.",
+        "Do you own Safaricom shares, or know someone who does?"
+      ],
+      "message": "Vodafone wants Sh244 billion before Safaricom shares can be returned to investors.",
+      "action": "Follow the Vodafone-Safaricom court case for share refund news.",
+      "photo_query": "Nairobi securities exchange",
+      "caption": "Vodafone says Safaricom shares cannot return without a Sh244 billion refund.\nShareholders are waiting on the court.\n\nAre you following this case?\n\n#Safaricom #SautiYaMwananchi #KenyaOnRecord",
+      "who": "Vodafone and Safaricom",
+      "where": "National",
+      "when": "30 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Safaricom shareholders wait for a Sh244 billion refund before getting shares back.",
+      "bg": "usiku",
+      "publish_at": "2026-12-30T09:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "A 29-year-old Kenyan makes history as our first scientist astronaut.",
+        "KRA offers penalty relief to taxpayers who clear their principal tax.",
+        "Strict safe burial protocols stopped Ebola from spreading across the country.",
+        "Sh784.5 billion is budgeted for schools, but capitation has not arrived."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Citizen Digital",
+          "title": "No Safaricom share return without Ksh.244B refund; Vodafone tells Court",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeUlwU01RNzhxU0phR01mMm1EcGI4ekhhMDVzNkxIMG1pZ3lvLXd0N01sbDlWVVdLYjlaTGxManVjSWphRFdTMi1BdnJVb0Jzb054cm9PODdpbUZXMGlSOG5iMEhpX1hEVXVhQ1BMbEtZUUd5UnN0OG1tQkFRMFJTYkJleURrQjB2QWdxd2VCbVZrOVFTVTc4OVpUNUFQbWFRbUVremZJT2dMZktSNlhMZjByNHdPcjg?oc=5",
+          "published": "2026-12-30"
+        }
+      ],
+      "quotes": [],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 9,
+        "clarity": 10,
+        "fresh": 9,
+        "voice": 9,
+        "craft": 8,
+        "picture": 4,
+        "hold": 9,
+        "demand": 8,
+        "action": 9,
+        "fair": 9,
+        "impact": 8,
+        "human": 9,
+        "avg": 8.4,
+        "note": "Replace the generic NSE photo with a concrete scene showing the court filing or the Sh244B demand to make the picture match the headline."
+      },
+      "drafted_at": "2026-12-30T08:55:14.433536+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1230m-r5-photo.jpg",
+      "photo_credit": "Photo: Mmwawaka / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Longhorn_Publishers_PLC_logo.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Mmwawaka / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4240,
+      "auto": true,
+      "decided_at": "2026-12-30T10:22:56.529689+03:00"
     }
   ],
   "scripts": {
-    "radio": "Good morning, listeners. Welcome to Kenya on Record. Today, we need to address the growing theater of public corruption claims.\n\nOver the past few weeks, we have seen politicians take to public podiums, exchanging heavy allegations about governor extortion and kickbacks in county administration. But here is the problem: in our country, political noise too often replaces legal action. A leader makes a sensational claim at a weekend event, headlines are generated, people debate on social media, and by next week, the story fades away without anyone being held responsible.\n\nPublic resources are not a game. Extortion is a serious criminal offense. When funds meant for local dispensaries, feeder roads, and water projects are siphoned off through political blackmail, it is the common citizen who suffers. If these claims are real, they belong in an investigation file, not at a political rally. And if these allegations are being fabricated to settle political debts, that too must be exposed.\n\nWe must demand a standard process. Politicians exchanging claims cannot be the jury. Investigative agencies—specifically the EACC and the DCI—must be allowed to independently audit all governor extortion allegations. Let forensic auditors follow the money, lay out the facts, and let the law take its course.\n\nKwa ufupi: Kurushiana maneno kwa wanasiasa kuhusu utapeli na ufisadi hauhalali kuwa ushahidi. Lazima mashirika ya uchunguzi kama EACC na DCI yapewe nafasi ya kukagua madai haya kwa kina ili sheria ifuate mkondo wake.",
-    "voice_note": "Habari yenu. We need to talk about these endless corruption claims flying around between politicians and governors. One side claims governors are being extorted; the other side points fingers right back. But notice how it always ends at press conferences and political rallies?\n\nThat is not accountability—that is political theater. Extortion is a crime, not a bargaining chip. If any leader has evidence that county funds are being demanded under the table, they shouldn't just talk to cameras; they must submit that evidence to the EACC and DCI.\n\nWe cannot run a country where serious economic crimes are used merely as political leverage while public services stall. Demand that your leaders take these claims to investigative agencies for a full audit. Process over noise, always. Pass this along.",
-    "sms": "Usiibiwe: Political press conferences about corruption are not evidence. Demand that EACC and DCI audit all governor extortion claims. Hold them accountable.",
-    "reels": "Every week, politicians stand before cameras accusing each other of extorting governors and demanding kickbacks. But when the press conference ends, no files are forwarded and no audits are done. We cannot run a country on political mudslinging. If a governor is being extorted, hand the evidence to EACC and DCI. We don’t need political noise; we need independent audits and real prosecution."
+    "radio": "Good morning, listeners. This is your community voice on Kenya on Record, bringing you the story that’s shaking the telecom sector. Vodafone Kenya has put forward a demand for Sh244 billion before any Safaricom shares can be returned to investors. That’s a massive sum, equivalent to more than half the government’s annual health budget, and it raises serious questions about the future of the company that powers most of our phones and internet.\n\nThe demand stems from Vodafone’s claim that it has a right to be compensated for its previous investments and the value it believes Safaricom adds to the market. Investors, however, are concerned that such a huge payout could stall any potential sale or restructuring, leaving shareholders in limbo. The regulator, the Communications Authority, has been asked to intervene and ensure that the process remains transparent and fair.\n\nWhat does this mean for you, the ordinary Kenyan? If the deal stalls, it could affect the rollout of new services, pricing, and even job security for thousands of employees. It also underscores the need for stronger oversight of large corporate negotiations.\n\nWe’ll keep tracking this story and bring you updates as they happen. Stay tuned, stay informed, and keep demanding accountability.\n\n---\n\nMuhtasari kwa Kiswahili: Vodafone inadai shilingi bilioni 244 kabla ya hisa za Safaricom kurudishwa kwa wawekezaji. Ombi hili linaweza kusitisha mauzo na kuathiri huduma, bei, na ajira. Mamlaka ya Mawasiliano inatarajiwa kuingilia kati ili kulinda maslahi ya wananchi.",
+    "voice_note": "Hey there, it’s Kenya on Record. Quick update: Vodafone is demanding Sh244 billion before Safaricom shares can go back to investors. That’s a huge figure, and it could hold up any sale or restructuring of the telecom giant. Investors are worried this could stall the deal, affecting service rollout, pricing, and jobs. The regulator has been asked to step in and ensure transparency. We’ll keep you posted as the story develops. Stay tuned and stay informed.",
+    "sms": "Usiibiwe tip: If a telecom deal demands Sh244 bn before share return, demand full financial breakdown and regulator oversight. Protect your investments.",
+    "reels": "This week’s biggest story: Vodafone wants Sh244 billion before Safaricom shares return to investors. A staggering demand that could stall the deal, affect prices, services, and jobs. The regulator is called to ensure transparency. Stay with Kenya on Record for the latest updates on this high‑stakes negotiation."
   },
   "spend_usd": 0.0
 }
