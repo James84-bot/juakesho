@@ -4498,7 +4498,7 @@
       ],
       "version": 2,
       "quotes": [],
-      "status": "approved",
+      "status": "published",
       "source_links": [
         {
           "outlet": "Daily Nation",
@@ -4549,7 +4549,14 @@
       "reel": true,
       "tg_msg": 4270,
       "auto": true,
-      "decided_at": "2026-12-30T14:42:21.461297+03:00"
+      "decided_at": "2026-12-30T14:42:21.461297+03:00",
+      "published_at": "2026-12-30T15:33:02.067260+03:00",
+      "ig_id": "18100229663267846",
+      "fb_id": "2686522111798845",
+      "story_id": "18102495704127694",
+      "fb_story_id": "1151927764538877",
+      "yt_id": "OZuPbNbLhNg",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w53-hot-1230b1446",
@@ -4633,7 +4640,7 @@
           "published": "2026-12-30"
         }
       ],
-      "status": "publish_failed",
+      "status": "published",
       "guard": {
         "errors": [
           "weak: editor scored 5.6/10. Replace the generic Kenyan flag with a real archival photo of Marsden Madoka in uniform to give the post human weight."
@@ -4690,7 +4697,14 @@
       "photo_checked": "2026-12-30T15:04:36.113274+03:00",
       "photo_fit": "2026-12-30T15:04:36.113285+03:00",
       "attempts": 1,
-      "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W53/2026-w53-hot-1230b1446.mp4. Has GitHub Pages finished deploying?"
+      "last_error": "media not reachable (404): https://James84-bot.github.io/juakesho/exports/2026-W53/2026-w53-hot-1230b1446.mp4. Has GitHub Pages finished deploying?",
+      "published_at": "2026-12-30T15:34:45.346592+03:00",
+      "ig_id": "18217860451367717",
+      "fb_id": "1174346642250154",
+      "story_id": "18047161994814659",
+      "fb_story_id": "1116357971523706",
+      "yt_id": "52AwWKIM3SU",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
