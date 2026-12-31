@@ -5815,13 +5815,125 @@
       "tg_msg": 4338,
       "auto": true,
       "decided_at": "2026-12-31T14:43:45.754445+03:00"
+    },
+    {
+      "id": "2026-w53-hot-1231b1515",
+      "template": "sauti",
+      "lane": "everyone",
+      "message": "High Court halts Sh14.3bn IEBC technology tender.",
+      "action": "Read the court ruling on IEBC tech before the 2027 polls",
+      "beats": [
+        "Court halts a *Sh14.3bn* IEBC tech tender.",
+        "The order stops buying goods and services pending full hearing.",
+        "Tell us below: should the court cancel the tender entirely?"
+      ],
+      "photo_query": "Supreme Court of Kenya Nairobi",
+      "source": "Daily Nation, 2026-12-31",
+      "kicker": "Voters",
+      "line": "High Court stops IEBC from signing a *Sh14.3bn* election technology tender.",
+      "fact": "The court order freezes the tender process pending full hearing of the petition.",
+      "caption": "The High Court has stopped IEBC from signing the Sh14.3bn election technology tender. Voters deserve transparency before 2027. Read the court filing and know your rights.\n\nTell us below: should the court cancel the tender entirely?\n\n#KenyaOnRecord #IEBC",
+      "who": "High Court of Kenya",
+      "where": "Nairobi",
+      "when": "31 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Ordinary Kenyans rely on transparent technology for a credible election.",
+      "bg": "usiku",
+      "publish_at": "2026-12-31T15:35:00+03:00",
+      "hot": true,
+      "avoid": [
+        "The Treasury borrowed 20 times more from the SME kitty than it lent out.",
+        "Arsenal moved six points clear at the top of the Premier League after beating Fulham.",
+        "Safaricom confirms background phone updates can consume your data bundles even when mobile data is switched off.",
+        "Kenya showcases its 2027 AFCON stadium readiness by hosting Bayern Munich and Ajax in Nairobi."
+      ],
+      "breaking": {
+        "title": "High Court stops IEBC from signing Sh14.3bn 2027 election technology tender",
+        "outlets": [
+          "Capital FM News",
+          "Daily Nation",
+          "Kenyans.co.ke"
+        ]
+      },
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Blow to IEBC as Court Issues New Orders on 2027 Election Tender",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaXhCX3N2NGNXbGRrQ3JDYktZX3JyNHE1WWlpTEZ3RXJkaWlJVlN6eDVxSmpfZ3R4T3BaMjZlN2pscllXSVA3NHh2ZzF3N0pMMFFDcW1JcHpUcWlwOGpYRmxHSDhCUWZHZzJFc3RsZWxabndpQUwxRS1hNGIyTFBpaXlacnhiaFV6ZzJzUncxMG5nQQ?oc=5",
+          "published": "2026-12-31"
+        },
+        {
+          "outlet": "Capital FM News",
+          "title": "Court stops IEBC from signing MIRU election tender",
+          "link": "https://capitalfm.africa/court-stops-iebc-from-signing-miru-election-tender/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-31"
+        },
+        {
+          "outlet": "Daily Nation",
+          "title": "High Court stops IEBC from signing Sh14.3bn 2027 election technology tender",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORE90blpjZVRqUmhKaFBieFdDbjAxMFB6THlJeUxEQTd2VmxsWXhydHp3WTZPM3ZySE9xRDUzSVpoMklncnRsekdiekxGbW8xM0cxS2hYaGhCdWljQ1VsOTl6UGFjSkxSNmdmZjJISnBMc1RCTGUzYUYzd2lrVDI2Q1ZmNzRSb29nYVExZ3hCZzFoWDRTU01kaC1GbklXMHVacVRsUWlGdHozQnpNWVVDX0xR?oc=5",
+          "published": "2026-12-31"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 9,
+        "send": 9,
+        "clarity": 10,
+        "fresh": 8,
+        "voice": 9,
+        "craft": 9,
+        "picture": 8,
+        "hold": 9,
+        "demand": 10,
+        "action": 8,
+        "fair": 9,
+        "impact": 9,
+        "human": 9,
+        "avg": 8.9,
+        "note": "Make the final action a direct question about whether the court should cancel the tender entirely instead of a reading instruction."
+      },
+      "drafted_at": "2026-12-31T15:18:21.572211+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1231b1515-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/128921-iebc-announces-suspension-migwani-ward-election-after-court-ruling",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1231b1515-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1231b1515-photo-3.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "IEBC Suspends By-Election"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Supreme Court Makes Major Ruling on High-Rise Buildings in Nairobi"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Supreme Court Rules on Eviction of Kenyans Living on Public Land Without Title Deeds"
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4342,
+      "auto": true,
+      "decided_at": "2026-12-31T15:20:56.302025+03:00"
     }
   ],
   "scripts": {
-    "radio": "Jambo na karibuni kwa Kenya on Record. Today on our community update, we look at the sports scene where Chelsea secured a dominant four-nil victory against Ipswich Town. The highlight of the match was midfielder Moises Caicedo, who put on a masterclass performance by scoring twice to seal the win for his side.\n\nNow, here in Kenya, weekend football is a huge part of our culture. Millions of us gather in estate viewing bases, local joints, and living rooms to analyze every pass, tackle, and referee decision with high intensity. It is great to unwind and enjoy world-class sport, but Kenya on Record reminds us to keep that same sharp focus when it comes to issues affecting our everyday lives. \n\nWe must ask ourselves: do we track our ward development funds, municipal services, and local budget allocations with the same dedication we give to English Premier League stats? Entertainment is good, but civic vigilance is what puts food on the table and fixes our roads. Enjoy the matches, celebrate the goals, but never let weekend excitement blind you from demanding transparency from elected leaders in your area. Stay informed and stay accountable.\n\nKwa ufupi: Moises Caicedo alifunga mabao mawili na kuisaidia Chelsea kupata ushindi wa 4-0 dhidi ya Ipswich Town. Tunapofurahia michezo ya wikendi, tukumbuke pia kufuatilia masuala ya maendeleo na uwajibikaji katika jamii zetu. Kaa macho kila wakati.",
-    "voice_note": "Habari zenu. Quick update from Kenya on Record: Moises Caicedo was on top form, scoring twice as Chelsea claimed a solid 4-0 victory over Ipswich Town. I know many of us spent the weekend discussing player stats and tactical lineups. That energy is good, but let us bring that exact same focus to our own neighborhoods. Track local county projects and public delivery with the same passion you use to follow football. Enjoy the win, but stay alert on local accountability. Share this note with your base!",
-    "sms": "Usiibiwe: Enjoy the football wins, but don't lose focus on local governance. Track ward budgets with the same energy you give EPL stats. Stay alert!",
-    "reels": "Moises Caicedo put on a masterclass, scoring twice as Chelsea demolished Ipswich Town 4-0! Big weekend for football fans, but here’s your reminder from Kenya on Record: track local public funds with the same passion you track match stats. Stay sharp, stay accountable!"
+    "radio": "Habari za wiki na karibu kwenye Kenya on Record. Mimi ni sauti yako ya uwajibikaji, tukiangazia pesa za umma na jinsi zinavyosimamiwa. Hapa kuna mambo mazito mezani wiki hii.\n\nMahakama Kuu imesitisha rasmi zabuni tata ya teknolojia ya IEBC yenye thamani ya Shilingi bilioni kumi na nne nukta tatu. Hii inafuatia maswali mazito yaliyoibuliwa kuhusu jinsi mchakato ulivyofanywa. Kama kawaida yetu, tunasema hivi: uwazi ndio ngao ya kwanza ya demokrasia yetu.\n\nTukumbuke kuwa chaguzi huru na za haki huanza na ununuzi safi wa vifaa vya kidijitali. Tukiacha mianya wazi kwenye zabuni za mabilioni kama haya, tunaweka hatarini usalama wa kura zetu na jasho la mlipa kodi. Tunazidi kufuatilia kesi hii kwa ukaribu ili kujua ukweli wote.\n\nAsante kwa kusikiliza. Usiibiwe, usinyamaze,simama kidete!\n\n[SWAHILI SUMMARY]\nMahakama Kuu imesitisha zabuni ya teknolojia ya IEBC ya Sh14.3 bilioni kutokana na maswali ya uwazi. Kenya on Record inaendelea kufuatilia suala hili kwa karibu ili kulinda rasilimali za umma.",
+    "voice_note": "Mambo vipi mwananchi? Hapa ni Kenya on Record. Unajua ile habari ya zabuni ya IEBC ya Shilingi bilioni kumi na nne nukta tatu? Sasa, Mahakama Kuu imesitisha kila kitu! Eneo hili la teknolojia ya uchaguzi limekuwa na maswali mengi siku nyingi. Ununuzi wa mabilioni haya lazima ufanywe kwa njia ya wazi kabisa bila kona kona. Tunafuatilia hii kesi kwa ukaribu sana kukuhabarisha. Usiibiwe, kuwa macho!",
+    "sms": "Mahakama Kuu imesitisha zabuni ya IEBC ya Sh14.3bn ya teknolojia ya uchaguzi kufuatia maswali ya uwazi. Simama na uwajibikaji. Usiibiwe!",
+    "reels": "[Visual: Breaking news style graphic showing court scales and 'Sh14.3bn IEBC Tender Halted']\n\nVoice-over (steady, serious Kenyan English): \n\nAnother day, another multi-billion shilling tender under judicial microscope. \n\nThe High Court has just halted the Sh14.3 billion IEBC technology tender following serious questions about transparency. \n\nWhen it comes to elections, the procurement process must be squeaky clean. No shortcuts. No shaded deals.\n\nWe are watching this closely. \n\nUsiibiwe!"
   },
   "spend_usd": 0.0
 }

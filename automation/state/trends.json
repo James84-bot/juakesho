@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-31T11:54:30.522769+00:00",
+  "fetched": "2026-12-31T12:15:16.954801+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -72,13 +72,7 @@
       "geo": "KE",
       "title": "diego simeone",
       "traffic": "500+",
-      "news": [
-        {
-          "title": "Diego Simeone offered world-record contract to leave Atletico Madrid and become highest-paid manager ever",
-          "url": "https://www.goal.com/en-ke/news/diego-simeone-atletico-madrid-al-hilal/blt89870a7e33a22c4f",
-          "source": "Goal.com"
-        }
-      ]
+      "news": []
     },
     {
       "geo": "KE",
@@ -86,16 +80,39 @@
       "traffic": "500+",
       "news": [
         {
-          "title": "Haaland becomes 16th top scorer in Premier League history",
-          "url": "https://www.mancity.com/news/mens/erling-haaland-premier-league-scoring-chart-63930851",
-          "source": "Manchester City FC"
-        },
-        {
           "title": "Premier League top scorers: Calvert-Lewin second, Haaland blanks",
           "url": "https://jadwallive.com/en/news/23043",
           "source": "jadwallive.com"
+        },
+        {
+          "title": "Haaland becomes 16th top scorer in Premier League history",
+          "url": "https://www.mancity.com/news/mens/erling-haaland-premier-league-scoring-chart-63930851",
+          "source": "Manchester City FC"
         }
       ]
+    },
+    {
+      "geo": "KE",
+      "title": "treasury",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "Taxing the tithe: Puzzle as Treasury borrows 20 times more from kitty it set to lend SMEs",
+          "url": "https://nation.africa/kenya/business/taxing-the-tithe-puzzle-as-treasury-borrows-20-times-more-from-kitty-it-set-to-lend-smes-11264918",
+          "source": "Daily Nation"
+        },
+        {
+          "title": "Trapped Between Silence and Violence: Seeking Justice for Kenyan Women in Kisii and Nyamira",
+          "url": "https://www.talkafrica.co.ke/trapped-between-silence-and-violence-seeking-justice-for-kenyan-women-in-kisii-and-nyamira/",
+          "source": "Talk Africa"
+        },
+        {
+          "title": "Out of court settlements and lack of shelter amongst major gaps in the quest for justice for SGBV survivors in Kisii",
+          "url": "https://capitalfm.africa/out-of-court-settlements-and-lack-of-shelter-amongst-major-gaps-in-the-quest-for-justice-for-sgbv-survivors-in-kisii/",
+          "source": "Capital FM Africa"
+        }
+      ],
+      "civic": true
     },
     {
       "geo": "KE",
@@ -143,28 +160,6 @@
     },
     {
       "geo": "KE",
-      "title": "hearts",
-      "traffic": "200+",
-      "news": [
-        {
-          "title": "Hearts drop off Old Firm pace as Reus rescues point at St Johnstone",
-          "url": "https://www.bbc.com/sport/football/live/cq8rrjp3lk4et",
-          "source": "BBC"
-        },
-        {
-          "title": "St Johnstone 0-0 Hearts: Beau Reus saves last-gasp penalty as Hearts hold on for point at McDiarmid Park",
-          "url": "https://www.skysports.com/football/news/13621270/st-johnstone-0-0-hearts-beau-reus-saves-last-gasp-penalty-as-hearts-hold-on-for-point-at-mcdiarmid-park",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Preview: St Johnstone vs Hearts - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/st-johnstone/preview/st-johnstone-vs-hearts-prediction-team-news-lineups_611986.html",
-          "source": "Sports Mole"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
       "title": "mrima hill mine",
       "traffic": "100+",
       "news": [
@@ -189,8 +184,8 @@
   ],
   "dropped": [
     {
-      "title": "treasury",
-      "why": "unsafe: 'murder'"
+      "title": "fantasy premier league",
+      "why": "unsafe: 'leaked'"
     }
   ],
   "errors": {}
