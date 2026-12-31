@@ -5619,13 +5619,207 @@
       "fb_story_id": "1058117396604906",
       "yt_id": "b_aJmu9MINM",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w53-hot-1231a",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Football fans",
+      "line": "Kenya launches its *2027 AFCON* flagship stadium with a match between Bayern Munich and Ajax.",
+      "fact": "The match marks the official opening of Kenya's primary venue for the 2027 AFCON tournament.",
+      "source": "K24 Digital, 2026-12-31",
+      "photo_query": "football stadium Nairobi",
+      "who": "Ministry of Sports",
+      "where": "Nairobi",
+      "when": "31 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Kenyan sports fans gain access to modern facilities and host international football matches.",
+      "message": "Kenya showcases its 2027 AFCON stadium readiness by hosting Bayern Munich and Ajax in Nairobi.",
+      "action": "Support local sports infrastructure and track public stadium projects in your county",
+      "caption": "Kenya is launching its flagship 2027 AFCON stadium with an international showcase match between Bayern Munich and Ajax. The event puts our sports infrastructure on the global stage.\n\nWill you go to the stadium for matches?\n\n#AFCON2027 #KenyaOnRecord",
+      "beats": [
+        "Kenya launches its *2027 AFCON* stadium with Bayern vs Ajax.",
+        "The venue puts *Kenya's sports infrastructure* on the global stage.",
+        "European giants will play at the new *Nairobi stadium*.",
+        "Will you go to the *stadium* for big international matches?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-31T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "The Treasury borrowed 20 times more from the SME kitty than it lent out.",
+        "Arsenal moved six points clear at the top of the Premier League after beating Fulham.",
+        "Safaricom confirms background phone updates can consume your data bundles even when mobile data is switched off."
+      ],
+      "source_links": [
+        {
+          "outlet": "K24 Digital",
+          "title": "Bayern Munich vs Ajax: 5 things to look out for as Kenya launches 2027 AFCON flagship stadium",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd1dGQ05IbTQwa2JqdjRpLWluSDFIMG1tYjU5eFdXRkFmdjEyT2NhSEZsN1Vuczc5VDhTV0o4UkZQcjZCYml3eHJHMkJQUEdHc0JmelRFZmtXWG4tWVVjN1RqRmhKRHlzZF9wLVRJRU9HMnlNUXVYeVF2ZGMwa29rUnlldXBzQVBDWUw3UGhpQy1xdnNBakVHaUtxazBpM0lDZXBFTlFFdURqV0hZdjBKQVZsM3F3Qnh2Y1ZZ?oc=5",
+          "published": "2026-12-31"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "We have addressed issues of transport, tourism, security and hospitality and I am glad that the principal secretaries were able to guide us on what we need to do",
+          "speaker": "Mwangi",
+          "context": ".special-section strong, .special-section b { font-family: 'EB Garamond', serif; font-weight: bold !important; font-size: x-large; } .special-section blockquote.twitter-tweet { margin: 1.5rem auto; padding: 1rem; border-left: 4px solid #1DA1F2; background-color: #f9f9f9; border-radius: 8px; } .ev_article_ad_slot_wrap {",
+          "outlet": "The Eastleigh Voice",
+          "link": "https://eastleighvoice.co.ke/news/433039/bayern-ajax-friendly-to-test-kenyas-readiness-for-2027-afcon"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.8/10. Match Bayern Munich and Ajax playing in Nairobi against real current news or use a sport topic Kenyans are discussing this week."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 6,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 4,
+        "hold": 5,
+        "demand": 3,
+        "action": 5,
+        "fair": 6,
+        "impact": 5,
+        "human": 4,
+        "avg": 4.8,
+        "note": "Match Bayern Munich and Ajax playing in Nairobi against real current news or use a sport topic Kenyans are discussing this week."
+      },
+      "drafted_at": "2026-12-31T14:21:52.873025+03:00",
+      "replaced_by": "2026-w53-hot-1231a-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1231a-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129062-petition-filed-block-govt-funding-bayern-munich-ajax-match-raila-odinga-stadium",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Bayern vs Ajax Match in Kenya Hits First Roadblock as Petitioners Move to Court"
+        }
+      ],
+      "tv_clip": {
+        "channel": "KTN News",
+        "title": "Bayern Munich and Ajax to Arrive in Kenya on January 4 for January 5 Friendly",
+        "url": "https://www.youtube.com/watch?v=vYxAP-wll2E"
+      },
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4337
+    },
+    {
+      "id": "2026-w53-hot-1231a-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Football Fans",
+      "line": "Moises Caicedo scored his *first career brace* as Chelsea thrashed Ipswich 4-0.",
+      "fact": "Chelsea beat Ipswich Town 4-0 in the Premier League as Caicedo scored twice.",
+      "source": "Sky Sports, 2026-12-31",
+      "photo_query": "Stamford Bridge stadium pitch",
+      "message": "Moises Caicedo scored twice as Chelsea thrashed Ipswich Town 4-0.",
+      "action": "Tag a Chelsea fan tracking the Premier League title race",
+      "who": "Chelsea FC and Ipswich Town",
+      "where": "England",
+      "when": "31 Dec 2026",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Chelsea fans celebrate a big away victory as Caicedo scores two goals.",
+      "caption": "Moises Caicedo scored his first career brace as Chelsea thrashed Ipswich 4-0 in the Premier League.\n\nCan Chelsea push for the title this season? Tag a Blues fan.\n\n#PremierLeague #KenyaOnRecord",
+      "beats": [
+        "Caicedo scored his *first career brace* in Chelsea's 4-0 win.",
+        "The midfielder struck twice in a dominant away match.",
+        "The victory keeps Chelsea firmly in the top-four chase.",
+        "Can Chelsea challenge for the *title* this season?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-31T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "The Treasury borrowed 20 times more from the SME kitty than it lent out.",
+        "Arsenal moved six points clear at the top of the Premier League after beating Fulham.",
+        "Safaricom confirms background phone updates can consume your data bundles even when mobile data is switched off.",
+        "Kenya showcases its 2027 AFCON stadium readiness by hosting Bayern Munich and Ajax in Nairobi."
+      ],
+      "version": 1,
+      "quotes": [
+        {
+          "text": "It has been a good month. We are promising a few things and the tendency is good, but it is not time to look back",
+          "speaker": "Alonso",
+          "context": "Speaking to the Premier League website, Alonso insisted his players cannot rest on their laurels. \"It has been a good month. We are promising a few things and the tendency is good, but it is not time to look back,\" Alonso said. \"We are trying to continue this Christmas period. It was a really complete performance, real",
+          "outlet": "Goal.com",
+          "link": "https://www.goal.com/en/news/xabi-alonso-demands-more-chelsea-moises-caicedo-brace-ipswich/blt3bb677431af48f69"
+        }
+      ],
+      "status": "approved",
+      "source_links": [
+        {
+          "outlet": "Sky Sports",
+          "title": "Ipswich 0-4 Chelsea: Blues thrash managerless strugglers as Moises Caicedo nets first career brace",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPb3BNWUxLQmVoQXRvSk0tSFVwVFUtc0NXeVpyUmxvVDRKb0FmQ21hVEwwVVdrbXZyOVR6N2FwcU5fblkzU3JHel95QXRMa3NaRm0tdEZ2cDhKNGVEMW5oY3hQUEhoMmJDUl9ydmgtSmtlcnRnbTBNT1VHRDJMZ3JBZFozQlpfNXdUNE0zQlJEMHRhZ2N0REtTa1A0UktBY0VXTzRJNG1iR3VLRDlhMHhqMnc2MTYzSzVmMVZ4VThxbk81ZmpxQjVTTXBkY3hHeVd4d3JWek1RRGU1U2tjLXpB?oc=5",
+          "published": "2026-12-31"
+        }
+      ],
+      "fix": "failed a guard rule",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 8,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 8,
+        "hold": 8,
+        "demand": 8,
+        "action": 7,
+        "fair": 9,
+        "impact": 8,
+        "human": 9,
+        "avg": 8.1,
+        "note": "Solid sports post with clear facts and good fan engagement."
+      },
+      "drafted_at": "2026-12-31T14:28:34.600126+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1231a-r2-photo.jpg",
+      "photo_credit": "File photo: Hamish Griffin / Wikimedia Commons, CC BY-SA 2.0",
+      "photo_kind": "file",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Ipswich_Town_football_club_-_geograph.org.uk_-_3992288.jpg",
+      "shot_info": [
+        {
+          "credit": "File photo: Hamish Griffin / Wikimedia Commons, CC BY-SA 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4338,
+      "auto": true,
+      "decided_at": "2026-12-31T14:43:45.754445+03:00"
     }
   ],
   "scripts": {
-    "radio": "Hamjambo msikilizaji, this is Kenya on Record. Have you ever bought your data bundles, turned off mobile data before sleeping, only to wake up to a zero balance? For years, Kenyans were told it was their imagination, or that they accidentally left an application running. Now, Safaricom has finally confirmed what many of you have experienced: background phone updates can consume your data bundles even when your mobile data toggle is switched off.\n\nHow does this happen? Modern smartphones maintain residual background connections for network time, firmware checks, and operating system pings. If background data or automatic system updates are not explicitly restricted deep inside your device settings, your bundles can still leak silently through the network.\n\nThis raises a major consumer accountability issue. If a consumer turns off mobile data, the reasonable expectation is zero transmission of billed data. While regulators examine these billing and connectivity standards, you have to protect your pocket. Do not just rely on the quick-settings data toggle. Open your phone settings, disable auto-updates over cellular, restrict background data for individual apps, or turn on Flight Mode when you do not intend to use the internet.\n\nKwa ufupi: Safaricom imethibitisha kuwa data inaweza kuisha kupitia background updates hata ukiwa umezima data ya simu. Kujikinga, ingia kwenye settings za simu yako, zima automatic updates na background data, au tumia Flight Mode usiku kuzuia upotezaji wa vifurushi vyako.",
-    "voice_note": "Habari zenu. Quick alert from Kenya on Record that you need to share with your family groups.\n\nYou know how you turn off your mobile data, but hours later your bundles are gone? Safaricom has finally confirmed that background phone updates can actually consume your bundles even with mobile data switched off. Certain device systems and background services continue to ping the network unless completely restricted.\n\nHere is what you need to do right now to stop the leak. Do not rely on the mobile data toggle alone. Open your Settings, search for 'Auto-update apps' in Play Store or App Store, and set it strictly to 'Wi-Fi only'. Then, go to Network Settings and restrict background data for individual apps. If you want zero surprises overnight, switch to Flight Mode. Protect your money.",
-    "sms": "USIIBIWE: Safaricom confirms bundles leak even with data OFF due to background updates. Go to phone settings & set system & app updates to 'Wi-Fi only'.",
-    "reels": "You turn your mobile data off, sleep, and wake up to find your bundles gone. Turns out, you weren’t crazy. Safaricom has confirmed that background phone updates can still drain your data even when mobile data is switched off. If your phone decides to sync system files, your airtime pays for it. Don’t trust the toggle alone. Go to your settings, disable auto-updates, or turn on Flight Mode."
+    "radio": "Jambo na karibuni kwa Kenya on Record. Today on our community update, we look at the sports scene where Chelsea secured a dominant four-nil victory against Ipswich Town. The highlight of the match was midfielder Moises Caicedo, who put on a masterclass performance by scoring twice to seal the win for his side.\n\nNow, here in Kenya, weekend football is a huge part of our culture. Millions of us gather in estate viewing bases, local joints, and living rooms to analyze every pass, tackle, and referee decision with high intensity. It is great to unwind and enjoy world-class sport, but Kenya on Record reminds us to keep that same sharp focus when it comes to issues affecting our everyday lives. \n\nWe must ask ourselves: do we track our ward development funds, municipal services, and local budget allocations with the same dedication we give to English Premier League stats? Entertainment is good, but civic vigilance is what puts food on the table and fixes our roads. Enjoy the matches, celebrate the goals, but never let weekend excitement blind you from demanding transparency from elected leaders in your area. Stay informed and stay accountable.\n\nKwa ufupi: Moises Caicedo alifunga mabao mawili na kuisaidia Chelsea kupata ushindi wa 4-0 dhidi ya Ipswich Town. Tunapofurahia michezo ya wikendi, tukumbuke pia kufuatilia masuala ya maendeleo na uwajibikaji katika jamii zetu. Kaa macho kila wakati.",
+    "voice_note": "Habari zenu. Quick update from Kenya on Record: Moises Caicedo was on top form, scoring twice as Chelsea claimed a solid 4-0 victory over Ipswich Town. I know many of us spent the weekend discussing player stats and tactical lineups. That energy is good, but let us bring that exact same focus to our own neighborhoods. Track local county projects and public delivery with the same passion you use to follow football. Enjoy the win, but stay alert on local accountability. Share this note with your base!",
+    "sms": "Usiibiwe: Enjoy the football wins, but don't lose focus on local governance. Track ward budgets with the same energy you give EPL stats. Stay alert!",
+    "reels": "Moises Caicedo put on a masterclass, scoring twice as Chelsea demolished Ipswich Town 4-0! Big weekend for football fans, but here’s your reminder from Kenya on Record: track local public funds with the same passion you track match stats. Stay sharp, stay accountable!"
   },
   "spend_usd": 0.0
 }
