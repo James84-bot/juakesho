@@ -6289,7 +6289,7 @@
           "published": "2026-12-30"
         }
       ],
-      "status": "awaiting",
+      "status": "approved",
       "guard": {
         "errors": [
           "weak: editor scored 4.6/10. The demand score must reflect the actual rank from the list (Rank 1 for Junet/Sifuna) and the action beat must ask a personal life question rather than giving advice."
@@ -6331,7 +6331,12 @@
       ],
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4360
+      "tg_msg": 4360,
+      "photo_checked": "2026-12-31T19:23:52.641802+03:00",
+      "photo_fit": "2026-12-31T19:23:52.641816+03:00",
+      "auto": true,
+      "decided_at": "2026-12-31T19:24:13.333691+03:00",
+      "auto_why": "best of 2 version(s): editor 4.6/10, every other check passed"
     },
     {
       "id": "2026-w53-hot-1231e-r2",
@@ -6380,7 +6385,7 @@
         }
       ],
       "quotes": [],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "hashtag is a politician's PR or a personal insult (#RutosFourYearRecord): never our tags"
@@ -6429,7 +6434,10 @@
       ],
       "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4361
+      "tg_msg": 4361,
+      "photo_checked": "2026-12-31T19:24:13.315504+03:00",
+      "photo_fit": "2026-12-31T19:24:13.315518+03:00",
+      "closed_why": "2026-w53-hot-1231e went out for this slot"
     }
   ],
   "scripts": {
