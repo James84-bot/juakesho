@@ -187,108 +187,115 @@
       "bg": "usiku",
       "lane": "everyone",
       "publish_at": "2026-12-30T18:00:00+03:00",
+      "version": 2,
       "status": "needs_human",
-      "version": 1,
       "guard": {
         "errors": [
           "The Promise Tracker names a real promise and says it was not kept: the promise and its source must be researched by a person, never invented by the writer to fit a headline"
         ],
         "warnings": []
       },
-      "drafted_at": "2026-12-30T13:11:11.287867+03:00"
+      "drafted_at": "2026-12-31T09:29:55.702388+03:00"
     },
     {
-      "id": "2026-w53-d4-money-r2",
+      "id": "2026-w53-d4-money-r3",
       "template": "money",
       "lane": "young_pro",
       "series": "The Real Price",
-      "hook": "Tea prices climb at Mombasa auction",
-      "number": "Higher Prices",
-      "unit": "Mombasa Tea Auction",
-      "what": "Mombasa auction tea prices rose as overall volumes fell, driven by demand for high-quality tea.",
-      "why": "Higher auction prices help improve earnings for tea farmers across the country.",
-      "check": "Check weekly tea trade data on the Agriculture and Food Authority website.",
-      "message": "Mombasa tea auction prices rose as falling supply and quality demand pushed up auction values.",
-      "action": "Follow weekly tea auction trends on the Agriculture and Food Authority portal",
-      "photo_query": "tea farm Kenya",
-      "who": "Agriculture and Food Authority",
-      "where": "Mombasa",
-      "when": "29 Dec 2026",
+      "hook": "EPRA shut multiple fuel stations selling dirty petrol across the country",
+      "number": "Multiple",
+      "unit": "Fuel stations closed by EPRA",
+      "what": "EPRA closed fuel stations caught selling adulterated petrol and tax-evaded export fuel locally.",
+      "why": "Contaminated fuel ruins fuel pumps and leaves vehicle owners with heavy repair bills.",
+      "check": "Check the EPRA quarterly enforcement notices published on their website.",
+      "message": "EPRA closed fuel stations caught selling adulterated petrol that damages vehicle engines.",
+      "action": "Report suspected adulterated fuel directly to EPRA through their official site",
+      "photo_query": "petrol station fuel pump Kenya",
+      "beats": [
+        "EPRA shut *multiple* fuel stations found selling dirty and adulterated petrol.",
+        "Dirty fuel destroys your *engine injectors* and damages fuel pumps.",
+        "Drivers end up paying *huge repair bills* for contaminated fuel.",
+        "Have you ever *bought bad fuel* at a local petrol station?"
+      ],
+      "who": "EPRA",
+      "where": "National",
+      "when": "30 Dec 2026",
       "side": "none",
       "tone": "explainer",
-      "impact": "Better auction prices improve earnings for Kenyan tea farmers.",
-      "source": "Daily Nation, 2026-12-29",
-      "caption": "Tea prices at the Mombasa auction are up as buyers pay more for quality leaves despite lower volumes. Follow the market numbers.\n\n#TeaPrices #MombasaAuction #KenyaOnRecord",
-      "beats": [
-        "Tea prices *rose* at the Mombasa auction as traded volumes dropped.",
-        "Buyers paid *more* for top-quality Kenyan tea leaves.",
-        "Lower supply boosted the average *auction value* per kilo.",
-        "Have you noticed any *change* in your local tea prices?"
-      ],
+      "impact": "Dirty fuel damages car engines and forces motorists to pay heavy repair costs.",
+      "source": "Kenyans.co.ke, 2026-12-30",
+      "caption": "EPRA shut multiple fuel stations caught selling adulterated petrol that ruins vehicle engines. Contaminated fuel leaves motorists with massive repair bills. Stick to compliant stations. Have you ever suspected bad fuel at your local pump? Tell us in the comments, Kenyans.co.ke reports.\n\n#EPRA #FuelPrices #KenyaOnRecord",
       "bg": "shuka",
       "publish_at": "2026-12-31T18:00:00+03:00",
       "angle": "real_price",
-      "source_links": [
-        {
-          "outlet": "Daily Nation",
-          "title": "Quality over quantity: Tea prices rise as Mombasa auction volumes fall",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd3NCU2Jid3BRMXh0bHZ3Y0c4dFpkVjZBT3UxbkUyaG5ZUnNEMnRQTWVqaC1fZDBJTHRPOEhoOFV1VDlpQVRlTFFRbDBRcVBwYVBnaUs2cW9YRVIxUk9Gd19halo4RmFLN0s1ZGZIUFBKVXpaTXhGeTVGenlLMGxTMkk2NFVNSmFXdWZldnk1YmNLbmlOaUdrSw?oc=5",
-          "published": "2026-12-29"
-        }
-      ],
-      "version": 1,
+      "version": 2,
       "material": {
         "kind": "price",
-        "key": "news:https://news.google.com/rss/articles/CBMimAFBVV95cUxOd3NCU2Jid3BRMXh0bHZ3Y0c4dFpkVjZBT3UxbkUyaG5ZUnNEMnRQTWVqaC1fZDBJTHRPOEhoOFV1VDlpQVRlTFFRbDBRcVBwYVBnaUs2cW9YRVIxUk9Gd19halo4RmFLN0s1ZGZIUFBKVXpaTXhGeTVGenlLMGxTMkk2NFVNSmFXdWZldnk1YmNLbmlOaUdrSw?oc=5",
-        "title": "Quality over quantity: Tea prices rise as Mombasa auction volumes fall",
-        "outlet": "Daily Nation",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd3NCU2Jid3BRMXh0bHZ3Y0c4dFpkVjZBT3UxbkUyaG5ZUnNEMnRQTWVqaC1fZDBJTHRPOEhoOFV1VDlpQVRlTFFRbDBRcVBwYVBnaUs2cW9YRVIxUk9Gd19halo4RmFLN0s1ZGZIUFBKVXpaTXhGeTVGenlLMGxTMkk2NFVNSmFXdWZldnk1YmNLbmlOaUdrSw?oc=5",
-        "published": "2026-12-29"
+        "key": "news:https://news.google.com/rss/articles/CBMivwFBVV95cUxObERPTkM0R0M4ZERlQTh4Ujl3dXhWdm51QmRXSm1zX3ZreUp6NjQ4enM3WDdhTmhvOWlNYmlmWXJTWUJZTXNTTEFKZ1RiZGt4bDhyRkFpbmR2ZUswZ2FtLTFxRXNzVWtVbVlGb3NJUERJUmZwREd1SXZleVBSSzc5U0FqNlR0MnRveERqSnRqVUxPbmswclRyVnpUc3RPczhpZ3JhTkd0TDlPeVNlS1dmMHpWNTJjTUNKY05lNl92RQ?oc=5",
+        "title": "EPRA Closes Some Fuel Stations, Flags Others Selling Adulterated Products",
+        "outlet": "Kenyans.co.ke",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObERPTkM0R0M4ZERlQTh4Ujl3dXhWdm51QmRXSm1zX3ZreUp6NjQ4enM3WDdhTmhvOWlNYmlmWXJTWUJZTXNTTEFKZ1RiZGt4bDhyRkFpbmR2ZUswZ2FtLTFxRXNzVWtVbVlGb3NJUERJUmZwREd1SXZleVBSSzc5U0FqNlR0MnRveERqSnRqVUxPbmswclRyVnpUc3RPczhpZ3JhTkd0TDlPeVNlS1dmMHpWNTJjTUNKY05lNl92RQ?oc=5",
+        "published": "2026-12-30"
       },
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "EPRA Closes Some Fuel Stations, Flags Others Selling Adulterated Products",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObERPTkM0R0M4ZERlQTh4Ujl3dXhWdm51QmRXSm1zX3ZreUp6NjQ4enM3WDdhTmhvOWlNYmlmWXJTWUJZTXNTTEFKZ1RiZGt4bDhyRkFpbmR2ZUswZ2FtLTFxRXNzVWtVbVlGb3NJUERJUmZwREd1SXZleVBSSzc5U0FqNlR0MnRveERqSnRqVUxPbmswclRyVnpUc3RPczhpZ3JhTkd0TDlPeVNlS1dmMHpWNTJjTUNKY05lNl92RQ?oc=5",
+          "published": "2026-12-30"
+        }
+      ],
       "status": "awaiting",
       "guard": {
         "errors": [
-          "weak: editor scored 5.5/10. Pick a story from the live top 5 trends instead of tea auction data to match actual Kenyan news demand."
+          "'hook' is 72 chars (max 40)",
+          "hook: the first line has no figure and no named person, place or body: it is a topic, not a hook",
+          "beats[0] is too long: max 12 words / 72 characters"
         ],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
-          "caption has no send/share/save call: sends and saves drive reach"
+          "possible named person(s) beside an allegation: Multiple Fuel. Civic posts target systems, not people."
         ]
       },
       "critic": {
-        "hook": 5,
-        "send": 4,
-        "clarity": 6,
-        "fresh": 5,
-        "voice": 6,
-        "craft": 6,
-        "picture": 6,
-        "hold": 6,
-        "demand": 3,
-        "action": 5,
-        "fair": 7,
-        "impact": 6,
-        "human": 6,
-        "avg": 5.5,
-        "note": "Pick a story from the live top 5 trends instead of tea auction data to match actual Kenyan news demand."
+        "hook": 7,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 8,
+        "hold": 8,
+        "demand": 8,
+        "action": 6,
+        "fair": 8,
+        "impact": 8,
+        "human": 8,
+        "avg": 7.7,
+        "note": "Provide a concrete, lawful demand to EPRA instead of a general reporting call to action."
       },
-      "drafted_at": "2026-12-30T13:11:11.287834+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-d4-money-r2-photo.jpg",
-      "photo_credit": "Photo: SeanTwice / Wikimedia Commons, CC0",
-      "photo_kind": "symbolic",
-      "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:Tea_farm_in_Limuru,_Kenya.jpg",
+      "drafted_at": "2026-12-31T09:29:55.702344+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-d4-money-r3-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/130600-epra-closes-fuel-stations-flags-others-selling-adulterated-and-export-bound-products",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-d4-money-r3-photo-2.jpg"
+      ],
       "shot_info": [
         {
-          "credit": "Photo: SeanTwice / Wikimedia Commons, CC0",
-          "title": ""
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "EPRA Closes Some Fuel Stations, Flags Others Selling Adulterated Products"
+        },
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "EPRA Boss Issues Fresh Warning to Motorists After Latest Fuel Price Increase"
         }
       ],
-      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/videos/2026-w53-d4-money-r2-broll.mp4",
-      "broll_credit": "Footage: Ponnguyenduy / Pixabay",
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4265
+      "tg_msg": 4322
     },
     {
       "id": "2026-w53-d5-straight",
@@ -5505,10 +5512,10 @@
     }
   ],
   "scripts": {
-    "radio": "Sasa, habari za wiki hii kutoka Kenya on Record? Tukitazama mambo ya michezo, huko Uingereza, Arsenal wamezidi kusisitiza uwezo wao baada ya kuwachapa Fulham na sasa wako pointi sita mbele kileleni mwa ligi Kuu. Sasa, hii inamaanisha nini? Kwamba kwenye ushindani, ukishika usukani, lazima ulinde pengo hilo. Lakini nyumbani hapa Kenya, swali kubwa kwa viongozi wetu na taasisi zetu ni hili: Je, uwajibikaji wetu uko wapi? Tunapozungumzia kuongoza, hatuzungumzii tu mpira wa miguu. Tunazungumzia pesa za umma, miradi ya maendeleo, na jinsi rasilimali za Wakenya zinavyosimamiwa. Katika maisha ya kawaida na utawala, kuongoza kwa pointi sita hakuna maana kama wananchi wanahangaika na huduma duni chini. Tunahitaji uwazi kwenye kila kona, kuanzia kaunti hadi serikali kuu. Usiache kutilia shaka matumizi ya pesa za umma. Kaa chonjo, fuatilia kinachoendelea, na kumbuka—uwajibikaji unaanza na wewe. [SWAHILI SUMMARY]: Wiki hii, Arsenal wameongoza ligi ya Uingereza kwa pointi sita baada ya kuifunga Fulham. Hata hivyo, Kenya on Record inawakumbusha Wakenya kuwa uwajibikaji na uongozi bora kwa rasilimali za umma ni muhimu kuliko ushindi wowote wa michezo.",
-    "voice_note": "Mambo vipi mwananchi? Hapa ni Kenya on Record. Wiki hii tunaangazia soka na mambo ya nyumbani. Huko Uingereza, Arsenal wamepanda hadi pointi sita mbele kileleni mwa Ligi Kuu baada ya kuitandika Fulham. Wametengeneza mwanya mzuri sana. Lakini hapa kwetu nyumbani, swali letu kuu ni: Je, viongozi wetu wanaongoza kwa uwazi na uwajibikaji namna hii? Tunapenda kushangilia ushindi wa soka, lakini tunapaswa pia kushinikiza uwajibikaji kwenye matumizi ya pesa za kaunti na miradi ya maendeleo. Usiwe mtazamaji tu kwenye ujenzi wa taifa letu. Angalia mbali zaidi ya uwanja wa mpira—fuatilia uwajibikaji kuanzia mashinani. Kaa chonjo na Kenya on Record.",
-    "sms": "Arsenal wako pointi 6 mbele kileleni mwa Ligi Kuu. Hata hivyo, kwenye rasilimali za umma, usiwe mtazamaji tu; dai uwazi na uwajibikaji kwa miradi ya kwenu.",
-    "reels": "Arsenal wako pointi sita mbele kileleni mwa Ligi Kuu ya Uingereza baada ya kuonyesha kazi safi dhidi ya Fulham. Lakini hebu fikiria hili: Viongozi wetu hapa nyumbani wangeweka uwazi wa aina hii kwenye pesa za umma na miradi ya maendeleo, hali ingekuaje? Kwenye mpira tunashangilia mwanya wa pointi sita, lakini kwenye uongozi, tunataka kuona matokeo yanayofika kwa mwananchi wa kawaida. Usiwe shabiki wa siasa bila kuhoji. Fuatilia uwajibikaji na udai haki yako. Hii ni Kenya on Record."
+    "radio": "Sasa wasikilizaji wangu, karibu kwa Kenya on Record. Leo tunazungumzia gari zako na lile sakata la mafuta machafu mjini.\n\nHivi majuzi, mamlaka ya EPRA ililazimika kufunga vituo kadhaa vya mafuta baada ya kubainika kuwa vinauza petroli iliyochanganywa na vitu vingine. Hii si biashara tu—ni uharibifu wa makusudi. Unapoweka mafuta haya kwenye gari lako, injini inaanza kugonga, inavuta moshi mwingine, na mwisho wa siku unajikuta na bili kubwa ya karakana. Si haki kabisa kwa mwananchi ambaye anajikaza kununua gari na kulipa ushuru kila siku.\n\nTunawaomba wamiliki wa vituo vya mafuta: acheni tamaa ya fisi. Na kwa wewe dereva, ukiweka mafuta halafu gari Liko lianze kuonyesha dalili za kushangaza, ripoti mara moja kwa EPRA. Hela ni ngumu, tusikubali kupoteza mali zetu kwa sababu ya wafanyabiashara wachache wasio waaminifu. Tusimame kidete kulinda vyombo vyetu.\n\n[Swahili Summary]\nEPRA imefunga vituo vya mafuta vilivyokuwa vinauza petroli feki inayoharibu injini za magari. Tunawataka wananchi kuwa macho na kuripoti vituo vyote vinavyofanya biashara hii haramu ili kulinda mali zao.",
+    "voice_note": "Asubuhi nzuri mabwana na mabibi. Hii ni Kenya on Record. Hebu tusomee alama za nyakati kuhusu hizi stesheni za mafuta. EPRA imefunga vituo kadhaa vilivyokamatwa zikiuza petroli ya kuchanganya ambayo inaua injini za magari polepole. Unanunua mafuta halafu gari linakufa katikati ya barabara? Hiyo ni wizi mtupu. Tafadhali angalia mahali unayoweka mafuta yako. Ukiona gari linasua sua au kutoa moshi wa ajabu baada ya kujaza, fanya uchunguzi au uripoti. Usikubali injini ya gari lako iishe kwa sababu ya mtu anatafuta njia za mkato. Kuwa mwangalifu barabarani.",
+    "sms": "EPRA imefunga vituo vya mafuta vinavyouza petroli feki inayoharibu injini. Nunua mafuta kutoka kwa stesheni zinazoaminika pekee. Usikubali kuibiwa. Kenya on Record.",
+    "reels": "[Visual: Frustrated driver looking at a smoking car engine, cutting to the EPRA logo and closed petrol station tape]\n\nVoice-over (Firm, serious tone):\nUnajaza mafuta, gari linaharibika, na fundi anakuambia ni petroli chafu! Hivi majuzi, EPRA imefunga vituo kadhaa vilivyokamatwa zikiuza mafuta ya kuchanganya yanayovunja injini yako.\n\nUsikubali pesa zako ziende na maji kwa sababu ya wafanyabiashara wasio waaminifu. Angalia unapoeka mafuta yako, na ripoti yoyote ya ulaghai. Linda gari lako, linda mfuko wako. Kenya on Record."
   },
   "spend_usd": 0.0
 }
