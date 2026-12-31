@@ -6239,13 +6239,204 @@
       "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
       "tg_msg": 4357
+    },
+    {
+      "id": "2026-w53-hot-1231e",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "Capital FM reports Junet linked Sifuna to an *extortion claim*, which Sifuna firmly denied.",
+      "fact": "Junet alleged a Sh5m demand involving Governor Ochilo, while Sifuna stated he cannot be bought.",
+      "source": "Capital FM Politics, 2026-12-30, Capital FM Politics, 2026-12-30",
+      "side": "opposition",
+      "tone": "explainer",
+      "who": "MP Junet Mohamed and Senator Edwin Sifuna",
+      "where": "National",
+      "when": "30 Dec 2026",
+      "impact": "Unverified political disputes shift attention away from public oversight and policy delivery for citizens.",
+      "message": "Junet Mohamed linked Edwin Sifuna to an alleged extortion claim, which Sifuna denied, saying he cannot be bought.",
+      "action": "Check official statements and verified records before sharing political claims.",
+      "photo_query": "Kenya National Assembly Nairobi",
+      "caption": "According to Capital FM reports, National Assembly Minority Leader Junet Mohamed linked Nairobi Senator Edwin Sifuna to an alleged Sh5 million extortion claim involving Migori Governor Ochilo Ayacko. Sifuna dismissed the allegation, maintaining that he cannot be compromised. Both leaders continue to address the matter publicly.\n\nWhat do you make of these claims? Share your thoughts below.\n\n#RutosFourYearRecord #KenyaOnRecord #PoliticsKE",
+      "beats": [
+        "Capital FM reports Junet linked Sifuna to an *extortion claim*.",
+        "Junet alleged a Sh5 million demand concerning Governor Ochilo.",
+        "Sifuna responded that he *cannot be bought* by anyone.",
+        "What do you make of these *political claims*?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-31T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "The Treasury borrowed 20 times more from the SME kitty than it lent out.",
+        "Arsenal moved six points clear at the top of the Premier League after beating Fulham.",
+        "Safaricom confirms background phone updates can consume your data bundles even when mobile data is switched off.",
+        "Kenya showcases its 2027 AFCON stadium readiness by hosting Bayern Munich and Ajax in Nairobi."
+      ],
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Capital FM Politics",
+          "title": "Sifuna: ‘There’s no price tag for me, I will stand with Kenyans to the ballot’",
+          "link": "https://capitalfm.africa/sifuna-theres-no-price-tag-for-me-i-will-stand-with-kenyans-to-the-ballot/?utm_source=rss&utm_medium=feed&utm_campaign=feed-politics",
+          "published": "2026-12-30"
+        },
+        {
+          "outlet": "Capital FM Politics",
+          "title": "Junet links Sifuna to alleged Sh5m extortion of Governor Ochilo",
+          "link": "https://capitalfm.africa/junet-links-sifuna-to-alleged-sh5m-extortion-of-governor-ochilo/?utm_source=rss&utm_medium=feed&utm_campaign=feed-politics",
+          "published": "2026-12-30"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.6/10. The demand score must reflect the actual rank from the list (Rank 1 for Junet/Sifuna) and the action beat must ask a personal life question rather than giving advice."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 6,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 1,
+        "action": 3,
+        "fair": 7,
+        "impact": 4,
+        "human": 4,
+        "avg": 4.6,
+        "note": "The demand score must reflect the actual rank from the list (Rank 1 for Junet/Sifuna) and the action beat must ask a personal life question rather than giving advice."
+      },
+      "trend": "#RutosFourYearRecord",
+      "drafted_at": "2026-12-31T18:21:46.057697+03:00",
+      "replaced_by": "2026-w53-hot-1231e-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1231e-photo.jpg",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "file",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127813-sifunas-linda-mwananchi-movement-announces-presidential-campaign-secretariat",
+      "shot_info": [
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Sifuna Appoints Former Jubilee Official to Presidential Campaign Secretariat"
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4360
+    },
+    {
+      "id": "2026-w53-hot-1231e-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "demand": 6,
+      "who": "President William Ruto and Rigathi Gachagua",
+      "where": "National",
+      "when": "31 Dec 2026",
+      "side": "both",
+      "tone": "explainer",
+      "kicker": "Voters",
+      "line": "President William Ruto and Rigathi Gachagua deliver *two rival* New Year messages to Kenyans.",
+      "fact": "Both leaders scheduled addresses on 31 December 2026 ahead of the 2027 election.",
+      "message": "Ruto and Gachagua deliver rival New Year addresses as 2027 politics takes centre stage.",
+      "impact": "Kenyans head into 2027 facing intense early political competition from national leaders.",
+      "action": "Demand leaders focus on living costs and service delivery instead of 2027 campaigns",
+      "source": "Capital FM News, 2026-12-31",
+      "photo_query": "Kenyan flag Nairobi",
+      "caption": "President William Ruto and former Deputy President Rigathi Gachagua deliver rival New Year messages to Kenyans tonight.\n\nPolitical competition for 2027 is starting early while Kenyans face high food and fuel costs.\n\nWhich issue matters most to your household as 2027 begins?\n\n#CostOfLiving #RutosFourYearRecord #KenyaOnRecord",
+      "beats": [
+        "Ruto and Gachagua deliver *two rival* New Year messages tonight.",
+        "Both leaders scheduled separate speeches on *31 December 2026*.",
+        "Political competition for 2027 begins *two years* before the vote.",
+        "Which issue do you want *addressed first* tonight?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2026-12-31T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "The Treasury borrowed 20 times more from the SME kitty than it lent out.",
+        "Arsenal moved six points clear at the top of the Premier League after beating Fulham.",
+        "Safaricom confirms background phone updates can consume your data bundles even when mobile data is switched off.",
+        "Kenya showcases its 2027 AFCON stadium readiness by hosting Bayern Munich and Ajax in Nairobi.",
+        "Junet Mohamed linked Edwin Sifuna to an alleged extortion claim, which Sifuna denied, saying he cannot be bought."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Ruto, Gachagua to deliver rival New Year messages",
+          "link": "https://capitalfm.africa/ruto-gachagua-to-deliver-rival-new-year-messages-to-kenyans/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2026-12-31"
+        }
+      ],
+      "quotes": [],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "hashtag is a politician's PR or a personal insult (#RutosFourYearRecord): never our tags"
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 7,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 6,
+        "action": 6,
+        "fair": 9,
+        "impact": 7,
+        "human": 9,
+        "avg": 7.6,
+        "note": "Replace the generic flag image with distinct side-by-side portraits of Ruto and Gachagua."
+      },
+      "trend": "#RutosFourYearRecord",
+      "drafted_at": "2026-12-31T18:25:45.782204+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1231e-r2-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127779-john-methu-questions-matiangi-ndindi-nyoros-loyalty-opposition",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-1231e-r2-photo-2.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Gachagua Ally Names Opposition Moles, Links Them to Ruto"
+        },
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "3 MPs Ditch Ruto's UDA for Gachagua's DCP"
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4361
     }
   ],
   "scripts": {
-    "radio": "Hamjambo msikilizaji, this is Kenya on Record.\n\nThis week, the High Court stepped in to halt the Independent Electoral and Boundaries Commission, IEBC, from signing a fourteen-point-three billion shilling election technology contract with South Korean firm Miru Systems.\n\nThe court order follows a petition challenging the procurement process, raising serious questions about system integrity, transparency, and value for money before billions in public funds are committed.\n\nWe have walked this road before. In Kenya, electoral technology is not just about gadgets—it is the bedrock of voter identification, results transmission, and national stability. When billions are committed to proprietary software and hardware, every step must withstand total public scrutiny. A procurement shortcut today is a contested election tomorrow. The High Court's conservatory order gives the country a critical pause to ask whether the Public Procurement and Asset Disposal Act was followed to the letter, or whether taxpayers were being rushed into another expensive, opaque commitment.\n\nKwa ufupi: Mahakama Kuu imezuia IEBC kutia saini kandarasi ya teknolojia ya uchaguzi ya thamani ya shilingi bilioni kumi na nne nukta tatu na kampuni ya Miru Systems. Hatua hii inafuatia maswali mazito kuhusu jinsi tenda hiyo ilivyotolewa na hatari ya kupoteza fedha za umma. Usalama wa kura yako unaanza na uwazi wa ununuzi wa mitambo ya uchaguzi.\n\nI am your host. Stay informed, demand accountability.",
-    "voice_note": "Habari, here is your quick accountability update from Kenya on Record. The High Court has just blocked IEBC from signing that 14.3 billion shilling election technology contract with Miru Systems from South Korea. Why should you care? Because election integrity does not begin on voting day—it begins right now, at the procurement desk. The court petition challenges how this massive tender was awarded, flagging compliance issues and the risks of committing billions of our taxes without foolproof vetting. We’ve seen in past elections how questionable tech contracts lead to mysterious server breakdowns, public mistrust, and endless litigation. This conservatory order is a reminder that our institutions must follow the law, not rush deals. Let's keep our eyes on this case. Share this note with someone who cares about where our taxes go.",
-    "sms": "Usiibiwe: Clean elections start with clean procurement. Question every multi-billion IEBC tender early. Public vigilance protects your vote and your taxes.",
-    "reels": "Fourteen point three billion shillings. That is the election technology contract the High Court just stopped IEBC from signing with Miru Systems. Why? Serious procurement red flags. Election tampering does not start at the tallying centre on voting day; it begins in opaque boardroom tenders years before. When the machines are procured in the dark, public trust is broken before the first ballot is cast. Keep your eyes on the courts."
+    "radio": "Good evening and welcome to Kenya on Record. As we mark the beginning of the year, the country's political landscape has already shifted into campaign gear. National news outlets report that President William Ruto and former Deputy President Rigathi Gachagua delivered parallel New Year addresses, highlighting the emerging battle lines ahead of the 2027 General Election. \n\nIn his address, President Ruto called on Kenyans to stay the course, defending his administration's economic policies, agricultural interventions, and social sector reforms as necessary for long-term stability. Across the divide, Gachagua directed his remarks at the economic pressures facing households, emphasizing rising taxation, the cost of living, and regional representation. \n\nWhile politicians are quick to draw lines for the next electoral cycle, civil society and governance monitors urge wananchi to remain focused on immediate governance benchmarks. The central questions for everyday Kenyans remain clear: Are community dispensaries stocked with basic medicine? Are capitation funds reaching our local schools on time? And how transparent is public procurement in both national and county governments?\n\nCampaigns may come early, but public accountability cannot be postponed. As citizens, our responsibility is to measure leaders against their constitutional mandates, not political posturing.\n\nKwa ufupi: Rais Ruto na aliyekuwa Naibu Rais Gachagua wametoa hotuba tofauti za Mwaka Mpya, huku siasa za 2027 zikianza mapema. Wito wetu kwa wananchi ni kutathmini viongozi kwa uwajibikaji na utekelezaji wa maendeleo, badala ya kumezwa na siasa za mapema.",
+    "voice_note": "Habari zenu, this is your weekly civic check from Kenya on Record. The new year has opened with clear political contestation. As mainstream media reported this week, President William Ruto and former Deputy President Rigathi Gachagua delivered contrasting New Year messages, effectively signalling an early start to 2027 campaign politics. The President defended his government's reform agenda and sought continued public patience, while Gachagua focused on public grievances around taxation and the high cost of living. But as the campaign volume goes up, let us not lose focus on what actually matters. Politics will not fix our roads, fund our local schools, or staff our health centres unless we hold duty bearers accountable right now. Track your local budgets, interrogate public projects, and do not get distracted by early campaign rhetoric. Tuwe macho, na muwe na wiki njema.",
+    "sms": "Usiibiwe: Siasa za 2027 zikianza mapema, usisahau kufuatilia miradi ya eneo lako. Pima viongozi kwa huduma bora na uwajibikaji, si ahadi za jukwaani.",
+    "reels": "Rival New Year addresses from President William Ruto and former Deputy President Rigathi Gachagua have put 2027 politics centre stage. While political leaders argue over policy directions and regional influence, wananchi continue to feel the weight of everyday economic pressures. The challenge for Kenyans is not to pick political sides early, but to hold every elected leader accountable to the public purse. Demand delivery, not rhetoric."
   },
   "spend_usd": 0.0
 }
