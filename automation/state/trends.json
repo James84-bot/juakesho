@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-31T05:32:48.727775+00:00",
+  "fetched": "2026-12-31T05:54:35.132692+00:00",
   "safe": [
     {
       "geo": "KE",
@@ -29,11 +29,6 @@
       "traffic": "10000+",
       "news": [
         {
-          "title": "Do the top team at Christmas usually win the Premier League?",
-          "url": "https://www.premierleague.com/en/news/4200102/do-teams-top-of-premier-league-table-at-christmas-win-title-race",
-          "source": "Premier League"
-        },
-        {
           "title": "Capital gains beckon for Arsenal in Premier League's festive fixture pile-up",
           "url": "https://www.reuters.com/sports/soccer/capital-gains-beckon-arsenal-premier-leagues-festive-fixture-pile-up-2026-12-24/",
           "source": "Reuters"
@@ -42,6 +37,11 @@
           "title": "No gifts: First-place Arsenal visits scrappy Palace, last-place Man United hosts rising Forest",
           "url": "https://www.foxsports.com/articles/soccer/no-gifts-firstplace-arsenal-visits-scrappy-palace-lastplace-man-united-hosts-rising-forest",
           "source": "FOX Sports"
+        },
+        {
+          "title": "Arsenal's 11 fixtures all in London: under 5 hours on the team bus",
+          "url": "https://m.dongqiudi.com/en/news/537602",
+          "source": "懂球帝"
         }
       ]
     },
@@ -69,28 +69,6 @@
     },
     {
       "geo": "KE",
-      "title": "new year's eve",
-      "traffic": "10000+",
-      "news": [
-        {
-          "title": "🥂Drying out Wednesday night for a pleasant New Year's Eve - Kris",
-          "url": "https://www.kxly.com/news/drying-out-wednesday-night-for-a-pleasant-new-years-eve---kris/article_40582460-5aa8-4d92-949b-42998ca9c212.html",
-          "source": "KXLY.com"
-        },
-        {
-          "title": "🥂Drying out Wednesday night for a pleasant New Year's Eve - Kris",
-          "url": "https://www.kxly.com/video/drying-out-wednesday-night-for-a-pleasant-new-years-eve---kris/video_8f737fcd-acb4-5545-a594-a8f994ceb345.html",
-          "source": "KXLY.com"
-        },
-        {
-          "title": "New Year’s Eve sizzler: Hot to very hot in most provinces, severe storms in other parts",
-          "url": "https://www.news24.com/southafrica/weather/new-years-eve-sizzler-hot-to-very-hot-in-most-provinces-severe-storms-in-5-provinces-20261230/",
-          "source": "News24"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
       "title": "epl table today",
       "traffic": "2000+",
       "news": [
@@ -108,6 +86,23 @@
           "title": "Key talking points from Tuesday's matches",
           "url": "https://www.premierleague.com/en/news/4805129/key-talking-points-from-tuesdays-matches",
           "source": "Premier League"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "epl top scorers",
+      "traffic": "500+",
+      "news": [
+        {
+          "title": "Haaland becomes 16th top scorer in Premier League history",
+          "url": "https://www.mancity.com/news/mens/erling-haaland-premier-league-scoring-chart-63930851",
+          "source": "Manchester City FC"
+        },
+        {
+          "title": "Premier League top scorers: Calvert-Lewin second, Haaland blanks",
+          "url": "https://jadwallive.com/en/news/23043",
+          "source": "jadwallive.com"
         }
       ]
     },
@@ -135,23 +130,6 @@
     },
     {
       "geo": "KE",
-      "title": "epl top scorers",
-      "traffic": "200+",
-      "news": [
-        {
-          "title": "Haaland becomes 16th top scorer in Premier League history",
-          "url": "https://www.mancity.com/news/mens/erling-haaland-premier-league-scoring-chart-63930851",
-          "source": "Manchester City FC"
-        },
-        {
-          "title": "Premier League top scorers: Calvert-Lewin second, Haaland blanks",
-          "url": "https://jadwallive.com/en/news/23043",
-          "source": "jadwallive.com"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
       "title": "english premier league table",
       "traffic": "200+",
       "news": [
@@ -174,28 +152,22 @@
     },
     {
       "geo": "KE",
-      "title": "manchester",
-      "traffic": "200+",
+      "title": "diego simeone",
+      "traffic": "100+",
       "news": [
         {
-          "title": "Manchester United transfers: Marcus Rashford's future & signing options",
-          "url": "https://www.bbc.com/sport/football/articles/c65yy5xl4k5qo",
-          "source": "BBC"
-        },
-        {
-          "title": "Premier League hits and misses: Marcus Rashford emerges as Mauricio Pochettino's main man",
-          "url": "https://www.skysports.com/football/news/13626519/premier-league-hits-and-misses-marcus-rashford-emerges-as-mauricio-pochettinos-main-man",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "'It would be far too big a risk!' - Gary Neville warns Mauricio Pochettino against allowing Marcus Rashford to leave Manchester United amid Bayern Munich interest",
-          "url": "https://www.goal.com/en-ke/news/-risk-gary-neville-mauricio-pochettino-marcus-rashford-manchester-united-bayern-munich-/blta52408d4e4ece4af",
+          "title": "Diego Simeone offered world-record contract to leave Atletico Madrid and become highest-paid manager ever",
+          "url": "https://www.goal.com/en-ke/news/diego-simeone-atletico-madrid-al-hilal/blt89870a7e33a22c4f",
           "source": "Goal.com"
         }
       ]
     }
   ],
   "dropped": [
+    {
+      "title": "fantasy premier league",
+      "why": "unsafe: 'leaked'"
+    },
     {
       "title": "estoril vs alverca",
       "why": "unsafe: 'Betting'"
