@@ -6446,6 +6446,93 @@
       "photo_checked": "2026-12-31T19:24:13.315504+03:00",
       "photo_fit": "2026-12-31T19:24:13.315518+03:00",
       "closed_why": "2026-w53-hot-1231e went out for this slot"
+    },
+    {
+      "id": "2026-w53-searching-1231",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Thursday 31 December",
+      "rows": [
+        {
+          "query": "cbk co-operative bank restructuring",
+          "label": "2K+",
+          "title": "CBK announces transfer of Co-operative Bank’s assets and liabilities to new subsidiary",
+          "source": "People Daily",
+          "url": "https://peopledaily.digital/business/cbk-announces-transfer-of-co-operative-banks-assets-and-liabilities-to-new-subsidiary"
+        },
+        {
+          "query": "tax",
+          "label": "200+",
+          "title": "File tax returns by April: What new KRA deadline means for you",
+          "source": "Daily Nation",
+          "url": "https://nation.africa/kenya/business/file-tax-returns-april-what-new-kra-deadline-means-you-11263914"
+        },
+        {
+          "query": "zamalek",
+          "label": "100+",
+          "title": "Sharqia ENPPI stun Zamalek to knock them out of the Egypt Cup",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/sharqia-enppi-stun-zamalek-to-knock-them-out-of-the-egypt-cup/blt9cc93d7f328dfdb3"
+        },
+        {
+          "query": "africa",
+          "label": "100+",
+          "title": "Trump removes South Africa, Rwanda from duty-free trade program",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/africa/trump-ends-rwanda-south-africas-beneficiary-trade-status-january-1-2026-12-31/"
+        },
+        {
+          "query": "new year's eve 2027",
+          "label": "100+",
+          "title": "'New Year's Rockin' Eve 2027’ to feature record 55 performances",
+          "source": "Good Morning America",
+          "url": "https://www.goodmorningamerica.com/news/story/ryan-seacrest-talks-revved-new-years-rockin-eve-139232037"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/business/cbk-announces-transfer-of-co-operative-banks-assets-and-liabilities-to-new-subsidiary",
+          "title": "CBK announces transfer of Co-operative Bank’s assets and liabilities to new subsidiary"
+        },
+        {
+          "outlet": "Daily Nation",
+          "link": "https://nation.africa/kenya/business/file-tax-returns-april-what-new-kra-deadline-means-you-11263914",
+          "title": "File tax returns by April: What new KRA deadline means for you"
+        },
+        {
+          "outlet": "Goal.com",
+          "link": "https://www.goal.com/en/news/sharqia-enppi-stun-zamalek-to-knock-them-out-of-the-egypt-cup/blt9cc93d7f328dfdb3",
+          "title": "Sharqia ENPPI stun Zamalek to knock them out of the Egypt Cup"
+        },
+        {
+          "outlet": "Reuters",
+          "link": "https://www.reuters.com/world/africa/trump-ends-rwanda-south-africas-beneficiary-trade-status-january-1-2026-12-31/",
+          "title": "Trump removes South Africa, Rwanda from duty-free trade program"
+        },
+        {
+          "outlet": "Good Morning America",
+          "link": "https://www.goodmorningamerica.com/news/story/ryan-seacrest-talks-revved-new-years-rockin-eve-139232037",
+          "title": "'New Year's Rockin' Eve 2027’ to feature record 55 performances"
+        }
+      ],
+      "publish_at": "2026-12-31T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2026-12-31T20:02:59+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 4369,
+      "auto": true,
+      "decided_at": "2026-12-31T20:03:02.839317+03:00"
     }
   ],
   "scripts": {
