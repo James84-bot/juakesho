@@ -1,27 +1,28 @@
 {
-  "fetched": "2027-01-01T13:43:01.705947+00:00",
+  "fetched": "2027-01-01T13:59:27.803669+00:00",
   "safe": [
     {
       "geo": "KE",
-      "title": "millwall vs wolves",
-      "traffic": "2000+",
+      "title": "mrima hill mine",
+      "traffic": "500+",
       "news": [
         {
-          "title": "Millwall v Wolverhampton Wanderers: Championship stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/ckd77d484qxrt",
-          "source": "BBC"
+          "title": "Judge freezes signing of Mrima Hill mining deal",
+          "url": "https://www.businessdailyafrica.com/bd/economy/judge-freezes-signing-of-mrima-hill-mining-deal-11265902",
+          "source": "Business Daily"
         },
         {
-          "title": "Preview: Millwall vs Wolverhampton Wanderers - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/wolves/preview/millwall-vs-wolves-prediction-team-news-lineups_612058.html",
-          "source": "Sports Mole"
+          "title": "US firm lauds flop of bid to nullify Sh8.1tr Mrima Hill mining project tender",
+          "url": "https://www.standardmedia.co.ke/coast/article/2001565162/us-firm-lauds-flop-of-bid-to-nullify-sh81tr-mrima-hill-mining-project-tender",
+          "source": "The Standard"
         },
         {
-          "title": "Millwall vs Wolves Confirmed Lineups",
-          "url": "https://www.whoscored.com/news/eQP8_GkgNkKRWykimRFVrA/show/cng112-20270101-millwall-vs-wolves-confirmed-lineup-1798803963",
-          "source": "WhoScored.com"
+          "title": "Joho unveils investor for proposed Mrima Hills mining project",
+          "url": "https://www.kbc.co.ke/joho-unveils-investor-for-proposed-mrima-hills-mining-project/",
+          "source": "KBC Digital"
         }
-      ]
+      ],
+      "civic": true
     },
     {
       "geo": "KE",
@@ -44,29 +45,6 @@
           "source": "jadwallive.com"
         }
       ]
-    },
-    {
-      "geo": "KE",
-      "title": "frontier minerals mrima hill project",
-      "traffic": "500+",
-      "news": [
-        {
-          "title": "Judge freezes signing of Mrima Hill mining deal",
-          "url": "https://www.businessdailyafrica.com/bd/economy/judge-freezes-signing-of-mrima-hill-mining-deal-11265902",
-          "source": "Business Daily"
-        },
-        {
-          "title": "US firm lauds flop of bid to nullify Sh8.1tr Mrima Hill mining project tender",
-          "url": "https://www.standardmedia.co.ke/coast/article/2001565162/us-firm-lauds-flop-of-bid-to-nullify-sh81tr-mrima-hill-mining-project-tender",
-          "source": "The Standard"
-        },
-        {
-          "title": "Joho unveils investor for proposed Mrima Hills mining project",
-          "url": "https://www.kbc.co.ke/joho-unveils-investor-for-proposed-mrima-hills-mining-project/",
-          "source": "KBC Digital"
-        }
-      ],
-      "civic": true
     },
     {
       "geo": "KE",
@@ -97,9 +75,9 @@
       "traffic": "200+",
       "news": [
         {
-          "title": "New Year: Let’s Replace Division With Dialogue, Akpabio Urges Nigerians",
-          "url": "https://www.channelstv.com/2027/01/01/new-year-lets-replace-division-with-dialogue-akpabio-urges-nigerians/",
-          "source": "Channels Television"
+          "title": "Catholic priest tells Nigerians to unite in 2027",
+          "url": "https://gazettengr.com/catholic-priest-tells-nigerians-to-unite-in-2027/",
+          "source": "Peoples Gazette Nigeria"
         },
         {
           "title": "2027: Let your votes reflect your aspirations, Soludo tells Anambra residents",
@@ -107,12 +85,11 @@
           "source": "Vanguard News"
         },
         {
-          "title": "December 31: How Rivers People Abandoned Street Parties For Church",
-          "url": "https://leadership.ng/december-31-how-rivers-people-abandoned-street-parties-for-church/",
-          "source": "LEADERSHIP Newspapers"
+          "title": "New Year: Alli Assures Oyo Residents Of Commitment To Peace, Accelerated Development",
+          "url": "https://oyoinsight.com/new-year-alli-assures-oyo-residents-of-commitment-to-peace-accelerated-development/",
+          "source": "Oyoinsight"
         }
-      ],
-      "civic": true
+      ]
     },
     {
       "geo": "KE",
@@ -183,12 +160,16 @@
   ],
   "dropped": [
     {
-      "title": "leeds vs everton",
+      "title": "neom vs al-ahli",
+      "why": "unsafe: 'odds'"
+    },
+    {
+      "title": "millwall vs wolves",
       "why": "unsafe: 'Odds'"
     },
     {
-      "title": "vehicle",
-      "why": "unsafe: 'killed'"
+      "title": "leeds vs everton",
+      "why": "unsafe: 'Odds'"
     }
   ],
   "errors": {}
