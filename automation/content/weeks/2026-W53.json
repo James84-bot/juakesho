@@ -7874,6 +7874,93 @@
       "fb_story_id": "1759346599131775",
       "yt_id": "p4vt5npPt0c",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w53-searching-0101",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Friday 1 January",
+      "rows": [
+        {
+          "query": "al-nassr vs al-hilal",
+          "label": "2K+",
+          "title": "Al Nassr vs Al Hilal: Saudi Pro League stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c8lyye3l9rzkt"
+        },
+        {
+          "query": "myles lewis-skelly",
+          "label": "500+",
+          "title": "Lewis-Skelly ‘hugely frustrated’ at Arsenal as Chelsea, Man Utd, Liverpool and Man City circle",
+          "source": "TEAMtalk",
+          "url": "https://www.teamtalk.com/arsenal/myles-lewis-skelly-hugely-frustrated-arsenal-chelsea-man-utd-liverpool-man-city-circle"
+        },
+        {
+          "query": "kcse results 2026",
+          "label": "200+",
+          "title": "KCSE results 2026: Reasons you may miss a degree course despite meeting required cluster points",
+          "source": "People Daily",
+          "url": "https://peopledaily.digital/insights/kcse-results-2026-reasons-you-may-miss-a-degree-course-despite-meeting-required-cluster-points"
+        },
+        {
+          "query": "gucci",
+          "label": "200+",
+          "title": "Gucci owner Kering dumped more than 150,000 handbags, shoes and other luxury goods last year",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/gucci-owner-kering-discarded-157000-luxury-items/"
+        },
+        {
+          "query": "lamine camara",
+          "label": "100+",
+          "title": "Monaco envoie Camara à Liverpool pour 55 ME",
+          "source": "Foot01",
+          "url": "https://www.foot01.com/monaco/monaco-envoie-camara-a-liverpool-pour-55-me"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "BBC",
+          "link": "https://www.bbc.com/sport/football/live/c8lyye3l9rzkt",
+          "title": "Al Nassr vs Al Hilal: Saudi Pro League stats & head-to-head"
+        },
+        {
+          "outlet": "TEAMtalk",
+          "link": "https://www.teamtalk.com/arsenal/myles-lewis-skelly-hugely-frustrated-arsenal-chelsea-man-utd-liverpool-man-city-circle",
+          "title": "Lewis-Skelly ‘hugely frustrated’ at Arsenal as Chelsea, Man Utd, Liverpool and Man City circle"
+        },
+        {
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/insights/kcse-results-2026-reasons-you-may-miss-a-degree-course-despite-meeting-required-cluster-points",
+          "title": "KCSE results 2026: Reasons you may miss a degree course despite meeting required cluster points"
+        },
+        {
+          "outlet": "CBS News",
+          "link": "https://www.cbsnews.com/news/gucci-owner-kering-discarded-157000-luxury-items/",
+          "title": "Gucci owner Kering dumped more than 150,000 handbags, shoes and other luxury goods last year"
+        },
+        {
+          "outlet": "Foot01",
+          "link": "https://www.foot01.com/monaco/monaco-envoie-camara-a-liverpool-pour-55-me",
+          "title": "Monaco envoie Camara à Liverpool pour 55 ME"
+        }
+      ],
+      "publish_at": "2027-01-01T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2027-01-01T20:02:52+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 4435,
+      "auto": true,
+      "decided_at": "2027-01-01T20:02:55.799156+03:00"
     }
   ],
   "scripts": {
