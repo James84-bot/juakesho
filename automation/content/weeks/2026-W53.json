@@ -6795,7 +6795,7 @@
           "published": "2027-01-01"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 4.1/10. Remove textbook framing like 'SHA announced new rules' and cite the actual document or directive reference."
@@ -6844,7 +6844,8 @@
       ],
       "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4393
+      "tg_msg": 4393,
+      "closed_why": "2026-w53-hot-0101-r2 went out for this slot"
     },
     {
       "id": "2026-w53-hot-0101-r2",
