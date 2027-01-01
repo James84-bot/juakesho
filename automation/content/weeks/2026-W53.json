@@ -394,7 +394,9 @@
       ],
       "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4411
+      "tg_msg": 4411,
+      "photo_checked": "2027-01-01T16:04:09.945653+03:00",
+      "photo_fit": "2027-01-01T16:04:09.945663+03:00"
     },
     {
       "id": "2026-w53-d6-kenya",
@@ -7316,7 +7318,7 @@
         }
       ],
       "quotes": [],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [
           "weak: editor scored 5.4/10. This crime story is not on this week's top political demand list; tie your posts strictly to stories 1-10 when available."
@@ -7361,7 +7363,14 @@
       "tg_msg": 4412,
       "auto": true,
       "decided_at": "2027-01-01T15:56:29.400442+03:00",
-      "auto_why": "best of 1 version(s): editor 5.4/10, every other check passed"
+      "auto_why": "best of 1 version(s): editor 5.4/10, every other check passed",
+      "published_at": "2027-01-01T16:04:46.279212+03:00",
+      "ig_id": "18445946569180420",
+      "fb_id": "1864370388015383",
+      "story_id": "18112502873639887",
+      "fb_story_id": "1839766373929217",
+      "yt_id": "LHq3rOyVTuc",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
