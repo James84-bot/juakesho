@@ -6933,13 +6933,323 @@
       "fb_story_id": "2399947267496464",
       "yt_id": "jApnweUHWlg",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w53-hot-0101a",
+      "template": "sauti",
+      "lane": "everyone",
+      "side": "none",
+      "tone": "explainer",
+      "who": "Manchester United and Real Madrid",
+      "where": "International",
+      "when": "1 Jan 2027",
+      "impact": "Kenyan football fans track major mid-season transfers across top European leagues.",
+      "kicker": "Football fans",
+      "line": "Real Madrid agreed a deal with Manchester United to sign *16-year-old* starlet JJ Gabriel.",
+      "fact": "The Spanish champions agreed terms with Manchester United to sign the teenage forward this January.",
+      "source": "Sky Sports, 2027-01-01",
+      "photo_query": "football pitch stadium empty",
+      "message": "Real Madrid agreed a deal with Manchester United to sign 16-year-old starlet JJ Gabriel.",
+      "action": "Follow the January transfer window updates on trusted sports channels.",
+      "beats": [
+        "Real Madrid signed Man United forward JJ Gabriel, *16*.",
+        "The Spanish champions sealed terms ahead of *January*.",
+        "United lost one of their top academy *talents*.",
+        "Which club do you support in the *Premier League*?"
+      ],
+      "caption": "Real Madrid agreed a deal with Manchester United to sign 16-year-old starlet JJ Gabriel. The teenage forward moves ahead of the January window.\n\nWhich club do you support in the Premier League?\n\n#PremierLeague #TheRecord #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2027-01-01T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "FKF President Hussein Mohammed announced a FIFA plan to build 50 mini-stadiums in Kenyan schools.",
+        "Benni McCarthy takes over at Al Merrikh on a one-year deal right after leaving Harambee Stars.",
+        "Patients must verify active SHA registration before receiving hospital treatment under new January rules.",
+        "KRA has opened the iTax portal for 2026 income tax and Nil returns."
+      ],
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Sky Sports",
+          "title": "JJ Gabriel transfer news: Real Madrid agree deal with Manchester United to sign 16-year-old starlet",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWFZfcXFrM0lhaXpfeEhQMjg3a3FvVVpBSmJxbG9PTmhLT0N4REdhT1JEaW9pS2NDcWo4WEVBdDBlQk1xWmo4MzBQc3RmeHRLdHFqTWZZRWNkcTdYX0gwbGl3VHBLa3Y2SWdnMjNVOERLTDdVMllYZXRHR2JEZXA2YXp0SWdLejVFWmZ4N3owX2FHY28tNFl3LXkzVFJoeG5nN0xlODQtZDc4QWpvNkQtdEJLNnNRMkotbi1RdVpJeWJKUVl3bEtGMTFaQmlfazVsTHRncTFqd2NreGNxWUIwQw?oc=5",
+          "published": "2027-01-01"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.8/10. Remove the generic call to action and hashtags, and state the exact fee or transfer terms if available."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 5,
+        "hold": 5,
+        "demand": 5,
+        "action": 5,
+        "fair": 5,
+        "impact": 5,
+        "human": 3,
+        "avg": 4.8,
+        "note": "Remove the generic call to action and hashtags, and state the exact fee or transfer terms if available."
+      },
+      "trend": "#TheRecord",
+      "drafted_at": "2027-01-01T14:31:21.223199+03:00",
+      "replaced_by": "2026-w53-hot-0101a-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0101a-photo.jpg",
+      "photo_credit": "Photo: Claude / Wikimedia Commons, Public domain",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:2026_Republic_of_Ireland_v_Israel_-_Lineup_1.png",
+      "shot_info": [
+        {
+          "credit": "Photo: Claude / Wikimedia Commons, Public domain",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4402
+    },
+    {
+      "id": "2026-w53-hot-0101a-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Football Fans",
+      "line": "Liverpool target *second spot* in the Premier League as Manchester United prepare for Brighton.",
+      "fact": "Liverpool seek to climb to second place as Manchester United take on Brighton in key league matches.",
+      "source": "Citizen Digital, 2027-01-01",
+      "photo_query": "football stadium pitch floodlights",
+      "message": "Liverpool target second spot while Manchester United take on Brighton in major Premier League matches.",
+      "action": "Check the fixture schedule to track your team's position",
+      "beats": [
+        "Liverpool eye *second spot* as Man Utd prepare for Brighton.",
+        "Liverpool aim to close the gap at the top of the table.",
+        "Manchester United face a tough test against Brighton.",
+        "Who are you backing to win *this weekend?*"
+      ],
+      "caption": "Liverpool are eyeing second spot in the Premier League while Manchester United prepare for a tough test against Brighton. Who takes the points this weekend?\n\n#PremierLeague #TheRecord #KenyaOnRecord",
+      "who": "Premier League teams",
+      "where": "England",
+      "when": "1 Jan 2027",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Football fans across Kenya follow key weekend matches affecting top league positions.",
+      "bg": "usiku",
+      "publish_at": "2027-01-01T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "FKF President Hussein Mohammed announced a FIFA plan to build 50 mini-stadiums in Kenyan schools.",
+        "Benni McCarthy takes over at Al Merrikh on a one-year deal right after leaving Harambee Stars.",
+        "Patients must verify active SHA registration before receiving hospital treatment under new January rules.",
+        "KRA has opened the iTax portal for 2026 income tax and Nil returns.",
+        "Real Madrid agreed a deal with Manchester United to sign 16-year-old starlet JJ Gabriel."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "We have to be consistent",
+          "speaker": "Iraola",
+          "context": "\"We have to be consistent,\" said Iraola. \"We have to keep getting results. We have to keep improving as a team.\"",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/man-utd-face-stiff-brighton-test-as-liverpool-eye-second-spot-n396412"
+        },
+        {
+          "text": "Some of our players are playing in the Premier League and feeling it for the first time in their lives at the back of the pitch,\\",
+          "speaker": "Lampard",
+          "context": "Coventry vs Brentford - Wednesday, December 29 - live on Sky Sports Tennis; kick-off 7.30pmCoventry have lost more games than any team in the Premier League this season and have the worst goal difference as a result. But they have found five victories too, which is the reason why they host Brentford still three points ",
+          "outlet": "Sky Sports",
+          "link": "https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out"
+        },
+        {
+          "text": "Some of our players are playing in the Premier League and feeling it for the first time in their lives at the back of the pitch",
+          "speaker": "Lampard",
+          "context": "\"Some of our players are playing in the Premier League and feeling it for the first time in their lives at the back of the pitch,\" said Lampard. \"The movement and the quality, the individual skills, are things that the players are trying to adjust to collectively, to be fair.\"",
+          "outlet": "Sky Sports",
+          "link": "https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Citizen Digital",
+          "title": "Man Utd face stiff Brighton test as Liverpool eye second spot",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSllUakVoYnQyeS1Idjd1NzB3cmM5Y21vV1pZbjdIV3NlTndqNWhENy1pNGhVajZlV19sTHM4QWRXNTFUQjBBa2s0QlhsZV9rMF9ZLXF0Y1NzeHNxX3ZEVXd5cGFnczladmVoUzNGb2QzTkhGM2VRbEtnZEhncFFleC1zeXloY1hJN3Iydm55ZWtqeU13cWo5V0czNkZ3OTJxNHE4?oc=5",
+          "published": "2027-01-01"
+        }
+      ],
+      "status": "needs_human",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.2/10. Replace generic fixture talk with specific stakes like league standings, points, or local betting buzz to capture real interest.",
+          "visual QA: text wider than its box in 'display.line'"
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 4,
+        "craft": 4,
+        "picture": 4,
+        "hold": 5,
+        "demand": 4,
+        "action": 2,
+        "fair": 7,
+        "impact": 4,
+        "human": 3,
+        "avg": 4.2,
+        "note": "Replace generic fixture talk with specific stakes like league standings, points, or local betting buzz to capture real interest."
+      },
+      "trend": "#TheRecord",
+      "drafted_at": "2027-01-01T14:40:45.823603+03:00",
+      "replaced_by": "2026-w53-hot-0101a-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0101a-r2-photo.jpg",
+      "photo_credit": "Photo: Jcninoo / Wikimedia, CC BY 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/205238321",
+      "shot_info": [
+        {
+          "credit": "Photo: Jcninoo / Wikimedia, CC BY 4.0",
+          "title": ""
+        }
+      ]
+    },
+    {
+      "id": "2026-w53-hot-0101a-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Football fans",
+      "line": "Premier League clubs opened the *January 2027* transfer window for mid-season signings.",
+      "fact": "All 20 Premier League clubs can trade players during the month-long transfer window.",
+      "source": "Sky Sports, 1 Jan 2027",
+      "photo_query": "football stadium floodlights Kenya",
+      "message": "Premier League clubs are hunting for new signings in the January 2027 transfer window.",
+      "action": "Tell us the one signing your club must make before the transfer window shuts",
+      "beats": [
+        "Premier League teams opened the *January 2027* window for transfers.",
+        "Leipzig asked Arsenal to wait until summer for winger *Antonio Nusa*.",
+        "Clubs have four weeks to complete *key transfers* before the deadline.",
+        "Which player does your team need to sign this month?"
+      ],
+      "caption": "The January 2027 transfer window is officially open across the English Premier League. Clubs are working to strengthen squads and fix gaps before the mid-season deadline. Which player must your team sign this month?\n\n#PremierLeague #Transfers #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2027-01-01T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Kenyan football fans can track player transfers across 20 Premier League clubs throughout January 2027.",
+      "who": "English Premier League",
+      "where": "International",
+      "when": "1 Jan 2027",
+      "avoid": [
+        "FKF President Hussein Mohammed announced a FIFA plan to build 50 mini-stadiums in Kenyan schools.",
+        "Benni McCarthy takes over at Al Merrikh on a one-year deal right after leaving Harambee Stars.",
+        "Patients must verify active SHA registration before receiving hospital treatment under new January rules.",
+        "KRA has opened the iTax portal for 2026 income tax and Nil returns.",
+        "Real Madrid agreed a deal with Manchester United to sign 16-year-old starlet JJ Gabriel.",
+        "Liverpool target second spot while Manchester United take on Brighton in major Premier League matches."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "It's a non-negotiable that he will stay",
+          "speaker": "Frank",
+          "context": "Thomas Frank has said Mateta will '100 per cent' stay at the club for the rest of the season - but can go in the summer on a free transfer once he's 'done his job'. \"It's a non-negotiable that he will stay,\" said Frank.",
+          "outlet": "Sky Sports",
+          "link": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
+        },
+        {
+          "text": "We'll do something and see what we can do.",
+          "speaker": "January. Speaking",
+          "context": "Director of football Florent Ghisolfi indicated that Sunderland intend to do business in January. Speaking to Sky in Italy, he said: \"We'll do something and see what we can do.\"Keith Downie",
+          "outlet": "Sky Sports",
+          "link": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
+        },
+        {
+          "text": "go strong if we find a good opportunity",
+          "speaker": "Roberto De Zerbi",
+          "context": "Roberto De Zerbi said Tottenham \"have to be smart\" and \"go strong if we find a good opportunity\" in January.",
+          "outlet": "Sky Sports",
+          "link": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Sky Sports",
+          "title": "Premier League transfer news: What every club plans to do in 2027 January window",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVWhhR0t2clZPbmRRZGs2SzNiSzl1V1FkcTE2NkE2Z0ZxaVVpRGFhQ1pYbGNFZkxheTBGYVgtS2JVTm1VRXAwa2RrZ25SNnlLOVBIUUZ3QmdFZTVZbzRMcGZsVEItd2VEczhZNzFiWkZiOWlRN0lLLTdFaU1ySkg5cDJKNXdtUGF3c1JCNmhSY0JUVHhKT3BVZVhpTnkwU2E5T1pGdF9pR0hkU2V2OGRBZEFMLWVuVkZpTXFqb3R5eGFtTEM2VEY4?oc=5",
+          "published": "2027-01-01"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 9,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 8,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 9,
+        "action": 8,
+        "fair": 9,
+        "impact": 8,
+        "human": 9,
+        "avg": 8.2,
+        "note": "Ground the photo in a local setting like a Nairobi pub screen showing the transfer deadline rather than a generic stadium."
+      },
+      "drafted_at": "2027-01-01T14:50:14.243802+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0101a-r3-photo.jpg",
+      "photo_credit": "Photo: Aguahrz / Wikimedia Commons, CC0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:2022_Kenyan_Presidential_Election_in_Embu_County.png",
+      "shot_info": [
+        {
+          "credit": "Photo: Aguahrz / Wikimedia Commons, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4403,
+      "auto": true,
+      "decided_at": "2027-01-01T15:05:33.384429+03:00"
     }
   ],
   "scripts": {
-    "radio": "Habari zenu, this is Kenya on Record. It is that time of the year again. The Kenya Revenue Authority has officially opened the iTax portal for your 2026 income tax and Nil returns.\n\nWe all know how this story usually plays out. Millions of us wait until June 30th at 11 PM to log in, only for the portal to crash, leaving thousands stranded with avoidable penalties. The window is open today. If you are formally employed, start asking your employer for your P9 form now. If you run a biashara or work freelance, organize your books early. And if you had no taxable income in 2026, you are still required by law to submit a Nil return.\n\nHere is the accountability check: filing on iTax is entirely free. Every year, opportunistic brokers and cyber café fraudsters rip off citizens, charging exorbitant fees or phishing for portal passwords. Guard your KRA credentials like you guard your PIN. Let us not give public institutions an excuse to blame server overload at the deadline—let us file early and demand efficiency in return.\n\nKwa ufupi: KRA imefungua mtandao wa iTax kwa ajili ya kuwasilisha ushuru wa mwaka 2026 pamoja na Nil returns. Usisubiri hadi dakika ya mwisho mwezi Juni. Kuwasilisha ushuru ni bure; linda nywila yako na ujihadhari na matapeli.",
-    "voice_note": "Hey everyone, quick heads-up from Kenya on Record. KRA has officially opened the iTax portal for 2026 tax returns and Nil returns. Yes, the June 30th deadline feels miles away, but we all know what happens when everyone logs in during the final week—the servers freeze, anxiety spikes, and avoidable penalties hit your account. If you did not earn an income in 2026, filing a Nil return takes less than three minutes on your phone. If you are employed, follow up on your P9 form now. Most importantly, remind your circles: KRA does not charge any fee to file returns on iTax, and no genuine officer will ever ask for your password or ask you to send M-Pesa. Log in, get it done early, keep your records straight, and save yourself the headache. Forward this to the family and chama groups.",
-    "sms": "USIIBIWE: KRA iTax portal is open for 2026 returns. Filing is free. Never pay anyone to file a Nil return or share your password with strangers. Stay alert.",
-    "reels": "The iTax portal is now officially open for your 2026 income tax and Nil returns. We technically have six months, but we already know the routine: June comes, the system freezes, and penalties follow. If you had no income, file a Nil return today. If you are employed, demand your P9 early. Filing is completely free—do not let anyone con you into paying for basic compliance. File early, stay clean, and stay accountable."
+    "radio": "Welcome to Kenya on Record. As the January 2027 transfer window opens, European clubs are throwing around billions of shillings to sign top football talent. Across Kenya, sports joints are packed and WhatsApp groups are buzzing with debates over who should buy who.\n\nBut let’s ask ourselves a hard question: while we obsess over English Premier League balance sheets, who is keeping tabs on our own sports budget? Every year, millions of shillings meant for local county sports facilities and youth academies vanish without accountability. Meanwhile, desperate young Kenyan athletes across our estates are being preyed upon by unregistered agents charging hundreds of thousands of shillings for fake trials abroad.\n\nWe cannot complain about lack of local sports development when local federations operate in the dark, and community grounds are either grabbed or left to rot. Enjoy the European games, yes, but demand accountability from your local county sports board. Where did the sports allocation for your ward go? Who is auditing youth sports programs? Talent without proper stewardship is just exploitation waiting to happen.\n\nKwa ufupi: Wakati Ligi Kuu ya Uingereza ikitumia mabilioni kusajili wachezaji, vijana wetu nchini wanadhulumiwa na mawakala wa uongo kwa sababu ya ukosefu wa uwazi kwenye michezo. Lazima tuhoji matumizi ya fedha za michezo katika kaunti zetu.",
+    "voice_note": "Habari zenu. As the January transfer window opens in Europe, every group chat is arguing about player values and club signings. But here is the reality check we need to talk about. Right now in Kenya, fake football agents are taking advantage of this hype to scam desperate young players and their families out of life savings, promising non-existent trials in Europe. At the same time, county sports allocations are disappearing while local grounds remain neglected. Enjoy the Premier League, but let us keep our eyes open at home. Verify any agent claiming to represent overseas clubs, and hold your local leaders accountable for sports development in your area. Share this note.",
+    "sms": "Usiibiwe: Beware of fake sports agents demanding upfront fees for overseas trials this transfer season. Genuine scouts never charge players for recruitment!",
+    "reels": "The January transfer window is open, and billions are moving in Europe. But here in Kenya, fake sports agents are using the transfer buzz to scam young players with promises of trials abroad. Don't fall for it. Genuine talent scouts don't demand upfront cash. Demand transparency from local sports federations and protect our youth from fraud."
   },
   "spend_usd": 0.0
 }
