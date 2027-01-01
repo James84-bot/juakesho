@@ -6696,7 +6696,7 @@
         }
       ],
       "quotes": [],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [
           "weak: editor scored 5.9/10. Sport demand score is low because McCarthy's move to Al Merrikh is not a top trending topic in Kenya this week."
@@ -6740,7 +6740,14 @@
       "tg_msg": 4385,
       "auto": true,
       "decided_at": "2027-01-01T10:22:31.748688+03:00",
-      "auto_why": "best of 1 version(s): editor 5.9/10, every other check passed"
+      "auto_why": "best of 1 version(s): editor 5.9/10, every other check passed",
+      "published_at": "2027-01-01T10:37:28.494927+03:00",
+      "ig_id": "18085286471408659",
+      "fb_id": "1899180977761446",
+      "story_id": "18657637993026358",
+      "fb_story_id": "1645084975347480",
+      "yt_id": "TSn8Cz33tfE",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
