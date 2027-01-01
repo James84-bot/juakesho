@@ -301,97 +301,100 @@
       "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
-      "id": "2026-w53-d5-straight",
+      "id": "2026-w53-d5-straight-r2",
       "template": "straight",
       "lane": "hustle",
       "series": "Myth or Fact",
-      "claim": "The government is disbursing Nyota fund payments via M-Pesa messages asking for processing fees.",
-      "who": "Ministry of Youth Affairs and Creative Economy",
-      "claim_source": "Viral SMS and social media notifications, December 2026",
-      "verdict": "false",
-      "truth": "Official Nyota fund payouts never require an advance fee or PIN.",
-      "pride": "Protect your M-Pesa PIN and verify all SMS codes.",
-      "proof": [
-        "Government fund programs do not ask beneficiaries to pay fees to release funds.",
-        "Scammers use fake transaction alerts to steal M-Pesa PINs and personal cash."
-      ],
-      "source": "K24 Digital, 2026-12-27",
-      "photo_query": "smartphone displaying text message Kenya",
-      "message": "Fake Nyota fund payment messages are designed to trick Kenyans into sending fees or sharing PINs.",
-      "action": "Never pay money or share your M-Pesa PIN to claim government payouts.",
+      "claim": "Safaricom expanded M-Pesa merchant payments to over 50 countries.",
+      "who": "Viral social media posts",
       "where": "National",
-      "when": "27 Dec 2026",
+      "when": "1 Jan 2027",
+      "verdict": "misleading",
+      "truth": "Safaricom expanded M-Pesa payments to 4 destinations, including Dubai.",
+      "proof": [
+        "Safaricom announced expansion to 4 new destinations including Dubai.",
+        "The rollout covers targeted international locations rather than 50 countries."
+      ],
+      "pride": "Kenya leads cross-border mobile payments.",
+      "claim_source": "Social media claims, January 2027",
+      "source": "Kenyans.co.ke, 2027-01-01",
+      "message": "Safaricom expanded M-Pesa payments to 4 destinations including Dubai.",
+      "action": "Check official Safaricom channels for verified international payment destinations",
+      "photo_query": "Nairobi skyline",
+      "caption": "Claims that M-Pesa covers 50 countries are misleading. Safaricom expanded merchant payments to 4 destinations, including Dubai.\n\nHave you used M-Pesa outside Kenya? Tell us below.\n\n#MythOrFact #TheRecord #KenyaOnRecord",
+      "beats": [
+        "Safaricom expanded *M-Pesa* to 4 new destinations including Dubai.",
+        "Online posts falsely claimed the network now covers 50 countries.",
+        "Official rollout covers 4 specific destinations including Dubai.",
+        "Have you used M-Pesa outside Kenya?"
+      ],
       "side": "none",
       "tone": "explainer",
-      "impact": "Protects youth and small business owners from losing funds to M-Pesa scams.",
-      "beats": [
-        "Fake Nyota fund messages are asking Kenyans for processing fees.",
-        "Official government payouts never ask for money to release funds.",
-        "Scammers use fake SMS notifications to trick you into sharing PINs.",
-        "Have you received any suspicious payout SMS this week?"
-      ],
-      "caption": "Fake Nyota fund payment messages are circulating on SMS and WhatsApp. Official government programs never charge money or request your M-Pesa PIN to release funds. Double-check sender details before making any payment.\n\nHave you seen these messages? Tell us below.\n\n#Usiibiwe #NyotaFund #KenyaOnRecord",
+      "impact": "Knowing exact coverage stops failed transactions when paying abroad.",
       "bg": "usiku",
       "publish_at": "2027-01-01T17:00:00+03:00",
       "angle": "myth",
-      "material": {
-        "kind": "myth",
-        "key": "news:https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVktdXoyMVFuX3BwMU9jeDNFdVFkQ2ZtVFNfYXBNWXRVN3p6RkJFTUFCX0Z5Y2VOSFlZR0wzN0tHWUkzeGhyWGYzX0VjblhXTWJtTWFQVVNERUJVVjVyV3VxMUpCS1hBcDZhc3o2SzMwbzNPMzI2eXJmNFVHU2owWXNQNDZsTldRVnhSS05UVGVwSlN1N0tMRGhrT1B4bXFV?oc=5",
-        "title": "How to identify fake NYOTA fund payment messages from real ones",
-        "outlet": "K24 Digital",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVktdXoyMVFuX3BwMU9jeDNFdVFkQ2ZtVFNfYXBNWXRVN3p6RkJFTUFCX0Z5Y2VOSFlZR0wzN0tHWUkzeGhyWGYzX0VjblhXTWJtTWFQVVNERUJVVjVyV3VxMUpCS1hBcDZhc3o2SzMwbzNPMzI2eXJmNFVHU2owWXNQNDZsTldRVnhSS05UVGVwSlN1N0tMRGhrT1B4bXFV?oc=5",
-        "published": "2026-12-27"
-      },
       "source_links": [
         {
-          "outlet": "K24 Digital",
-          "title": "How to identify fake NYOTA fund payment messages from real ones",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVktdXoyMVFuX3BwMU9jeDNFdVFkQ2ZtVFNfYXBNWXRVN3p6RkJFTUFCX0Z5Y2VOSFlZR0wzN0tHWUkzeGhyWGYzX0VjblhXTWJtTWFQVVNERUJVVjVyV3VxMUpCS1hBcDZhc3o2SzMwbzNPMzI2eXJmNFVHU2owWXNQNDZsTldRVnhSS05UVGVwSlN1N0tMRGhrT1B4bXFV?oc=5",
-          "published": "2026-12-27"
+          "outlet": "Kenyans.co.ke",
+          "title": "Fact-Check: Ruto's New Year's Eve Claims on Progress in Key Sectors",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU292M2RMWFR0WDB6ZEJFYjBZXzdWdHpYMUNPdXpwblN5MTIxNlBNMlZaV0lSb19DRzRSNklMeUhvbWxLNU1laGZzbGJOYk5PUVluQzB2SEhUQVNGbHJxR0xCSTFrWjJoWWZ2TXB6QThQRXQ3aHRVYXBCU1lpYkc1bmlsN0RsMUVMbHVVcGhwSERHX09WT2UycXpQZ3BJRk1hSW05UzN3?oc=5",
+          "published": "2027-01-01"
         }
       ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "material": {
+        "kind": "myth",
+        "key": "news:https://news.google.com/rss/articles/CBMipgFBVV95cUxQU292M2RMWFR0WDB6ZEJFYjBZXzdWdHpYMUNPdXpwblN5MTIxNlBNMlZaV0lSb19DRzRSNklMeUhvbWxLNU1laGZzbGJOYk5PUVluQzB2SEhUQVNGbHJxR0xCSTFrWjJoWWZ2TXB6QThQRXQ3aHRVYXBCU1lpYkc1bmlsN0RsMUVMbHVVcGhwSERHX09WT2UycXpQZ3BJRk1hSW05UzN3?oc=5",
+        "title": "Fact-Check: Ruto's New Year's Eve Claims on Progress in Key Sectors",
+        "outlet": "Kenyans.co.ke",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU292M2RMWFR0WDB6ZEJFYjBZXzdWdHpYMUNPdXpwblN5MTIxNlBNMlZaV0lSb19DRzRSNklMeUhvbWxLNU1laGZzbGJOYk5PUVluQzB2SEhUQVNGbHJxR0xCSTFrWjJoWWZ2TXB6QThQRXQ3aHRVYXBCU1lpYkc1bmlsN0RsMUVMbHVVcGhwSERHX09WT2UycXpQZ3BJRk1hSW05UzN3?oc=5",
+        "published": "2027-01-01"
+      },
       "status": "awaiting",
       "guard": {
         "errors": [
-          "shouting reads as clickbait: words in capitals (BY-SA, PIN, SMS) (let the numbers carry the urgency)"
+          "'4' is not in this post's material (Fact-Check: Ruto's New Year's Eve Claims on Progress in Key Sectors): use only the numbers it gives",
+          "the linked report is not about this story (Fact-Check: Ruto's New Year's Eve Claims on Progress in Key Sectors): use the headline id of the report this post is really based on"
         ],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
         ]
       },
       "critic": {
-        "hook": 8,
+        "hook": 9,
         "send": 8,
-        "clarity": 8,
-        "fresh": 7,
-        "voice": 8,
-        "craft": 8,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 9,
+        "craft": 9,
         "picture": 8,
-        "hold": 8,
+        "hold": 9,
         "demand": 8,
-        "action": 9,
-        "fair": 8,
-        "impact": 8,
-        "human": 8,
-        "avg": 8.0,
-        "note": "Solid execution on a routine scam alert; verify the current month's active fraud style."
+        "action": 8,
+        "fair": 9,
+        "impact": 9,
+        "human": 9,
+        "avg": 8.6,
+        "note": "Strong, direct debunk with clear facts and clean execution."
       },
-      "drafted_at": "2026-12-28T08:36:51.723913+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-d5-straight-photo.jpg",
-      "photo_credit": "Photo: Jlewistexas / Wikimedia Commons, CC BY-SA 4.0",
-      "photo_kind": "symbolic",
-      "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:Kenya_50_Shilling_bill,_reverse.jpg",
+      "trend": "#TheRecord",
+      "drafted_at": "2027-01-01T15:48:41.068532+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-d5-straight-r2-photo.jpg",
+      "photo_credit": "Photo: People Daily",
+      "photo_kind": "posted",
+      "photo_outlet": "People Daily",
+      "photo_source": "https://peopledaily.digital/business/safaricom-expands-m-pesa-payments-to-4-destinations-including-dubai",
       "shot_info": [
         {
-          "credit": "Photo: Jlewistexas / Wikimedia Commons, CC BY-SA 4.0",
-          "title": ""
+          "credit": "Photo: People Daily",
+          "title": "Safaricom expands M-PESA payments to 4 destinations, including Dubai"
         }
       ],
-      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4114,
-      "fresh_checked": "2026-12-31T11:28:30.124114+03:00"
+      "tg_msg": 4411
     },
     {
       "id": "2026-w53-d6-kenya",
@@ -7250,13 +7253,122 @@
       "fb_story_id": "1882269683044921",
       "yt_id": "eADuKYxYFss",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w53-hot-0101b1538",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Public Safety",
+      "line": "Police *shot dead* the main suspect in lawyer Beverly Awuor's murder after an axe attack.",
+      "fact": "DCI officers in Kabondo fatally shot the murder suspect when he attacked them with an axe.",
+      "source": "Capital FM News, Kenyans.co.ke, Tuko News",
+      "photo_query": "Kenya police vehicle",
+      "message": "Police shot dead the main suspect in lawyer Beverly Awuor's murder after he attacked officers with an axe.",
+      "action": "Follow official police reports to track justice and legal process for crime victims.",
+      "who": "National Police Service",
+      "where": "Kabondo, Homa Bay",
+      "when": "1 Jan 2027",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Kenyans demand safety and legal accountability in criminal investigations.",
+      "beats": [
+        "Police *shot dead* the main suspect in lawyer Beverly Awuor's murder.",
+        "The suspect attacked arresting officers with an *axe* in Kabondo.",
+        "Detectives opened fire during the confrontation in *Homa Bay*.",
+        "What is your view on police response during *dangerous arrests?*"
+      ],
+      "caption": "Police in Kabondo shot dead the prime suspect in lawyer Beverly Awuor's murder after he attacked officers with an axe. What is your view on police response during dangerous arrests? 👇🏾\n\n#PublicSafety #TheRecord #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2027-01-01T16:01:00+03:00",
+      "hot": true,
+      "avoid": [
+        "FKF President Hussein Mohammed announced a FIFA plan to build 50 mini-stadiums in Kenyan schools.",
+        "Benni McCarthy takes over at Al Merrikh on a one-year deal right after leaving Harambee Stars.",
+        "Patients must verify active SHA registration before receiving hospital treatment under new January rules.",
+        "KRA has opened the iTax portal for 2026 income tax and Nil returns."
+      ],
+      "breaking": {
+        "title": "Attacked police with axe: Main suspect in lawyer Beverly murder shot dead",
+        "outlets": [
+          "Capital FM News",
+          "Kenyans.co.ke",
+          "Tuko News"
+        ]
+      },
+      "source_links": [
+        {
+          "outlet": "Capital FM News",
+          "title": "Beverly Awuor Murder: Prime suspect shot dead in Kabondo",
+          "link": "https://capitalfm.africa/beverly-awuor-murder-prime-suspect-shot-dead-in-kabondo/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2027-01-01"
+        },
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "Police Shoot Dead Main Suspect in Murder of Lawyer Beverly Awuor",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0tiN0hJTHhxb29pVkFicDJPbW9YLXNZZUl6MEJvRm43NnFaOGpNbjJ4Unl1Tm1QNFFKT3FqMkEtNkNSX1VuOUtXbHlnNDFPQVhrREhFVzZnUzJxMm42RHR1LUhMcDlHQWJRdmpWZXZYNm5fRHJEYzQ0MkhhY2IzVHpGWGQ5NWtLNXlTcjVuem9NQ0Z5OURNOFlXem8?oc=5",
+          "published": "2027-01-01"
+        },
+        {
+          "outlet": "Tuko News",
+          "title": "Attacked police with axe: Main suspect in lawyer Beverly murder shot dead",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWDYxX1dmVGFKRE85dTI3cy1MT2ljWG9VMFZHSS0xa1pJRmJZNVFKTWRZdVRkbEhONjAwQzVOaWJDVHFzTlFOLWFEQkY1WlZIdmlQRzZnOGJMVEp2M3lzbnpMN0tqRF9VdEx3SVJoZUhQM19ud2pZdE5JRmJRdWxhLWJ4WmhCRUVna2g3R3hyaHpEeDZX?oc=5",
+          "published": "2027-01-01"
+        }
+      ],
+      "quotes": [],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.4/10. This crime story is not on this week's top political demand list; tie your posts strictly to stories 1-10 when available."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 6,
+        "clarity": 7,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 1,
+        "action": 2,
+        "fair": 6,
+        "impact": 5,
+        "human": 6,
+        "avg": 5.4,
+        "note": "This crime story is not on this week's top political demand list; tie your posts strictly to stories 1-10 when available."
+      },
+      "trend": "#TheRecord",
+      "drafted_at": "2027-01-01T15:43:07.534218+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0101b1538-photo.jpg",
+      "photo_credit": "Photo: Nimba-travellor / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Administration_Police_vehicle_at_Mountain_View_Mall,_western_Nairobi,_Kenya,_evening,_9_July_2021.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Nimba-travellor / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4412,
+      "auto": true,
+      "decided_at": "2027-01-01T15:56:29.400442+03:00",
+      "auto_why": "best of 1 version(s): editor 5.4/10, every other check passed"
     }
   ],
   "scripts": {
-    "radio": "Welcome to Kenya on Record. As the January 2027 transfer window opens, European clubs are throwing around billions of shillings to sign top football talent. Across Kenya, sports joints are packed and WhatsApp groups are buzzing with debates over who should buy who.\n\nBut let’s ask ourselves a hard question: while we obsess over English Premier League balance sheets, who is keeping tabs on our own sports budget? Every year, millions of shillings meant for local county sports facilities and youth academies vanish without accountability. Meanwhile, desperate young Kenyan athletes across our estates are being preyed upon by unregistered agents charging hundreds of thousands of shillings for fake trials abroad.\n\nWe cannot complain about lack of local sports development when local federations operate in the dark, and community grounds are either grabbed or left to rot. Enjoy the European games, yes, but demand accountability from your local county sports board. Where did the sports allocation for your ward go? Who is auditing youth sports programs? Talent without proper stewardship is just exploitation waiting to happen.\n\nKwa ufupi: Wakati Ligi Kuu ya Uingereza ikitumia mabilioni kusajili wachezaji, vijana wetu nchini wanadhulumiwa na mawakala wa uongo kwa sababu ya ukosefu wa uwazi kwenye michezo. Lazima tuhoji matumizi ya fedha za michezo katika kaunti zetu.",
-    "voice_note": "Habari zenu. As the January transfer window opens in Europe, every group chat is arguing about player values and club signings. But here is the reality check we need to talk about. Right now in Kenya, fake football agents are taking advantage of this hype to scam desperate young players and their families out of life savings, promising non-existent trials in Europe. At the same time, county sports allocations are disappearing while local grounds remain neglected. Enjoy the Premier League, but let us keep our eyes open at home. Verify any agent claiming to represent overseas clubs, and hold your local leaders accountable for sports development in your area. Share this note.",
-    "sms": "Usiibiwe: Beware of fake sports agents demanding upfront fees for overseas trials this transfer season. Genuine scouts never charge players for recruitment!",
-    "reels": "The January transfer window is open, and billions are moving in Europe. But here in Kenya, fake sports agents are using the transfer buzz to scam young players with promises of trials abroad. Don't fall for it. Genuine talent scouts don't demand upfront cash. Demand transparency from local sports federations and protect our youth from fraud."
+    "radio": "Jambo and welcome back to Kenya on Record. Today, we are looking at your plate and your pocket—specifically, official agricultural statistics.\n\nEvery season, national and county departments release glowing reports about record-breaking harvests. We hear millions of bags of maize were produced or that yield doubled. But when you walk into a local retail shop, food prices tell a completely different story.\n\nSo how do you verify the truth? You compare local harvest claims against official import data. If government reports claim our domestic harvest was enough to feed the nation, why are public agencies quietly granting duty-free licenses to import hundreds of thousands of metric tonnes of the exact same food?\n\nWhen import volumes remain sky-high during a supposedly record harvest, it usually points to two things: either official yield statistics are exaggerated to make policy look good, or import quotas are being abused at the expense of our own farmers. Real food security relies on accurate data, not public relations.\n\nAs citizens and farmers, we must request verified agricultural reports from our County Assemblies and compare them with national trade stats to demand realistic food planning.\n\nKwa ufupi: Usidanganywe na takwimu za uongo za mavuno. Iwapo serikali inadai chakula ni tele nchini lakini vibali vya kuagiza chakula kutoka nje vinaongezeka, ukweli unafichwa. Fuatilia takwimu halisi za kilimo kaunti yako ili kulinda wakulima na bei ya chakula.\n\nThis is Kenya on Record. Stay informed.",
+    "voice_note": "Bana, let’s talk about these official food statistics we keep hearing on the news. Every season, we’re told harvest yields are at an all-time high and the country is food secure. But if you speak to farmers on the ground or check food prices at your nearest market, the math doesn't add up.\n\nHere’s what you need to look out for: when official local harvest figures are artificially inflated, it conceals massive food import quotas coming through the back door. That depresses prices for local growers while keeping consumer prices high.\n\nNext time an official quotes massive harvest numbers, ask to see the matching import data for that same period. If food imports are peaking during a 'bumper harvest', that statistics report is pure hype. Share this with your local farmer groups and let's demand real figures.",
+    "sms": "USIIBIWE: Don't buy hyped harvest stats. Compare Ministry of Ag import data against actual farm yields before believing claims of food security.",
+    "reels": "Ever noticed how government stats claim we had a bumper harvest, yet food prices at your local market keep rising? When official harvest numbers don’t match market reality, check the import data. High import volumes during a supposedly successful harvest mean someone is hiding a deficit or benefiting from imports. Demand verified agricultural figures from your county. That’s Kenya on Record."
   },
   "spend_usd": 0.0
 }
