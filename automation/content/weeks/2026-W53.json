@@ -6876,7 +6876,7 @@
       ],
       "version": 1,
       "quotes": [],
-      "status": "approved",
+      "status": "published",
       "source_links": [
         {
           "outlet": "People Daily",
@@ -6925,7 +6925,14 @@
       "reel": true,
       "tg_msg": 4394,
       "auto": true,
-      "decided_at": "2027-01-01T11:49:39.357384+03:00"
+      "decided_at": "2027-01-01T11:49:39.357384+03:00",
+      "published_at": "2027-01-01T12:49:01.199786+03:00",
+      "ig_id": "18089337623391768",
+      "fb_id": "2413428276093543",
+      "story_id": "18112066658254545",
+      "fb_story_id": "2399947267496464",
+      "yt_id": "jApnweUHWlg",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
