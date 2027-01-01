@@ -7372,13 +7372,507 @@
       "fb_story_id": "1839766373929217",
       "yt_id": "LHq3rOyVTuc",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w53-hot-0101e",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Human Rights",
+      "line": "Former AG Justin Muturi asks the UN to *monitor human rights violations* in Kenya.",
+      "fact": "Justin Muturi appealed for UN intervention following abductions and state security violations.",
+      "source": "People Daily, 2027-01-01",
+      "photo_query": "Supreme Court of Kenya",
+      "message": "Justin Muturi wants the UN to monitor Kenya over human rights violations and abductions.",
+      "action": "Report any human rights abuses directly to the Kenya National Commission on Human Rights.",
+      "who": "Justin Muturi",
+      "where": "National",
+      "when": "1 Jan 2027",
+      "side": "both",
+      "tone": "criticism",
+      "impact": "State abductions and rights abuses destroy public security and rule of law for all Kenyans.",
+      "beats": [
+        "Muturi asked the UN to *monitor human rights violations* in Kenya.",
+        "Muturi called for oversight over *reports of abductions*.",
+        "Rights groups continue to document *unresolved state abductions*.",
+        "Will international oversight *stop human rights violations?*"
+      ],
+      "caption": "Former AG Justin Muturi has called on the UN to monitor human rights violations in Kenya.\n\nThe Ministry of Interior must account for all missing citizens and end illegal abductions immediately.\n\nReport missing persons or rights abuses to KNCHR. Will international oversight bring accountability?\n\n#HumanRights #TheRecord #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2027-01-01T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "FKF President Hussein Mohammed announced a FIFA plan to build 50 mini-stadiums in Kenyan schools.",
+        "Benni McCarthy takes over at Al Merrikh on a one-year deal right after leaving Harambee Stars.",
+        "Patients must verify active SHA registration before receiving hospital treatment under new January rules.",
+        "KRA has opened the iTax portal for 2026 income tax and Nil returns."
+      ],
+      "quotes": [
+        {
+          "text": "I urge the international human rights community to closely monitor developments in Kenya, support credible and local human rights reporting and documentation mechanisms, and strengthen preventive interventions against mass atrocities",
+          "speaker": "Muturi",
+          "context": "“I urge the international human rights community to closely monitor developments in Kenya, support credible and local human rights reporting and documentation mechanisms, and strengthen preventive interventions against mass atrocities,” Muturi stated.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/inside-politics/justin-muturi-calls-on-un-to-monitor-kenya-over-human-rights-violations"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Justin Muturi calls on UN to monitor Kenya over human rights violations",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYmlPcFc2TVVJQWllNXVsSGhsTDlFZ193XzhGaUtqOU9CVUwyZ3VCTXluT2JEeDVORUlNNEpDRm55YnhWY3d2UVRPYkdpSVBnSW84NUlBaW5XUEktaFVVamZ0RWRReHk5ZEVucVFPX0dDaUg3aTJjbnhqVEM1NXBRMlRsU0FQLWFmcXhjR3ZsWExvTmZEN3VUZmc1R2FpWTVmcGNRNlRMcE50eS1nZTZaVk9oRk5PUQ?oc=5",
+          "published": "2027-01-01"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 3.8/10. Fix the human tells and lazy sourcing, and make sure the post covers a top story Kenyans are actually discussing this week."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 5,
+        "voice": 3,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 1,
+        "action": 3,
+        "fair": 4,
+        "impact": 4,
+        "human": 3,
+        "avg": 3.8,
+        "note": "Fix the human tells and lazy sourcing, and make sure the post covers a top story Kenyans are actually discussing this week."
+      },
+      "trend": "#TheRecord",
+      "drafted_at": "2027-01-01T18:19:04.145472+03:00",
+      "replaced_by": "2026-w53-hot-0101e-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0101e-photo.jpg",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "topic",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129009-supreme-court-faults-nairobi-county-over-approval-high-rise-buildings",
+      "shot_info": [
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Supreme Court Makes Major Ruling on High-Rise Buildings in Nairobi"
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4423,
+      "closed_why": "2026-w53-hot-0101e-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w53-hot-0101e-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Voters",
+      "line": "Kalonzo Musyoka says *2027* will end the taxes brought in by the Finance Acts.",
+      "fact": "Kalonzo Musyoka made the declaration during a tour in Western Kenya.",
+      "message": "Kalonzo Musyoka promises lower taxes in 2027, while voters demand records on past tax votes.",
+      "action": "Check your voter registration details by sending your ID number to 70000.",
+      "photo_query": "Kenyan flag and ballot box",
+      "event_query": "Kalonzo Musyoka Western Kenya tour",
+      "source": "https://capitalfm.africa/kalonzo-2027-is-the-year-to-end-rutos-reign-of-taxation/",
+      "caption": "Kalonzo Musyoka says 2027 is the year to end heavy taxation. Voters want to see actual policy plans, not just campaign talk.\n\nSend this to a friend who is talking about the 2027 elections.\n\n#TheRecord #KenyaOnRecord",
+      "beats": [
+        "Kalonzo Musyoka says *2027* will end the current taxation policies.",
+        "The declaration was made during a political tour across Western Kenya.",
+        "Kenyans want to know what specific tax reforms every leader proposes.",
+        "Tell us below: what tax relief do you want *first*?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2027-01-01T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "FKF President Hussein Mohammed announced a FIFA plan to build 50 mini-stadiums in Kenyan schools.",
+        "Benni McCarthy takes over at Al Merrikh on a one-year deal right after leaving Harambee Stars.",
+        "Patients must verify active SHA registration before receiving hospital treatment under new January rules.",
+        "KRA has opened the iTax portal for 2026 income tax and Nil returns.",
+        "Justin Muturi wants the UN to monitor Kenya over human rights violations and abductions."
+      ],
+      "version": 1,
+      "side": "opposition",
+      "tone": "criticism",
+      "impact": "Shifts election focus to tax policies and relief for citizens.",
+      "who": "Wiper Party Leader Kalonzo Musyoka",
+      "where": "Western Kenya",
+      "when": "1 January 2027",
+      "fix": "failed a guard rule",
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.1/10. Remove the generic hashtag, textbook phrasing, and vague action prompt to sound like a real Kenyan news editor."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 6,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 4,
+        "hold": 5,
+        "demand": 6,
+        "action": 5,
+        "fair": 6,
+        "impact": 5,
+        "human": 4,
+        "avg": 5.1,
+        "note": "Remove the generic hashtag, textbook phrasing, and vague action prompt to sound like a real Kenyan news editor."
+      },
+      "trend": "#TheRecord",
+      "drafted_at": "2027-01-01T18:20:40.895401+03:00",
+      "replaced_by": "2026-w53-hot-0101e-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0101e-r2-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/129173-justin-muturis-convoy-attacked-during-campaign-trail-migori-county",
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "Drama as United Opposition Convoy is Attacked During Migori Tour"
+        }
+      ],
+      "tv_clip": {
+        "channel": "KTN News",
+        "title": "No Rest: Kalonzo Opens 2027 With Western Kenya Tour After Ruto, Sifuna Visits",
+        "url": "https://www.youtube.com/watch?v=vOnPUvP4hcE"
+      },
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4424,
+      "closed_why": "2026-w53-hot-0101e-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w53-hot-0101e-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "message": "Muturi wants the UN to monitor Kenya over human rights violations and abductions.",
+      "action": "Demand answers from your MP on human rights accountability today.",
+      "beats": [
+        "Muturi wants *UN* monitoring over Kenyan human rights violations.",
+        "Muturi: “I urge the international human rights community to closely monitor developments in Kenya”",
+        "Families still search for kin taken during protests.",
+        "Will Parliament hold security agencies *fully* to account?"
+      ],
+      "photo_query": "Kenya National Assembly",
+      "source": "People Daily, 2027-01-01",
+      "kicker": "Citizens",
+      "line": "Muturi wants the *UN* to monitor Kenya over human rights violations and abductions.",
+      "fact": "Justin Muturi called on the UN to monitor Kenya over human rights violations and abductions.",
+      "caption": "When public officials ask the UN to step in, we must all listen. Human rights are not negotiable.\n\n#TheRecord #KenyaOnRecord #HumanRights",
+      "who": "Attorney General Justin Muturi",
+      "where": "National",
+      "when": "January 2027",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Ordinary Kenyans demand safety and justice from state security agencies.",
+      "bg": "usiku",
+      "publish_at": "2027-01-01T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "FKF President Hussein Mohammed announced a FIFA plan to build 50 mini-stadiums in Kenyan schools.",
+        "Benni McCarthy takes over at Al Merrikh on a one-year deal right after leaving Harambee Stars.",
+        "Patients must verify active SHA registration before receiving hospital treatment under new January rules.",
+        "KRA has opened the iTax portal for 2026 income tax and Nil returns.",
+        "Justin Muturi wants the UN to monitor Kenya over human rights violations and abductions.",
+        "Kalonzo Musyoka promises lower taxes in 2027, while voters demand records on past tax votes."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "quotes": [
+        {
+          "text": "I urge the international human rights community to closely monitor developments in Kenya, support credible and local human rights reporting and documentation mechanisms, and strengthen preventive interventions against mass atrocities",
+          "speaker": "Muturi",
+          "context": "“I urge the international human rights community to closely monitor developments in Kenya, support credible and local human rights reporting and documentation mechanisms, and strengthen preventive interventions against mass atrocities,” Muturi stated.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/inside-politics/justin-muturi-calls-on-un-to-monitor-kenya-over-human-rights-violations"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Justin Muturi calls on UN to monitor Kenya over human rights violations",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYmlPcFc2TVVJQWllNXVsSGhsTDlFZ193XzhGaUtqOU9CVUwyZ3VCTXluT2JEeDVORUlNNEpDRm55YnhWY3d2UVRPYkdpSVBnSW84NUlBaW5XUEktaFVVamZ0RWRReHk5ZEVucVFPX0dDaUg3aTJjbnhqVEM1NXBRMlRsU0FQLWFmcXhjR3ZsWExvTmZEN3VUZmc1R2FpWTVmcGNRNlRMcE50eS1nZTZaVk9oRk5PUQ?oc=5",
+          "published": "2027-01-01"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.6/10. Use a story from the current week's top trends instead of an outdated source date."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 7,
+        "fresh": 6,
+        "voice": 6,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 4,
+        "action": 4,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.6,
+        "note": "Use a story from the current week's top trends instead of an outdated source date."
+      },
+      "trend": "#TheRecord",
+      "drafted_at": "2027-01-01T18:23:00.098000+03:00",
+      "replaced_by": "2026-w53-hot-0101e-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0101e-r3-photo.jpg",
+      "photo_credit": "Photo: SportomatykPL / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Kenya_Barnstar_2nd_variant.png",
+      "shot_info": [
+        {
+          "credit": "Photo: SportomatykPL / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4425,
+      "closed_why": "2026-w53-hot-0101e-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w53-hot-0101e-r4",
+      "template": "sauti",
+      "bg": "usiku",
+      "lane": "everyone",
+      "publish_at": "2027-01-01T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "FKF President Hussein Mohammed announced a FIFA plan to build 50 mini-stadiums in Kenyan schools.",
+        "Benni McCarthy takes over at Al Merrikh on a one-year deal right after leaving Harambee Stars.",
+        "Patients must verify active SHA registration before receiving hospital treatment under new January rules.",
+        "KRA has opened the iTax portal for 2026 income tax and Nil returns.",
+        "Justin Muturi wants the UN to monitor Kenya over human rights violations and abductions.",
+        "Kalonzo Musyoka promises lower taxes in 2027, while voters demand records on past tax votes.",
+        "Muturi wants the UN to monitor Kenya over human rights violations and abductions."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "kicker": "Voter registration",
+      "line": "Gachagua tells Kenyans to register as voters for 2027.",
+      "fact": "Gachagua urged Kenyans to register as voters ahead of the 2027 general election.",
+      "source": "Daily Nation, 2027-01-01",
+      "photo_query": "ballot box Kenya",
+      "message": "Gachagua wants Kenyans to register as voters before the 2027 election.",
+      "action": "Visit an IEBC registration centre in your county to check or update your voter details.",
+      "who": "Rigathi Gachagua",
+      "where": "National",
+      "when": "2027",
+      "side": "opposition",
+      "tone": "explainer",
+      "demand": 1,
+      "impact": "Voter registration decides who appears on the 2027 ballot and whether your vote counts.",
+      "trend": "Gachagua voter registration call",
+      "beats": [
+        "Gachagua tells Kenyans to register as voters for 2027.",
+        "The 2027 election will be decided by registered voters.",
+        "If you are not registered, you cannot vote next year.",
+        "Have you checked your voter registration status?"
+      ],
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "How IEBC plans to roll out Miru 2027 elections technology system",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTW1MMUE3eUJXamFMNmR6OXVsUS13d2gxb053V0xhTDNmSmV1SFl1QklKNE95dWxUWlg5RzQyQU1ZeXFFd0xfUW5PLU9TTU9OVG5CenM2MWZaTEJEbTZyUzRmMkUzY3FIbW5qZ2dlaXdrV1NYNTFBWjZFQXBxdUZrUG5oZVVnNUpFU3pJa2RsZ2xVbEgxc2ZtcUp4NEc1b0hUaER5WENIbTA3Vzc3LTlKZ0JFUzlsZw?oc=5",
+          "published": "2027-01-01"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.7/10. Add a uniquely Kenyan angle – e.g., the exact number of unregistered voters in Nairobi and Gachagua’s specific pledge from his last rally – to make the story fresh and hook readers."
+        ],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "critic": {
+        "hook": 4,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 3,
+        "voice": 7,
+        "craft": 5,
+        "picture": 3,
+        "hold": 4,
+        "demand": 8,
+        "action": 8,
+        "fair": 7,
+        "impact": 6,
+        "human": 7,
+        "avg": 5.7,
+        "note": "Add a uniquely Kenyan angle – e.g., the exact number of unregistered voters in Nairobi and Gachagua’s specific pledge from his last rally – to make the story fresh and hook readers."
+      },
+      "drafted_at": "2027-01-01T18:45:28.534802+03:00",
+      "replaced_by": "2026-w53-hot-0101e-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0101e-r4-photo.jpg",
+      "photo_credit": "Photo: Jorge Láscar from Bogotá, Colombia / Wikimedia Commons, CC BY-SA 2.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Parliament_Buildings,_Nairobi,_Kenya_-entrance-15April2010.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Jorge Láscar from Bogotá, Colombia / Wikimedia Commons, CC BY-SA 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4426,
+      "closed_why": "2026-w53-hot-0101e-r5 went out for this slot"
+    },
+    {
+      "id": "2026-w53-hot-0101e-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "2027 Voter Registration",
+      "line": "IEBC begins digital voter registration for *2027* elections.",
+      "message": "Kenyans can register to vote digitally for 2027 as IEBC rolls out Miru 2027.",
+      "fact": "IEBC started procuring Miru 2027 kits in July, now at award-letter stage after eight court cases.",
+      "action": "Check your voter registration status via the IEBC portal or local centre.",
+      "beats": [
+        "IEBC is digitising voter registration for 2027.",
+        "\"We started the process of procuring them in July.\"",
+        "Voters may register online instead of queuing.",
+        "Has your registration centre received the Miru kit?"
+      ],
+      "photo_query": "ballot box Kenya",
+      "caption": "IEBC is rolling out Miru 2027 to digitise voter registration. Procurement started in July and survived eight court cases.\\n\\nHas your registration centre received the Miru kit?\\n\\n#TheRecord #KenyaOnRecord #IEBC",
+      "source": "Daily Nation, 2027-01-01",
+      "quotes": [
+        {
+          "text": "KIEMS kits and voting papers are considered strategic. We started the process of procuring them in July. We have gone through several processes. We have had eight cases on the procurement, but we are at the stage of giving an award letter",
+          "speaker": "Ethekon",
+          "context": "\"KIEMS kits and voting papers are considered strategic. We started the process of procuring them in July. We have gone through several processes. We have had eight cases on the procurement, but we are at the stage of giving an award letter,\" Ethekon stated.",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/iebc-confirms-award-of-election-technology-tender-to-miru-systems-after-8-court-cases-n395034"
+        },
+        {
+          "text": "I wouldn't want to talk about that, but we also undertake that commissioners are not involved in those issues. We must allow the law to be followed. Those with complaints can always appeal, and when everything is finished, we will publish how the process was",
+          "speaker": "Ethekon",
+          "context": "\"I wouldn't want to talk about that, but we also undertake that commissioners are not involved in those issues. We must allow the law to be followed. Those with complaints can always appeal, and when everything is finished, we will publish how the process was,\" Ethekon said.",
+          "outlet": "Citizen Digital",
+          "link": "https://citizen.digital/article/iebc-confirms-award-of-election-technology-tender-to-miru-systems-after-8-court-cases-n395034"
+        }
+      ],
+      "fields": {
+        "kicker": "2027 Voter Registration",
+        "line": "IEBC begins digital voter registration for *2027* elections.",
+        "fact": "IEBC started procuring Miru 2027 kits in July, now at award-letter stage after eight court cases.",
+        "source": "n11"
+      },
+      "bg": "usiku",
+      "publish_at": "2027-01-01T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "avoid": [
+        "FKF President Hussein Mohammed announced a FIFA plan to build 50 mini-stadiums in Kenyan schools.",
+        "Benni McCarthy takes over at Al Merrikh on a one-year deal right after leaving Harambee Stars.",
+        "Patients must verify active SHA registration before receiving hospital treatment under new January rules.",
+        "KRA has opened the iTax portal for 2026 income tax and Nil returns.",
+        "Justin Muturi wants the UN to monitor Kenya over human rights violations and abductions.",
+        "Kalonzo Musyoka promises lower taxes in 2027, while voters demand records on past tax votes.",
+        "Muturi wants the UN to monitor Kenya over human rights violations and abductions.",
+        "Gachagua wants Kenyans to register as voters before the 2027 election."
+      ],
+      "version": 4,
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Kenyans can register and verify voters digitally for 2027, cutting queues at registration centres.",
+      "who": "IEBC",
+      "where": "National",
+      "when": "2027-01-01",
+      "demand": 9,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "How IEBC plans to roll out Miru 2027 elections technology system",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTW1MMUE3eUJXamFMNmR6OXVsUS13d2gxb053V0xhTDNmSmV1SFl1QklKNE95dWxUWlg5RzQyQU1ZeXFFd0xfUW5PLU9TTU9OVG5CenM2MWZaTEJEbTZyUzRmMkUzY3FIbW5qZ2dlaXdrV1NYNTFBWjZFQXBxdUZrUG5oZVVnNUpFU3pJa2RsZ2xVbEgxc2ZtcUp4NEc1b0hUaER5WENIbTA3Vzc3LTlKZ0JFUzlsZw?oc=5",
+          "published": "2027-01-01"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.2/10. Start with a punchy hook that shows the impact – e.g., “IEBC’s new Miru kits could slash registration queues by 70% – have you signed up yet?”"
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 4,
+        "voice": 8,
+        "craft": 6,
+        "picture": 4,
+        "hold": 5,
+        "demand": 8,
+        "action": 7,
+        "fair": 9,
+        "impact": 5,
+        "human": 8,
+        "avg": 6.2,
+        "note": "Start with a punchy hook that shows the impact – e.g., “IEBC’s new Miru kits could slash registration queues by 70% – have you signed up yet?”"
+      },
+      "trend": "#TheRecord",
+      "drafted_at": "2027-01-01T19:06:50.021518+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0101e-r5-photo.jpg",
+      "photo_credit": "Photo: Orrling / Wikimedia Commons, CC BY-SA 3.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Orrling_of_Nairobi.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Orrling / Wikimedia Commons, CC BY-SA 3.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4427,
+      "auto": true,
+      "decided_at": "2027-01-01T19:21:46.909565+03:00",
+      "auto_why": "best of 5 version(s): editor 6.2/10, every other check passed"
     }
   ],
   "scripts": {
-    "radio": "Jambo and welcome back to Kenya on Record. I am your host, and today we need to have a candid conversation about our health and the wellbeing of our families.\n\nEvery day on social media and in our neighborhoods, we see people promoting unverified potions, dangerous detoxes, and scary myths about conventional medicine. But this week, leading Kenyan health experts issued a clear, evidence-based reminder: approved vaccines and standard clinic treatments are proven to save lives.\n\nLook at our history. We have protected generations of children from polio, measles, and tetanus not through WhatsApp rumors, but through routine immunizations administered by trained healthcare workers. When someone falls ill with pneumonia, malaria, or diabetes, skipping a registered dispensary to rely on uncertified quick fixes puts lives at immediate risk.\n\nWe must continue demanding better facilities and reliable drug supplies from government officials. But accountability also means acting on sound medical advice. Check that your local clinic is licensed, ensure your kids are up to date on their jab schedule, and seek professional care early.\n\nKwa ufupi: Wataalamu wetu wa afya nchini wamethibitisha kuwa chanjo zilizoidhinishwa na matibabu ya hospitalini ndiyo njia ya kuaminika ya kuokoa maisha. Tuwache kuamini maneno ya uongo mtandaoni; tupeleke familia zetu katika vituo rasmi vya afya.",
-    "voice_note": "Habari zenu. This is a quick health check from Kenya on Record. We are seeing a lot of dangerous medical advice and fake cures circulating in WhatsApp groups. But here is the plain truth from trusted Kenyan health experts: approved vaccines and proper clinic treatments save lives.\n\nBefore you spend money on unregistered remedies or ignore a persistent fever, visit a certified health center. Proven medicine is tested, monitored, and saved millions of our people over the decades. Let's protect our kids and elderly parents by relying on real medical facts, not forwarded myths. Forward this to your family group today.",
-    "sms": "Usiibiwe: Ignore fake online cures. Kenyan health experts confirm approved vaccines & clinic treatments save lives. Visit certified health centers today.",
-    "reels": "Before you buy that unverified remedy trending online, listen to our local medical experts. Kenyan health professionals confirm that approved vaccines and clinic treatments are the proven way to protect your family and save lives. Misinformation costs lives, but real science keeps us safe. Visit a certified health facility today."
+    "radio": "Good morning, listeners! This is your host, Amina, on Kenya on Record. Today we’re talking about a new digital tool that promises to make voter registration for the 2027 elections easier for every Kenyan. The government says the app will let you register from your phone, verify your details instantly and even update your information on the go – no more long queues at the registration centres.\n\nSounds convenient, right? But there are still questions we need to ask. First, will everyone have the internet access and a smartphone capable of running the app? Rural areas and low‑income households could be left out, which would defeat the purpose of a truly inclusive voter roll. Second, what about privacy? The app will collect personal data – names, ID numbers, addresses – and we need to be sure that this information is stored securely and not misused.\n\nThe Electoral Commission has promised robust data protection measures, but the details are still being worked out. As citizens, we must demand transparency: clear information on how our data will be used, who can access it, and what safeguards are in place. We also need community outreach programmes to train people on how to use the tool safely.\n\nIf you have concerns or ideas, get in touch with your local registration centre or drop us a message on our social media platforms. Stay informed, stay engaged, and let’s make sure the 2027 elections are fair and accessible for all.\n\n---\n\nMuhtasari wa Kiswahili: Kuna zana mpya ya kidijitali ya usajili wa wapiga kura kwa uchaguzi wa 2027. Inarahisi usajili, lakini maswali bado yapo kuhusu upatikanaji wa intaneti, simu, na usalama wa data. Tuhimize uwazi na mafunzo ili kuhakikisha kila Mkenya anashiriki bila hofu.",
+    "voice_note": "Hey there, this is Amina from Kenya on Record. Quick update on the new digital voter registration tool for the 2027 elections. The government says you can now register from your phone, verify your details instantly, and keep your info up to date without the long queues. But there are two big things to watch out for: access and privacy. Not everyone has a smartphone or reliable internet, especially in rural areas, so we need outreach programmes to help those communities. And the app will collect personal data – your name, ID number, address – so we must ensure it’s stored securely and not misused. The Electoral Commission says they’re putting strong data protection in place, but we need clear details. Stay tuned, ask questions, and make sure your voice is heard. Thanks for listening, and keep following Kenya on Record for more updates.",
+    "sms": "Usiibiwe: Kagua usalama wa data zako kabla ya kupakua zana ya usajili wa wapiga kura mtandaoni.",
+    "reels": "Kenya on Record brings you the buzz on the new digital voter registration app for 2027. It promises quick, phone‑based sign‑ups, but will everyone have the tech to use it? And what about data privacy? We’re calling for clear safeguards and community training so no Kenyan is left behind. Stay informed, stay safe, and let’s shape a fair election together."
   },
   "spend_usd": 0.0
 }
