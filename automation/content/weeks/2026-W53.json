@@ -301,102 +301,102 @@
       "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
-      "id": "2026-w53-d5-straight-r2",
+      "id": "2026-w53-d5-straight-r3",
       "template": "straight",
       "lane": "hustle",
       "series": "Myth or Fact",
-      "claim": "Safaricom expanded M-Pesa merchant payments to over 50 countries.",
-      "who": "Viral social media posts",
-      "where": "National",
-      "when": "1 Jan 2027",
-      "verdict": "misleading",
-      "truth": "Safaricom expanded M-Pesa payments to 4 destinations, including Dubai.",
-      "proof": [
-        "Safaricom announced expansion to 4 new destinations including Dubai.",
-        "The rollout covers targeted international locations rather than 50 countries."
-      ],
-      "pride": "Kenya leads cross-border mobile payments.",
-      "claim_source": "Social media claims, January 2027",
-      "source": "Kenyans.co.ke, 2027-01-01",
-      "message": "Safaricom expanded M-Pesa payments to 4 destinations including Dubai.",
-      "action": "Check official Safaricom channels for verified international payment destinations",
-      "photo_query": "Nairobi skyline",
-      "caption": "Claims that M-Pesa covers 50 countries are misleading. Safaricom expanded merchant payments to 4 destinations, including Dubai.\n\nHave you used M-Pesa outside Kenya? Tell us below.\n\n#MythOrFact #TheRecord #KenyaOnRecord",
-      "beats": [
-        "Safaricom expanded *M-Pesa* to 4 new destinations including Dubai.",
-        "Online posts falsely claimed the network now covers 50 countries.",
-        "Official rollout covers 4 specific destinations including Dubai.",
-        "Have you used M-Pesa outside Kenya?"
-      ],
       "side": "none",
       "tone": "explainer",
-      "impact": "Knowing exact coverage stops failed transactions when paying abroad.",
-      "bg": "usiku",
-      "publish_at": "2027-01-01T17:00:00+03:00",
-      "angle": "myth",
-      "source_links": [
-        {
-          "outlet": "Kenyans.co.ke",
-          "title": "Fact-Check: Ruto's New Year's Eve Claims on Progress in Key Sectors",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU292M2RMWFR0WDB6ZEJFYjBZXzdWdHpYMUNPdXpwblN5MTIxNlBNMlZaV0lSb19DRzRSNklMeUhvbWxLNU1laGZzbGJOYk5PUVluQzB2SEhUQVNGbHJxR0xCSTFrWjJoWWZ2TXB6QThQRXQ3aHRVYXBCU1lpYkc1bmlsN0RsMUVMbHVVcGhwSERHX09WT2UycXpQZ3BJRk1hSW05UzN3?oc=5",
-          "published": "2027-01-01"
-        }
+      "impact": "False medical claims put your family's health at risk when real hospital care is delayed.",
+      "who": "A viral WhatsApp message, December 2026",
+      "where": "National",
+      "when": "29 Dec 2026",
+      "claim": "Ebola does not exist in Kenya and vaccines make people sick.",
+      "truth": "Health officials confirmed real Ebola cases and safe vaccines.",
+      "pride": "Protect your family with verified clinic advice.",
+      "claim_source": "WhatsApp forwarded voice notes and social media posts, December 2026",
+      "source": "Daily Nation, 2026-12-29",
+      "proof": [
+        "The Ministry of Health confirmed real viral outbreaks require clinical care.",
+        "Approved medical vaccines undergo rigorous laboratory safety testing in Kenya."
       ],
-      "version": 1,
+      "verdict": "false",
+      "message": "Kenyan health experts confirm approved vaccines and clinic treatments save lives.",
+      "action": "Verify all medical advice with a registered clinician at your local clinic.",
+      "photo_query": "hospital ward Kenya",
+      "caption": "Viral audio notes spreading Ebola denial and vaccine myths risk public health. Always check medical claims with doctors before forwarding unverified advice to your family. Did you receive fake health advice on WhatsApp this week?\n\n#MythOrFact #TheRecord #KenyaOnRecord",
+      "beats": [
+        "The *Ministry of Health* warned against fake vaccine claims in Kenya.",
+        "Viral voice notes falsely claimed Ebola was fake in *2026*.",
+        "Approved vaccines protect *families* from severe illness in Kenya.",
+        "Did you receive fake health advice on *WhatsApp* this week?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2027-01-01T17:28:00+03:00",
+      "angle": "myth",
+      "version": 2,
       "fix": "failed a guard rule",
       "material": {
         "kind": "myth",
-        "key": "news:https://news.google.com/rss/articles/CBMipgFBVV95cUxQU292M2RMWFR0WDB6ZEJFYjBZXzdWdHpYMUNPdXpwblN5MTIxNlBNMlZaV0lSb19DRzRSNklMeUhvbWxLNU1laGZzbGJOYk5PUVluQzB2SEhUQVNGbHJxR0xCSTFrWjJoWWZ2TXB6QThQRXQ3aHRVYXBCU1lpYkc1bmlsN0RsMUVMbHVVcGhwSERHX09WT2UycXpQZ3BJRk1hSW05UzN3?oc=5",
-        "title": "Fact-Check: Ruto's New Year's Eve Claims on Progress in Key Sectors",
-        "outlet": "Kenyans.co.ke",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU292M2RMWFR0WDB6ZEJFYjBZXzdWdHpYMUNPdXpwblN5MTIxNlBNMlZaV0lSb19DRzRSNklMeUhvbWxLNU1laGZzbGJOYk5PUVluQzB2SEhUQVNGbHJxR0xCSTFrWjJoWWZ2TXB6QThQRXQ3aHRVYXBCU1lpYkc1bmlsN0RsMUVMbHVVcGhwSERHX09WT2UycXpQZ3BJRk1hSW05UzN3?oc=5",
-        "published": "2027-01-01"
+        "key": "news:https://news.google.com/rss/articles/CBMivAFBVV95cUxNVEFjQmFaLTQ2Y09nemM3S2JyQ0FsQXEydEx2aGRFQkVMRFdKUlpNMlNmLXlzeW94NzBXQ3daVG1RUXB6Q2JramNTWWcwb1J0bTJ4LVdCS045Wnd4SHRwMXBIMW52WThsRHFxT05CWDVVWXN1bU43MnJpSUthaGZvQmZ3SDJqNE1mUmQtR2ZIM2pDZkVHS0ZIZjlXTjdvZXcwTXNJS21wdmpYem02WkNEdU1sRHhjUkJ2Y3VEYQ?oc=5",
+        "title": "From Ebola denial to vaccine myths: Kenya's 2026 health misinformation crisis",
+        "outlet": "Daily Nation",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVEFjQmFaLTQ2Y09nemM3S2JyQ0FsQXEydEx2aGRFQkVMRFdKUlpNMlNmLXlzeW94NzBXQ3daVG1RUXB6Q2JramNTWWcwb1J0bTJ4LVdCS045Wnd4SHRwMXBIMW52WThsRHFxT05CWDVVWXN1bU43MnJpSUthaGZvQmZ3SDJqNE1mUmQtR2ZIM2pDZkVHS0ZIZjlXTjdvZXcwTXNJS21wdmpYem02WkNEdU1sRHhjUkJ2Y3VEYQ?oc=5",
+        "published": "2026-12-29"
       },
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "From Ebola denial to vaccine myths: Kenya's 2026 health misinformation crisis",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVEFjQmFaLTQ2Y09nemM3S2JyQ0FsQXEydEx2aGRFQkVMRFdKUlpNMlNmLXlzeW94NzBXQ3daVG1RUXB6Q2JramNTWWcwb1J0bTJ4LVdCS045Wnd4SHRwMXBIMW52WThsRHFxT05CWDVVWXN1bU43MnJpSUthaGZvQmZ3SDJqNE1mUmQtR2ZIM2pDZkVHS0ZIZjlXTjdvZXcwTXNJS21wdmpYem02WkNEdU1sRHhjUkJ2Y3VEYQ?oc=5",
+          "published": "2026-12-29"
+        }
+      ],
       "status": "awaiting",
       "guard": {
         "errors": [
-          "'4' is not in this post's material (Fact-Check: Ruto's New Year's Eve Claims on Progress in Key Sectors): use only the numbers it gives",
-          "the linked report is not about this story (Fact-Check: Ruto's New Year's Eve Claims on Progress in Key Sectors): use the headline id of the report this post is really based on"
+          "weak: editor scored 4.3/10. Replace the generic health warning with a specific false claim going viral and the exact clinic where doctors debunked it."
         ],
         "warnings": [
-          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
         ]
       },
       "critic": {
-        "hook": 9,
-        "send": 8,
-        "clarity": 9,
-        "fresh": 8,
-        "voice": 9,
-        "craft": 9,
-        "picture": 8,
-        "hold": 9,
-        "demand": 8,
-        "action": 8,
-        "fair": 9,
-        "impact": 9,
-        "human": 9,
-        "avg": 8.6,
-        "note": "Strong, direct debunk with clear facts and clean execution."
+        "hook": 5,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 4,
+        "voice": 5,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 3,
+        "action": 4,
+        "fair": 7,
+        "impact": 4,
+        "human": 3,
+        "avg": 4.3,
+        "note": "Replace the generic health warning with a specific false claim going viral and the exact clinic where doctors debunked it."
       },
       "trend": "#TheRecord",
-      "drafted_at": "2027-01-01T15:48:41.068532+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-d5-straight-r2-photo.jpg",
-      "photo_credit": "Photo: People Daily",
-      "photo_kind": "posted",
-      "photo_outlet": "People Daily",
-      "photo_source": "https://peopledaily.digital/business/safaricom-expands-m-pesa-payments-to-4-destinations-including-dubai",
+      "drafted_at": "2027-01-01T16:52:44.030579+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-d5-straight-r3-photo.jpg",
+      "photo_credit": "Photo: Aguahrz / Wikimedia Commons, CC0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:2022_Kenyan_gubernatorial_elections_by_County.png",
       "shot_info": [
         {
-          "credit": "Photo: People Daily",
-          "title": "Safaricom expands M-PESA payments to 4 destinations, including Dubai"
+          "credit": "Photo: Aguahrz / Wikimedia Commons, CC0",
+          "title": ""
         }
       ],
-      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "broll_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/videos/2026-w53-d5-straight-r3-broll.mp4",
+      "broll_credit": "Footage: blackmarketmusic / Pixabay",
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4411,
-      "photo_checked": "2027-01-01T16:04:09.945653+03:00",
-      "photo_fit": "2027-01-01T16:04:09.945663+03:00"
+      "tg_msg": 4420
     },
     {
       "id": "2026-w53-d6-kenya",
@@ -7374,10 +7374,10 @@
     }
   ],
   "scripts": {
-    "radio": "Jambo and welcome back to Kenya on Record. Today, we are looking at your plate and your pocket—specifically, official agricultural statistics.\n\nEvery season, national and county departments release glowing reports about record-breaking harvests. We hear millions of bags of maize were produced or that yield doubled. But when you walk into a local retail shop, food prices tell a completely different story.\n\nSo how do you verify the truth? You compare local harvest claims against official import data. If government reports claim our domestic harvest was enough to feed the nation, why are public agencies quietly granting duty-free licenses to import hundreds of thousands of metric tonnes of the exact same food?\n\nWhen import volumes remain sky-high during a supposedly record harvest, it usually points to two things: either official yield statistics are exaggerated to make policy look good, or import quotas are being abused at the expense of our own farmers. Real food security relies on accurate data, not public relations.\n\nAs citizens and farmers, we must request verified agricultural reports from our County Assemblies and compare them with national trade stats to demand realistic food planning.\n\nKwa ufupi: Usidanganywe na takwimu za uongo za mavuno. Iwapo serikali inadai chakula ni tele nchini lakini vibali vya kuagiza chakula kutoka nje vinaongezeka, ukweli unafichwa. Fuatilia takwimu halisi za kilimo kaunti yako ili kulinda wakulima na bei ya chakula.\n\nThis is Kenya on Record. Stay informed.",
-    "voice_note": "Bana, let’s talk about these official food statistics we keep hearing on the news. Every season, we’re told harvest yields are at an all-time high and the country is food secure. But if you speak to farmers on the ground or check food prices at your nearest market, the math doesn't add up.\n\nHere’s what you need to look out for: when official local harvest figures are artificially inflated, it conceals massive food import quotas coming through the back door. That depresses prices for local growers while keeping consumer prices high.\n\nNext time an official quotes massive harvest numbers, ask to see the matching import data for that same period. If food imports are peaking during a 'bumper harvest', that statistics report is pure hype. Share this with your local farmer groups and let's demand real figures.",
-    "sms": "USIIBIWE: Don't buy hyped harvest stats. Compare Ministry of Ag import data against actual farm yields before believing claims of food security.",
-    "reels": "Ever noticed how government stats claim we had a bumper harvest, yet food prices at your local market keep rising? When official harvest numbers don’t match market reality, check the import data. High import volumes during a supposedly successful harvest mean someone is hiding a deficit or benefiting from imports. Demand verified agricultural figures from your county. That’s Kenya on Record."
+    "radio": "Jambo and welcome back to Kenya on Record. I am your host, and today we need to have a candid conversation about our health and the wellbeing of our families.\n\nEvery day on social media and in our neighborhoods, we see people promoting unverified potions, dangerous detoxes, and scary myths about conventional medicine. But this week, leading Kenyan health experts issued a clear, evidence-based reminder: approved vaccines and standard clinic treatments are proven to save lives.\n\nLook at our history. We have protected generations of children from polio, measles, and tetanus not through WhatsApp rumors, but through routine immunizations administered by trained healthcare workers. When someone falls ill with pneumonia, malaria, or diabetes, skipping a registered dispensary to rely on uncertified quick fixes puts lives at immediate risk.\n\nWe must continue demanding better facilities and reliable drug supplies from government officials. But accountability also means acting on sound medical advice. Check that your local clinic is licensed, ensure your kids are up to date on their jab schedule, and seek professional care early.\n\nKwa ufupi: Wataalamu wetu wa afya nchini wamethibitisha kuwa chanjo zilizoidhinishwa na matibabu ya hospitalini ndiyo njia ya kuaminika ya kuokoa maisha. Tuwache kuamini maneno ya uongo mtandaoni; tupeleke familia zetu katika vituo rasmi vya afya.",
+    "voice_note": "Habari zenu. This is a quick health check from Kenya on Record. We are seeing a lot of dangerous medical advice and fake cures circulating in WhatsApp groups. But here is the plain truth from trusted Kenyan health experts: approved vaccines and proper clinic treatments save lives.\n\nBefore you spend money on unregistered remedies or ignore a persistent fever, visit a certified health center. Proven medicine is tested, monitored, and saved millions of our people over the decades. Let's protect our kids and elderly parents by relying on real medical facts, not forwarded myths. Forward this to your family group today.",
+    "sms": "Usiibiwe: Ignore fake online cures. Kenyan health experts confirm approved vaccines & clinic treatments save lives. Visit certified health centers today.",
+    "reels": "Before you buy that unverified remedy trending online, listen to our local medical experts. Kenyan health professionals confirm that approved vaccines and clinic treatments are the proven way to protect your family and save lives. Misinformation costs lives, but real science keeps us safe. Visit a certified health facility today."
   },
   "spend_usd": 0.0
 }
