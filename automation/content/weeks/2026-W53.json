@@ -6748,13 +6748,191 @@
       "fb_story_id": "1645084975347480",
       "yt_id": "TSn8Cz33tfE",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w53-hot-0101",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Patients",
+      "line": "SHA rolled out *new rules* for Kenyans seeking treatment at hospitals from 1 January.",
+      "fact": "SHA issued guidelines requiring patients to confirm active registration before getting hospital treatment.",
+      "message": "Patients must verify active SHA registration before receiving hospital treatment under new January rules.",
+      "action": "Visit your nearest SHA office or check the SHA portal to confirm your registration.",
+      "beats": [
+        "SHA announced new rules for *hospital visits* starting 1 January.",
+        "Patients must confirm *active registration* before seeing a doctor.",
+        "Hospitals will check member status directly on the SHA portal.",
+        "Have you used your *SHA cover* at a hospital yet?"
+      ],
+      "photo_query": "hospital ward Kenya",
+      "source": "Kenyans.co.ke, 2027-01-01",
+      "caption": "SHA announced new rules for patients seeking hospital care from 1 January. Patients must verify active registration on the portal before receiving covered treatment. Update your details early to prevent hospital delays.\n\nHave you used your SHA cover at a hospital yet?\n\n#SHA #SautiYaMwananchi #KenyaOnRecord",
+      "who": "Social Health Authority",
+      "where": "National",
+      "when": "1 Jan 2027",
+      "side": "government",
+      "tone": "explainer",
+      "impact": "Patients without verified SHA registration risk delays when accessing hospital care.",
+      "bg": "usiku",
+      "publish_at": "2027-01-01T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "FKF President Hussein Mohammed announced a FIFA plan to build 50 mini-stadiums in Kenyan schools.",
+        "Benni McCarthy takes over at Al Merrikh on a one-year deal right after leaving Harambee Stars."
+      ],
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "SHA Announces New Rules for Kenyans Seeking Treatment From January",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUWpZalRHQnM2eVh0cGF3Vk14MTZKVU41VHRydVc3cXlUcHpGcDdCZTlGbFVaQmZRSkFBam0xT29fS3F4Y1RmTWRQa2hHdzRmSzhjYzA1TEhJLTVmZm5FeWZiWDM2czhSNkN2WmljTENFN0JobTR6Y3dtZGhkYWFxeGI0VjhORlp0R3V5dUZiSEVqaWczU1VDaHc1bG1oVXJtZ0RvZ0NMQ1BmR1JweEE?oc=5",
+          "published": "2027-01-01"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.1/10. Remove textbook framing like 'SHA announced new rules' and cite the actual document or directive reference."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 4,
+        "craft": 4,
+        "picture": 4,
+        "hold": 4,
+        "demand": 3,
+        "action": 3,
+        "fair": 7,
+        "impact": 4,
+        "human": 3,
+        "avg": 4.1,
+        "note": "Remove textbook framing like 'SHA announced new rules' and cite the actual document or directive reference."
+      },
+      "drafted_at": "2027-01-01T11:33:38.296705+03:00",
+      "replaced_by": "2026-w53-hot-0101-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0101-photo.jpg",
+      "photo_credit": "Photo: Kenyans.co.ke · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/130622-sha-bars-hospitals-without-new-contracts-treating-patients-under-scheme",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0101-photo-2.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: Kenyans.co.ke",
+          "title": "SHA Announces New Rules for Kenyans Seeking Treatment From January"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "SHA Explains How Kenyans Unable to Pay Contributions Can Access Healthcare"
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4393
+    },
+    {
+      "id": "2026-w53-hot-0101-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "KRA has opened the portal for *2026 tax returns* on iTax.",
+      "fact": "Every Kenyan with an active PIN must file an income tax or Nil return.",
+      "message": "KRA has opened the iTax portal for 2026 income tax and Nil returns.",
+      "source": "People Daily, 2027-01-01",
+      "photo_query": "Kenya Revenue Authority Nairobi",
+      "beats": [
+        "KRA opened the portal for *2026 returns* on 1 January.",
+        "Filing a *Nil return* takes under five minutes online.",
+        "Every taxpayer with a PIN must file before *30 June*.",
+        "Did you pay anyone to file your *KRA returns* last year?"
+      ],
+      "action": "Save this post and file your 2026 return early on iTax",
+      "caption": "KRA opened the portal for 2026 income tax and Nil returns on 1 January.\n\nEvery Kenyan with an active PIN must file before 30 June.\n\nSave this to file early, or send it to a friend who needs to file.\n\nDid you pay anyone to file your returns last year?\n\n#KRA #TaxReturns #KenyaOnRecord",
+      "who": "Kenya Revenue Authority",
+      "where": "National",
+      "when": "1 January 2027",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "All taxpayers must file 2026 income or Nil returns to stay compliant.",
+      "bg": "usiku",
+      "publish_at": "2027-01-01T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "FKF President Hussein Mohammed announced a FIFA plan to build 50 mini-stadiums in Kenyan schools.",
+        "Benni McCarthy takes over at Al Merrikh on a one-year deal right after leaving Harambee Stars.",
+        "Patients must verify active SHA registration before receiving hospital treatment under new January rules."
+      ],
+      "version": 1,
+      "quotes": [],
+      "status": "approved",
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Don’t wait until April 30: How to file your 2026 KRA income tax or Nil returns on iTax",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOUVNdklGVUFFdndKTzFZbTc0a3U0QjFGY1B4SktKSnRiOUUySTBPcVNFdVk4VmRSaHozQ2hDMW80MFhqZDRMVHVfcEFGUzRzekJNYmJnRTlGTURxMGxJOHN6d3pTdjlES2R3Skx4Zm45ZWNCV1NhNkNqV3J5VS1uWmxlYk1sZ0lpUDdwU1lLSVZiMFJZSVd1YkZtNHoxX2owQV9MVDV1U2JJd1NqLW5TNUpyWncwU2F4?oc=5",
+          "published": "2027-01-01"
+        }
+      ],
+      "fix": "failed a guard rule",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 8,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 8,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 8,
+        "action": 8,
+        "fair": 8,
+        "impact": 8,
+        "human": 8,
+        "avg": 7.9,
+        "note": "Remove the generic hashtags to avoid machine-generated penalties."
+      },
+      "drafted_at": "2027-01-01T11:40:34.235810+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0101-r2-photo.jpg",
+      "photo_credit": "Photo: Affandy Murad / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Wikimania_2025_4_09_Aug_2025_KRA_Kenya_Revenue_Authority_Barcode_by_Affandy_Murad.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Affandy Murad / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4394,
+      "auto": true,
+      "decided_at": "2027-01-01T11:49:39.357384+03:00"
     }
   ],
   "scripts": {
-    "radio": "Welcome to your Kenya on Record community radio update.\n\nFormer Harambee Stars coach Benni McCarthy has officially taken over at Sudanese giants Al Merrikh on a one-year deal, coming right on the heels of his departure from our national team setup.\n\nWhile coaching transitions are part of football, the rapid turnover in Kenya points to a deeper systemic issue. Harambee Stars has struggled with technical stability for years, frequently cycling through coaches without offering the structural support, resources, or long-term strategy required to build a winning team.\n\nWhen experienced tacticians leave so quickly, sports lovers and taxpayers deserve answers. Is Football Kenya Federation offering professional working conditions that retain top talent, or are administrative bottlenecks forcing coaches out? Sustainable sports growth requires clear contracts, timely compensation, and long-term planning. Without these, our national team will remain a temporary pitstop rather than a serious continental contender.\n\nKwa ufupi: Aliyegeuka kocha wa Harambee Stars, Benni McCarthy, amejiunga na Al Merrikh ya Sudan baada ya kuondoka nchini. Ni lazima shirikisho la soka nchini liweke uwazi na miundo mbinu thabiti ili kuzuia mabadiliko ya mara kwa mara ya makocha.",
-    "voice_note": "Habari zenu, here is your Kenya on Record quick update. Benni McCarthy has just signed a one-year contract with Sudan's Al Merrikh immediately after leaving Harambee Stars. This quick exit raises serious questions about the management and technical stability of our national team. Why are we constantly losing coaches after short stints? Sports administrators must be held accountable for creating stable, professional environments if Kenyan football is ever to compete at the highest level. Pass this along and let us know your thoughts.",
-    "sms": "Usiibiwe: Demand accountability in sports leadership. Public funds and federation contracts must be transparent to protect football. - Kenya on Record",
-    "reels": "[VISUAL: Quick cuts of Benni McCarthy on the pitch, Harambee Stars highlights, and Al Merrikh announcement]\n\nVOICEOVER: Barely out the door at Harambee Stars, Benni McCarthy heads to Sudan's Al Merrikh on a one-year deal. Another quick exit from our national bench. Until we demand transparency and stability from sports administration, Kenyan football will keep starting from scratch. Is it time for fresh leadership at FKF?"
+    "radio": "Habari zenu, this is Kenya on Record. It is that time of the year again. The Kenya Revenue Authority has officially opened the iTax portal for your 2026 income tax and Nil returns.\n\nWe all know how this story usually plays out. Millions of us wait until June 30th at 11 PM to log in, only for the portal to crash, leaving thousands stranded with avoidable penalties. The window is open today. If you are formally employed, start asking your employer for your P9 form now. If you run a biashara or work freelance, organize your books early. And if you had no taxable income in 2026, you are still required by law to submit a Nil return.\n\nHere is the accountability check: filing on iTax is entirely free. Every year, opportunistic brokers and cyber café fraudsters rip off citizens, charging exorbitant fees or phishing for portal passwords. Guard your KRA credentials like you guard your PIN. Let us not give public institutions an excuse to blame server overload at the deadline—let us file early and demand efficiency in return.\n\nKwa ufupi: KRA imefungua mtandao wa iTax kwa ajili ya kuwasilisha ushuru wa mwaka 2026 pamoja na Nil returns. Usisubiri hadi dakika ya mwisho mwezi Juni. Kuwasilisha ushuru ni bure; linda nywila yako na ujihadhari na matapeli.",
+    "voice_note": "Hey everyone, quick heads-up from Kenya on Record. KRA has officially opened the iTax portal for 2026 tax returns and Nil returns. Yes, the June 30th deadline feels miles away, but we all know what happens when everyone logs in during the final week—the servers freeze, anxiety spikes, and avoidable penalties hit your account. If you did not earn an income in 2026, filing a Nil return takes less than three minutes on your phone. If you are employed, follow up on your P9 form now. Most importantly, remind your circles: KRA does not charge any fee to file returns on iTax, and no genuine officer will ever ask for your password or ask you to send M-Pesa. Log in, get it done early, keep your records straight, and save yourself the headache. Forward this to the family and chama groups.",
+    "sms": "USIIBIWE: KRA iTax portal is open for 2026 returns. Filing is free. Never pay anyone to file a Nil return or share your password with strangers. Stay alert.",
+    "reels": "The iTax portal is now officially open for your 2026 income tax and Nil returns. We technically have six months, but we already know the routine: June comes, the system freezes, and penalties follow. If you had no income, file a Nil return today. If you are employed, demand your P9 early. Filing is completely free—do not let anyone con you into paying for basic compliance. File early, stay clean, and stay accountable."
   },
   "spend_usd": 0.0
 }
