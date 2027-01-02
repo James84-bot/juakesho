@@ -757,98 +757,23 @@
       "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
-      "id": "2026-w53-d6-sauti-r2",
+      "id": "2026-w53-d6-sauti-r3",
       "template": "sauti",
       "bg": "usiku",
       "lane": "everyone",
-      "publish_at": "2027-01-02T14:00:00+03:00",
+      "publish_at": "2027-01-02T15:14:00+03:00",
       "series": "The World Is Building",
       "angle": "future",
-      "version": 1,
+      "version": 2,
+      "status": "needs_human",
       "fix": "failed a guard rule",
-      "material": {
-        "kind": "future",
-        "key": "news:https://news.google.com/rss/articles/CBMitAFBVV95cUxOdkQ2SnN5eldKcnVYdDdpUFlvNExEZlhOMWF2blJoT2lMZWxNREFmcml5MFNXSTVOVmxiWU1lQ0xJOXkxWkhXYkVfVjVNX1lfazJLODd6ZTFHb19pUnJObFhUcGI1UjhjMTdaTEFWSG9IWGZWM25JUGdoNTBSMDhiakNXQnMwd29JX2ZkX3UyQ09wZUx1eDNOUVRtTWIxN1dqYm9iTklEYVMtVXFKaERvQnNTM2bSAbQBQVVfeXFMUE5zSnBUZzNUNlB4N25Xb3hwdXA3b3dua0lFbDVHOWdrb3FRd3VWb3FoNWpNVzk3YnNWLWd5d3lWa0lwVnp0cGlSa1d2cTY1aG5VOGxzb3dSV3ZUVHhnbWhVZXU2NWE5NmFObEVkTV9oUGU3eE9NY2N6MkN3Q0RPcnBwbTlweTMxbXhyOTdYalNud1J5TEYwX0ZMYktISmJBY2FLQ2FRWEFBT0lLRU80SmhEWXdV?oc=5",
-        "title": "Japan to launch first military satellite to detect threats in space",
-        "outlet": "South China Morning Post",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdkQ2SnN5eldKcnVYdDdpUFlvNExEZlhOMWF2blJoT2lMZWxNREFmcml5MFNXSTVOVmxiWU1lQ0xJOXkxWkhXYkVfVjVNX1lfazJLODd6ZTFHb19pUnJObFhUcGI1UjhjMTdaTEFWSG9IWGZWM25JUGdoNTBSMDhiakNXQnMwd29JX2ZkX3UyQ09wZUx1eDNOUVRtTWIxN1dqYm9iTklEYVMtVXFKaERvQnNTM2bSAbQBQVVfeXFMUE5zSnBUZzNUNlB4N25Xb3hwdXA3b3dua0lFbDVHOWdrb3FRd3VWb3FoNWpNVzk3YnNWLWd5d3lWa0lwVnp0cGlSa1d2cTY1aG5VOGxzb3dSV3ZUVHhnbWhVZXU2NWE5NmFObEVkTV9oUGU3eE9NY2N6MkN3Q0RPcnBwbTlweTMxbXhyOTdYalNud1J5TEYwX0ZMYktISmJBY2FLQ2FRWEFBT0lLRU80SmhEWXdV?oc=5",
-        "published": "2026-12-29",
-        "kenya": null
-      },
-      "source": "South China Morning Post, 2026-12-29",
-      "event_query": "Japan launch first military satellite detect",
-      "photo_query": "Kenya police vehicle Nairobi",
-      "where": "Japan",
-      "when": "29 Dec 2026",
-      "impact": "",
-      "kicker": "POLICE REFORMS",
-      "line": "New unit changes take effect ahead of the 2027 polls.",
-      "fact": "The National Police Service restructured units in Nairobi ahead of 2027.",
-      "beats": [
-        "The National Police Service instituted structural changes across units for 2027.",
-        "The Inspector-General must publish the full unit deployment list.",
-        "What do you expect from the police during elections?"
-      ],
-      "side": "none",
-      "tone": "explainer",
-      "who": "Inspector-General of Police",
-      "message": "New police unit changes take effect ahead of the 2027 polls.",
-      "action": "Read the police changes report on kenyans.co.ke.",
-      "caption": "The National Police Service instituted structural changes across units for 2027. #KenyaPolice #TheYearOfTheRecord #KenyaOnRecord",
-      "source_links": [
-        {
-          "outlet": "South China Morning Post",
-          "title": "Japan to launch first military satellite to detect threats in space",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdkQ2SnN5eldKcnVYdDdpUFlvNExEZlhOMWF2blJoT2lMZWxNREFmcml5MFNXSTVOVmxiWU1lQ0xJOXkxWkhXYkVfVjVNX1lfazJLODd6ZTFHb19pUnJObFhUcGI1UjhjMTdaTEFWSG9IWGZWM25JUGdoNTBSMDhiakNXQnMwd29JX2ZkX3UyQ09wZUx1eDNOUVRtTWIxN1dqYm9iTklEYVMtVXFKaERvQnNTM2bSAbQBQVVfeXFMUE5zSnBUZzNUNlB4N25Xb3hwdXA3b3dua0lFbDVHOWdrb3FRd3VWb3FoNWpNVzk3YnNWLWd5d3lWa0lwVnp0cGlSa1d2cTY1aG5VOGxzb3dSV3ZUVHhnbWhVZXU2NWE5NmFObEVkTV9oUGU3eE9NY2N6MkN3Q0RPcnBwbTlweTMxbXhyOTdYalNud1J5TEYwX0ZMYktISmJBY2FLQ2FRWEFBT0lLRU80SmhEWXdV?oc=5",
-          "published": "2026-12-29"
-        }
-      ],
-      "status": "awaiting",
       "guard": {
         "errors": [
-          "beats[0] is too long: max 12 words / 72 characters",
-          "'2027' is not in this post's material (Japan to launch first military satellite to detect threats in space): use only the numbers it gives",
-          "the linked report is not about this story (Japan to launch first military satellite to detect threats in space): use the headline id of the report this post is really based on",
-          "weak: editor scored 3.2/10. Match the news source and story content instead of mixing an unrelated Japanese satellite source with a local police template."
+          "no report this week of another country or company building the future (AI, data centres, chips, robots, space), so The World Is Building has nothing real to show"
         ],
-        "warnings": [
-          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
-          "caption has no send/share/save call: sends and saves drive reach"
-        ]
+        "warnings": []
       },
-      "critic": {
-        "hook": 4,
-        "send": 3,
-        "clarity": 5,
-        "fresh": 3,
-        "voice": 4,
-        "craft": 4,
-        "picture": 2,
-        "hold": 4,
-        "demand": 1,
-        "action": 2,
-        "fair": 5,
-        "impact": 3,
-        "human": 2,
-        "avg": 3.2,
-        "note": "Match the news source and story content instead of mixing an unrelated Japanese satellite source with a local police template."
-      },
-      "trend": "#TheYearOfTheRecord",
-      "drafted_at": "2027-01-02T12:57:30.758298+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-d6-sauti-r2-photo.jpg",
-      "photo_credit": "Flags: Wikimedia Commons (public domain)",
-      "photo_kind": "mark",
-      "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg",
-      "shot_info": [
-        {
-          "credit": "Flags: Wikimedia Commons (public domain)",
-          "title": ""
-        }
-      ],
-      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "reel": true,
-      "tg_msg": 4470
+      "drafted_at": "2027-01-02T14:30:58.157112+03:00"
     },
     {
       "id": "2026-w53-hot-1228m",
@@ -8389,13 +8314,489 @@
       "fb_story_id": "2761171610965678",
       "yt_id": "nK9RCJQbJEM",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w53-hot-0102a",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Sports fans",
+      "line": "Nairobi hosted a major *football* match between Bayern Munich and Ajax at the Talanta Stadium.",
+      "fact": "The match brought international football clubs to Kenya for a high-profile fixture.",
+      "source": "Daily Nation, 2027-01-02",
+      "photo_query": "Nairobi skyline stadium",
+      "message": "Nairobi hosted a major football match between Bayern Munich and Ajax.",
+      "action": "Check the match stats and highlights on sports news portals.",
+      "beats": [
+        "Nairobi hosted a major *football* match between Bayern Munich and Ajax.",
+        "The fixture brought top international clubs to the Talanta Stadium.",
+        "Fans turned out to watch world-class football live in the city.",
+        "Did you watch the match at the stadium?"
+      ],
+      "caption": "Nairobi hosted a major football match between Bayern Munich and Ajax at the Talanta Stadium.\n\nDid you watch the match at the stadium?\n\n#TheYearOfTheRecord #KenyaOnRecord #TalantaStadium",
+      "who": "FKF and Sports Ministry",
+      "where": "Nairobi",
+      "when": "02 Jan 2027",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Sports fans experienced top-tier international club football live in Nairobi.",
+      "bg": "usiku",
+      "publish_at": "2027-01-02T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Hospitals halt SHA services over unpaid money still owed, leaving patients stranded without care.",
+        "Small investors using mobile apps deserve immediate clarity and prompt payout of their company dividends.",
+        "The High Court saved Telkom Kenya from liquidation over a Sh14 billion tower lease debt.",
+        "IPOA must establish the truth behind the fatal police shooting of the murder suspect."
+      ],
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Bayern vs Ajax: The numbers behind Nairobi’s big football match",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS3pzMnRoVFNNZTBZbEJ2d0xaYVFfMVI1ZlNhVWRuakdMRzRGX2d2Z3p4eXJVOWNlT2h2cDdsNVJHVGM5dmxkaGh5X2JtMkp0TEZzaS0tV3Ftd2RaZTJ1TEd6d2JpSzA0RWluMUhFYW16d3FUeFBYQU1zRmYxT0ZaMDZFZzRwam1nekRQV2FaSU5JRGRMeFZWMFl6OUJ2NXNvMEJxVFE5TXBkamxHRXdna3F1dHpxdw?oc=5",
+          "published": "2027-01-02"
+        }
+      ],
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.5/10. Use specific numbers from the match report, such as attendance or ticket prices, instead of a generic summary."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 4,
+        "clarity": 5,
+        "fresh": 4,
+        "voice": 5,
+        "craft": 5,
+        "picture": 4,
+        "hold": 5,
+        "demand": 3,
+        "action": 5,
+        "fair": 6,
+        "impact": 4,
+        "human": 4,
+        "avg": 4.5,
+        "note": "Use specific numbers from the match report, such as attendance or ticket prices, instead of a generic summary."
+      },
+      "trend": "#TheYearOfTheRecord",
+      "drafted_at": "2027-01-02T14:21:20.056552+03:00",
+      "replaced_by": "2026-w53-hot-0102a-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0102a-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/official-bundesliga-match-ball-set-for-bayern-munich-ajax-clash-in-nairobi/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "Official Bundesliga match ball set for Bayern Munich–Ajax clash in Nairobi"
+        }
+      ],
+      "tv_clip": {
+        "channel": "KTN News",
+        "title": "Bayern Munich vs Ajax: Gianni Infantino to Headline Talanta Stadium Opening",
+        "url": "https://www.youtube.com/watch?v=C-hNsxVQEGw"
+      },
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4483,
+      "closed_why": "2026-w53-hot-0102a-r2 went out for this slot"
+    },
+    {
+      "id": "2026-w53-hot-0102a-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Sports Fans",
+      "line": "Bayern and Ajax met in Nairobi for a major football match at the Talanta Stadium.",
+      "fact": "Nairobi hosted Bayern Munich and Ajax for a showcase fixture on New Year's Day.",
+      "message": "Nairobi hosted Bayern Munich and Ajax for a major football match at Talanta Stadium.",
+      "action": "Check the match stats and highlights on national sports news today.",
+      "beats": [
+        "Bayern and Ajax met in *Nairobi* for a major football match.",
+        "The fixture brought international clubs to Talanta Stadium.",
+        "Fans filled the stands to watch the New Year match.",
+        "Did you watch the match at the *stadium*?"
+      ],
+      "photo_query": "football stadium Kenya",
+      "source": "Daily Nation, 2027-01-02",
+      "caption": "Bayern and Ajax met in Nairobi for a major football match at Talanta Stadium. Did you watch the match at the stadium?\n\n#TheYearOfTheRecord #KenyaOnRecord",
+      "who": "FKF and Sports Ministry",
+      "where": "Nairobi",
+      "when": "1 Jan 2027",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Football fans in Kenya witnessed international clubs play live in Nairobi.",
+      "bg": "usiku",
+      "publish_at": "2027-01-02T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Hospitals halt SHA services over unpaid money still owed, leaving patients stranded without care.",
+        "Small investors using mobile apps deserve immediate clarity and prompt payout of their company dividends.",
+        "The High Court saved Telkom Kenya from liquidation over a Sh14 billion tower lease debt.",
+        "IPOA must establish the truth behind the fatal police shooting of the murder suspect.",
+        "Nairobi hosted a major football match between Bayern Munich and Ajax."
+      ],
+      "version": 1,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Bayern vs Ajax: The numbers behind Nairobi’s big football match",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS3pzMnRoVFNNZTBZbEJ2d0xaYVFfMVI1ZlNhVWRuakdMRzRGX2d2Z3p4eXJVOWNlT2h2cDdsNVJHVGM5dmxkaGh5X2JtMkp0TEZzaS0tV3Ftd2RaZTJ1TEd6d2JpSzA0RWluMUhFYW16d3FUeFBYQU1zRmYxT0ZaMDZFZzRwam1nekRQV2FaSU5JRGRMeFZWMFl6OUJ2NXNvMEJxVFE5TXBkamxHRXdna3F1dHpxdw?oc=5",
+          "published": "2027-01-02"
+        }
+      ],
+      "quotes": [],
+      "status": "approved",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.8/10. Replace the generic action beat with a genuine question about ticket prices or match turnout."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 7,
+        "clarity": 9,
+        "fresh": 8,
+        "voice": 7,
+        "craft": 7,
+        "picture": 7,
+        "hold": 6,
+        "demand": 8,
+        "action": 5,
+        "fair": 7,
+        "impact": 6,
+        "human": 6,
+        "avg": 6.8,
+        "note": "Replace the generic action beat with a genuine question about ticket prices or match turnout."
+      },
+      "trend": "#TheYearOfTheRecord",
+      "drafted_at": "2027-01-02T14:22:32.768462+03:00",
+      "replaced_by": "2026-w53-hot-0102a-r3",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0102a-r2-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/official-bundesliga-match-ball-set-for-bayern-munich-ajax-clash-in-nairobi/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "Official Bundesliga match ball set for Bayern Munich–Ajax clash in Nairobi"
+        }
+      ],
+      "tv_clip": {
+        "channel": "KTN News",
+        "title": "Bayern Munich vs Ajax: Gianni Infantino to Headline Talanta Stadium Opening",
+        "url": "https://www.youtube.com/watch?v=C-hNsxVQEGw"
+      },
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4484,
+      "auto": true,
+      "decided_at": "2027-01-02T14:49:33.490024+03:00",
+      "auto_why": "best of 5 version(s): editor 6.8/10, every other check passed"
+    },
+    {
+      "id": "2026-w53-hot-0102a-r3",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Sports fans",
+      "line": "Nairobi hosted Bayern Munich and Ajax for a major *football* match at Talanta Stadium.",
+      "fact": "Bayern Munich played Ajax at Nairobi's newly constructed Talanta Stadium.",
+      "source": "Daily Nation, 2027-01-02",
+      "photo_query": "football stadium Kenya",
+      "message": "Nairobi hosted a major international football match between Bayern Munich and Ajax at Talanta Stadium.",
+      "action": "Check the match schedule and support local sports infrastructure development.",
+      "beats": [
+        "Nairobi hosted *Bayern* Munich and Ajax at Talanta Stadium.",
+        "The match drew thousands of fans to the new venue.",
+        "International fixtures test our stadium readiness and logistics.",
+        "Did you watch the match at the *stadium* or on TV?"
+      ],
+      "caption": "Talanta Stadium hosted the big clash between Bayern Munich and Ajax right here in Nairobi. Did you watch the match live or on TV? 👇\n\n#TalantaStadium #TheYearOfTheRecord #KenyaOnRecord",
+      "who": "FKF and Sports Ministry",
+      "where": "Nairobi",
+      "when": "2 January 2027",
+      "side": "none",
+      "tone": "credit",
+      "impact": "International matches boost local sports tourism and stadium readiness.",
+      "bg": "usiku",
+      "publish_at": "2027-01-02T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Hospitals halt SHA services over unpaid money still owed, leaving patients stranded without care.",
+        "Small investors using mobile apps deserve immediate clarity and prompt payout of their company dividends.",
+        "The High Court saved Telkom Kenya from liquidation over a Sh14 billion tower lease debt.",
+        "IPOA must establish the truth behind the fatal police shooting of the murder suspect.",
+        "Nairobi hosted a major football match between Bayern Munich and Ajax.",
+        "Nairobi hosted Bayern Munich and Ajax for a major football match at Talanta Stadium."
+      ],
+      "version": 2,
+      "fix": "failed a guard rule",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Bayern vs Ajax: The numbers behind Nairobi’s big football match",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS3pzMnRoVFNNZTBZbEJ2d0xaYVFfMVI1ZlNhVWRuakdMRzRGX2d2Z3p4eXJVOWNlT2h2cDdsNVJHVGM5dmxkaGh5X2JtMkp0TEZzaS0tV3Ftd2RaZTJ1TEd6d2JpSzA0RWluMUhFYW16d3FUeFBYQU1zRmYxT0ZaMDZFZzRwam1nekRQV2FaSU5JRGRMeFZWMFl6OUJ2NXNvMEJxVFE5TXBkamxHRXdna3F1dHpxdw?oc=5",
+          "published": "2027-01-02"
+        }
+      ],
+      "quotes": [],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 3.9/10. Use the actual scoreline, crowd figures, or financial impact instead of generic statements about stadium readiness."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 4,
+        "send": 3,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 4,
+        "craft": 4,
+        "picture": 3,
+        "hold": 4,
+        "demand": 4,
+        "action": 3,
+        "fair": 7,
+        "impact": 4,
+        "human": 3,
+        "avg": 3.9,
+        "note": "Use the actual scoreline, crowd figures, or financial impact instead of generic statements about stadium readiness."
+      },
+      "trend": "#TheYearOfTheRecord",
+      "drafted_at": "2027-01-02T14:23:32.337759+03:00",
+      "replaced_by": "2026-w53-hot-0102a-r4",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0102a-r3-photo.jpg",
+      "photo_credit": "Photo: KBC",
+      "photo_kind": "posted",
+      "photo_outlet": "KBC",
+      "photo_source": "https://www.kbc.co.ke/official-bundesliga-match-ball-set-for-bayern-munich-ajax-clash-in-nairobi/",
+      "shot_info": [
+        {
+          "credit": "Photo: KBC",
+          "title": "Official Bundesliga match ball set for Bayern Munich–Ajax clash in Nairobi"
+        }
+      ],
+      "tv_clip": {
+        "channel": "KTN News",
+        "title": "Bayern Munich vs Ajax: Gianni Infantino to Headline Talanta Stadium Opening",
+        "url": "https://www.youtube.com/watch?v=C-hNsxVQEGw"
+      },
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4485,
+      "closed_why": "2026-w53-hot-0102a-r2 went out for this slot"
+    },
+    {
+      "id": "2026-w53-hot-0102a-r4",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Sports Fans",
+      "line": "Benni *McCarthy* signed a one-year deal with Sudanese club Al-Merrikh after leaving Harambee Stars.",
+      "fact": "Former Harambee Stars coach Benni McCarthy signed a one-year contract with Sudanese club Al-Merrikh.",
+      "message": "Benni McCarthy joins Sudanese giants Al-Merrikh on a one-year contract after his stint in Kenya.",
+      "action": "Check Al-Merrikh fixtures this weekend to track his first match.",
+      "beats": [
+        "Benni *McCarthy* signed a one-year deal with Al-Merrikh.",
+        "The former Harambee Stars coach takes charge of the Sudanese giants.",
+        "He joins the club following his exit from the national team.",
+        "Tell us below: will McCarthy succeed in Sudan?"
+      ],
+      "photo_query": "football stadium Khartoum",
+      "source": "Daily Nation, 2027-01-01",
+      "caption": "Benni McCarthy has a new home at Al-Merrikh after leaving Harambee Stars behind.\n\nTell us below: will McCarthy succeed in Sudan?\n\n#TheYearOfTheRecord #KenyaOnRecord",
+      "who": "Benni McCarthy",
+      "where": "Nairobi",
+      "when": "01 Jan 2027",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Kenyan football fans watch as former national coach takes up a new regional club role.",
+      "bg": "usiku",
+      "publish_at": "2027-01-02T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Hospitals halt SHA services over unpaid money still owed, leaving patients stranded without care.",
+        "Small investors using mobile apps deserve immediate clarity and prompt payout of their company dividends.",
+        "The High Court saved Telkom Kenya from liquidation over a Sh14 billion tower lease debt.",
+        "IPOA must establish the truth behind the fatal police shooting of the murder suspect.",
+        "Nairobi hosted a major football match between Bayern Munich and Ajax.",
+        "Nairobi hosted Bayern Munich and Ajax for a major football match at Talanta Stadium.",
+        "Nairobi hosted a major international football match between Bayern Munich and Ajax at Talanta Stadium."
+      ],
+      "version": 3,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "status": "replaced",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "McCarthy lands Al-Merrikh job after turbulent Kenya exit",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTk05RUtoZVlod0ZFalU3Yklra2FQYlRadFZ0XzAxUHd3TXdWZ2NMOFdyRXRSU2lEa1FfdTlFblJGV3lxYmFxbjNSSzlGWUlSS2l1VzBnVEVBdHlTR0NzdkZ4aGp6MmdZRE85M3FFWnkxN3k0S1dTNmFfSGRFQnhqbmlMeUl4ZERHMU5xM0tZNFA0cUdDUC1OMEdoT255dnl6SlhnU0M2dlRWakxGZVE?oc=5",
+          "published": "2027-01-01"
+        }
+      ],
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.8/10. Tie the story to Kenya’s current football chatter (e.g., the Harambee Stars’ coaching saga) and use a vivid Khartoum‑stadium photo that shows McCarthy on the pitch to boost hook, demand and picture scores."
+        ],
+        "warnings": []
+      },
+      "critic": {
+        "hook": 4,
+        "send": 4,
+        "clarity": 8,
+        "fresh": 5,
+        "voice": 8,
+        "craft": 7,
+        "picture": 4,
+        "hold": 5,
+        "demand": 3,
+        "action": 7,
+        "fair": 8,
+        "impact": 5,
+        "human": 8,
+        "avg": 5.8,
+        "note": "Tie the story to Kenya’s current football chatter (e.g., the Harambee Stars’ coaching saga) and use a vivid Khartoum‑stadium photo that shows McCarthy on the pitch to boost hook, demand and picture scores."
+      },
+      "trend": "#TheYearOfTheRecord",
+      "drafted_at": "2027-01-02T14:24:55.946747+03:00",
+      "replaced_by": "2026-w53-hot-0102a-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0102a-r4-photo.jpg",
+      "photo_credit": "Photo: Bryn Pinzgauer / Wikimedia, CC BY 2.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/w/index.php?curid=60050527",
+      "shot_info": [
+        {
+          "credit": "Photo: Bryn Pinzgauer / Wikimedia, CC BY 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4486,
+      "closed_why": "2026-w53-hot-0102a-r2 went out for this slot"
+    },
+    {
+      "id": "2026-w53-hot-0102a-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Athletics fans",
+      "line": "Ferdinand Omanyala has set his *three-meet plan*: Beijing 2027, Los Angeles 2028 and Nairobi 2029.",
+      "fact": "His plan puts the home championship, Nairobi 2029, last on the list of three meets.",
+      "source": "Daily Nation, 2027-01-02",
+      "message": "Omanyala's plan runs three years: Beijing 2027, Los Angeles 2028 and Nairobi 2029.",
+      "action": "Save the dates: Beijing 2027, Los Angeles 2028, Nairobi 2029.",
+      "beats": [
+        "Omanyala is planning *three* championships: 2027, 2028 and 2029.",
+        "Beijing 2027 comes first, then Los Angeles in 2028.",
+        "Nairobi 2029 is the third stop on his plan.",
+        "Which of the three would you buy a ticket for?"
+      ],
+      "photo_query": "athletics track Kenya",
+      "caption": "Omanyala has named his targets: Beijing 2027, Los Angeles 2028, Nairobi 2029. The home meet comes last on the list.\n\nWhich of the three would you travel for?\n\n#Athletics #TheYearOfTheRecord #KenyaOnRecord",
+      "who": "Ferdinand Omanyala, sprinter",
+      "where": "National",
+      "when": "2 Jan 2027",
+      "side": "none",
+      "tone": "credit",
+      "impact": "Kenyan fans get a three-year plan to follow from a homegrown sprinter.",
+      "bg": "usiku",
+      "publish_at": "2027-01-02T15:30:00+03:00",
+      "hot": true,
+      "beat": "sport",
+      "avoid": [
+        "Hospitals halt SHA services over unpaid money still owed, leaving patients stranded without care.",
+        "Small investors using mobile apps deserve immediate clarity and prompt payout of their company dividends.",
+        "The High Court saved Telkom Kenya from liquidation over a Sh14 billion tower lease debt.",
+        "IPOA must establish the truth behind the fatal police shooting of the murder suspect.",
+        "Nairobi hosted a major football match between Bayern Munich and Ajax.",
+        "Nairobi hosted Bayern Munich and Ajax for a major football match at Talanta Stadium.",
+        "Nairobi hosted a major international football match between Bayern Munich and Ajax at Talanta Stadium.",
+        "Benni McCarthy joins Sudanese giants Al-Merrikh on a one-year contract after his stint in Kenya."
+      ],
+      "version": 4,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "Omanyala’s grand plan: Beijing 2027, LA 2028, and Nairobi 2029",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMVFXTUF5STA3VEMtQkVEZGRNM3drdk81eDF6b1RHVVdkV3d0amRNVFdVaXpzaFp0c0toWENrUE1NTUR1aVRMTjNGSTY4TWo2N203ZzFnbFlNZjJCLThKOHZDanFpRkowSG5sZ1JLYkItRTZKR1p2b2hITXlXNnB5T3ZHVVAyQ2VuaWJNMzRGdGhidTJsNU5BZEFNU3g1RWQ1bXBiU2hpMnRMX2NldUJYM2NLMkY?oc=5",
+          "published": "2027-01-02"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.2/10. Start with a punchy hook that ties Omanyala’s plan to a current Kenyan concern (e.g., upcoming championships or ticket prices) to grab scroll‑stoppers."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 8,
+        "fresh": 7,
+        "voice": 8,
+        "craft": 7,
+        "picture": 5,
+        "hold": 5,
+        "demand": 4,
+        "action": 6,
+        "fair": 8,
+        "impact": 5,
+        "human": 8,
+        "avg": 6.2,
+        "note": "Start with a punchy hook that ties Omanyala’s plan to a current Kenyan concern (e.g., upcoming championships or ticket prices) to grab scroll‑stoppers."
+      },
+      "trend": "#TheYearOfTheRecord",
+      "drafted_at": "2027-01-02T14:30:58.156999+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0102a-r5-photo.jpg",
+      "photo_credit": "Photo: Jorge Láscar from Bogotá, Colombia / Wikimedia Commons, CC BY-SA 2.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Parliament_Buildings,_Nairobi,_Kenya-21April2010.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Jorge Láscar from Bogotá, Colombia / Wikimedia Commons, CC BY-SA 2.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4487,
+      "closed_why": "2026-w53-hot-0102a-r2 went out for this slot"
     }
   ],
   "scripts": {
-    "radio": "Habari za wiki hii, mpenzi msikilizaji wa Kenya on Record. Mimi ni sauti yako ya uwajibikaji. Leo tunazungumzia pesa za umma na miradi ya kaunti ambayo imekwama licha ya mamilioni kutengwa kwenye bajeti. Inasikitisha kuona ujenzi wa zahanati na barabara ukisimama nusu njia huku viongozi wakinyamaza. Tunakumbusha wananchi wenzangu kwamba uwajibikaji hauanzia Nairobi tu; unaanzia mashinani kwetu. Kazi yetu ni kufuatilia, kuuliza maswali magumu, na kuhakikisha pesa za ushuru zinaleta maendeleo halisi badala ya kuishia mifukoni mwa wachache. Usikae kimya wakati haki yako inapigwa danadana. Kila mwananchi ana nguvu ya kudai uwajibikaji kupitia kura yako na sauti yako. Fuatilia kurasa zetu za Kenya on Record kwa taarifa zaidi na uendelee kuwa macho.\n\n[Kiswahili summary]: Hiki ni kipindi cha Kenya on Record kinachohimiza uwajibikaji mashinani. Tunakumbusha wananchi kufuatilia miradi ya kaunti iliyokwama na kushinikiza viongozi kutimiza ahadi zao kwa manufaa ya jamii yetu.",
-    "voice_note": "Mambo vipi mwananchi mwenzangu? Hapa ni Kenya on Record tukileta ukweli bila uoga. Wiki hii tunaangazia miradi ya kaunti iliyokwama na pesa za umma zinazopotea bure. Usikubali kudanganywa na siasa za mkono mtupu wakati ushuru wako unalipwa kila siku. Angalia miradi iliyo karibu nawe, uliza maswali, na ushiriki ili tuhakikishe mabadiliko ya kweli. Paza sauti yako kwa sababu Kenya ni yetu sote. Endelea kufuatilia Kenya on Record.",
-    "sms": "Usiibiwe: Kandarasi ya kaunti ikikwama mtaani kwako, usinyamaze. Uliza bajeti iliyotumika na uidai halmashauri ikamilishe mradi. Ushuru wako, haki yako.",
-    "reels": "Sauti yako ina nguvu kuliko ufisadi. Wakati mradi wa kaunti unakwama mtaani kwako na pesa za umma zinapotea, ukimya sio jibu. Kenya on Record tunasimama na wewe kufichua ukweli na kudai uwajibikaji. Usikubali kurudi nyuma. Fuatilia miradi, uliza maswali, na ulinde rasilimali zako. Hii ni nchi yetu."
+    "radio": "Good morning, listeners. This is your host, Amina, on Kenya on Record. Today we look at a bold proposal from marathon legend Eliud Kipchoge’s management team, known as Omanyala’s plan. Over the next three years they aim to host three major international events: first, a high‑profile athletics meet in Beijing in 2027, then a spectacular showcase in Los Angeles in 2028, and finally a home‑grown extravaganza right here in Nairobi in 2029.\n\nWhy does this matter for us? If the plan materialises, Kenya could benefit from increased tourism, foreign investment and a platform to inspire our young athletes. It also puts us on the global sporting map, showing that we can host world‑class events. However, there are concerns. The financing model is still unclear, and there are questions about how much of the revenue will stay in Kenya versus being siphoned abroad. Communities near the proposed venues need to be consulted, especially regarding land use, infrastructure upgrades and environmental impact.\n\nWe’ll be following this story closely, checking the contracts, the funding sources and the promises made to local stakeholders. Stay tuned for updates, and remember: accountability starts with informed citizens.\n\n---\n\nMuhtasari wa Kiswahili: Mpango wa Omanyala unalenga kuandaa matukio makubwa ya michezo huko Beijing 2027, Los Angeles 2028, na Nairobi 2029. Tutaangalia faida, changamoto, na jinsi ya kuhakikisha kwamba faida ikafika kwa Watanzania. Endelea kututazama kwa taarifa zaidi.",
+    "voice_note": "Hey team, it's Amina from Kenya on Record. Quick update on Omanyala’s three‑year plan: they’re eyeing a big athletics meet in Beijing for 2027, then a showcase in Los Angeles in 2028, and finally a home‑grown event in Nairobi in 2029. This could boost tourism and put Kenyan sport on the world stage, but we need transparency on funding and local impact. Keep an ear out for our deeper dive coming soon. Stay informed, stay engaged!",
+    "sms": "Usiibiwe: Kila tukio la kimataifa linalodai faida kwa Kenya, hakikisha unathibitisha vyanzo vya fedha na masharti ya kiuchumi kabla ya kuunga mkono.",
+    "reels": "This week’s top story: Omanyala’s ambitious three‑year plan to host elite athletics events in Beijing 2027, Los Angeles 2028 and Nairobi 2029. It promises tourism growth and global exposure for Kenyan sport, but questions remain on financing and local benefits. Stay with Kenya on Record for the full investigation."
   },
   "spend_usd": 0.0
 }
