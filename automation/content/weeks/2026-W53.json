@@ -400,93 +400,83 @@
       "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
-      "id": "2026-w53-d6-kenya-r2",
+      "id": "2026-w53-d6-kenya-r3",
       "template": "kenya",
       "lane": "diaspora",
       "series": "Built in Kenya",
-      "place": "Loiyangalani, Marsabit",
-      "line": "Lake Turkana Wind Power runs *365 turbines* to supply clean electricity.",
-      "fact": "Its 365 turbines in Loiyangalani, Marsabit County, can produce 310 megawatts.",
-      "source": "https://www.cnbc.com/2019/07/22/the-biggest-wind-farm-in-africa-is-officially-up-and-running.html",
-      "photo_query": "Lake Turkana Wind Power turbines Loiyangalani Marsabit Kenya",
-      "message": "Lake Turkana Wind Power produces 310 megawatts of clean energy using 365 wind turbines in Marsabit.",
-      "action": "Share this project with a friend to show clean energy built in Kenya.",
-      "side": "none",
-      "tone": "credit",
+      "place": "Garissa",
+      "line": "Garissa houses a grid-connected *solar* power plant with 54.65 megawatts.",
+      "fact": "With 54.65 megawatts installed, REREC calls it the largest grid-connected solar plant in East and Central Africa.",
+      "source": "https://rerec.co.ke/garissa-solar-power-plant.php",
+      "photo_query": "Garissa solar power plant Kenya",
+      "message": "Garissa hosts a solar power plant with 54.65 megawatts installed.",
+      "action": "Share this clean energy win from Garissa with a friend.",
       "beats": [
-        "Lake Turkana Wind Power produces *310 megawatts* of electricity.",
-        "The station runs *365 turbines* in Loiyangalani, Marsabit County.",
-        "Have you ever seen *wind turbines* in person?"
+        "Garissa hosts *54.65* megawatts of solar power capacity.",
+        "The plant supplies renewable energy to the national grid.",
+        "What do you think of clean *energy* projects in Kenya?"
       ],
-      "caption": "Lake Turkana Wind Power in Loiyangalani, Marsabit County, runs 365 turbines to generate 310 megawatts of electricity for the national grid. Clean energy built in Kenya. Tag someone who should visit Marsabit.\n\n#BuiltInKenya #KenyaOnRecord",
+      "caption": "Built in Kenya: the Garissa Solar Power Plant generates 54.65 megawatts of clean energy for our grid. Send this to someone who loves renewable energy wins.\n\n#BuiltInKenya #TheYearOfTheRecord #KenyaOnRecord",
+      "who": "REREC",
+      "where": "Garissa",
+      "when": "2027",
+      "side": "government",
+      "tone": "credit",
+      "impact": "Clean power generation supplies homes through the national grid.",
       "bg": "usiku",
-      "publish_at": "2027-01-02T11:28:00+03:00",
-      "version": 1,
+      "publish_at": "2027-01-02T12:31:00+03:00",
+      "version": 2,
       "fix": "failed a guard rule",
       "material": {
         "kind": "bank",
-        "key": "bank:turkana-wind",
-        "id": "turkana-wind",
+        "key": "bank:garissa-solar",
+        "id": "garissa-solar",
         "series": "Built in Kenya",
-        "place": "Loiyangalani, Marsabit",
-        "name": "Lake Turkana Wind Power",
-        "fact": "Its 365 turbines in Loiyangalani, Marsabit County, can produce 310 megawatts.",
-        "source": "https://www.cnbc.com/2019/07/22/the-biggest-wind-farm-in-africa-is-officially-up-and-running.html",
-        "outlet": "CNBC",
-        "photo_query": "Lake Turkana Wind Power turbines Loiyangalani Marsabit Kenya"
+        "place": "Garissa",
+        "name": "Garissa Solar Power Plant",
+        "fact": "With 54.65 megawatts installed, REREC calls it the largest grid-connected solar plant in East and Central Africa.",
+        "source": "https://rerec.co.ke/garissa-solar-power-plant.php",
+        "outlet": "REREC",
+        "photo_query": "Garissa solar power plant Kenya"
       },
       "source_links": [
         {
-          "outlet": "CNBC",
-          "title": "Lake Turkana Wind Power: Its 365 turbines in Loiyangalani, Marsabit County, can produce 310 megawatts.",
-          "link": "https://www.cnbc.com/2019/07/22/the-biggest-wind-farm-in-africa-is-officially-up-and-running.html",
+          "outlet": "REREC",
+          "title": "Garissa Solar Power Plant: With 54.65 megawatts installed, REREC calls it the largest grid-connected solar plant in East and Central Africa.",
+          "link": "https://rerec.co.ke/garissa-solar-power-plant.php",
           "published": ""
         }
       ],
-      "status": "awaiting",
+      "status": "needs_human",
       "guard": {
         "errors": [
-          "shouting reads as clickbait: words in capitals (DPLA, STS, STS-) (let the numbers carry the urgency)"
+          "source link does not open (https://rerec.co.ke/garissa-solar-power-plant.php): use a real page or a headline id",
+          "weak: editor scored 5.2/10. Remove textbook framing like 'Built in Kenya' and write in plain, sharp news English.",
+          "no real photo of this place or project was found: redraft with another one"
         ],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
         ]
       },
       "critic": {
-        "hook": 8,
-        "send": 8,
-        "clarity": 8,
-        "fresh": 8,
-        "voice": 8,
-        "craft": 8,
-        "picture": 8,
-        "hold": 8,
-        "demand": 8,
-        "action": 8,
-        "fair": 9,
-        "impact": 8,
-        "human": 9,
-        "avg": 8.2,
-        "note": "Solid showcase post with clear data and a strong visual anchor."
+        "hook": 5,
+        "send": 5,
+        "clarity": 7,
+        "fresh": 6,
+        "voice": 4,
+        "craft": 5,
+        "picture": 7,
+        "hold": 6,
+        "demand": 3,
+        "action": 3,
+        "fair": 7,
+        "impact": 6,
+        "human": 4,
+        "avg": 5.2,
+        "note": "Remove textbook framing like 'Built in Kenya' and write in plain, sharp news English."
       },
-      "drafted_at": "2027-01-02T10:45:14.208567+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-d6-kenya-r2-photo.jpg",
-      "photo_credit": "Photo: National Aeronautics and Space Administration. Lyn / Wikimedia Commons, Public domain",
-      "photo_kind": "place",
-      "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:STS082-738-033_-_STS-082_-_Earth_observations_taken_from_shuttle_orbiter_Discovery_during_STS-82_mission_-_DPLA_-_e5a1141d3b0cced083cb8e602ed93aef.jpg",
-      "shot_info": [
-        {
-          "credit": "Photo: National Aeronautics and Space Administration. Lyn / Wikimedia Commons, Public domain",
-          "title": ""
-        }
-      ],
-      "video_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/videos/2026-w53-d6-kenya-r2-video.mp4",
-      "video_credit": "Footage: Ponnguyenduy / Pixabay",
-      "video_source": "https://pixabay.com/videos/id-307864/",
-      "track_credit": "Music: \"Newer Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
-      "reel": true,
-      "tg_msg": 4462
+      "trend": "#TheYearOfTheRecord",
+      "drafted_at": "2027-01-02T11:52:18.219024+03:00"
     },
     {
       "id": "2026-w53-d7-glasspoll",
@@ -8083,13 +8073,191 @@
       "fb_story_id": "1757126029331243",
       "yt_id": "ga893f7IWiY",
       "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
+    },
+    {
+      "id": "2026-w53-hot-0102",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Small Investors",
+      "line": "Safaricom addressed complaints after Kenya Power shareholders on Ziidi missed their *dividend payouts*.",
+      "fact": "Safaricom explained why some Kenya Power investors missed dividend payouts on the Ziidi app.",
+      "source": "People Daily, 2027-01-02",
+      "photo_query": "Kenya Power headquarters Nairobi",
+      "message": "Small investors using mobile apps deserve immediate clarity and prompt payout of their company dividends.",
+      "action": "Check your Ziidi account dividend statement and contact Safaricom support if unpaid.",
+      "beats": [
+        "Safaricom responded after investors missed *Kenya Power* dividends.",
+        "Safaricom: “KPLC dividends are paid directly to eligible shareholders through the registered payment channels”",
+        "Small investors bought shares through the *Ziidi* mobile platform.",
+        "Did you receive your Kenya Power dividend on time?"
+      ],
+      "caption": "Small investors using mobile platforms expect every shilling of their investment returns on time. Safaricom must ensure all eligible Kenya Power shareholders receive their payout without delays.\n\nDid you receive your Kenya Power dividend on time?\n\n#KPLC #Safaricom #KenyaOnRecord",
+      "who": "Safaricom and Kenya Power",
+      "where": "National",
+      "when": "2 Jan 2027",
+      "side": "none",
+      "tone": "criticism",
+      "impact": "Retail investors face delays accessing investment income on mobile apps.",
+      "bg": "usiku",
+      "publish_at": "2027-01-02T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Hospitals halt SHA services over unpaid money still owed, leaving patients stranded without care."
+      ],
+      "source_links": [
+        {
+          "outlet": "People Daily",
+          "title": "Safaricom explains why some KPLC shareholders may miss dividends after Ziidi investor raises concern",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUjZRSHJiZkJRZ1FSc0xfSzBERWVlUk5HN0t6Y1IwcVMwSlNmTW12RU9KRWZHcEx2enBESmN6RmlGVlUwWXh0cXJfTVZJYnl3aFYwNmVPSWFRRUo5emRyNFoyVXNLU1RuRXF4S3g4Qy0ybEpMZWtZNWxybmhjVDFYTmhMSXVSQXFuanZtU3ptRmhSM0QxeEJ4TXMzV2xxV2NJYTNCR1NrdmJzQjVFX21TZkZ1TzhSN0lfQ2R3MEpzTktfVjRvUzlwNXozUThyNjNMRk1B?oc=5",
+          "published": "2027-01-02"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Hello Chebet. We understand your concern. KPLC dividends are paid directly to eligible shareholders through the registered payment channels",
+          "speaker": "Safaricom",
+          "context": "“Hello Chebet. We understand your concern. KPLC dividends are paid directly to eligible shareholders through the registered payment channels,” Safaricom stated.",
+          "outlet": "People Daily",
+          "link": "https://peopledaily.digital/business/safaricom-explains-why-some-kplc-shareholders-may-miss-dividends-after-ziidi-investor-raises-concern"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 4.8/10. Match the post to a high-demand story from this week's news list instead of a minor archived item."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 5,
+        "fresh": 6,
+        "voice": 5,
+        "craft": 5,
+        "picture": 4,
+        "hold": 5,
+        "demand": 3,
+        "action": 5,
+        "fair": 6,
+        "impact": 5,
+        "human": 4,
+        "avg": 4.8,
+        "note": "Match the post to a high-demand story from this week's news list instead of a minor archived item."
+      },
+      "drafted_at": "2027-01-02T11:43:13.719257+03:00",
+      "replaced_by": "2026-w53-hot-0102-r2",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0102-photo.jpg",
+      "photo_credit": "Photo: Sambaza2 / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Kenya_Railways_Locomotive.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Sambaza2 / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Take a Chance\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4465
+    },
+    {
+      "id": "2026-w53-hot-0102-r2",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Taxpayers",
+      "line": "The High Court blocked a US firm from liquidating Telkom Kenya over a *Sh14 billion* debt.",
+      "fact": "The High Court stopped ATC Kenya from winding up Telkom Kenya over Sh14 billion tower debts.",
+      "source": "Daily Nation, 2027-01-02",
+      "message": "The High Court saved Telkom Kenya from liquidation over a Sh14 billion tower lease debt.",
+      "action": "Share this post with a taxpayer who funds state bailouts.",
+      "who": "National Treasury and Telkom Kenya",
+      "where": "Nairobi",
+      "when": "2 Jan 2027",
+      "side": "government",
+      "tone": "criticism",
+      "impact": "Taxpayers remain exposed to billions in debts carried by Telkom Kenya.",
+      "photo_query": "telecommunications tower Kenya",
+      "caption": "The High Court blocked a US firm from liquidating Telkom Kenya over Sh14 billion.\nTaxpayers own Telkom, and massive tower debts remain unpaid.\nThe Treasury owes Kenyans a clear debt turnaround plan.\nShare this post with a taxpayer who funds state bailouts.\n\n#TelkomKenya #TheYearOfTheRecord #KenyaOnRecord",
+      "beats": [
+        "High Court blocked a *Sh14 billion* claim against Telkom Kenya.",
+        "An American firm wanted to liquidate Telkom over tower debts.",
+        "The Treasury must publish *Telkom's* full debt payoff plan.",
+        "Should taxpayers clear Telkom's *Sh14 billion* debt?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2027-01-02T12:45:00+03:00",
+      "hot": true,
+      "beat": "life",
+      "avoid": [
+        "Hospitals halt SHA services over unpaid money still owed, leaving patients stranded without care.",
+        "Small investors using mobile apps deserve immediate clarity and prompt payout of their company dividends."
+      ],
+      "version": 1,
+      "quotes": [],
+      "status": "approved",
+      "source_links": [
+        {
+          "outlet": "Daily Nation",
+          "title": "US firm blocked from Sh14bn insolvency claim against Telkom Kenya",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObFFJZTBiWFBJNTBjY0pwUXNPRGtOQ3Bwbk5XOGJpdFVSVmU5T3o1eGxuQ3pqNzFvVEVESGNtMk9VZ2Zzam95eW1rRUpXd0k5TnJoaGQzQTYtLW9CaHFIQXJWbUNUSnZSa2pmcm9iN1JaWUI1QnJzRG9EVU5wVFBELVkxRFktd1pCRk9nYTlCNkJYWWJzcC1VTWU1VHRhNm40SUZiWlFDSlBTRHpVdjlQQ0M0V3RucHl6SU1XNHNlRQ?oc=5",
+          "published": "2027-01-02"
+        }
+      ],
+      "fix": "failed a guard rule",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 8,
+        "send": 8,
+        "clarity": 8,
+        "fresh": 8,
+        "voice": 7,
+        "craft": 8,
+        "picture": 7,
+        "hold": 8,
+        "demand": 8,
+        "action": 6,
+        "fair": 8,
+        "impact": 8,
+        "human": 7,
+        "avg": 7.6,
+        "note": "Fix the final action question to ask readers if they think Telkom should be sold or bailed out instead of using generic taxpayer framing."
+      },
+      "trend": "#TheYearOfTheRecord",
+      "drafted_at": "2027-01-02T11:46:49.258809+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0102-r2-photo.jpg",
+      "photo_credit": "Flags: Wikimedia Commons (public domain)",
+      "photo_kind": "mark",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg",
+      "shot_info": [
+        {
+          "credit": "Flags: Wikimedia Commons (public domain)",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4466,
+      "auto": true,
+      "decided_at": "2027-01-02T11:58:53.264791+03:00"
     }
   ],
   "scripts": {
-    "radio": "Sasa, na karibu kwenye Kenya on Record. Mimi ni wako, na leo tunatazama kile kinachoendelea kule Marsabit kupitia mradi wa Lake Turkana Wind Power.\n\nSote tunajua mahitaji ya umeme yanavyozidi kupanda nchini, lakini je, unajua nguvu iliyoko kaskazini mwa nchi yetu? Mradi huu unatumia mitambo mikubwa 365 ya upepo kuzalisha megawati 310 za nishati safi na ya kuaminika. Hii si tu kwamba inapunguza utegemezi wetu kwa nishati inayodhuru mazingira, lakini pia inasaidia kuleta maendeleo katika kaunti ya Marsabit na kupunguza gharama ya maisha kwa muda mrefu.\n\nTunaendelea kufuatilia ili kujua iwapo faida hizi zinawafikia wananchi moja kwa moja na jinsi serikali inavyosimamia rasilimali hizi kwa manufaa ya umma. Endelea kusimama kidete na kuuliza maswali.\n\n***\n\n*Habari kwa ufupi:* Mradi wa Lake Turkana Wind Power kule Marsabit unatumia mitambo 365 kuzalisha megawati 310 za nishati safi ya upepo. Hii inasaidia kupunguza gharama ya umeme na kulinda mazingira yetu.",
-    "voice_note": "Wadau, niaje? Hapa ni Kenya on Record. Hebu tuzungumzie kile kinachotokea kule Marsabit na mradi wa Lake Turkana Wind Power. Unajua pale kuna mitambo 365 ya upepo inayofua megawati 310 za nishati safi? Hii ni hatua kubwa sana kwa sababu inaleta umeme wa kuaminika na kupunguza gharama, lakini swali letu kuu ni: je, wananchi wa kawaida wanahisi hizi faida? Tukumbuke uwazi ndio msingi wa maendeleo. Endelea kufuatilia na kushiriki ili tuendelee kuwajibisha viongozi wetu.",
-    "sms": "Kenya on Record: Lake Turkana Wind Power Marsabit inatumia mitambo 365 kuzalisha megawati 310 za nishati safi. Fuatilia uwazi na maendeleo yetu!",
-    "reels": "[Visual: Picha ya kasi ya mitambo mikubwa ya upepo ikizunguka kule Marsabit, ikifuatiwa na ramani ya Kenya ikionyesha eneo la Kaskazini]\n\nHost (sauti ya mamlaka): Jua hili: kule Marsabit, mitambo 365 ya upepo inazalisha megawati 310 za nishati safi kupitia Lake Turkana Wind Power! Hii ndiyo nguvu inayowasha nchi yetu. Lakini swali ni moja: je, rasilimali hii inawanufaisha wananchi kamafaa? Usiishie hapo—fuatilia Kenya on Record ujue ukweli wote."
+    "radio": "Habari za leo, mwananchi. Karibu kwenye Kenya on Record. Mimi ni mtangazaji wako, na leo tunaangazia maendeleo kutoka kaunti ya Garissa. Umesikia kuhusu mradi mkubwa wa nishati ya jua pale Garissa? Hili si jambo dogo. Garissa sasa inajivunia mtambo mkubwa zaidi wa nishati ya jua katika Afrika Mashariki, wenye uwezo wa kuzalisha megawati hamsini na nne nukta sita tano (54.65). Hii inamaanisha nini kwetu? Inamaanisha kwamba tukiwekeza katika rasilimali zetu wenyewe, tunaweza kupunguza utegemezi wa mafuta na kupunguza gharama za umeme kwa wananchi. Ni jukumu letu kama wananchi kufuatilia jinsi miradi hii mikubwa inavyosimamiwa na kuhakikisha inaleta manufaa ya kweli kwa jamii. Tuendelee kuwa macho na kudai uwazi kutoka kwa viongozi wetu. Hiyo ndiyo nguvu ya mwananchi. \n\n[Kiswahili Summary]\nHabari za leo: Garissa sasa inaongoza Afrika Mashariki kwa kuwa na mtambo mkubwa zaidi wa nishati ya jua unaozalisha megawati 54.65. Hii ni hatua kubwa katika kupunguza gharama za umeme na kutumia nishati safi. Fuatilia miradi ya umma ili uhakikishe inaleta manufaa kwa jamii yako.",
+    "voice_note": "Wadau, habari zenu. Hapa Kenya on Record leo tunatazama kaskazini mashariki. Je, unajua kwamba Garissa ndiyo nyumbani kwa mtambo mkubwa zaidi wa nishati ya jua katika Afrika Mashariki yote? Inazalisha megawati 54 nukta 65 za umeme. Hii inaonyesha uwezo wetu mkubwa wa kuzalisha umeme safi na wa kuaminika bila kutegemea mafuta ya gharama ya juu. Lakini swali kuu ni hili: Je, unaona manufaa ya miradi hii katika eneo lako? Tumia nafasi hii kuuliza maswali na kusimamia rasilimali za umma. Shiriki ujumbe huu na jirani yako tujenge Kenya yenye uwazi.",
+    "sms": "KenyaOnRecord: Garissa hosts EA's biggest solar plant with 54.65MW. Fuatilia jinsi miradi ya umma inavyotumika kukuletea maendeleo. Usiibiwe, simamia rasilimali yako!",
+    "reels": "[Visual: Drone shot of the vast Garissa solar farm stretching into the horizon, text overlay: 'East Africa’s Biggest Solar Plant'] \n\n[Audio - Confident, grown-up voice, Kenyan English] \n\nImagine this: right here in Garissa, under the Kenyan sun, sits East Africa’s biggest solar plant. Fifty-four point six five megawatts of clean energy. \n\n[Visual: Cut to engineer monitoring control screens, text overlay: '54.65 MW'] \n\nThis isn't just about solar panels; it’s about massive public investments working for us. When billions are pumped into energy, we must ask: Is it lowering your power bills? \n\n[Visual: Close up of community members looking at a clean energy dashboard, text overlay: 'Demand Accountability'] \n\nKnow the facts. Track the projects. Kenya on Record—because your voice matters."
   },
   "spend_usd": 0.0
 }
