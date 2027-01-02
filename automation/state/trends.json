@@ -1,15 +1,60 @@
 {
-  "fetched": "2027-01-02T08:27:21.714495+00:00",
+  "fetched": "2027-01-02T09:01:45.976421+00:00",
   "safe": [
+    {
+      "geo": "KE",
+      "title": "leeds united f.c. vs everton f.c. standings",
+      "traffic": "10000+",
+      "news": [
+        {
+          "title": "Leeds cruise past Everton to go fourth in Premier League",
+          "url": "https://www.bbc.com/sport/football/live/cr0jjne4v6nxt",
+          "source": "BBC"
+        },
+        {
+          "title": "Leeds 3-1 Everton highlights and commentary",
+          "url": "https://www.skysports.com/football/live-blog/13610873/leeds-vs-everton-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "New Year's Day boost! David Moyes confirms 'fine' Harrison Armstrong and Jack Grealish are ready for Leeds United test",
+          "url": "https://www.goal.com/en-ke/news/david-moyes-harrison-armstrong-jack-grealish-everton-leeds-united/blta715e11b88018e16",
+          "source": "Goal.com"
+        }
+      ]
+    },
+    {
+      "geo": "KE",
+      "title": "bbc news",
+      "traffic": "200+",
+      "news": [
+        {
+          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "url": "https://www.bbc.com/news/articles/cv4gg681zw37o",
+          "source": "BBC"
+        },
+        {
+          "title": "UK pulls Tehran embassy staff as Trump weighs renewed strikes",
+          "url": "https://www.iranintl.com/en/202701018553",
+          "source": "Iran International"
+        },
+        {
+          "title": "UK: Prime Minister Burnham speaks to the US President about the situation in the Middle East, according to Downing Street",
+          "url": "https://www.marketscreener.com/news/uk-prime-minister-burnham-speaks-to-the-us-president-about-the-situation-in-the-middle-east-accord-ce7959d9df8df022",
+          "source": "marketscreener.com"
+        }
+      ],
+      "civic": true
+    },
     {
       "geo": "KE",
       "title": "wizards vs spurs",
       "traffic": "200+",
       "news": [
         {
-          "title": "NBA: San Antonio Spurs at Washington Wizards",
-          "url": "https://www.reutersconnect.com/item/nba-san-antonio-spurs-at-washington-wizards/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX01UMVVTQVRPREFZMzA2OTkwNDc",
-          "source": "Reuters Connect"
+          "title": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
+          "url": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba",
+          "source": "Al Jazeera"
         },
         {
           "title": "Dylan Harper drops 21 points, 12 assists vs. WAS",
@@ -17,9 +62,9 @@
           "source": "NBC Sports"
         },
         {
-          "title": "Spurs take down Wizards in battle of recent No. 1 picks",
-          "url": "https://www.washingtonpost.com/sports/2027/01/01/aj-dybantsa-wizards-lose-victor-wembanyama-spurs/",
-          "source": "The Washington Post"
+          "title": "Studs and Duds from Wizards' Humiliating Spurs Experience",
+          "url": "https://www.si.com/nba/wizards/onsi/studs-and-duds-from-wizards-humiliating-beatdown-by-the-spurs-01mb9wwwkd47",
+          "source": "Sports Illustrated"
         }
       ]
     },
@@ -61,36 +106,18 @@
           "source": "ESPN"
         },
         {
-          "title": "Man Utd recall Chido Obi from Willem II loan after teenage striker fails to start a single game in the Netherlands",
-          "url": "https://www.goal.com/en-ke/news/man-utd-recall-chido-obi-willem-ii-loan-teenage-striker-fails-start/blt2f28c2dbcb83775c",
+          "title": "'We have to step in' - Man Utd recall Chido Obi from Willem II loan as Jurgen Streppel reveals disciplinary breach behind early exit",
+          "url": "https://www.goal.com/en-ke/news/man-utd-chido-obi-willem-ii-loan-jurgen-streppel-disciplinary-breach/blt71d725802eb129a5",
           "source": "Goal.com"
-        }
-      ]
-    },
-    {
-      "geo": "KE",
-      "title": "weather today",
-      "traffic": "100+",
-      "news": [
-        {
-          "title": "Newcastle weather today: Light showers, 2–7°C and brisk winds on 2 January",
-          "url": "https://timesofindia.indiatimes.com/weather/uk/newcastle-weather-today-light-showers-27c-and-brisk-winds-on-2-january/articleshow/137239654.cms",
-          "source": "The Times of India"
-        },
-        {
-          "title": "Weather report for Newcastle",
-          "url": "https://www.dailytelegraph.com.au/newslocal/newcastle/hyperlocal/heres-what-you-can-expect-with-todays-newcastle-weather/news-story/617686c8c35352d0fa9751306fe73751",
-          "source": "The Daily Telegraph"
-        },
-        {
-          "title": "Newcastle weather today: light rain, brisk winds and temperatures of 5°C to 6°C",
-          "url": "https://timesofindia.indiatimes.com/weather/uk/newcastle-weather-today-light-rain-brisk-winds-and-temperatures-of-5c-to-6c/articleshow/137216104.cms",
-          "source": "The Times of India"
         }
       ]
     }
   ],
   "dropped": [
+    {
+      "title": "brest vs marseille prediction",
+      "why": "unsafe: 'Betting'"
+    },
     {
       "title": "emirates",
       "why": "unsafe: 'war'"
@@ -100,20 +127,12 @@
       "why": "unsafe: 'Betting'"
     },
     {
-      "title": "bbc news",
-      "why": "unsafe: 'shot'"
-    },
-    {
       "title": "iran",
       "why": "unsafe: 'dead'"
     },
     {
       "title": "malaga vs elche",
       "why": "unsafe: 'Betting'"
-    },
-    {
-      "title": "misuzulu zulu",
-      "why": "unsafe: 'death'"
     }
   ],
   "errors": {}
