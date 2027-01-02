@@ -9483,6 +9483,93 @@
       "tg_msg": 4509,
       "photo_checked": "2027-01-02T19:22:54.794507+03:00",
       "photo_fit": "2027-01-02T19:22:54.794517+03:00"
+    },
+    {
+      "id": "2026-w53-searching-0102",
+      "template": "searching",
+      "size": "story",
+      "hand": true,
+      "searching": true,
+      "bg": "usiku",
+      "kicker": "What Kenya is searching",
+      "day": "Saturday 2 January",
+      "rows": [
+        {
+          "query": "premier league standings",
+          "label": "2K+",
+          "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/articles/cr622x74pg6xo"
+        },
+        {
+          "query": "liverpool f.c. standings",
+          "label": "200+",
+          "title": "Premier League: Liverpool fight back to hit five at Villa, Chelsea thrash Ipswich",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c34gn2wljzwdt"
+        },
+        {
+          "query": "epl standings",
+          "label": "200+",
+          "title": "Supercomputer Predicts Final Premier League Standings on New Year’s Day",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/supercomputer-predicts-final-premier-league-standings-new-year-day-2027"
+        },
+        {
+          "query": "arsenal fixtures",
+          "label": "200+",
+          "title": "Arteta offers Saka injury update before Christmas fixtures",
+          "source": "Arsenal.com",
+          "url": "https://www.arsenal.com/news/arteta-offers-saka-injury-update-before-christmas-fixtures-ayfxA5V48pYD"
+        },
+        {
+          "query": "arsenal f.c. standings",
+          "label": "200+",
+          "title": "Fulham 1-2 Arsenal: Arsenal move six points clear at top of Premier League",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cqj66z19e67gt"
+        }
+      ],
+      "source": "Google Trends, Kenya (trends.google.com/trending?geo=KE)",
+      "source_links": [
+        {
+          "outlet": "BBC",
+          "link": "https://www.bbc.com/sport/football/articles/cr622x74pg6xo",
+          "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look"
+        },
+        {
+          "outlet": "BBC",
+          "link": "https://www.bbc.com/sport/football/live/c34gn2wljzwdt",
+          "title": "Premier League: Liverpool fight back to hit five at Villa, Chelsea thrash Ipswich"
+        },
+        {
+          "outlet": "Sports Illustrated",
+          "link": "https://www.si.com/soccer/supercomputer-predicts-final-premier-league-standings-new-year-day-2027",
+          "title": "Supercomputer Predicts Final Premier League Standings on New Year’s Day"
+        },
+        {
+          "outlet": "Arsenal.com",
+          "link": "https://www.arsenal.com/news/arteta-offers-saka-injury-update-before-christmas-fixtures-ayfxA5V48pYD",
+          "title": "Arteta offers Saka injury update before Christmas fixtures"
+        },
+        {
+          "outlet": "BBC",
+          "link": "https://www.bbc.com/sport/football/live/cqj66z19e67gt",
+          "title": "Fulham 1-2 Arsenal: Arsenal move six points clear at top of Premier League"
+        }
+      ],
+      "publish_at": "2027-01-02T20:30:00+03:00",
+      "status": "approved",
+      "drafted_at": "2027-01-02T20:03:39+03:00",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "no caption yet"
+        ]
+      },
+      "tg_msg": 4516,
+      "auto": true,
+      "decided_at": "2027-01-02T20:03:43.202422+03:00"
     }
   ],
   "scripts": {
