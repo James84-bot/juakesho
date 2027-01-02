@@ -8853,7 +8853,7 @@
           "link": "https://peopledaily.digital/inside-politics/gachagua-accuses-iebc-of-ignoring-concerns-over-2027-election-system"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 4.1/10. Remove textbook framing, avoid invented quotes, and ask an open question about daily life instead of a yes/no poll."
@@ -8896,7 +8896,8 @@
       ],
       "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4499
+      "tg_msg": 4499,
+      "closed_why": "2026-w53-hot-0102e-r4 went out for this slot"
     },
     {
       "id": "2026-w53-hot-0102e-r2",
@@ -8952,7 +8953,7 @@
           "published": "2027-01-02"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 3.7/10. Machine-generated textbook phrasing and a generic photo query ruin an obituary that needs a sharp local angle."
@@ -8994,7 +8995,8 @@
       ],
       "track_credit": "Music: \"Mistake the Getaway\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4500
+      "tg_msg": 4500,
+      "closed_why": "2026-w53-hot-0102e-r4 went out for this slot"
     },
     {
       "id": "2026-w53-hot-0102e-r3",
@@ -9052,7 +9054,7 @@
           "published": "2027-01-02"
         }
       ],
-      "status": "awaiting",
+      "status": "replaced",
       "guard": {
         "errors": [
           "weak: editor scored 3.5/10. Use a specific ongoing news story from the prompt list with a concrete number or named official instead of generic traffic notices."
@@ -9092,18 +9094,39 @@
       ],
       "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4501
+      "tg_msg": 4501,
+      "closed_why": "2026-w53-hot-0102e-r4 went out for this slot"
     },
     {
       "id": "2026-w53-hot-0102e-r4",
       "template": "sauti",
       "lane": "everyone",
+      "kicker": "Voters",
+      "line": "Rigathi Gachagua confirmed *no street protests* will take place on January 5.",
+      "fact": "Gachagua stated opposition groups will hold a strategy meeting instead of street marches on that date.",
+      "source": "TV47 Digital, 2027-01-02",
+      "photo_query": "Nairobi press conference",
+      "event_query": "Rigathi Gachagua press conference Nairobi",
+      "message": "Rigathi Gachagua told supporters that street protests will not happen on January 5 as leaders meet to plan.",
+      "action": "Share this update with commuters and business owners planning for Monday.",
+      "who": "Rigathi Gachagua",
+      "where": "Nairobi",
+      "when": "2 Jan 2027",
+      "side": "opposition",
+      "tone": "explainer",
+      "impact": "Businesses and commuters avoid transport disruptions in Nairobi on Monday.",
+      "demand": 2,
+      "beats": [
+        "Rigathi Gachagua confirmed *no street protests* will happen on January 5.",
+        "Opposition leaders will meet in Nairobi for a strategy session instead.",
+        "The coalition plans to announce new mass action dates next week.",
+        "Did you change your travel plans for Monday?"
+      ],
+      "caption": "Rigathi Gachagua confirmed that opposition groups will not hold street protests on January 5. Leaders will hold a strategy meeting in Nairobi instead.\n\nShare this update with commuters and business owners planning for Monday.\n\n#IEBC #Nairobi #KenyaOnRecord",
       "bg": "usiku",
       "publish_at": "2027-01-02T19:30:00+03:00",
       "hot": true,
       "beat": "politics",
-      "version": 3,
-      "status": "planned",
       "avoid": [
         "Hospitals halt SHA services over unpaid money still owed, leaving patients stranded without care.",
         "Small investors using mobile apps deserve immediate clarity and prompt payout of their company dividends.",
@@ -9113,14 +9136,172 @@
         "Bidco Africa founder Bhimji Depar Shah passed away aged 95 after building a manufacturing giant.",
         "Traffic police warned motorists of major disruptions across several Nairobi roads."
       ],
-      "fix": "failed a guard rule"
+      "version": 3,
+      "fix": "failed a guard rule",
+      "quotes": [],
+      "status": "approved",
+      "source_links": [
+        {
+          "outlet": "TV47 Digital",
+          "title": "‘No anti-IEBC protests on January 5’ – Gachagua clarifies",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVVYxWENCaW5GNWZVNmx3bFNxSGRWSEFpblhhb1h3QUcwbTRBenJITG9xZS1fQkFBb2dIUWVaLXVKcGhwX3EzR05mTkRqZldUOUlacDZUYVdKUi1vLXc2SUNRNW96X09yZDRqRkQ5UE9PS21lc2Yyc1lTa2F6eDZsRGNNQlA3a3VfRFBJRjlUQQ?oc=5",
+          "published": "2027-01-02"
+        }
+      ],
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.8/10. Replace the generic press conference photo query and generic action with a specific question and concrete detail."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 5,
+        "clarity": 7,
+        "fresh": 6,
+        "voice": 6,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 8,
+        "action": 4,
+        "fair": 7,
+        "impact": 5,
+        "human": 4,
+        "avg": 5.8,
+        "note": "Replace the generic press conference photo query and generic action with a specific question and concrete detail."
+      },
+      "drafted_at": "2027-01-02T18:52:23.961030+03:00",
+      "replaced_by": "2026-w53-hot-0102e-r5",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0102e-r4-photo.jpg",
+      "photo_credit": "File photo: Kenyans.co.ke",
+      "photo_kind": "file",
+      "photo_outlet": "Kenyans.co.ke",
+      "photo_source": "https://www.kenyans.co.ke/news/127779-john-methu-questions-matiangi-ndindi-nyoros-loyalty-opposition",
+      "shot_info": [
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Gachagua Ally Names Opposition Moles, Links Them to Ruto"
+        }
+      ],
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4504,
+      "auto": true,
+      "decided_at": "2027-01-02T19:03:16.928446+03:00",
+      "auto_why": "best of 5 version(s): editor 5.8/10, every other check passed"
+    },
+    {
+      "id": "2026-w53-hot-0102e-r5",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Kalonzo Musyoka",
+      "line": "Kalonzo reiterates rejection of Miru Systems ahead of 2027 elections.",
+      "fact": "Wiper leader Kalonzo Musyoka rejected the Miru Systems election technology contract.",
+      "message": "Kalonzo rejected the Miru Systems election tech tender ahead of 2027.",
+      "action": "Ask your MP about election technology at the next public participation.",
+      "photo_query": "Supreme Court of Kenya",
+      "source": "TV47 Digital, 2027-01-02",
+      "side": "opposition",
+      "tone": "criticism",
+      "impact": "Voters face election technology disputes as political leaders challenge the tender.",
+      "caption": "Wiper leader Kalonzo Musyoka rejected the Miru Systems election technology contract. Wananchi want transparent election preparations without disputes.\n\n#2027Elections #KenyaOnRecord",
+      "beats": [
+        "Wiper leader Kalonzo Musyoka rejected the Miru Systems contract.",
+        "The high court suspended the controversial election technology tender.",
+        "Kenyans want clean elections without backroom technology deals.",
+        "Tell us below: do you trust the election technology for 2027?"
+      ],
+      "bg": "usiku",
+      "publish_at": "2027-01-02T19:30:00+03:00",
+      "hot": true,
+      "beat": "politics",
+      "who": "Wiper Leader Kalonzo Musyoka",
+      "where": "National",
+      "when": "2 Jan 2027",
+      "version": 4,
+      "fix": "failed a guard rule",
+      "avoid": [
+        "Hospitals halt SHA services over unpaid money still owed, leaving patients stranded without care.",
+        "Small investors using mobile apps deserve immediate clarity and prompt payout of their company dividends.",
+        "The High Court saved Telkom Kenya from liquidation over a Sh14 billion tower lease debt.",
+        "IPOA must establish the truth behind the fatal police shooting of the murder suspect.",
+        "Electoral disputes must remain transparent so wananchi understand every political move before 2027.",
+        "Bidco Africa founder Bhimji Depar Shah passed away aged 95 after building a manufacturing giant.",
+        "Traffic police warned motorists of major disruptions across several Nairobi roads.",
+        "Rigathi Gachagua told supporters that street protests will not happen on January 5 as leaders meet to plan."
+      ],
+      "source_links": [
+        {
+          "outlet": "TV47 Digital",
+          "title": "Kalonzo reiterates rejection of Miru Systems ahead of 2027 elections",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcEZKanUyRGMxZVlmeEwtd19JYy16RTBMNlNtdm5QVDU1STFnR2JKUnNJRlh1WTk5eVFvX2dYc1FUV21yMHpqSnJzcVJFSDNLcm9wb01qQlZXU2E5TER2Y0JVd3dkZ3pSaTk1NVBvUFZYNjM5QlRCNnhJVjlCclhPbUZOcW5zRjNlWW1yRmJBT3VQZ25aTENfNm9KMUxPa1FPWExR?oc=5",
+          "published": "2027-01-02"
+        }
+      ],
+      "status": "replaced",
+      "guard": {
+        "errors": [
+          "weak: editor scored 5.5/10. Remove textbook framing like 'Wananchi want' and write in direct, sharp news prose."
+        ],
+        "warnings": [
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 5,
+        "send": 5,
+        "clarity": 7,
+        "fresh": 5,
+        "voice": 5,
+        "craft": 5,
+        "picture": 6,
+        "hold": 6,
+        "demand": 8,
+        "action": 5,
+        "fair": 6,
+        "impact": 5,
+        "human": 4,
+        "avg": 5.5,
+        "note": "Remove textbook framing like 'Wananchi want' and write in direct, sharp news prose."
+      },
+      "drafted_at": "2027-01-02T18:59:21.018217+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0102e-r5-photo.jpg",
+      "photo_credit": "Photo: People Daily · File photo: Kenyans.co.ke",
+      "photo_kind": "posted",
+      "photo_outlet": "People Daily",
+      "photo_source": "https://peopledaily.digital/inside-politics/kalonzo-raises-fresh-questions-over-iebcs-miru-systems-tender",
+      "extra_photos": [
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0102e-r5-photo-2.jpg",
+        "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0102e-r5-photo-3.jpg"
+      ],
+      "shot_info": [
+        {
+          "credit": "Photo: People Daily",
+          "title": "Kalonzo raises fresh questions over IEBC’s Miru systems tender"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Supreme Court Makes Major Ruling on High-Rise Buildings in Nairobi"
+        },
+        {
+          "credit": "File photo: Kenyans.co.ke",
+          "title": "Supreme Court Rules on Eviction of Kenyans Living on Public Land Without Title Deeds"
+        }
+      ],
+      "track_credit": "Music: \"Rynos Theme\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4505,
+      "closed_why": "2026-w53-hot-0102e-r4 went out for this slot"
     }
   ],
   "scripts": {
-    "radio": "Habari za leo, mwananchi. Welcome to Kenya on Record, keeping a close eye on public funds and procurement. This week, the High Court has stepped in to suspend the controversial Sh14.3 billion Independent Electoral and Boundaries Commission (IEBC) technology contract. Sasa, why does this matter to you? Technology procurement at the electoral commission has historically been a hotbed of inflated costs, opaque tendering, and endless legal ping-pong. By halting this multi-billion shilling deal, the court is giving us a chance to breathe, scrutinize, and demand transparency before another coin of taxpayer money is committed to systems whose value we cannot verify. Procurement laws are not suggestions; they are safeguards to ensure that when public money is spent, it delivers actual value to the mwananchi, not windfall profits for well-connected middlemen. We must remain vigilant. Hii siasa ya tenders na teknolojia lazima iwe ya wazi. Kila shilingi ya umma inapoenda kwenye maandalizi ya uchaguzi, lazima tuone thamani yake. Mwananchi, stay informed, stay alert, and let's keep holding them to account.\n\n[SWAHILI SUMMARY]\nMahakama Kuu imesitisha mkataba wa teknolojia wa IEBC wa Shilingi bilioni 14.3. Huu ni msimamo thabiti wa kuhakikisha uwazi katika matumizi ya pesa za umma, hasa kwenye ununuzi wa mifumo ya uchaguzi. Wananchi wanahimizwa kuwa macho na kufuatilia jinsi zabuni za serikali zinavyotolewa.",
-    "voice_note": "Mazee, mko chonjo? Habari ya wiki hii kutoka Kenya on Record ni kwamba High Court imesimamisha ule mkataba wa Sh14.3 billion wa IEBC technology. Unajua hii story inamaanisha nini? Hapa ndipo pesa za umma hupotea kirahisi kupitia inflated tenders na procurement mbovu. Mahakama imeingilia kati ndio sheria ifuatwe na kuwe na transparency. Usiibiwe, fuatilia hii kesi kwa karibu juu hii ni pesa ya Mkenya. Share hii voice note na mabeshte wako tujue kinachoendelea.",
-    "sms": "KENYA ON RECORD: High Court suspends Sh14.3B IEBC tech contract. Public procurement must be transparent. Don't let your taxes fund opaque deals. #Usiibiwe",
-    "reels": "Sh14.3 billion! That is the price tag of the IEBC technology contract just suspended by the High Court. Why does every election season come with multi-billion shilling tech deals shrouded in controversy? Public funds are not a cash cow for middlemen. The court has pressed pause, but it is up to us to keep the pressure on. Transparency isn't a favour; it's a right. Usiibiwe! Follow Kenya on Record for the facts."
+    "radio": "Habari za jioni, na karibu kwenye Kenya on Record. Mimi ni sauti yako ya kuaminika kwa uwajibikaji. Leo tunaangazia mambo yanayoendelea nyuma ya pazia kuelekea uchaguzi Mkuu wa 2027.\n\nSiku chache zilizopidi, kulikuwa na gumzo kubwa kuhusu mkataba wa Shilingi bilioni kumi na nne nukta tatu za teknolojia ya uchaguzi kutoka kwa kampuni ya Miru Systems. Habari zilizopo ni kwamba kiongozi wa Wiper, Kalonzo Musyoka, amekataa waziwazi mkataba huu.\n\nSasa, kwa nini hii ni muhimu kwako? Uchaguzi wa 2027 unajengwa leo. Teknolojia itakayotumika kusafirisha na kulinda kura zako ndiyo inayoamua kama sauti yako itasikika au la. Kalonzo anasema hapana kwa sababu anataka uwazi. Kama wananchi, tunapaswa kujiuliza maswali magumu. Je, tunajifunza nini kutokana na yaliyopita? Tume huru ya uchaguzi, IEBC, lazima iwe wazi kwa kila hatua. Hatuwezi kungoja hadi dakika ya mwisho ndipo tuanze kulalamika.\n\nUsiibiwe kura yako kabla hata haijapigwa. Fuatilia kila zabuni inayotolewa. Endelea kusimama imara na Kenya on Record.\n\n*Ufupi kwa Kiswahili:* Kalonzo Musyoka amekataa zabuni ya Sh14.3bn ya teknolojia ya uchaguzi kutoka Miru Systems kuelekea 2027. Wananchi wanahimizwa kufuatilia uwazi wa IEBC ili kulinda kura zao mapema.",
+    "voice_note": "Wadau, mambo yakoje? Hapa ni Kenya on Record na dondoo la wiki. Unajua ile zabuni ya Shilingi bilioni kumi na nne nukta tatu ya Miru Systems ya teknolojia ya uchaguzi wa 2027? Sasa habari ndiyo hiyo: Kalonzo Musyoka ameikataa waziwazi! Anasema hataki mchezo na kura za Wakenya. Lakini swali ni moja tu ndugu yangu—kama viongozi wanajadiliana haya gizani, ni nani anayemtetea mwananchi wa kawaida? Uchaguzi hauanzii siku ya kura, unaanzia kwa hizi zabuni zinazotiwa saini leo. Usiibiwe, fungua macho yako mapema!",
+    "sms": "Usiibiwe 2027! Kalonzo amekataa zabuni ya Sh14.3bn ya Miru Systems. Fuatilia mikataba ya IEBC leo ndiyo ujue hatima ya kura yako kesho. Kenya on Record.",
+    "reels": "[Visual: Fast-paced text on screen showing 'Sh14.3 Billion Election Tech Tender Rejected!']\n\n[Audio - Host speaking calmly, with authority:]\nShilingi bilioni kumi na nne nukta tatu. Hiyo ndiyo bei ya teknolojia ya uchaguzi wa 2027 kwenye meza. Lakini habari mpya ni kwamba Kalonzo Musyoka ameikataa waziwazi zabuni ya Miru Systems.\n\n[Beat]\n\nKwanini? Sababu ni moja tu: Uwazi. Uchaguzi hauanzii debe mnamo 2027; unaanzia hapa, kwa hizi kandarasi zinazopangwa sasa hivi. Usiwe mtazamaji kwenye haki yako. Fuatilia. Uliza. Usiibiwe."
   },
   "spend_usd": 0.0
 }
