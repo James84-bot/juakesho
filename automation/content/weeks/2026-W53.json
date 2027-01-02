@@ -9574,13 +9574,125 @@
       "ig_id": "17960400399304107",
       "fb_id": null,
       "fb_story_id": "1199277269267406"
+    },
+    {
+      "id": "2026-w53-hot-0102b2210",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Football Fans",
+      "line": "Trey Nyoni scored to spark Liverpool to a *2-1* comeback win against Coventry.",
+      "fact": "19-year-old Trey Nyoni came off the bench to score as Liverpool fought back to defeat Coventry City 2-1.",
+      "source": "BBC, 2027-01-02",
+      "message": "19-year-old Trey Nyoni scored off the bench as Liverpool came from behind to beat Coventry 2-1.",
+      "action": "Follow live match updates on official sport channels",
+      "photo_query": "football stadium pitch",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Sports fans track player performance and match outcomes across European leagues.",
+      "who": "Liverpool FC Manager",
+      "where": "Liverpool",
+      "when": "02 Jan 2027",
+      "beats": [
+        "Trey Nyoni scored as Liverpool defeated Coventry *2-1* in their comeback.",
+        "The 19-year-old came off the bench to spark the second-half *fightback*.",
+        "Isak struggled to score while Nyoni grabbed his *chance*.",
+        "Did Trey Nyoni earn a *start* after this game?"
+      ],
+      "caption": "19-year-old Trey Nyoni came off the bench to spark a 2-1 comeback win for Liverpool against Coventry City. Isak struggled in front of goal while Nyoni changed the match. Did Trey Nyoni earn a start after this game?\n\n#PremierLeague #TheYearOfTheRecord #KenyaOnRecord",
+      "bg": "usiku",
+      "publish_at": "2027-01-02T22:30:00+03:00",
+      "hot": true,
+      "avoid": [
+        "Hospitals halt SHA services over unpaid money still owed, leaving patients stranded without care.",
+        "Small investors using mobile apps deserve immediate clarity and prompt payout of their company dividends.",
+        "The High Court saved Telkom Kenya from liquidation over a Sh14 billion tower lease debt.",
+        "IPOA must establish the truth behind the fatal police shooting of the murder suspect."
+      ],
+      "breaking": {
+        "title": "Liverpool 2-1 Coventry: Nyoni sparks Liverpool comeback - but Isak fails to fire again",
+        "outlets": [
+          "BBC",
+          "ESPN",
+          "Sky Sports"
+        ],
+        "world_sport": true
+      },
+      "source_links": [
+        {
+          "outlet": "Sky Sports",
+          "title": "Liverpool 2-1 Coventry: Alexis Mac Allister and Trey Nyoni complete turnaround as Reds come from behind to win",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPckt1VW5mY3l5SnhoMkJFODlmRHF0SllQTzNyekFqWVhhdy1YQXpxeU5RMzdJTm1tRTd3SDJOaXEtMktGang1NjdBLWo5NDhYREFvbWpEQ1FoSzBZWTBSelg3THk5d3lEbk1jR3hxTzE3SmFHR1VpdWtKRTA4akVLWTctQ2hObDc2dnVOQmZ5al83a3JtWE5mTFhmTmFaM2N0WTRmdEgzdHVVZ0laMzlqeTlCTUVNaTdoRWZDMFVjZUNtZXdiMmlyUWIxRDRYa1UwUGRZSlo5LW9Bd1FqemZicWRvM0NpXzU0eF9wUFZPSQ?oc=5",
+          "published": "2027-01-02"
+        },
+        {
+          "outlet": "Sky Sports",
+          "title": "Premier League: Youngster Trey Nyoni inspires Liverpool comeback with stunning goal",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONVRtdnZjRnQ0YnFlUmo5RHhwbDVnMlM5ei1pSXNKc1VKVURqanBybUFTc2Q2bFhKU2JmYWltSmdMSnViQ3ZTeUh2cmVqMXh4Mnl5bVdlSFFSZmhrRXU3LWx3Y1VnQWI0ajdyMFBxQWlLeEp2SlVLTk90NUJ1UzBvbmxpSUxTWFZzVEpLbVhLdXRPa3dPUEJlemhOMmNCazYxd28tSks1d0s5RkQ1WFVmbmVKM1VSdXJ5NEp6eDVXUk9MdG8tTFNHYmNFZnE?oc=5",
+          "published": "2027-01-02"
+        },
+        {
+          "outlet": "ESPN",
+          "title": "Trey Nyoni is only 19 but Liverpool showed vs. Coventry they can't do without him",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb1JfdnlWWDdHVjBlWDJuSWRJZ1VWeElzb3JHTHBGZ3NYT3lBMUtnVmExaVVVb3FoOHB5M1J5UlVxYW4ydk5pUXotQlpwMGdQNzdSQllmVTVnSDMxWXl6UGVBdjJoOUxGbTFuQkhreGZXV1g0R05QTFFyeVFWZXBDNmRDaw?oc=5",
+          "published": "2027-01-02"
+        },
+        {
+          "outlet": "BBC",
+          "title": "Liverpool 2-1 Coventry: Nyoni sparks Liverpool comeback - but Isak fails to fire again",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPU2QtVlFuR0tROFBWWHBTY0lYdkE3clJJUnAtM1M0VmxQOFJYMFU5WTd3cF92cVRhb1VlWXZXeWVxTVpieWltT3RBT2JXNzRXWjloQnEyVXB3VG95QlhMRzE4bXIzbElIZDB3?oc=5",
+          "published": "2027-01-02"
+        }
+      ],
+      "status": "awaiting",
+      "guard": {
+        "errors": [
+          "weak: editor scored 6.0/10. Fix the action beat so it asks a direct question instead of telling readers to follow official channels."
+        ],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 6,
+        "send": 7,
+        "clarity": 7,
+        "fresh": 6,
+        "voice": 7,
+        "craft": 6,
+        "picture": 6,
+        "hold": 6,
+        "demand": 8,
+        "action": 3,
+        "fair": 7,
+        "impact": 4,
+        "human": 5,
+        "avg": 6.0,
+        "note": "Fix the action beat so it asks a direct question instead of telling readers to follow official channels."
+      },
+      "trend": "#TheYearOfTheRecord",
+      "drafted_at": "2027-01-02T22:14:08.983945+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0102b2210-photo.jpg",
+      "photo_credit": "Photo: AMISOM Public Information / Wikimedia, CC0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/w/index.php?curid=41475949",
+      "shot_info": [
+        {
+          "credit": "Photo: AMISOM Public Information / Wikimedia, CC0",
+          "title": ""
+        }
+      ],
+      "track_credit": "Music: \"The Complex\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4522
     }
   ],
   "scripts": {
-    "radio": "Habari zenu na karibuni kwa Kenya on Record hapa kwenye radio yenu ya jamii.\n\nThis week, football fans saw Brighton defeat Manchester United 4-2, moving up to second place in the Premier League. Now, you might wonder why an accountability platform is talking about a football match. But there is a vital lesson here about governance and public management.\n\nBrighton’s rise is not an accident or a stroke of luck. It is built on quiet strategy, strong systems, proper recruitment, and holding everyone accountable to high standards. Manchester United, on the other hand, shows what happens when an organization relies purely on past reputation, massive spending, and noise without setting up basic working structures. Proper systems will beat hype and big names every single time.\n\nHere in Kenya, we often fall into the exact same trap. We assess public officials, county governments, and state institutions by their loud campaigns, big titles, and past promises, rather than checking if their structures actually deliver water, roads, or healthcare to the grassroots. If a football club can use clear metrics to deliver real performance on the pitch, why should we accept zero metrics and zero delivery from people managing our tax money?\n\nKwa kifupi cha Kiswahili: Usipumbazwe na majina makubwa au kelele za siasa. Mfumo thabiti na mipango ya ukweli ndivyo huleta matokeo. Klabu ya Brighton imethibitisha kuwa uwajibikaji na kazi ya kimya kimya hushinda historia na maneno matupu. Tuitishe matokeo halisi kwa maendeleo ya jamii zetu.\n\nAsanteni sana, mlikuwa na Kenya on Record. Tutaongea wiki ijayo.",
-    "voice_note": "Niaje watu wangu, update fupi kutoka Kenya on Record. Over the weekend, Brighton put four past Manchester United to move second in the Premier League. What does football have to do with civic accountability? Everything. Brighton doesn't have the biggest budget or the loudest media hype, but they have a working system, clear tracking, and zero tolerance for poor performance. Teams relying purely on past glory and big names keep getting exposed on the pitch. That is the exact lesson for us in Kenya. We cannot keep rating leaders or public offices by past reputation or noisy promises. We need working systems and verified delivery on the ground. Ask for the blueprint before you buy the pitch. Have a reflective week.",
-    "sms": "Usiibiwe: Don't be fooled by big names or loud promises. Real delivery takes structure and tracking. Demand results, not reputation, in local projects.",
-    "reels": "Brighton just humbled Manchester United 4-2. Why? Because proper systems, quiet planning, and real accountability will beat historical noise and big budgets every single day. In Kenya, we keep falling for big names and grand promises while basic structures fail us. Stop paying for reputation. Look at the board, check the actual output, and demand work that shows."
+    "radio": "Habari za wiki na karibu kwenye Kenya on Record. Mimi ni mtangazaji wako, na leo tunatazama kilele cha soka na mafanikio ya vijana wetu nje ya nchi.\n\nWiki hii, macho yetu yalikuwa kule Uingereza ambapo kijana wa umri wa miaka kumi na tisa tu, Trey Nyoni, aliweka historia tamu. Akitokea benchi, Trey alifunga bao la ushindi wakati Liverpool ilipopindua meza na kuichapa Coventry mabao mawili kwa moja. Hii si tu ushindi kwa Liverpool, ni ushindi mkubwa kwa vipaji vya vijana wetu. Inatuonyesha kwamba kwa nidhamu, bidii na fursa nzuri, anga ndiyo mpaka.\n\nLakini mwananchi mwenzangu, mafanikio haya yanatukumbusha jambo muhimu hapa nyumbani. Vijana wetu wana uwezo mkubwa sana wa kutuwakilisha kimataifa, lakini ili tufikie huko, ni lazima tuweke misingi mizuri ya kukuza talanta kuanzia mashinani hadi kitaifa. Tunahitaji viongozi na taasisi zinazowajibika kuhakikisha viwanja vyetu ni safi, rasilimali zinatumiwa vizuri, na hakuna ufisadi unaouza ndoto za vijana wetu. Tunaposhangilia mabao ya Trey Nyoni, tuhoji pia: Je, serikali zetu za kaunti zimetenga nini kwa ajili ya vijana wetu?\n\nTukumbuke, uwajibikaji unaanza na sisi. Fuatilia pesa za kaunti, simamia miradi, na udai haki yako.\n\n[Kiswahili Summary]\nKwa kifupi: Kijana Trey Nyoni mwenye miaka 19 aliifungia Liverpool bao la ushindi dhidi ya Coventry. Huu ni uthibitisho wa nguvu ya vipaji vya vijana wetu, na wito kwetu kuendelea kudai uwajibikaji na uwekezaji kwa vijana nyumbani.",
+    "voice_note": "Sasa wakuu, mambo vipi? Hapa Kenya on Record tunaangazia wiki safi sana kwa soka la kimataifa. Je, umemsikia yule kijana wa miaka kumi na tisa, Trey Nyoni? Akitokea benchi, alichoma bao la ushindi Liverpool ilipopiga Coventry mbili kwa moja! Hii inatupaisha sana kama Waafrika na hasa vijana wetu wanaoinukia. Lakini kumbukumbu hapa nyumbani ni hii: Vipaji vipo vingi sana mashinani, lakini vinapotea kwa sababu ya ufisadi na ukosefu wa viwanja na vifaa vizuri. Wakati tunashangilia Nyoni, ni lazima tuendelee kusimama Imara na kuuliza viongozi wetu: Pesa za maendeleo ya vijana zinafanya nini? Tuwajibishe viongozi wetu tujenge kesho bora. Usikae kimya!",
+    "sms": "Usiibiwe: Kila shilingi ya umma ni mali yako. Dai uwajibikaji kutoka kwa viongozi wa kaunti ili vipaji vya vijana wetu vikuwe. Kenya on Record.",
+    "reels": "[Visual: Fast cuts of a young footballer scoring, shifting to a sleek graphic of Trey Nyoni, then text overlay: KENYA ON RECORD]\n\n[Voice-over, confident and inspiring]: \nAkiingia kutoka benchi, kijana wa miaka kumi na tisa Trey Nyoni alitikisa nyavu na kuipa Liverpool ushindi mtamu dhidi ya Coventry!\n\nHivyo ndivyo vipaji vya vijana wetu vinavyovuma duniani. Lakini hapa nyumbani, swali linabaki: Viongozi wetu wanatunza vipi vipaji vya vijana mashinani?\n\nTetea haki yako. Dai uwajibikaji. Fuatilia rasilimali. \n\nKenya on Record. Simamia ukweli."
   },
   "spend_usd": 0.0
 }
