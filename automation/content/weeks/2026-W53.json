@@ -8206,7 +8206,7 @@
       ],
       "version": 1,
       "quotes": [],
-      "status": "approved",
+      "status": "published",
       "source_links": [
         {
           "outlet": "Daily Nation",
@@ -8256,7 +8256,14 @@
       "reel": true,
       "tg_msg": 4466,
       "auto": true,
-      "decided_at": "2027-01-02T11:58:53.264791+03:00"
+      "decided_at": "2027-01-02T11:58:53.264791+03:00",
+      "published_at": "2027-01-02T13:29:07.238889+03:00",
+      "ig_id": "18124857371088327",
+      "fb_id": "1706563284189515",
+      "story_id": "18136565455863142",
+      "fb_story_id": "1709332067256824",
+      "yt_id": "2ErYrijI-no",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w53-hot-0102b1243",
@@ -8327,7 +8334,7 @@
           "published": "2027-01-02"
         }
       ],
-      "status": "approved",
+      "status": "published",
       "guard": {
         "errors": [],
         "warnings": [
@@ -8374,7 +8381,14 @@
       "reel": true,
       "tg_msg": 4471,
       "auto": true,
-      "decided_at": "2027-01-02T13:04:06.215466+03:00"
+      "decided_at": "2027-01-02T13:04:06.215466+03:00",
+      "published_at": "2027-01-02T13:30:49.012096+03:00",
+      "ig_id": "18126418702981678",
+      "fb_id": "2247921412768437",
+      "story_id": "18092107505575752",
+      "fb_story_id": "2761171610965678",
+      "yt_id": "nK9RCJQbJEM",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     }
   ],
   "scripts": {
