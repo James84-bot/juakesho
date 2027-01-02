@@ -8492,7 +8492,7 @@
       "quiz_answer": "William Ruto",
       "quiz_from": "2026-w52-hot-1221e",
       "publish_at": "2027-01-02T17:30:00+03:00",
-      "status": "approved",
+      "status": "published",
       "drafted_at": "2026-12-26T15:41:43+03:00",
       "guard": {
         "errors": [],
@@ -8502,7 +8502,14 @@
       "tg_msg": 3990,
       "auto": true,
       "decided_at": "2026-12-26T17:24:29.988352+03:00",
-      "fresh_checked": "2027-01-01T12:47:58.098531+03:00"
+      "fresh_checked": "2027-01-01T12:47:58.098531+03:00",
+      "published_at": "2027-01-02T17:33:16.293390+03:00",
+      "ig_id": "18496538986112025",
+      "fb_id": "1776141323943816",
+      "story_id": "18463818859123082",
+      "fb_story_id": "1148920348179787",
+      "yt_id": "l0TwoPcBwBQ",
+      "tt_error": "TikTok /post/publish/video/init/ → 403 unaudited_client_can_only_post_to_private_accounts: Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/"
     },
     {
       "id": "2026-w52-hot-1226a",
