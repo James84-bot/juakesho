@@ -757,79 +757,85 @@
       "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
-      "id": "2026-w53-d6-sauti",
+      "id": "2026-w53-d6-sauti-r2",
       "template": "sauti",
-      "lane": "everyone",
-      "kicker": "The World Is Building",
-      "line": "*Japan* will launch a monitoring satellite to track space security threats in orbit.",
-      "fact": "Japan plans to launch a dedicated satellite to track and monitor orbital space activities by rival nations.",
-      "source": "Nikkei Asia, 2026-12-22",
-      "photo_query": "satellite in space",
-      "message": "Japan is deploying orbital surveillance satellites to safeguard strategic space communications.",
-      "action": "Follow developments in space technology and satellite regulation.",
-      "who": "Government of Japan",
-      "where": "Japan",
-      "when": "22 Dec 2026",
-      "side": "none",
-      "tone": "explainer",
-      "impact": "",
-      "beats": [
-        "*Japan* is launching a satellite for space security to track orbital threats.",
-        "Killer satellites can disable communication networks.",
-        "Orbit monitoring protects national security data.",
-        "Should African nations build shared satellites?"
-      ],
-      "caption": "The World Is Building: Japan is launching a dedicated satellite to track potential space security threats. As orbit technology becomes important for navigation and communications worldwide, space defense is becoming a national priority.\n\nShould African countries build shared space surveillance tech? Tell us below.\n\n#TheWorldIsBuilding #SpaceTech #KenyaOnRecord",
       "bg": "usiku",
+      "lane": "everyone",
       "publish_at": "2027-01-02T14:00:00+03:00",
       "series": "The World Is Building",
       "angle": "future",
+      "version": 1,
+      "fix": "failed a guard rule",
       "material": {
         "kind": "future",
-        "key": "news:https://news.google.com/rss/articles/CBMisAFBVV95cUxOanpobFo3TTFwcmpSS05ZeHJYUnRybURhVVBNUE1PQ29ERXZ5M0ZQQnlmU0RSQXRFYUFmdGxiTWpqcUVZb2J2Z1U0T2hpSnNiMFRyNkxkazJpZUZ2TnNLb3oyaFY4NnFlVFY3Q2tZOXdNLWMtVTlsQ0h6NGxFQkJXNXc2d2pXSkg3aXh3dUx2TklwN29jTFUtUDRxMlltTlRwQk1CX3JBTDZJWW9ZVkduRQ?oc=5",
-        "title": "Japan to launch satellite to monitor Chinese, Russian 'killer satellites'",
-        "outlet": "Nikkei Asia",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOanpobFo3TTFwcmpSS05ZeHJYUnRybURhVVBNUE1PQ29ERXZ5M0ZQQnlmU0RSQXRFYUFmdGxiTWpqcUVZb2J2Z1U0T2hpSnNiMFRyNkxkazJpZUZ2TnNLb3oyaFY4NnFlVFY3Q2tZOXdNLWMtVTlsQ0h6NGxFQkJXNXc2d2pXSkg3aXh3dUx2TklwN29jTFUtUDRxMlltTlRwQk1CX3JBTDZJWW9ZVkduRQ?oc=5",
-        "published": "2026-12-22",
+        "key": "news:https://news.google.com/rss/articles/CBMitAFBVV95cUxOdkQ2SnN5eldKcnVYdDdpUFlvNExEZlhOMWF2blJoT2lMZWxNREFmcml5MFNXSTVOVmxiWU1lQ0xJOXkxWkhXYkVfVjVNX1lfazJLODd6ZTFHb19pUnJObFhUcGI1UjhjMTdaTEFWSG9IWGZWM25JUGdoNTBSMDhiakNXQnMwd29JX2ZkX3UyQ09wZUx1eDNOUVRtTWIxN1dqYm9iTklEYVMtVXFKaERvQnNTM2bSAbQBQVVfeXFMUE5zSnBUZzNUNlB4N25Xb3hwdXA3b3dua0lFbDVHOWdrb3FRd3VWb3FoNWpNVzk3YnNWLWd5d3lWa0lwVnp0cGlSa1d2cTY1aG5VOGxzb3dSV3ZUVHhnbWhVZXU2NWE5NmFObEVkTV9oUGU3eE9NY2N6MkN3Q0RPcnBwbTlweTMxbXhyOTdYalNud1J5TEYwX0ZMYktISmJBY2FLQ2FRWEFBT0lLRU80SmhEWXdV?oc=5",
+        "title": "Japan to launch first military satellite to detect threats in space",
+        "outlet": "South China Morning Post",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdkQ2SnN5eldKcnVYdDdpUFlvNExEZlhOMWF2blJoT2lMZWxNREFmcml5MFNXSTVOVmxiWU1lQ0xJOXkxWkhXYkVfVjVNX1lfazJLODd6ZTFHb19pUnJObFhUcGI1UjhjMTdaTEFWSG9IWGZWM25JUGdoNTBSMDhiakNXQnMwd29JX2ZkX3UyQ09wZUx1eDNOUVRtTWIxN1dqYm9iTklEYVMtVXFKaERvQnNTM2bSAbQBQVVfeXFMUE5zSnBUZzNUNlB4N25Xb3hwdXA3b3dua0lFbDVHOWdrb3FRd3VWb3FoNWpNVzk3YnNWLWd5d3lWa0lwVnp0cGlSa1d2cTY1aG5VOGxzb3dSV3ZUVHhnbWhVZXU2NWE5NmFObEVkTV9oUGU3eE9NY2N6MkN3Q0RPcnBwbTlweTMxbXhyOTdYalNud1J5TEYwX0ZMYktISmJBY2FLQ2FRWEFBT0lLRU80SmhEWXdV?oc=5",
+        "published": "2026-12-29",
         "kenya": null
       },
-      "event_query": "Japan launch satellite monitor Chinese Russian",
+      "source": "South China Morning Post, 2026-12-29",
+      "event_query": "Japan launch first military satellite detect",
+      "photo_query": "Kenya police vehicle Nairobi",
+      "where": "Japan",
+      "when": "29 Dec 2026",
+      "impact": "",
+      "kicker": "POLICE REFORMS",
+      "line": "New unit changes take effect ahead of the 2027 polls.",
+      "fact": "The National Police Service restructured units in Nairobi ahead of 2027.",
+      "beats": [
+        "The National Police Service instituted structural changes across units for 2027.",
+        "The Inspector-General must publish the full unit deployment list.",
+        "What do you expect from the police during elections?"
+      ],
+      "side": "none",
+      "tone": "explainer",
+      "who": "Inspector-General of Police",
+      "message": "New police unit changes take effect ahead of the 2027 polls.",
+      "action": "Read the police changes report on kenyans.co.ke.",
+      "caption": "The National Police Service instituted structural changes across units for 2027. #KenyaPolice #TheYearOfTheRecord #KenyaOnRecord",
       "source_links": [
         {
-          "outlet": "Nikkei Asia",
-          "title": "Japan to launch satellite to monitor Chinese, Russian 'killer satellites'",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOanpobFo3TTFwcmpSS05ZeHJYUnRybURhVVBNUE1PQ29ERXZ5M0ZQQnlmU0RSQXRFYUFmdGxiTWpqcUVZb2J2Z1U0T2hpSnNiMFRyNkxkazJpZUZ2TnNLb3oyaFY4NnFlVFY3Q2tZOXdNLWMtVTlsQ0h6NGxFQkJXNXc2d2pXSkg3aXh3dUx2TklwN29jTFUtUDRxMlltTlRwQk1CX3JBTDZJWW9ZVkduRQ?oc=5",
-          "published": "2026-12-22"
+          "outlet": "South China Morning Post",
+          "title": "Japan to launch first military satellite to detect threats in space",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdkQ2SnN5eldKcnVYdDdpUFlvNExEZlhOMWF2blJoT2lMZWxNREFmcml5MFNXSTVOVmxiWU1lQ0xJOXkxWkhXYkVfVjVNX1lfazJLODd6ZTFHb19pUnJObFhUcGI1UjhjMTdaTEFWSG9IWGZWM25JUGdoNTBSMDhiakNXQnMwd29JX2ZkX3UyQ09wZUx1eDNOUVRtTWIxN1dqYm9iTklEYVMtVXFKaERvQnNTM2bSAbQBQVVfeXFMUE5zSnBUZzNUNlB4N25Xb3hwdXA3b3dua0lFbDVHOWdrb3FRd3VWb3FoNWpNVzk3YnNWLWd5d3lWa0lwVnp0cGlSa1d2cTY1aG5VOGxzb3dSV3ZUVHhnbWhVZXU2NWE5NmFObEVkTV9oUGU3eE9NY2N6MkN3Q0RPcnBwbTlweTMxbXhyOTdYalNud1J5TEYwX0ZMYktISmJBY2FLQ2FRWEFBT0lLRU80SmhEWXdV?oc=5",
+          "published": "2026-12-29"
         }
       ],
       "status": "awaiting",
       "guard": {
         "errors": [
-          "hook: the first line has no figure and no named person, place or body: it is a topic, not a hook",
           "beats[0] is too long: max 12 words / 72 characters",
-          "weak: editor scored 6.7/10. International tech news lacks direct local relevance compared to regional top headlines."
+          "'2027' is not in this post's material (Japan to launch first military satellite to detect threats in space): use only the numbers it gives",
+          "the linked report is not about this story (Japan to launch first military satellite to detect threats in space): use the headline id of the report this post is really based on",
+          "weak: editor scored 3.2/10. Match the news source and story content instead of mixing an unrelated Japanese satellite source with a local police template."
         ],
-        "warnings": []
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
       },
       "critic": {
-        "hook": 6,
-        "send": 5,
-        "clarity": 8,
-        "fresh": 6,
-        "voice": 8,
-        "craft": 7,
-        "picture": 7,
-        "hold": 7,
-        "demand": 5,
-        "action": 7,
-        "fair": 8,
-        "impact": 5,
-        "human": 8,
-        "avg": 6.7,
-        "note": "International tech news lacks direct local relevance compared to regional top headlines."
+        "hook": 4,
+        "send": 3,
+        "clarity": 5,
+        "fresh": 3,
+        "voice": 4,
+        "craft": 4,
+        "picture": 2,
+        "hold": 4,
+        "demand": 1,
+        "action": 2,
+        "fair": 5,
+        "impact": 3,
+        "human": 2,
+        "avg": 3.2,
+        "note": "Match the news source and story content instead of mixing an unrelated Japanese satellite source with a local police template."
       },
-      "drafted_at": "2026-12-28T08:36:51.723952+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-d6-sauti-photo.jpg",
+      "trend": "#TheYearOfTheRecord",
+      "drafted_at": "2027-01-02T12:57:30.758298+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-d6-sauti-r2-photo.jpg",
       "photo_credit": "Flags: Wikimedia Commons (public domain)",
       "photo_kind": "mark",
       "photo_outlet": "",
@@ -840,10 +846,9 @@
           "title": ""
         }
       ],
-      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "track_credit": "Music: \"Full On\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4117,
-      "fresh_checked": "2027-01-01T09:22:51.303222+03:00"
+      "tg_msg": 4470
     },
     {
       "id": "2026-w53-hot-1228m",
@@ -8252,13 +8257,131 @@
       "tg_msg": 4466,
       "auto": true,
       "decided_at": "2027-01-02T11:58:53.264791+03:00"
+    },
+    {
+      "id": "2026-w53-hot-0102b1243",
+      "template": "sauti",
+      "lane": "everyone",
+      "kicker": "Wananchi",
+      "line": "IPOA is investigating after DCI detectives *fatally shot* the prime suspect in lawyer Beverly Awuor's murder.",
+      "fact": "IPOA dispatched rapid investigators to determine if lethal force by police officers was justified.",
+      "message": "IPOA must establish the truth behind the fatal police shooting of the murder suspect.",
+      "action": "Report police misconduct directly to IPOA",
+      "photo_query": "Kenya police vehicle",
+      "source": "Daily Nation, 2027-01-02",
+      "who": "IPOA and DCI",
+      "where": "Nairobi",
+      "when": "2 Jan 2027",
+      "side": "none",
+      "tone": "explainer",
+      "impact": "Dead suspects cannot testify in court or reveal who ordered a murder.",
+      "caption": "IPOA has opened an inquiry into the fatal shooting of Beverly Awuor's murder suspect.\n\nIPOA must publish the full findings of this shooting investigation.\n\nShould police capture suspects alive to face trial?\n\n#PoliceAccountability #TheYearOfTheRecord #KenyaOnRecord",
+      "beats": [
+        "IPOA investigated the *fatal shooting* by DCI officers.",
+        "The suspect allegedly *attacked* officers with an axe.",
+        "IPOA sent officers to *verify* if force was justified.",
+        "Should police capture suspects alive to face *trial?*"
+      ],
+      "bg": "usiku",
+      "publish_at": "2027-01-02T13:03:00+03:00",
+      "hot": true,
+      "avoid": [
+        "Hospitals halt SHA services over unpaid money still owed, leaving patients stranded without care.",
+        "Small investors using mobile apps deserve immediate clarity and prompt payout of their company dividends.",
+        "The High Court saved Telkom Kenya from liquidation over a Sh14 billion tower lease debt."
+      ],
+      "breaking": {
+        "title": "IPOA investigates shooting of lawyer Beverly Awuor murder suspect",
+        "outlets": [
+          "Capital FM News",
+          "Daily Nation",
+          "Kenyans.co.ke"
+        ]
+      },
+      "quotes": [
+        {
+          "text": "Upon arrival, the officers knocked on the door and announced their presence. The suspect then emerged brandishing an axe and immediately charged at them, striking and injuring one officer",
+          "speaker": "DCI",
+          "context": "Police officers and their Landcruiser at a past crime scene Photo NPS \"Upon arrival, the officers knocked on the door and announced their presence. The suspect then emerged brandishing an axe and immediately charged at them, striking and injuring one officer,\" DCI stated. Adding, \"Faced with an immediate and life-threa",
+          "outlet": "Kenyans.co.ke",
+          "link": "https://www.kenyans.co.ke/news/130628-police-shoot-dead-main-suspect-lawyer-beverly-awuor-murder"
+        }
+      ],
+      "source_links": [
+        {
+          "outlet": "Kenyans.co.ke",
+          "title": "IPOA Takes Action After Police Shoot Suspect in Lawyer Beverly Awuor’s Murder",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY1B1MHB4MjJZR2xkR21NRlBFSm9QNDV6Q19QWU5teDExdW1CZV9CU2t3Zjl4WWpuMllaeEZGdGpnR180OS05dzJnczhJZ090NW9lejJpSVlyVnpBQW5Fd1FRbE9RYjZDV2N3SDhIamVuemIzMVVyd2haTDJfMEM2aFFyUDFzMU9uVHViRy1DZ1ZHbW1IdkhvcGp5eGhxazZTQU1V?oc=5",
+          "published": "2027-01-02"
+        },
+        {
+          "outlet": "Capital FM News",
+          "title": "Beverly Awuor murder: IPOA probes fatal shooting of prime murder suspect",
+          "link": "https://capitalfm.africa/beverly-awuor-murder-ipoa-probes-fatal-shooting-of-prime-murder-suspect/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+          "published": "2027-01-02"
+        },
+        {
+          "outlet": "Daily Nation",
+          "title": "IPOA investigates shooting of lawyer Beverly Awuor murder suspect",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMVVtaHA1VTFqc1NVWnlOOHpfYi1SN0RjTmVnUGlEaWVxR1U1UVllYURiMGRwVS0wRm1YMHUwWlNxUnFRakoyRFB2eHp4OFpncnZxQllGZ002RExmWXRWcXh0cm5FSDlEa182SlRuV3VQRlJ3M3ZYUWN3S2xfc0ZzVF81Q2txd1JSamxfODkydXlFQUJKZ2wtSFhJUTlPT0x3bjFqd3prdlFiVFNYWmNKMkJLbGtnQVJmeTdvOQ?oc=5",
+          "published": "2027-01-02"
+        }
+      ],
+      "status": "approved",
+      "guard": {
+        "errors": [],
+        "warnings": [
+          "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save",
+          "caption has no send/share/save call: sends and saves drive reach"
+        ]
+      },
+      "critic": {
+        "hook": 9,
+        "send": 8,
+        "clarity": 9,
+        "fresh": 9,
+        "voice": 9,
+        "craft": 9,
+        "picture": 7,
+        "hold": 9,
+        "demand": 9,
+        "action": 5,
+        "fair": 9,
+        "impact": 9,
+        "human": 6,
+        "avg": 8.2,
+        "note": "Fix the action beat so it ends with a concrete question for readers instead of a generic instruction."
+      },
+      "trend": "#TheYearOfTheRecord",
+      "drafted_at": "2027-01-02T12:55:18.917676+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-hot-0102b1243-photo.jpg",
+      "photo_credit": "Photo: Nimba-travellor / Wikimedia Commons, CC BY-SA 4.0",
+      "photo_kind": "symbolic",
+      "photo_outlet": "",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:Administration_Police_vehicle_at_Mountain_View_Mall,_western_Nairobi,_Kenya,_evening,_9_July_2021.jpg",
+      "shot_info": [
+        {
+          "credit": "Photo: Nimba-travellor / Wikimedia Commons, CC BY-SA 4.0",
+          "title": ""
+        }
+      ],
+      "tv_clip": {
+        "channel": "NTV Kenya",
+        "title": "Prime suspect in the murder of lawyer Beverly Tracy Awuor shot dead by DCI officers",
+        "url": "https://www.youtube.com/watch?v=WoIPa-X6b5c"
+      },
+      "track_credit": "Music: \"Undaunted\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "reel": true,
+      "tg_msg": 4471,
+      "auto": true,
+      "decided_at": "2027-01-02T13:04:06.215466+03:00"
     }
   ],
   "scripts": {
-    "radio": "Habari za leo, mwananchi. Karibu kwenye Kenya on Record. Mimi ni mtangazaji wako, na leo tunaangazia maendeleo kutoka kaunti ya Garissa. Umesikia kuhusu mradi mkubwa wa nishati ya jua pale Garissa? Hili si jambo dogo. Garissa sasa inajivunia mtambo mkubwa zaidi wa nishati ya jua katika Afrika Mashariki, wenye uwezo wa kuzalisha megawati hamsini na nne nukta sita tano (54.65). Hii inamaanisha nini kwetu? Inamaanisha kwamba tukiwekeza katika rasilimali zetu wenyewe, tunaweza kupunguza utegemezi wa mafuta na kupunguza gharama za umeme kwa wananchi. Ni jukumu letu kama wananchi kufuatilia jinsi miradi hii mikubwa inavyosimamiwa na kuhakikisha inaleta manufaa ya kweli kwa jamii. Tuendelee kuwa macho na kudai uwazi kutoka kwa viongozi wetu. Hiyo ndiyo nguvu ya mwananchi. \n\n[Kiswahili Summary]\nHabari za leo: Garissa sasa inaongoza Afrika Mashariki kwa kuwa na mtambo mkubwa zaidi wa nishati ya jua unaozalisha megawati 54.65. Hii ni hatua kubwa katika kupunguza gharama za umeme na kutumia nishati safi. Fuatilia miradi ya umma ili uhakikishe inaleta manufaa kwa jamii yako.",
-    "voice_note": "Wadau, habari zenu. Hapa Kenya on Record leo tunatazama kaskazini mashariki. Je, unajua kwamba Garissa ndiyo nyumbani kwa mtambo mkubwa zaidi wa nishati ya jua katika Afrika Mashariki yote? Inazalisha megawati 54 nukta 65 za umeme. Hii inaonyesha uwezo wetu mkubwa wa kuzalisha umeme safi na wa kuaminika bila kutegemea mafuta ya gharama ya juu. Lakini swali kuu ni hili: Je, unaona manufaa ya miradi hii katika eneo lako? Tumia nafasi hii kuuliza maswali na kusimamia rasilimali za umma. Shiriki ujumbe huu na jirani yako tujenge Kenya yenye uwazi.",
-    "sms": "KenyaOnRecord: Garissa hosts EA's biggest solar plant with 54.65MW. Fuatilia jinsi miradi ya umma inavyotumika kukuletea maendeleo. Usiibiwe, simamia rasilimali yako!",
-    "reels": "[Visual: Drone shot of the vast Garissa solar farm stretching into the horizon, text overlay: 'East Africa’s Biggest Solar Plant'] \n\n[Audio - Confident, grown-up voice, Kenyan English] \n\nImagine this: right here in Garissa, under the Kenyan sun, sits East Africa’s biggest solar plant. Fifty-four point six five megawatts of clean energy. \n\n[Visual: Cut to engineer monitoring control screens, text overlay: '54.65 MW'] \n\nThis isn't just about solar panels; it’s about massive public investments working for us. When billions are pumped into energy, we must ask: Is it lowering your power bills? \n\n[Visual: Close up of community members looking at a clean energy dashboard, text overlay: 'Demand Accountability'] \n\nKnow the facts. Track the projects. Kenya on Record—because your voice matters."
+    "radio": "Habari za wiki hii, mpenzi msikilizaji wa Kenya on Record. Mimi ni sauti yako ya uwajibikaji. Leo tunazungumzia pesa za umma na miradi ya kaunti ambayo imekwama licha ya mamilioni kutengwa kwenye bajeti. Inasikitisha kuona ujenzi wa zahanati na barabara ukisimama nusu njia huku viongozi wakinyamaza. Tunakumbusha wananchi wenzangu kwamba uwajibikaji hauanzia Nairobi tu; unaanzia mashinani kwetu. Kazi yetu ni kufuatilia, kuuliza maswali magumu, na kuhakikisha pesa za ushuru zinaleta maendeleo halisi badala ya kuishia mifukoni mwa wachache. Usikae kimya wakati haki yako inapigwa danadana. Kila mwananchi ana nguvu ya kudai uwajibikaji kupitia kura yako na sauti yako. Fuatilia kurasa zetu za Kenya on Record kwa taarifa zaidi na uendelee kuwa macho.\n\n[Kiswahili summary]: Hiki ni kipindi cha Kenya on Record kinachohimiza uwajibikaji mashinani. Tunakumbusha wananchi kufuatilia miradi ya kaunti iliyokwama na kushinikiza viongozi kutimiza ahadi zao kwa manufaa ya jamii yetu.",
+    "voice_note": "Mambo vipi mwananchi mwenzangu? Hapa ni Kenya on Record tukileta ukweli bila uoga. Wiki hii tunaangazia miradi ya kaunti iliyokwama na pesa za umma zinazopotea bure. Usikubali kudanganywa na siasa za mkono mtupu wakati ushuru wako unalipwa kila siku. Angalia miradi iliyo karibu nawe, uliza maswali, na ushiriki ili tuhakikishe mabadiliko ya kweli. Paza sauti yako kwa sababu Kenya ni yetu sote. Endelea kufuatilia Kenya on Record.",
+    "sms": "Usiibiwe: Kandarasi ya kaunti ikikwama mtaani kwako, usinyamaze. Uliza bajeti iliyotumika na uidai halmashauri ikamilishe mradi. Ushuru wako, haki yako.",
+    "reels": "Sauti yako ina nguvu kuliko ufisadi. Wakati mradi wa kaunti unakwama mtaani kwako na pesa za umma zinapotea, ukimya sio jibu. Kenya on Record tunasimama na wewe kufichua ukweli na kudai uwajibikaji. Usikubali kurudi nyuma. Fuatilia miradi, uliza maswali, na ulinde rasilimali zako. Hii ni nchi yetu."
   },
   "spend_usd": 0.0
 }
