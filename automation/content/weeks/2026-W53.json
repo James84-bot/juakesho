@@ -400,94 +400,93 @@
       "closed_why": "every version failed a check (failed a guard rule)"
     },
     {
-      "id": "2026-w53-d6-kenya",
+      "id": "2026-w53-d6-kenya-r2",
       "template": "kenya",
       "lane": "diaspora",
       "series": "Built in Kenya",
-      "place": "Mombasa to Nairobi",
-      "line": "The *472km* Madaraka Express railway connects Kenya's coast to the capital.",
-      "fact": "The standard gauge railway runs 472 kilometres from Mombasa to Nairobi; the Madaraka Express began on 31 May 2017.",
-      "source": "https://www.citizen.digital/news/uhuru-launches-madaraka-express-sgr-amid-death-warning-to-vandals-167127",
-      "photo_query": "Madaraka Express SGR train Mombasa Nairobi Kenya",
-      "message": "The 472-kilometre standard gauge railway provides high-capacity rail transport between Mombasa and Nairobi.",
-      "action": "Book train tickets directly through the official Kenya Railways portal.",
-      "who": "Kenya Railways Corporation",
-      "where": "Mombasa and Nairobi",
-      "when": "Since 31 May 2017",
+      "place": "Loiyangalani, Marsabit",
+      "line": "Lake Turkana Wind Power runs *365 turbines* to supply clean electricity.",
+      "fact": "Its 365 turbines in Loiyangalani, Marsabit County, can produce 310 megawatts.",
+      "source": "https://www.cnbc.com/2019/07/22/the-biggest-wind-farm-in-africa-is-officially-up-and-running.html",
+      "photo_query": "Lake Turkana Wind Power turbines Loiyangalani Marsabit Kenya",
+      "message": "Lake Turkana Wind Power produces 310 megawatts of clean energy using 365 wind turbines in Marsabit.",
+      "action": "Share this project with a friend to show clean energy built in Kenya.",
       "side": "none",
       "tone": "credit",
-      "impact": "Provides fast and reliable transit for passengers and cargo across Kenya.",
       "beats": [
-        "The Madaraka Express connects Mombasa and Nairobi over *472 kilometres*.",
-        "Passenger services began operating on 31 May 2017.",
-        "It reduced travel time between the coast and capital.",
-        "Have you taken the Madaraka Express train recently?"
+        "Lake Turkana Wind Power produces *310 megawatts* of electricity.",
+        "The station runs *365 turbines* in Loiyangalani, Marsabit County.",
+        "Have you ever seen *wind turbines* in person?"
       ],
-      "caption": "The Madaraka Express standard gauge railway spans 472 kilometres between Mombasa and Nairobi. Operating since 31 May 2017, it carries passengers and cargo every year.\n\nHave you travelled on the SGR? Tell us below.\n\n#BuiltInKenya #MadarakaExpress #KenyaOnRecord",
+      "caption": "Lake Turkana Wind Power in Loiyangalani, Marsabit County, runs 365 turbines to generate 310 megawatts of electricity for the national grid. Clean energy built in Kenya. Tag someone who should visit Marsabit.\n\n#BuiltInKenya #KenyaOnRecord",
       "bg": "usiku",
-      "publish_at": "2027-01-02T11:15:00+03:00",
+      "publish_at": "2027-01-02T11:28:00+03:00",
+      "version": 1,
+      "fix": "failed a guard rule",
       "material": {
         "kind": "bank",
-        "key": "bank:sgr",
-        "id": "sgr",
+        "key": "bank:turkana-wind",
+        "id": "turkana-wind",
         "series": "Built in Kenya",
-        "place": "Mombasa to Nairobi",
-        "name": "Madaraka Express (SGR)",
-        "fact": "The standard gauge railway runs 472 kilometres from Mombasa to Nairobi; the Madaraka Express began on 31 May 2017.",
-        "source": "https://www.citizen.digital/news/uhuru-launches-madaraka-express-sgr-amid-death-warning-to-vandals-167127",
-        "outlet": "Citizen Digital",
-        "photo_query": "Madaraka Express SGR train Mombasa Nairobi Kenya"
+        "place": "Loiyangalani, Marsabit",
+        "name": "Lake Turkana Wind Power",
+        "fact": "Its 365 turbines in Loiyangalani, Marsabit County, can produce 310 megawatts.",
+        "source": "https://www.cnbc.com/2019/07/22/the-biggest-wind-farm-in-africa-is-officially-up-and-running.html",
+        "outlet": "CNBC",
+        "photo_query": "Lake Turkana Wind Power turbines Loiyangalani Marsabit Kenya"
       },
       "source_links": [
         {
-          "outlet": "Citizen Digital",
-          "title": "Madaraka Express (SGR): The standard gauge railway runs 472 kilometres from Mombasa to Nairobi; the Madaraka Express began on 31 May 2017.",
-          "link": "https://www.citizen.digital/news/uhuru-launches-madaraka-express-sgr-amid-death-warning-to-vandals-167127",
+          "outlet": "CNBC",
+          "title": "Lake Turkana Wind Power: Its 365 turbines in Loiyangalani, Marsabit County, can produce 310 megawatts.",
+          "link": "https://www.cnbc.com/2019/07/22/the-biggest-wind-farm-in-africa-is-officially-up-and-running.html",
           "published": ""
         }
       ],
       "status": "awaiting",
       "guard": {
         "errors": [
-          "source names 'https://www.citizen.digital/news/uhuru-launches-madaraka-exp' but no collected report or record backs it: cite its headline id (n3) or its exact web address, or leave it out"
+          "shouting reads as clickbait: words in capitals (DPLA, STS, STS-) (let the numbers carry the urgency)"
         ],
         "warnings": [
           "closer: the last line is a slogan or states no action for the viewer: end on the one thing they can do, send or save"
         ]
       },
       "critic": {
-        "hook": 7,
-        "send": 7,
-        "clarity": 9,
-        "fresh": 7,
+        "hook": 8,
+        "send": 8,
+        "clarity": 8,
+        "fresh": 8,
         "voice": 8,
         "craft": 8,
         "picture": 8,
         "hold": 8,
-        "demand": 7,
+        "demand": 8,
         "action": 8,
-        "fair": 8,
+        "fair": 9,
         "impact": 8,
-        "human": 8,
-        "avg": 7.8,
-        "note": "Good evergreen infrastructure post, clear and concise."
+        "human": 9,
+        "avg": 8.2,
+        "note": "Solid showcase post with clear data and a strong visual anchor."
       },
-      "drafted_at": "2026-12-28T08:36:51.723934+03:00",
-      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-d6-kenya-photo.jpg",
-      "photo_credit": "Photo: Erasmus Kamugisha / Wikimedia Commons, CC BY-SA 4.0",
+      "drafted_at": "2027-01-02T10:45:14.208567+03:00",
+      "photo_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/photos/2026-w53-d6-kenya-r2-photo.jpg",
+      "photo_credit": "Photo: National Aeronautics and Space Administration. Lyn / Wikimedia Commons, Public domain",
       "photo_kind": "place",
       "photo_outlet": "",
-      "photo_source": "https://commons.wikimedia.org/wiki/File:Passengers_at_Nairobi_Terminus_SGR_station,_06-06-2017.jpg",
+      "photo_source": "https://commons.wikimedia.org/wiki/File:STS082-738-033_-_STS-082_-_Earth_observations_taken_from_shuttle_orbiter_Discovery_during_STS-82_mission_-_DPLA_-_e5a1141d3b0cced083cb8e602ed93aef.jpg",
       "shot_info": [
         {
-          "credit": "Photo: Erasmus Kamugisha / Wikimedia Commons, CC BY-SA 4.0",
+          "credit": "Photo: National Aeronautics and Space Administration. Lyn / Wikimedia Commons, Public domain",
           "title": ""
         }
       ],
-      "track_credit": "Music: \"Adventures in Adventureland\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
+      "video_file": "/home/runner/work/juakesho/juakesho/docs/exports/2026-W53/videos/2026-w53-d6-kenya-r2-video.mp4",
+      "video_credit": "Footage: Ponnguyenduy / Pixabay",
+      "video_source": "https://pixabay.com/videos/id-307864/",
+      "track_credit": "Music: \"Newer Wave\" by Kevin MacLeod (incompetech.com), CC BY 4.0",
       "reel": true,
-      "tg_msg": 4115,
-      "fresh_checked": "2027-01-01T05:24:48.042526+03:00"
+      "tg_msg": 4462
     },
     {
       "id": "2026-w53-d7-glasspoll",
@@ -8087,10 +8086,10 @@
     }
   ],
   "scripts": {
-    "radio": "Sasa, wakenya wenzangu. Karibuni kwenye Kenya on Record. Mimi ni mtangazaji wako, na leo lazima tuzungumzie huu mtihani mzito unaoendelea kwenye sekta ya afya nchini.\n\nHali kwenye hospitali zetu imekuwa mbaya sana wiki hii. Wagonjwa wanazidi kuteseka na kupigwa darubini kwenye vituo vya afya kwa sababu hospitali zimekataa kutoa huduma za bima ya afya ya SHA. Sababu kuu? Serikali haijalipa madeni ambayo inadaiwa na hizi hospitali. Hii si sawa.\n\nTunapolipa ushuru wetu na kuchangia hii bima, tunafanya hivyo tukiwa na matumaini kwamba tukisukumwa na ugonjwa, tutapata matibabu bila usumbufu. Lakini sasa hivi, mwananchi wa kawaida ambaye hana uwezo wa kulipa pesa taslimu ameachwa gizani, akiachwa apambane na hali yake bila msaada wowote.\n\nSerikali na wizara ya afya hazifai kuchezea maisha ya watu. Huduma za afya ni haki ya kimsingi, si anasa. Tunataka kuona hazina ya SHA ikisuluhisha haya malimbikizo ya madeni mara moja ili hospitali zifungue milango yao kwa wagonjwa.\n\n*Habari kwa ufupi:* Hospitali zimesitisha kutoa huduma za SHA kwa sababu serikali haijalipa malimbikizo ya madeni, jambo ambalo limewaacha wagonjwa bila matibabu.",
-    "voice_note": "Mazee, mambo vipi kikosi? Hebu sikia hii – hali iko chonjo hospitalini lakini sio kwa njia nzuri. Hospitali nyingi zimesimamisha kutoa huduma za SHA wiki hii juu serikali haijalipa zile arrears. Matokeo yake? Wagonjwa wazee na watoto wameachwa nje wakiteseka bila matibabu, wakitajwa kulipa cash ambayo hawana. Hii ni aibu. Afya si kitu cha kuchezewa. Lazima wizara ya afya iweke mambo sawa na kulipa hizi hospitali ndio wananchi wapate haki yao. Angalia mtaa, tujulishe hali ikoje huko kwenu.",
-    "sms": "SHA imekwama? Hospitali zimekataa huduma juu ya madeni ambayo serikali haijalipa, zikiacha wagonjwa wakiteseka. Afya sio biashara. #KenyaOnRecord",
-    "reels": "[Visual: Frustrated patients stranded outside a closed hospital reception desk, fading to bold text on screen: 'SHA HALI MBAYA']\n\nVoice-over (Firm, serious Kenyan English): \n\n\"Hospitals are turning patients away. SHA services have ground to a halt because the government has failed to clear billions in unpaid arrears.\n\nFamilies are suffering, left stranded without care while leaders play politics with human lives.\n\nHealthcare is a right, not a privilege. It’s time to demand accountability.\n\nThis is Kenya on Record. Stay woke.\""
+    "radio": "Sasa, na karibu kwenye Kenya on Record. Mimi ni wako, na leo tunatazama kile kinachoendelea kule Marsabit kupitia mradi wa Lake Turkana Wind Power.\n\nSote tunajua mahitaji ya umeme yanavyozidi kupanda nchini, lakini je, unajua nguvu iliyoko kaskazini mwa nchi yetu? Mradi huu unatumia mitambo mikubwa 365 ya upepo kuzalisha megawati 310 za nishati safi na ya kuaminika. Hii si tu kwamba inapunguza utegemezi wetu kwa nishati inayodhuru mazingira, lakini pia inasaidia kuleta maendeleo katika kaunti ya Marsabit na kupunguza gharama ya maisha kwa muda mrefu.\n\nTunaendelea kufuatilia ili kujua iwapo faida hizi zinawafikia wananchi moja kwa moja na jinsi serikali inavyosimamia rasilimali hizi kwa manufaa ya umma. Endelea kusimama kidete na kuuliza maswali.\n\n***\n\n*Habari kwa ufupi:* Mradi wa Lake Turkana Wind Power kule Marsabit unatumia mitambo 365 kuzalisha megawati 310 za nishati safi ya upepo. Hii inasaidia kupunguza gharama ya umeme na kulinda mazingira yetu.",
+    "voice_note": "Wadau, niaje? Hapa ni Kenya on Record. Hebu tuzungumzie kile kinachotokea kule Marsabit na mradi wa Lake Turkana Wind Power. Unajua pale kuna mitambo 365 ya upepo inayofua megawati 310 za nishati safi? Hii ni hatua kubwa sana kwa sababu inaleta umeme wa kuaminika na kupunguza gharama, lakini swali letu kuu ni: je, wananchi wa kawaida wanahisi hizi faida? Tukumbuke uwazi ndio msingi wa maendeleo. Endelea kufuatilia na kushiriki ili tuendelee kuwajibisha viongozi wetu.",
+    "sms": "Kenya on Record: Lake Turkana Wind Power Marsabit inatumia mitambo 365 kuzalisha megawati 310 za nishati safi. Fuatilia uwazi na maendeleo yetu!",
+    "reels": "[Visual: Picha ya kasi ya mitambo mikubwa ya upepo ikizunguka kule Marsabit, ikifuatiwa na ramani ya Kenya ikionyesha eneo la Kaskazini]\n\nHost (sauti ya mamlaka): Jua hili: kule Marsabit, mitambo 365 ya upepo inazalisha megawati 310 za nishati safi kupitia Lake Turkana Wind Power! Hii ndiyo nguvu inayowasha nchi yetu. Lakini swali ni moja: je, rasilimali hii inawanufaisha wananchi kamafaa? Usiishie hapo—fuatilia Kenya on Record ujue ukweli wote."
   },
   "spend_usd": 0.0
 }
